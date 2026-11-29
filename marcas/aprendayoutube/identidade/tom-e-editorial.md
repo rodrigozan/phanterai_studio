@@ -18,7 +18,7 @@ Curtos, com **contraste** entre simplicidade/humor e promessa concreta para cana
 ## Roteiro enxuto
 - Longo: 5 a 7 min, uma "missão". 0:00-0:35 gancho com contraste + dor real de canal pequeno (postar, editar dias, 10/50/100 views); 0:35-1:30 contexto rápido e por que o conselho comum falha; miolo de 3 a 4 blocos numerados, cada um com exemplo concreto e toque de humor; fechamento com resumo direto + gancho do próximo vídeo. Cortar explicação de menu/ferramenta e relatório aba por aba.
 - Short: 30 a 50 s, mesma lógica comprimida (dor → o achado → como fazer).
-- Promessa de sistema fechado (3 passos, 4 passos, 5 erros). Atacar o "só continue postando".
+- Estrutura variada, pesquisada por tema (ver skill `make-reels-aprendayoutube`, "Estrutura do roteiro"): a promessa de sistema fechado (3 passos, 5 erros) é só uma das opções e não pode ser o molde de todo vídeo; nunca repetir a estrutura dos últimos 5 Shorts. Atacar o "só continue postando".
 - Ideias vêm de outliers e embalagem com contraste, não de checklist de SEO.
 
 ## Métricas do ciclo
