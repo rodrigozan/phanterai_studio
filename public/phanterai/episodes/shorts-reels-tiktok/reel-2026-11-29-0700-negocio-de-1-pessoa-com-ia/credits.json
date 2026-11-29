@@ -1,0 +1,13 @@
+{
+ "fontes": [
+  "https://www.mercatus.org/research/research-papers/artificial-intelligence-ai-and-rise-independent-work-early-evidence-solo",
+  "https://openai.com/index/introducing-dots/",
+  "https://microsoft.ai/news/introducing-mai-realtime-1/",
+  "https://openai.com/index/introducing-chatgpt-for-sales/",
+  "https://openai.com/index/introducing-businesses-chatgpt/"
+ ],
+ "imagens": "nenhuma (tudo motion graphic no Remotion)",
+ "pexels": [],
+ "musica": "Coding_at_Night.mp3 (biblioteca da PhanterAI)",
+ "sfx": "public/sfx (mixkit, ver mixkit-sources.json)"
+}

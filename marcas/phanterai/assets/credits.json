@@ -1,1 +1,13 @@
-{"slug":"reel-2026-11-28-1200-angulos-de-camera-ia","musica":"phanterai/music/Code_and_Coffe.mp3 (loop, volume 0.2)","sfx":"public/sfx (whoosh, pop, ding, riser, coin, error)","fontes":["https://cloud.google.com/vertex-ai/generative-ai/docs/image/img-gen-prompt-guide","https://ai.google.dev/gemini-api/docs/video","https://ai.google.dev/gemini-api/docs/image-generation"],"imagens":"nenhuma; tudo é motion graphic no Remotion (sem Pexels, sem prints, nada gerado por IA)"}
+{
+ "fontes": [
+  "https://www.mercatus.org/research/research-papers/artificial-intelligence-ai-and-rise-independent-work-early-evidence-solo",
+  "https://openai.com/index/introducing-dots/",
+  "https://microsoft.ai/news/introducing-mai-realtime-1/",
+  "https://openai.com/index/introducing-chatgpt-for-sales/",
+  "https://openai.com/index/introducing-businesses-chatgpt/"
+ ],
+ "imagens": "nenhuma (tudo motion graphic no Remotion)",
+ "pexels": [],
+ "musica": "Coding_at_Night.mp3 (biblioteca da PhanterAI)",
+ "sfx": "public/sfx (mixkit, ver mixkit-sources.json)"
+}

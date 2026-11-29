@@ -35,6 +35,7 @@ import { ShortGeminiNeon, CapaGeminiNeon, SGN_FPS, calculateGeminiNeonMetadata }
 import { ShortEditarVideos, CapaEditarVideos, SEV_FPS, calculateEditarVideosMetadata } from "./short/ShortEditarVideos";
 import { ShortVozCentavo, CapaVozCentavo, SVC_FPS, calculateVozCentavoMetadata } from "./short/ShortVozCentavo";
 import { ShortAnimacao3D, CapaAnimacao3D, S3D_FPS, calculate3DMetadata } from "./short/ShortAnimacao3D";
+import { ShortNegocioSolo, CapaNegocioSolo, SNS_FPS, calculateNegocioSoloMetadata } from "./short/ShortNegocioSolo";
 import { ShortDotsChatGPT, CapaDotsChatGPT, SDOT_FPS, calculateDotsMetadata } from "./short/ShortDotsChatGPT";
 import { ShortAngulosCamera, CapaAngulosCamera, SANG_FPS, calculateAngulosMetadata } from "./short/ShortAngulosCamera";
 import { ShortClaudeAjustes, CapaClaudeAjustes, SCA_FPS, calculateClaudeAjustesMetadata } from "./short/ShortClaudeAjustes";
@@ -413,6 +414,17 @@ export const ComposicoesPhanterAI = () => (
     calculateMetadata={calculate3DMetadata}
   />
   <Composition id="CapaAnimacao3D" component={CapaAnimacao3D} width={1080} height={1920} fps={30} durationInFrames={1} />
+  <Composition
+    id="ShortNegocioSolo"
+    component={ShortNegocioSolo}
+    width={1080}
+    height={1920}
+    fps={SNS_FPS}
+    durationInFrames={1800}
+    defaultProps={{ words: [], endSec: 0 }}
+    calculateMetadata={calculateNegocioSoloMetadata}
+  />
+  <Composition id="CapaNegocioSolo" component={CapaNegocioSolo} width={1080} height={1920} fps={30} durationInFrames={1} />
   <Composition
     id="ShortDotsChatGPT"
     component={ShortDotsChatGPT}

@@ -1,0 +1,68 @@
+{
+ "slug": "reel-2026-11-29-0700-negocio-de-1-pessoa-com-ia",
+ "composicao": "ShortNegocioSolo",
+ "musica": "public/phanterai/music/Coding_at_Night.mp3 (loop, volume 0.2)",
+ "panterinha": [
+  "surpresa 0–at(4)",
+  "apontando no 1,2 bilhão",
+  "comemorando no CTA"
+ ],
+ "cenas": [
+  {
+   "bloco": "gancho",
+   "componente": "Janela equipe com 4 cadeiras riscadas + contador 'funcionários: 0'",
+   "acao": "cadeiras ganham ✕, contador cai a 0, zoom 1,15→1, whoosh+error",
+   "palavra_gatilho": "Empresa sem funcionário?",
+   "inicio": 0
+  },
+  {
+   "bloco": "gancho",
+   "componente": "Gráfico de barras pedidos de abertura EUA 2024→2026 (222 mil → 281 mil)",
+   "acao": "barras sobem, contador +0%→+26,8%, flash, selo '🧰 o kit: 4 IAs · a 4ª é absurda'",
+   "palavra_gatilho": "pedidos / vinte e sete por cento",
+   "inicio": 1.89
+  },
+  {
+   "bloco": "gancho",
+   "componente": "Kit com 4 slots + contador de pessoas",
+   "acao": "slots vazios → enchem nas '4 IAs'; 4º com ❓ tremendo; contador até +1 bilhão",
+   "palavra_gatilho": "quatro IAs / quarta / bilhão",
+   "inicio": 5.42
+  },
+  {
+   "bloco": "item1",
+   "componente": "Chip nº1 Conteúdo + etapas + janela do dot",
+   "acao": "entrevista.txt cai no orbe, transcrição rola, cortes marcam a timeline, notas.md digitado, 3 rascunhos, botão Aprovar clicado",
+   "palavra_gatilho": "transcrição / cortes / notas / posts / aprova",
+   "inicio": 12.99
+  },
+  {
+   "bloco": "item2",
+   "componente": "Chip nº2 Atendimento + ligação com duas ondas",
+   "acao": "diálogo cliente/IA, etiqueta 1¢ de dólar/min balança, contador min→US$, 'esperando terminar'",
+   "palavra_gatilho": "centavo / minuto / espera",
+   "inicio": 22.74
+  },
+  {
+   "bloco": "item3",
+   "componente": "Chip nº3 Vendas + 3 passos",
+   "acao": "plugin instalado, follow-up digitado, slides no Canva, assinatura no DocuSign, ✓ em cada passo",
+   "palavra_gatilho": "follow-up / apresentação / contrato",
+   "inicio": 31.32
+  },
+  {
+   "bloco": "item4",
+   "componente": "Chip nº4 Vitrine + perfil da empresa no ChatGPT",
+   "acao": "clique em Reivindicar → verificada, produtos e preços entram, agente responde, contador 0→1,2 bi pessoas/semana",
+   "palavra_gatilho": "Business Hub / produtos / agente / bilhão",
+   "inicio": 40.83
+  },
+  {
+   "bloco": "cta",
+   "componente": "1 pessoa · 4 IAs + slots + comentário KIT + Seguir",
+   "acao": "slots acendem em ciclo, KIT digitado com ❤️, botão vira Seguindo",
+   "palavra_gatilho": "Comenta KIT",
+   "inicio": 52.74
+  }
+ ]
+}
