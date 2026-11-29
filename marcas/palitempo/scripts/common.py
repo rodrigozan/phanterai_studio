@@ -146,7 +146,7 @@ def gemini_image(cfg, prompt, refs=(), aspect=None):
     body = {
         "model": ic["modelo"],
         "input": entrada if refs else prompt,
-        "response_format": {"type": "image", "mime_type": "image/png",
+        "response_format": {"type": "image", "mime_type": "image/jpeg",
                             "aspect_ratio": aspect or ic["aspect_ratio"],
                             "image_size": ic["image_size"]},
     }

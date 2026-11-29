@@ -1,5 +1,5 @@
 {
-  "env_file": "../.env",
+  "env_file": "../../.env",
   "env_prefixes": [
     "ELEVENLABS_",
     "GOOGLE_AI_STUDIO"
