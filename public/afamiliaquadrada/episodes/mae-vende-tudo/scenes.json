@@ -1,0 +1,794 @@
+{
+  "slug": "mae-vende-tudo",
+  "title": "Minha mãe começou a vender minhas coisas na internet",
+  "hook": "Minha mãe começou a vender minhas coisas na internet",
+  "ctaComment": "VENDE",
+  "loop": {
+    "firstSceneId": "s0",
+    "lastSceneId": "s7"
+  },
+  "characters": [
+    {
+      "id": "narrador",
+      "name": "Narrador",
+      "voiceId": "$NARRATOR",
+      "narrator": true
+    },
+    {
+      "id": "leo",
+      "name": "Léo",
+      "voiceId": "36rVQA1AOIPwpA3Hg1tC",
+      "look": {
+        "build": "kid",
+        "height": 0.95,
+        "skinColor": "#F2C38B",
+        "skinSide": "#D9A66E",
+        "hairColor": "#4A2E1A",
+        "hairStyle": "short",
+        "browColor": "#151515",
+        "accessory": "cap",
+        "capColor": "#2F7FE0",
+        "capBrimColor": "#2459A8",
+        "shirtColor": "#2F7FE0",
+        "pantsColor": "#1F2A44",
+        "shoeColor": "#F5F5F5"
+      }
+    },
+    {
+      "id": "mae",
+      "name": "Dona Neide",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "look": {
+        "build": "adult",
+        "height": 1,
+        "skinColor": "#C68642",
+        "skinSide": "#A86E33",
+        "hairColor": "#2B1B12",
+        "hairStyle": "volume",
+        "accessory": "glasses",
+        "glassesColor": "#1A1A1A",
+        "blushColor": "#F08A8A",
+        "shirtColor": "#E85A5A",
+        "pantsColor": "#4B3A6B",
+        "item": "phone",
+        "itemColor": "#7AD7F0"
+      }
+    },
+    {
+      "id": "pai",
+      "name": "Seu Carlos",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "look": {
+        "build": "adult",
+        "height": 1.02,
+        "skinColor": "#E0AC69",
+        "skinSide": "#C4914F",
+        "hairColor": "#5A3A22",
+        "hairStyle": "bald-sides",
+        "accessory": "none",
+        "mustache": true,
+        "belly": true,
+        "sleeveless": true,
+        "shirtColor": "#F5F5F5",
+        "pantsColor": "#6B7A3A",
+        "shorts": true,
+        "shoeColor": "#2459A8",
+        "item": "remote"
+      }
+    },
+    {
+      "id": "ze",
+      "name": "Vô Zé",
+      "voiceId": "RGbeQtiShYRDVCrd9b9w",
+      "look": {
+        "build": "adult",
+        "height": 0.97,
+        "skinColor": "#D9A066",
+        "skinSide": "#BD8650",
+        "hairColor": "#C9C9C9",
+        "hairStyle": "bald-sides",
+        "browColor": "#EDEDED",
+        "accessory": "round-glasses",
+        "glassesColor": "#D4AF37",
+        "shirtColor": "#8B5A2B",
+        "shirtLineColor": "#5C3A1A",
+        "pantsColor": "#C8B48A",
+        "shoeColor": "#4A2E1A",
+        "stoop": true,
+        "missingTooth": true,
+        "item": "cane",
+        "itemColor": "#8B5A2B"
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "setting": "sala",
+      "props": [],
+      "cast": [
+        "leo"
+      ],
+      "lines": [
+        {
+          "id": "l01",
+          "characterId": "narrador",
+          "focusCharacterId": "leo",
+          "text": "Minha mãe começou a vender minhas coisas na internet. E eu fui o último item.",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "vender",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "coisas",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "último",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "item",
+              "type": "expression",
+              "value": "crying"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "item",
+              "file": "whoosh"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "setting": "quarto-leo",
+      "props": [],
+      "cast": [
+        "mae",
+        "leo"
+      ],
+      "lines": [
+        {
+          "id": "l02",
+          "characterId": "narrador",
+          "focusCharacterId": "mae",
+          "text": "No primeiro dia, ela vendeu o meu brinquedo antigo.",
+          "expression": "happy",
+          "pose": "phone",
+          "item": "phone",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "primeiro",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "vendeu",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "antigo",
+              "type": "pan",
+              "value": "leo"
+            },
+            {
+              "atWord": "antigo",
+              "type": "expression",
+              "value": "leo:shocked"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "vendeu",
+              "file": "coin"
+            }
+          ]
+        },
+        {
+          "id": "l03",
+          "characterId": "mae",
+          "text": "Gente, olha isso! Brinquedo raro, só um pouquinho mordido!",
+          "expression": "evil-smile",
+          "pose": "phone",
+          "item": "phone",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "olha",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "raro",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "mordido",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "mordido",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "raro",
+              "file": "ding"
+            }
+          ]
+        }
+      ],
+      "day": 1
+    },
+    {
+      "id": "s2",
+      "setting": "sala",
+      "props": [],
+      "cast": [
+        "leo",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "l04",
+          "characterId": "narrador",
+          "focusCharacterId": "leo",
+          "text": "No segundo dia, vendeu o meu videogame.",
+          "expression": "suspicious",
+          "shot": "wide",
+          "visualBeats": [
+            {
+              "atWord": "segundo",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "vendeu",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "videogame",
+              "type": "cut",
+              "value": "close"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "vendeu",
+              "file": "whoosh"
+            }
+          ]
+        },
+        {
+          "id": "l05",
+          "characterId": "leo",
+          "text": "Mãe, eu tava jogando!",
+          "expression": "angry",
+          "pose": "facepalm",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Mãe",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "jogando",
+              "type": "shake"
+            },
+            {
+              "atWord": "jogando",
+              "type": "expression",
+              "value": "crying"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "jogando",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "l06",
+          "characterId": "mae",
+          "text": "Em casa a gente conversa. Já vendi.",
+          "expression": "happy",
+          "pose": "phone",
+          "item": "phone",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "casa",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "conversa",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "vendi",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "vendi",
+              "type": "expression",
+              "value": "evil-smile"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "vendi",
+              "file": "coin"
+            }
+          ]
+        }
+      ],
+      "day": 2
+    },
+    {
+      "id": "s3",
+      "setting": "quarto-leo",
+      "props": [],
+      "cast": [
+        "leo",
+        "pai",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "l07",
+          "characterId": "narrador",
+          "focusCharacterId": "leo",
+          "text": "No terceiro dia, vendeu a minha cama.",
+          "expression": "shocked",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "terceiro",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "vendeu",
+              "type": "cut",
+              "value": "wide"
+            },
+            {
+              "atWord": "cama",
+              "type": "cut",
+              "value": "close"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "cama",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "l08",
+          "characterId": "leo",
+          "text": "Mãe, onde eu vou dormir?",
+          "expression": "crying",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "onde",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "dormir",
+              "type": "shake"
+            },
+            {
+              "atWord": "dormir",
+              "type": "pan",
+              "value": "pai"
+            },
+            {
+              "atWord": "dormir",
+              "type": "expression",
+              "value": "pai:sleepy"
+            }
+          ]
+        },
+        {
+          "id": "l09",
+          "characterId": "pai",
+          "text": "Isso aí é coisa da sua mãe.",
+          "expression": "sleepy",
+          "pose": "crossed",
+          "item": "remote",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Isso",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "coisa",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "mãe",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "mãe",
+              "type": "pan",
+              "value": "mae"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "mãe",
+              "file": "error"
+            }
+          ]
+        }
+      ],
+      "day": 3
+    },
+    {
+      "id": "s4",
+      "setting": "sala",
+      "props": [],
+      "cast": [
+        "mae",
+        "leo"
+      ],
+      "lines": [
+        {
+          "id": "l10",
+          "characterId": "narrador",
+          "focusCharacterId": "mae",
+          "text": "No quarto dia, vendeu as minhas fotos de bebê.",
+          "expression": "evil-smile",
+          "pose": "phone",
+          "item": "phone",
+          "shot": "wide",
+          "visualBeats": [
+            {
+              "atWord": "quarto",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "vendeu",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "bebê",
+              "type": "cut",
+              "value": "close"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "quarto",
+              "file": "riser"
+            },
+            {
+              "atWord": "bebê",
+              "file": "coin"
+            }
+          ]
+        },
+        {
+          "id": "l11",
+          "characterId": "mae",
+          "text": "Bebê fofo, entrega rápida, não aceito troca!",
+          "expression": "laughing",
+          "pose": "phone",
+          "item": "phone",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "fofo",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "rápida",
+              "type": "shake"
+            },
+            {
+              "atWord": "troca",
+              "type": "pan",
+              "value": "leo"
+            },
+            {
+              "atWord": "troca",
+              "type": "expression",
+              "value": "leo:embarrassed"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "fofo",
+              "file": "ding"
+            }
+          ]
+        }
+      ],
+      "day": 4
+    },
+    {
+      "id": "s5",
+      "setting": "quintal",
+      "props": [],
+      "cast": [
+        "mae",
+        "leo"
+      ],
+      "lines": [
+        {
+          "id": "l12",
+          "characterId": "narrador",
+          "focusCharacterId": "mae",
+          "text": "No quinto dia, anunciou o próprio filho.",
+          "expression": "evil-smile",
+          "pose": "phone",
+          "item": "phone",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "quinto",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "anunciou",
+              "type": "cut",
+              "value": "wide"
+            },
+            {
+              "atWord": "filho",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "filho",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "filho",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "l13",
+          "characterId": "mae",
+          "text": "Menino usado, bom estado, só reclama um pouco.",
+          "expression": "happy",
+          "pose": "phone",
+          "item": "phone",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Menino",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "estado",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "reclama",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "reclama",
+              "type": "pan",
+              "value": "leo"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "usado",
+              "file": "ding"
+            }
+          ]
+        }
+      ],
+      "day": 5
+    },
+    {
+      "id": "s6",
+      "setting": "sala",
+      "props": [
+        "caixas",
+        "caixas",
+        "caixas",
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "ze",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "l14",
+          "characterId": "narrador",
+          "focusCharacterId": "ze",
+          "text": "Aí chegou o primeiro lance.",
+          "expression": "happy",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "chegou",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "lance",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "lance",
+              "type": "expression",
+              "value": "leo:shocked"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "Aí",
+              "file": "ding"
+            }
+          ]
+        },
+        {
+          "id": "l15",
+          "characterId": "ze",
+          "text": "Dou doze reais! Mas só se vier com o boné!",
+          "expression": "laughing",
+          "pose": "armsUp",
+          "item": "cane",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "doze",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "boné",
+              "type": "shake"
+            },
+            {
+              "atWord": "boné",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "boné",
+              "type": "pan",
+              "value": "leo"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "doze",
+              "file": "coin"
+            }
+          ]
+        },
+        {
+          "id": "l16",
+          "characterId": "leo",
+          "text": "Vô, doze reais?",
+          "expression": "shocked",
+          "pose": "point",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Vô",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "doze",
+              "type": "shake"
+            },
+            {
+              "atWord": "reais",
+              "type": "expression",
+              "value": "crying"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "reais",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "l17",
+          "characterId": "mae",
+          "text": "Vendido!",
+          "expression": "evil-smile",
+          "pose": "phone",
+          "item": "phone",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Vendido",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Vendido",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "Vendido",
+              "file": "coin"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "none",
+        "transition": "stop"
+      }
+    },
+    {
+      "id": "s7",
+      "setting": "sala",
+      "props": [],
+      "cast": [
+        "leo"
+      ],
+      "lines": [
+        {
+          "id": "l18",
+          "characterId": "narrador",
+          "focusCharacterId": "leo",
+          "text": "Comenta vende se a sua mãe também já te anunciou. Porque tudo começou quando...",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Comenta",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "mãe",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "Porque",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "tudo",
+              "type": "expression",
+              "value": "shocked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "slug": "mae-vende-tudo",
+  "approved": true,
+  "warnings": [
+    "volumeDrops"
+  ],
+  "generatedAt": "2026-11-29T18:58:09.566Z",
+  "video": "/root/phanterai_studio/out/afamiliaquadrada/mae-vende-tudo.mp4",
+  "metrics": {
+    "visualChangesPer10s": {
+      "value": 18.25,
+      "meta": ">= 13",
+      "pass": true,
+      "detail": {
+        "changes": 81,
+        "seconds": 44.38
+      }
+    },
+    "closeShare": {
+      "value": 0.618,
+      "meta": ">= 0.33",
+      "pass": true
+    },
+    "firstFrameFace": {
+      "value": 0.464,
+      "meta": "0.40-0.50 da altura",
+      "pass": true,
+      "detail": {
+        "shot": "close",
+        "focus": "leo"
+      }
+    },
+    "volumeDrops": {
+      "value": 3,
+      "meta": "nenhuma janela 10 dB abaixo da média (fora da travessura e do silêncio da reviravolta)",
+      "pass": false,
+      "detail": {
+        "meanDb": -23.9,
+        "minDb": -45.8,
+        "drops": [
+          {
+            "t": 8,
+            "db": -34.5
+          },
+          {
+            "t": 16.5,
+            "db": -34.1
+          },
+          {
+            "t": 40.25,
+            "db": -34.8
+          }
+        ]
+      }
+    },
+    "loop": {
+      "value": 0.0003,
+      "meta": "< 0.02",
+      "pass": true
+    },
+    "duration": {
+      "value": 44.4,
+      "meta": "<= 60s",
+      "pass": true
+    },
+    "music": {
+      "value": 0,
+      "meta": "só as 4 faixas, no máximo 3, silêncio só na reviravolta, final em tema",
+      "pass": true,
+      "detail": {
+        "errors": [],
+        "scenes": [
+          "s0:tema",
+          "s1:tema",
+          "s2:tema",
+          "s3:travessura",
+          "s4:escalada",
+          "s5:escalada",
+          "s6:none",
+          "s7:tema"
+        ],
+        "segments": [
+          "tema 0-1067",
+          "travessura 1059-1359",
+          "escalada 1351-1985",
+          "escalada 2015-2365",
+          "tema 2357-2663"
+        ]
+      }
+    },
+    "subscribeCtaMidVideo": {
+      "value": 0,
+      "meta": "proibido",
+      "pass": true,
+      "detail": []
+    }
+  }
+}
