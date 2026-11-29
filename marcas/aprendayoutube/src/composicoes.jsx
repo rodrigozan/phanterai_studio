@@ -18,6 +18,7 @@ import { ShortVideoRelacionado, CapaVideoRelacionado, VRL_FPS, calculateVideoRel
 import { ShortTelaFinal, CapaTelaFinal, TLF_FPS, calculateTelaFinalMetadata } from "./short/ShortTelaFinal";
 import { ShortCapaDoShort, CapaCapaDoShort, CDS_FPS, calculateCapaDoShortMetadata } from "./short/ShortCapaDoShort";
 import { ShortSenhaDoCanal, CapaSenhaDoCanal, SDC_FPS, calculateSenhaDoCanalMetadata } from "./short/ShortSenhaDoCanal";
+import { ShortCtrBaixo, CapaCtrBaixo, CTR_FPS, calculateCtrBaixoMetadata } from "./short/ShortCtrBaixo";
 
 export const ComposicoesAprendaYouTube = () => (
   <>
@@ -120,5 +121,7 @@ export const ComposicoesAprendaYouTube = () => (
   <Composition id="AYCapaCapaDoShort" component={CapaCapaDoShort} width={1080} height={1920} fps={30} durationInFrames={1} />
   <Composition id="AYSenhaDoCanal" component={ShortSenhaDoCanal} width={1080} height={1920} fps={SDC_FPS} durationInFrames={1800} defaultProps={{ words: [], endSec: 0 }} calculateMetadata={calculateSenhaDoCanalMetadata} />
   <Composition id="AYCapaSenhaDoCanal" component={CapaSenhaDoCanal} width={1080} height={1920} fps={30} durationInFrames={1} />
+  <Composition id="AYCtrBaixo" component={ShortCtrBaixo} width={1080} height={1920} fps={CTR_FPS} durationInFrames={1800} defaultProps={{ words: [], endSec: 0 }} calculateMetadata={calculateCtrBaixoMetadata} />
+  <Composition id="AYCapaCtrBaixo" component={CapaCtrBaixo} width={1080} height={1920} fps={30} durationInFrames={1} />
   </>
 );
