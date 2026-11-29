@@ -17,6 +17,7 @@ import { ShortVideoRelacionado, CapaVideoRelacionado, VRL_FPS, calculateVideoRel
 // Shorts no visual novo (identidade do banner, 27/11/2026 em diante).
 import { ShortTelaFinal, CapaTelaFinal, TLF_FPS, calculateTelaFinalMetadata } from "./short/ShortTelaFinal";
 import { ShortCapaDoShort, CapaCapaDoShort, CDS_FPS, calculateCapaDoShortMetadata } from "./short/ShortCapaDoShort";
+import { ShortSenhaDoCanal, CapaSenhaDoCanal, SDC_FPS, calculateSenhaDoCanalMetadata } from "./short/ShortSenhaDoCanal";
 
 export const ComposicoesAprendaYouTube = () => (
   <>
@@ -117,5 +118,7 @@ export const ComposicoesAprendaYouTube = () => (
   <Composition id="AYCapaTelaFinal" component={CapaTelaFinal} width={1080} height={1920} fps={30} durationInFrames={1} />
   <Composition id="AYCapaDoShort" component={ShortCapaDoShort} width={1080} height={1920} fps={CDS_FPS} durationInFrames={1800} defaultProps={{ words: [], endSec: 0 }} calculateMetadata={calculateCapaDoShortMetadata} />
   <Composition id="AYCapaCapaDoShort" component={CapaCapaDoShort} width={1080} height={1920} fps={30} durationInFrames={1} />
+  <Composition id="AYSenhaDoCanal" component={ShortSenhaDoCanal} width={1080} height={1920} fps={SDC_FPS} durationInFrames={1800} defaultProps={{ words: [], endSec: 0 }} calculateMetadata={calculateSenhaDoCanalMetadata} />
+  <Composition id="AYCapaSenhaDoCanal" component={CapaSenhaDoCanal} width={1080} height={1920} fps={30} durationInFrames={1} />
   </>
 );
