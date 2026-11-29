@@ -1,5 +1,5 @@
 ---
-name: makea-post-quick-tip
+name: make-a-post-quick-tip
 description: Cria o post de imagem única "dica rápida" da PhanterAI (@phanteraicreative) - gancho de identificação, 3 itens para copiar, fecho que convida a testar, panterinha - mostra ao Rod e publica no Instagram pela API do Phantertools quando ele mandar. Use quando o Rod pedir "quick tip", "post de dica", "post único", "um post que gere engajamento/comentários" ou "make a post".
 ---
 
@@ -31,15 +31,17 @@ Legenda: 1 ou 2 frases e até 5 hashtags.
 
 ## Passos
 
+Rodar tudo a partir de `/root/phanterai_studio`.
+
 1. Criar `marcas/phanterai/posts/<AAAA-MM-DD>-<slug>/` com `post.json` (copiar `exemplo.json`) e `legenda.md`.
 2. Renderizar (venv uma vez só: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt`, nesta pasta):
-   `.claude/skills/makea-post-quick-tip/.venv/bin/python .claude/skills/makea-post-quick-tip/render.py marcas/phanterai/posts/<pasta>`
+   `.claude/skills/make-a-post-quick-tip/.venv/bin/python .claude/skills/make-a-post-quick-tip/render.py marcas/phanterai/posts/<pasta>`
    Saída: `out/phanterai/posts/<pasta>/post.png`.
 3. Abrir a imagem e conferir: nada cortado ou sobreposto, acentos certos.
 4. **Mostrar ao Rod e esperar.** Tentar SendUserFile; se não entregar, dizer isso, dar o caminho e
    transcrever o texto da arte e a legenda (ele aprova os dois).
 5. Só quando ele mandar publicar:
-   `node .claude/skills/makea-post-quick-tip/publicar.mjs marcas/phanterai/posts/<pasta>`
+   `node .claude/skills/make-a-post-quick-tip/publicar.mjs marcas/phanterai/posts/<pasta>`
    Publica na hora no @phanteraicreative. Se já houver `publicacao.json`, o script se recusa a repetir;
    se falhar no meio, ver o status do `postId` antes de apagar o arquivo.
 6. Commit + push (SSH, `main`) da pasta do post e nota no vault `/root/obsidian/brainiac/projetos/`.
