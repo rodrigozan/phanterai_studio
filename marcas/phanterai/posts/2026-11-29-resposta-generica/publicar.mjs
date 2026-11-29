@@ -1,0 +1,41 @@
+// Publica o post agora no @phanteraicreative pela API do Phantertools (chave de operador, nunca impressa).
+import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+const dir = new URL('.', import.meta.url).pathname;
+const out = '/root/phanterai_studio/out/phanterai/post-comentarios/2026-11-29-v2';
+const KEY = readFileSync('/root/.config/phantertools/operator.key', 'utf8').trim();
+const BASE = 'http://127.0.0.1:3930/api';
+async function api(path, init = {}) {
+  const r = await fetch(BASE + path, { ...init, headers: { ...(init.headers || {}), Authorization: `Bearer ${KEY}` } });
+  const body = await r.json();
+  if (!r.ok) throw new Error(`${path} ${r.status} ${JSON.stringify(body)}`);
+  return body;
+}
+if (existsSync(`${out}/publicacao.json`)) throw new Error('já enviado: ver publicacao.json');
+const account = (await api('/instagram/accounts')).find((a) => a.username === 'phanteraicreative');
+if (account?.status !== 'connected') throw new Error('conta phanteraicreative não conectada');
+const fd = new FormData();
+fd.append('files', new Blob([readFileSync(`${out}/post.png`)], { type: 'image/png' }), 'post-resposta-generica.png');
+const [media] = await api('/media', { method: 'POST', body: fd });
+for (let i = 0; ; i++) {
+  const list = await api('/media?limit=50');
+  const m = (Array.isArray(list) ? list : list.items).find((x) => x.id === media.id);
+  if (['done', 'not_needed'].includes(m?.conversionStatus)) break;
+  if (m?.conversionStatus === 'failed' || i > 40) throw new Error('conversão: ' + m?.conversionStatus);
+  await new Promise((r) => setTimeout(r, 3000));
+}
+const post = await api('/posts', {
+  method: 'POST', headers: { 'Content-Type': 'application/json' },
+  body: JSON.stringify({ accountId: account.id, destination: 'instagram', type: 'post', mediaIds: [media.id], caption: readFileSync(`${dir}legenda.md`, 'utf8').trim(), publishNow: true }),
+});
+writeFileSync(`${out}/publicacao.json`, JSON.stringify({ postId: post.id, mediaId: media.id }));
+for (let i = 0; i < 60; i++) {
+  await new Promise((r) => setTimeout(r, 5000));
+  const g = await api('/posts/' + post.id);
+  if (['published', 'failed', 'cancelled'].includes(g.status)) {
+    const { caption, ...rest } = g;
+    writeFileSync(`${out}/publicacao.json`, JSON.stringify(rest, null, 2));
+    console.log(JSON.stringify(rest));
+    process.exit(g.status === 'published' ? 0 : 1);
+  }
+}
+console.log('ainda publicando', post.id);
