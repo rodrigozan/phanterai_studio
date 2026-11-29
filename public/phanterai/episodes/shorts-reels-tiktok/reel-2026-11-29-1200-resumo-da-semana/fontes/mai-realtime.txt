@@ -1,0 +1,125 @@
+https://microsoft.ai/news/introducing-mai-realtime-1/
+
+Skip to main content
+	We use optional cookies to improve your experience on our websites, such as through social media connections, and to display personalized advertising based on your online activity. If you reject optional cookies, only cookies necessary to provide you the services will be used. You may change your selection by clicking “Manage Cookies” at the bottom of the page. Privacy Statement Third-Party Cookies
+AcceptRejectManage cookies
+Models
+Transcribe
+Turn audio into precise transcripts
+Voice
+Generate custom voice from text
+Realtime
+Natural speech-to-speech conversations
+Image
+Generate images from text
+Code
+Fast, lightweight agentic coding
+Cyber
+Agentic defense at codebase scale
+Thinking
+Expert reasoning for complex problems
+Custom Models
+Models tuned for your needs
+News
+Careers
+About
+Labs
+Log in
+Not signed in.
+Off
+Accessibility Mode
+MAI Realtime 1: Leading voice AI at $0.01 per audio minute
+MAI Realtime 1: Leading voice
+AI at $0.01 per audio minute
+
+Nov 17, 2026
+·
+Ignite
+·
+Models
+
+Share
+
+MAI Realtime 1, our first speech-to-speech model, is built for naturally flowing conversations in real-world enterprise applications starting at $0.01 per audio minute.1
+
+Our model outperforms GPT Realtime 2.1 on quality, speed, and price across public benchmarks and Microsoft product evaluations. It sits on the performance-price Pareto frontier for both Big Bench Audio speech reasoning and Tau-Voice agentic task completion benchmarks.2
+
+Natural conversations that get things done
+
+Building a voice agent people actually want to talk to takes more than just a good voice. It takes the right mix of conversation, intelligence, and action working simultaneously. MAI Realtime 1 brings that together through the following capabilities:
+
+Natural conversation: MAI Realtime 1 manages interruptions, handles quick acknowledgments, and knows when to wait for someone to finish speaking
+Adaptive intelligence: A fast, responsive system keeps the conversation flowing in real time. When a task requires deeper thinking, it taps into a more powerful reasoning engine, delivering thoughtful answers without awkward pauses
+Robust understanding: It recognizes requests even with background noise or other people talking
+Real-world action: It takes on complex requests and connects to enterprise systems and tools, so voice agents can do more than simply answer questions
+Adaptable personas: It adjusts tone, style, and behavior through prompting to suit different customers, domains, and use cases
+
+MAI Realtime 1 is also compatible with the OpenAI Realtime API, making it straightforward for developers to test the model and migrate existing voice applications.
+
+Ready for real-world applications
+
+Companies including Agoda and Reservations.ai are already putting MAI Realtime 1 to the test.
+
+We’re also bringing MAI Realtime 1 to Dynamics 365 Contact Center for customer service applications, and to Dragon Copilot, to support AI-simulated patient conversations that help nurses practice clinical interactions.
+
+Get started
+
+Try out MAI Realtime 1 in MAI Labs or register for the Microsoft Foundry limited-access preview. Preview customers won’t be billed until public preview begins.
+
+Register interest
+
+About these results
+
+Results reflect specific evaluation configurations and workloads. Performance, latency, and cost comparisons vary by application and methodology.
+
+Pricing: Base speech-to-speech usage is priced at $0.01 per minute. Reasoning is billed separately at $1 per million input tokens and $5 per million output tokens
+Competitive performance: MAI Realtime 1 was evaluated against GPT Realtime 2.1 using public benchmarks including Big Bench Audio and τ-Voice, alongside Dynamics 365 Contact Center evaluations
+Related Stories
+Seven new world-class models at scalable price-performance
+
+Nov 17, 2026
+
+Introducing MAI Image 2.5 Pro and MAI Voice 2 Flash
+
+Jul 23, 2026
+
+MAI Transcribe 2 is the fastest, most accurate and cheapest speech recognition model in the world
+
+Sep 3, 2026
+
+Bringing Ode Poetry to life with MAI’s audio models
+
+Jul 9, 2026
+
+This site runs Microsoft Clarity for behavioral insights. By using this site, you consent to the collection and use of your data, such as how you interact with this website, by Microsoft for product improvements. Learn more here and at our Privacy Statement.
+
+Company
+News
+About
+Careers
+Contact
+Labs
+Models
+MAI Thinking
+MAI Code
+MAI Image
+MAI Voice
+MAI Realtime
+MAI Transcribe
+MAI Cyber
+Custom Models
+All Models
+Terms & Policies
+Privacy & Cookies
+Terms
+Trademarks
+Microsoft.com
+LinkedIn
+Instagram
+X
+
+© Microsoft 2026
+
+English (United States)
+Your Privacy Choices
+Consumer Health Privacy

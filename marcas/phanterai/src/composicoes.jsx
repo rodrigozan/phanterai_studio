@@ -26,6 +26,7 @@ import { ShortGrokBot, CapaGrokBot, SGB_FPS, calculateGrokBotMetadata } from "./
 import { ShortSeedance25, CapaSeedance25, SSD_FPS, calculateSeedance25Metadata } from "./short/ShortSeedance25";
 import { ShortClaudeComanda, CapaClaudeComanda, SCC_FPS, calculateClaudeComandaMetadata } from "./short/ShortClaudeComanda";
 import { ShortResumoSemana, CapaResumoSemana, SRS_FPS, calculateResumoSemanaMetadata } from "./short/ShortResumoSemana";
+import { ShortResumoSemana29, CapaResumoSemana29, SR29_FPS, calculateResumoSemana29Metadata } from "./short/ShortResumoSemana29";
 import { ShortGpt62Sol, CapaGpt62Sol, G62_FPS, calculateGpt62SolMetadata } from "./short/ShortGpt62Sol";
 import { ShortGeminiMac, CapaGeminiMac, SGM_FPS, calculateGeminiMacMetadata } from "./short/ShortGeminiMac";
 import { ShortCodigosSecretos, CapaCodigosSecretos, SCS_FPS, calculateCodigosSecretosMetadata } from "./short/ShortCodigosSecretos";
@@ -469,6 +470,17 @@ export const ComposicoesPhanterAI = () => (
     calculateMetadata={calculateResumoSemanaMetadata}
   />
   <Composition id="CapaResumoSemana" component={CapaResumoSemana} width={1080} height={1920} fps={30} durationInFrames={1} />
+  <Composition
+    id="ShortResumoSemana29"
+    component={ShortResumoSemana29}
+    width={1080}
+    height={1920}
+    fps={SR29_FPS}
+    durationInFrames={1800}
+    defaultProps={{ words: [], endSec: 0 }}
+    calculateMetadata={calculateResumoSemana29Metadata}
+  />
+  <Composition id="CapaResumoSemana29" component={CapaResumoSemana29} width={1080} height={1920} fps={30} durationInFrames={1} />
   <Composition
     id="ShortScion"
     component={ShortScion}

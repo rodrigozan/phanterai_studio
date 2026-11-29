@@ -1,13 +1,11 @@
 {
  "fontes": [
-  "https://www.mercatus.org/research/research-papers/artificial-intelligence-ai-and-rise-independent-work-early-evidence-solo",
-  "https://openai.com/index/introducing-dots/",
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+  "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
   "https://microsoft.ai/news/introducing-mai-realtime-1/",
-  "https://openai.com/index/introducing-chatgpt-for-sales/",
-  "https://openai.com/index/introducing-businesses-chatgpt/"
+  "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/",
+  "https://replit.com/blog/introducing-replit-missions"
  ],
- "imagens": "nenhuma (tudo motion graphic no Remotion)",
- "pexels": [],
- "musica": "Coding_at_Night.mp3 (biblioteca da PhanterAI)",
- "sfx": "public/sfx (mixkit, ver mixkit-sources.json)"
+ "musica": "public/phanterai/music/CuriousFocus.mp3",
+ "visual": "interface recriada em motion no Remotion; sem Pexels, sem prints, nada gerado por IA"
 }

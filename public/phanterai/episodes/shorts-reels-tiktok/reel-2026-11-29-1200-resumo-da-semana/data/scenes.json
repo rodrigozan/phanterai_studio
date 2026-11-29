@@ -1,0 +1,145 @@
+{
+ "musica": "CuriousFocus.mp3 (vol 0.2, loop)",
+ "panterinha": [
+  "surpresa 0-1,8s",
+  "apontando no 'fechar o notebook' do item 5",
+  "comemorando no CTA"
+ ],
+ "cenas": [
+  {
+   "trecho": "gancho",
+   "componente": "Laptop+Voa+contador de tarefas+5 cards",
+   "acao": "notebook fecha, cards de tarefa voam, 5 notícias, card 5 com cadeado",
+   "palavra_gatilho": [
+    "Você",
+    "e",
+    "cinco",
+    "número"
+   ],
+   "inicio": [
+    0.0,
+    1.65,
+    3.91,
+    6.29
+   ]
+  },
+  {
+   "trecho": "1 Gemini 4 Neon",
+   "componente": "pódio + contador 61 + terminal + etiqueta US$ 3",
+   "acao": "3º lugar sobe, TOP 3, 61 pontos, 1º em agentes de código 58,6, US$ 3",
+   "palavra_gatilho": [
+    "Número",
+    "top",
+    "Sessenta",
+    "primeiro",
+    "Custa"
+   ],
+   "inicio": [
+    9.4,
+    13.08,
+    14.78,
+    17.93,
+    20.01
+   ]
+  },
+  {
+   "trecho": "2 GPT-6.2 Sol",
+   "componente": "cards Astra/Sol + barras FrontierCode + moedas + seletor de modelo padrão",
+   "acao": "meio ponto, 5 moedas x 1 moeda, 1/5 do custo, padrão",
+   "palavra_gatilho": [
+    "Número",
+    "Num",
+    "meio",
+    "custando",
+    "E"
+   ],
+   "inicio": [
+    22.96,
+    28.26,
+    30.11,
+    32.46,
+    33.96
+   ]
+  },
+  {
+   "trecho": "3 MAI Realtime 1",
+   "componente": "ligação ao vivo com onda + etiqueta 1¢ + balões de interrupção",
+   "acao": "onda, 1¢ por minuto, interrupção, espera",
+   "palavra_gatilho": [
+    "Número",
+    "uma",
+    "centavo",
+    "interrupção",
+    "esperar"
+   ],
+   "inicio": [
+    37.48,
+    41.4,
+    44.25,
+    46.63,
+    47.79
+   ]
+  },
+  {
+   "trecho": "4 Gemini no Mac",
+   "componente": "janela do Mac: chat, formulário preenchendo, janela separada, cursor livre, aprovar",
+   "acao": "clica/digita/preenche, janela separada, cursor livre, aprovar, só EN/EUA",
+   "palavra_gatilho": [
+    "Número",
+    "descreve",
+    "clica,",
+    "janela",
+    "Seu",
+    "aprova",
+    "Por"
+   ],
+   "inicio": [
+    49.22,
+    52.6,
+    53.98,
+    56.98,
+    58.29,
+    59.83,
+    61.35
+   ]
+  },
+  {
+   "trecho": "5 Replit Missions",
+   "componente": "card de missão + grade de 8 agentes + teto de gasto + aprovação + notebook fechando + juiz",
+   "acao": "meta digitada, agentes, teto US$ 1.000, aprovar, fechar notebook, META BATIDA",
+   "palavra_gatilho": [
+    "Número",
+    "define",
+    "um",
+    "teto",
+    "aprova",
+    "fechar",
+    "juiz"
+   ],
+   "inicio": [
+    63.92,
+    67.15,
+    70.5,
+    73.22,
+    74.3,
+    76.48,
+    78.11
+   ]
+  },
+  {
+   "trecho": "CTA",
+   "componente": "5 cards + comentário digitado + Seguir",
+   "acao": "comenta o número, segue",
+   "palavra_gatilho": [
+    "Qual",
+    "Comenta",
+    "segue"
+   ],
+   "inicio": [
+    80.39,
+    82.16,
+    83.31
+   ]
+  }
+ ]
+}
