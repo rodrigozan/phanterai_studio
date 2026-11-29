@@ -1,0 +1,13 @@
+{
+  "gancho": ["Você capricha no pedido.", "A IA responde "],
+  "ganchoDestaque": "no genérico.",
+  "instrucao": "Copie uma destas frases e mande junto:",
+  "cartoes": [
+    { "rotulo": "PRA ELA ENTENDER O CASO", "texto": ["“Antes de responder, me pergunte", "o que falta você saber.”"] },
+    { "rotulo": "PRA MELHORAR O QUE VEIO", "texto": ["“Aponte o ponto mais fraco da sua", "resposta e reescreva.”"] },
+    { "rotulo": "PRA SAIR DO ÓBVIO", "texto": ["“Me dê 3 versões bem diferentes", "entre si.”"] }
+  ],
+  "fecho": ["Aquele pedido", "que deu errado", "merece "],
+  "fechoDestaque": "outra chance.",
+  "pose": "feliz"
+}
