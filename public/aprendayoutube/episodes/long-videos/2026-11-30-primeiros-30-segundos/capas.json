@@ -1,0 +1,5 @@
+[
+ {"formato": "livre", "referencia": "FilmBooth 'The Silent Hack YouTubers Use To Hook You' (9,1x a mediana) e a capa 'HOOK HERE' com gráfico de retenção marcado: aproveitei a ideia de apontar o lugar exato do abandono, aqui como player com a barra parada no 0:30 e a plateia sumindo", "dados": {}},
+ {"formato": "velho-novo", "referencia": "busca do tema: 'Bad Intro 45% x Good Intro 90%' (dois estados lado a lado); aproveitei o contraste começo ruim x começo bom, sem números inventados", "dados": {"velho": ["Oi, gente!", "Vinheta"], "novo": ["A promessa", "na 1ª frase"]}},
+ {"formato": "gigante", "referencia": "busca do tema: '30s THE HOOK' (número gigante sozinho); aproveitei o número como herói da capa", "dados": {"palavra": "0:30", "selo": "o YouTube mede"}}
+]

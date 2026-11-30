@@ -1,0 +1,581 @@
+{
+ "slug": "2026-11-30-primeiros-30-segundos",
+ "titulo": "Os 30 segundos que matam seu vídeo (o YouTube mede)",
+ "quadro": "Mito vs. Realidade",
+ "fontes": [
+  "https://support.google.com/youtube/answer/9314415?hl=pt-BR"
+ ],
+ "cauda": 6.0,
+ "cenas": [
+  {
+   "id": "C01",
+   "tipo": "gancho-video",
+   "broll": "humano",
+   "fala": "Por que a galera larga o seu vídeo antes dos trinta segundos? O YouTube conta CADA uma dessas pessoas. E você pode ver esse número! Tá no seu Studio, com nome e sobrenome. Hoje eu te mostro onde ele fica... e como fazer ele subir!",
+   "dados": {
+    "bg": "pexels/pulando-1.mp4",
+    "esc": 0.55,
+    "l1": "Os 30 segundos",
+    "l2": "que o YouTube mede",
+    "pilulas": [
+     {
+      "ao": "trinta",
+      "txt": "Antes dos 30 segundos",
+      "cor": "vermelho"
+     },
+     {
+      "ao": "CADA",
+      "txt": "O YouTube conta cada um",
+      "cor": "ciano"
+     },
+     {
+      "ao": "Studio",
+      "txt": "Tá no seu Studio",
+      "cor": "ouro"
+     }
+    ]
+   }
+  },
+  {
+   "id": "C02",
+   "tipo": "cartoes",
+   "broll": "humano",
+   "fala": "Hoje é Mito versus Realidade. O mito: o começo do vídeo é só aquecimento. Oi, gente! Vinheta de dez segundos. Me apresento, conto da minha semana... e o conteúdo bom chega lá no minuto três. Só que o espectador já foi embora. Mais rápido que o Flash indo comprar pão!",
+   "dados": {
+    "bg": "pexels/frustrado-1.mp4",
+    "titulo": "Mito vs. Realidade",
+    "cols": 1,
+    "w": 1250,
+    "itens": [
+     {
+      "ao": "aquecimento",
+      "t": "MITO: o começo é só aquecimento",
+      "sub": "oi gente, vinheta, apresentação",
+      "icone": "?",
+      "cor": "ouro"
+     },
+     {
+      "ao": "minuto",
+      "t": "O conteúdo bom no minuto 3",
+      "sub": "depois da semana inteira contada",
+      "icone": "✕",
+      "cor": "laranja"
+     },
+     {
+      "ao": "embora",
+      "t": "O espectador já foi embora",
+      "sub": "antes de chegar na parte boa",
+      "icone": "✕",
+      "cor": "laranja"
+     }
+    ],
+    "pilula": {
+     "ao": "Flash",
+     "txt": "Mais rápido que o Flash",
+     "cor": "ciano"
+    }
+   }
+  },
+  {
+   "id": "C17",
+   "tipo": "cartoes",
+   "broll": "humano",
+   "fala": "E calma, não é culpa sua! A gente aprende a gravar, a editar, a fazer capa... e ninguém conta que os primeiros trinta segundos têm um item só deles no relatório do YouTube. Então bora. Hora de morphar esse começo!",
+   "dados": {
+    "titulo": "Ninguém te contou",
+    "cols": 1,
+    "w": 1200,
+    "itens": [
+     {
+      "ao": "gravar",
+      "t": "Gravar, editar, fazer capa",
+      "sub": "isso todo mundo ensina",
+      "icone": "✓",
+      "cor": "ciano"
+     },
+     {
+      "ao": "item",
+      "t": "Os 30 segundos têm item próprio",
+      "sub": "no relatório do YouTube",
+      "icone": "!",
+      "cor": "ouro"
+     }
+    ],
+    "pilula": {
+     "ao": "morphar",
+     "txt": "Hora de morphar o começo!",
+     "cor": "vermelho"
+    }
+   }
+  },
+  {
+   "id": "C03",
+   "tipo": "navegador-print",
+   "pantera": false,
+   "broll": false,
+   "fala": "A realidade tá aqui, na Central de Ajuda do YouTube. Página oficial: Avaliar os momentos importantes de retenção de público. E olha esse item, chamado Introduções. Ele informa qual porcentagem do público ainda assistiu ao vídeo depois dos primeiros TRINTA segundos.",
+   "dados": {
+    "url": "support.google.com/youtube/answer/9314415",
+    "selo": "Ajuda do YouTube (oficial)",
+    "digitar": {
+     "ao": "realidade"
+    },
+    "telas": [
+     {
+      "ao": "realidade",
+      "arq": "cena-topo.png"
+     },
+     {
+      "ao": "Introduções",
+      "arq": "cena-intro.png"
+     }
+    ],
+    "destaque": {
+     "ao": "porcentagem",
+     "x": 198,
+     "y": 106,
+     "w": 670,
+     "h": 68
+    },
+    "zoom": {
+     "z": 2,
+     "vx": 140,
+     "vy": 0
+    }
+   }
+  },
+  {
+   "id": "C04",
+   "tipo": "cta",
+   "broll": "humano",
+   "fala": "Rapidinho: se você também briga com o começo dos seus vídeos, deixa o like e se inscreve no Aprenda YouTube. Aqui é o laboratório de canal pequeno. Sem pose de guru!",
+   "dados": {
+    "bg": "pexels/comemora-1.mp4",
+    "sub2": "laboratório de canal pequeno",
+    "like": {
+     "ao": "like"
+    },
+    "sub": {
+     "ao": "inscreve"
+    }
+   }
+  },
+  {
+   "id": "C05",
+   "tipo": "navegador-print",
+   "pantera": false,
+   "broll": false,
+   "fala": "Agora a parte que muda tudo! Segundo o YouTube, uma porcentagem alta pode significar que o conteúdo dos primeiros trinta segundos correspondeu à expectativa criada pela miniatura e pelo título. Leu isso? Não é sobre falar rápido. É sobre CUMPRIR a promessa!",
+   "dados": {
+    "url": "support.google.com/youtube/answer/9314415",
+    "selo": "O que um número alto significa",
+    "digitar": {
+     "ao": "Agora"
+    },
+    "telas": [
+     {
+      "ao": "Agora",
+      "arq": "cena-expectativa.png"
+     }
+    ],
+    "destaque": {
+     "ao": "correspondeu",
+     "x": 213,
+     "y": 86,
+     "w": 640,
+     "h": 68
+    },
+    "zoom": {
+     "z": 2,
+     "vx": 153,
+     "vy": 0
+    }
+   }
+  },
+  {
+   "id": "C06",
+   "tipo": "cartoes",
+   "broll": "humano",
+   "fala": "Pensa comigo. A pessoa clicou numa capa que prometia três erros de título. E o vídeo abre falando da sua semana? Ela se sente enganada e sai. É tipo pedir um Pikachu e receber um Magikarp! Agora, se a primeira frase entrega o que a capa prometeu, ela fica. Porque achou o que veio buscar.",
+   "dados": {
+    "bg": "pexels/plateia-1.mp4",
+    "titulo": "A promessa da capa",
+    "cols": 2,
+    "w": 760,
+    "itens": [
+     {
+      "ao": "capa",
+      "t": "A capa promete",
+      "sub": "três erros de título",
+      "cor": "ciano"
+     },
+     {
+      "ao": "semana",
+      "t": "O vídeo abre com outra coisa",
+      "sub": "a sua semana",
+      "cor": "laranja"
+     },
+     {
+      "ao": "enganada",
+      "t": "Se sente enganada",
+      "sub": "e sai",
+      "cor": "laranja"
+     },
+     {
+      "ao": "primeira",
+      "t": "A primeira frase entrega",
+      "sub": "e ela fica",
+      "cor": "verde"
+     }
+    ],
+    "pilula": {
+     "ao": "Pikachu",
+     "txt": "Pediu Pikachu, veio Magikarp",
+     "cor": "ouro"
+    }
+   }
+  },
+  {
+   "id": "C07",
+   "tipo": "navegador-print",
+   "pantera": false,
+   "broll": false,
+   "fala": "E o que o YouTube recomenda pra melhorar esse número? Duas coisas. Uma: mudar a miniatura e o título pra refletir melhor o conteúdo. Duas: modificar os primeiros trinta segundos e testar estilos diferentes, até achar o que segura o público. Repara na palavra: testar. Ninguém acerta o começo perfeito de primeira!",
+   "dados": {
+    "url": "support.google.com/youtube/answer/9314415",
+    "selo": "O que o YouTube recomenda",
+    "digitar": {
+     "ao": "E"
+    },
+    "telas": [
+     {
+      "ao": "E",
+      "arq": "cena-recomenda.png"
+     }
+    ],
+    "destaque": {
+     "ao": "Duas",
+     "x": 205,
+     "y": 86,
+     "w": 720,
+     "h": 86
+    },
+    "zoom": {
+     "z": 2,
+     "vx": 145,
+     "vy": 0
+    }
+   }
+  },
+  {
+   "id": "C08",
+   "tipo": "cartoes",
+   "broll": false,
+   "pantera": false,
+   "fala": "Na prática, três jeitos de abrir o vídeo. Um: a primeira frase repete a promessa do título, com força. Dois: mostra o resultado logo de cara, e explica depois. Três: a apresentação e a vinheta ficam pra depois do gancho. Ou somem! O Naruto grita o próprio nome... mas só depois do primeiro golpe!",
+   "dados": {
+    "titulo": "3 jeitos de abrir",
+    "cols": 1,
+    "w": 1200,
+    "numerar": true,
+    "itens": [
+     {
+      "ao": "primeira",
+      "t": "Primeira frase = promessa do título",
+      "sub": "com força, sem rodeio",
+      "cor": "ciano"
+     },
+     {
+      "ao": "resultado",
+      "t": "Resultado de cara",
+      "sub": "a explicação vem depois",
+      "cor": "verde"
+     },
+     {
+      "ao": "apresentação",
+      "t": "Apresentação e vinheta depois do gancho",
+      "sub": "ou somem",
+      "cor": "ouro"
+     }
+    ],
+    "pilula": {
+     "ao": "Naruto",
+     "txt": "Primeiro o golpe, depois o nome",
+     "cor": "vermelho"
+    }
+   }
+  },
+  {
+   "id": "C16",
+   "tipo": "cartoes",
+   "broll": false,
+   "pantera": false,
+   "fala": "Olha um exemplo, lado a lado. Antes: Oi, gente, tudo bem? Hoje eu quero conversar com vocês sobre títulos. Depois: Esses três erros no título travam o seu vídeo em cinquenta views. E o primeiro... quase todo mundo comete! Sentiu a diferença? O segundo já cumpre a promessa da capa. E ainda abre uma pergunta na cabeça de quem assiste.",
+   "dados": {
+    "titulo": "Antes e depois",
+    "cols": 2,
+    "w": 760,
+    "itens": [
+     {
+      "ao": "Antes",
+      "t": "Antes",
+      "sub": "Oi, gente, tudo bem? Hoje eu quero conversar sobre títulos",
+      "icone": "✕",
+      "cor": "laranja"
+     },
+     {
+      "ao": "Depois",
+      "t": "Depois",
+      "sub": "Esses 3 erros no título travam seu vídeo em 50 views",
+      "icone": "✓",
+      "cor": "verde"
+     },
+     {
+      "ao": "cumpre",
+      "t": "Cumpre a promessa",
+      "sub": "da capa, na primeira frase",
+      "icone": "✓",
+      "cor": "ciano"
+     },
+     {
+      "ao": "pergunta",
+      "t": "Abre uma pergunta",
+      "sub": "qual é o primeiro erro?",
+      "icone": "?",
+      "cor": "ouro"
+     }
+    ]
+   }
+  },
+  {
+   "id": "C09",
+   "tipo": "navegador-print",
+   "pantera": false,
+   "broll": false,
+   "fala": "E tem um truque escondido nessa página! Ela fala dos momentos importantes, onde quase ninguém sai do vídeo. Se eles estão lá pro meio ou pro fim, o YouTube sugere trazer esse conteúdo para o INÍCIO. Porque, em geral, o público diminui com o decorrer do vídeo.",
+   "dados": {
+    "url": "support.google.com/youtube/answer/9314415",
+    "selo": "Momentos importantes",
+    "digitar": {
+     "ao": "E"
+    },
+    "telas": [
+     {
+      "ao": "E",
+      "arq": "cena-momentos.png"
+     }
+    ],
+    "destaque": {
+     "ao": "sugere",
+     "x": 205,
+     "y": 92,
+     "w": 700,
+     "h": 54
+    },
+    "zoom": {
+     "z": 2,
+     "vx": 145,
+     "vy": 0
+    }
+   }
+  },
+  {
+   "id": "C10",
+   "tipo": "cartoes",
+   "broll": false,
+   "pantera": false,
+   "fala": "Traduzindo: o seu melhor momento não pode ficar escondido no minuto quatro, igual o tesouro do One Piece! Pega aquele pedaço que segura a galera e coloca uma prévia logo no começo. E aproveita: o YouTube também sugere criar vídeos novos com base nesses momentos.",
+   "dados": {
+    "titulo": "O melhor momento vem pra frente",
+    "cols": 1,
+    "w": 1200,
+    "itens": [
+     {
+      "ao": "escondido",
+      "t": "Melhor momento no minuto 4?",
+      "sub": "quase ninguém chega lá",
+      "icone": "✕",
+      "cor": "laranja"
+     },
+     {
+      "ao": "prévia",
+      "t": "Uma prévia dele no começo",
+      "sub": "o pedaço que segura a galera",
+      "icone": "✓",
+      "cor": "verde"
+     },
+     {
+      "ao": "novos",
+      "t": "Vídeo novo a partir dele",
+      "sub": "sugestão da própria página",
+      "icone": "+",
+      "cor": "ciano"
+     }
+    ],
+    "pilula": {
+     "ao": "tesouro",
+     "txt": "O tesouro do One Piece",
+     "cor": "ouro"
+    }
+   }
+  },
+  {
+   "id": "C11",
+   "tipo": "navegador-print",
+   "pantera": false,
+   "broll": false,
+   "fala": "E onde fica esse número? Entra no YouTube Studio. No menu, clica em Conteúdo. Escolhe o vídeo e clica em Analytics. Na guia Visão geral, ou Engajamento, procura a retenção de público. Um detalhe: pra esses momentos aparecerem, o vídeo precisa ter pelo menos sessenta segundos e cem visualizações.",
+   "dados": {
+    "url": "support.google.com/youtube/answer/9314415",
+    "selo": "Onde ver no YouTube Studio",
+    "digitar": {
+     "ao": "E"
+    },
+    "telas": [
+     {
+      "ao": "E",
+      "arq": "cena-ver.png"
+     }
+    ],
+    "destaque": {
+     "ao": "Studio",
+     "x": 180,
+     "y": 170,
+     "w": 780,
+     "h": 170
+    },
+    "zoom": {
+     "z": 1.7,
+     "vx": 120,
+     "vy": 110
+    }
+   }
+  },
+  {
+   "id": "C12",
+   "tipo": "navegador-print",
+   "pantera": false,
+   "broll": false,
+   "fala": "E como ler o gráfico? Linha uniforme: a galera tá assistindo aquele trecho do começo ao fim. Queda aos poucos: o interesse vai caindo. Pico: gente voltando pra assistir de novo, ou compartilhando. E queda brusca? A galera pulou ou parou de assistir bem ali. Olha onde fica a primeira queda brusca. Se for bem na vinheta... você já sabe o que cortar!",
+   "dados": {
+    "url": "support.google.com/youtube/answer/9314415",
+    "selo": "Como ler o gráfico",
+    "digitar": {
+     "ao": "E"
+    },
+    "telas": [
+     {
+      "ao": "E",
+      "arq": "cena-grafico.png"
+     }
+    ],
+    "destaque": {
+     "ao": "uniforme",
+     "x": 185,
+     "y": 55,
+     "w": 780,
+     "h": 400
+    },
+    "zoom": {
+     "z": 1.6,
+     "vx": 120,
+     "vy": 20
+    }
+   }
+  },
+  {
+   "id": "C13",
+   "tipo": "cartoes",
+   "broll": false,
+   "pantera": false,
+   "fala": "Então, a missão da semana! Abre o seu último vídeo e anota a porcentagem da introdução. No próximo, reescreve só os trinta segundos do começo. Primeira frase com a promessa da capa, sem vinheta. Depois compara os dois números. Subiu? Achou o seu estilo! Caiu? Testou, aprendeu, e o próximo vem melhor. É o treino na Sala do Tempo... só que sem passar um ano lá dentro!",
+   "dados": {
+    "titulo": "Missão da semana",
+    "cols": 1,
+    "w": 1200,
+    "numerar": true,
+    "itens": [
+     {
+      "ao": "anota",
+      "t": "Anota a % da introdução",
+      "sub": "do seu último vídeo",
+      "cor": "ciano"
+     },
+     {
+      "ao": "reescreve",
+      "t": "Reescreve os 30 segundos do próximo",
+      "sub": "promessa da capa, sem vinheta",
+      "cor": "ouro"
+     },
+     {
+      "ao": "compara",
+      "t": "Compara os dois números",
+      "sub": "e fica com o estilo que segurou mais",
+      "cor": "verde"
+     }
+    ],
+    "pilula": {
+     "ao": "Sala",
+     "txt": "Treino na Sala do Tempo",
+     "cor": "vermelho"
+    }
+   }
+  },
+  {
+   "id": "C14",
+   "tipo": "cartoes",
+   "broll": false,
+   "pantera": false,
+   "fala": "Resumindo! O YouTube mede os seus primeiros trinta segundos. Número alto quer dizer que o começo cumpriu a promessa da capa e do título. Abre com a promessa, traz o melhor momento pra frente, e testa estilos. O link da página oficial e o artigo com o passo a passo estão na descrição.",
+   "dados": {
+    "titulo": "Resumo",
+    "cols": 2,
+    "w": 760,
+    "check": true,
+    "itens": [
+     {
+      "ao": "mede",
+      "t": "O YouTube mede 30 s",
+      "sub": "o item Introduções"
+     },
+     {
+      "ao": "cumpriu",
+      "t": "Cumpre a promessa",
+      "sub": "da capa e do título"
+     },
+     {
+      "ao": "melhor",
+      "t": "Destaque no começo",
+      "sub": "o melhor momento pra frente"
+     },
+     {
+      "ao": "testa",
+      "t": "Testa estilos",
+      "sub": "e compara os números"
+     }
+    ],
+    "pilula": {
+     "ao": "descrição",
+     "txt": "Fonte oficial e artigo na descrição",
+     "cor": "ouro"
+    }
+   }
+  },
+  {
+   "id": "C15",
+   "tipo": "cta-proximo",
+   "broll": "humano",
+   "fala": "E se você quer ver outro mito caindo, o próximo vídeo do laboratório tá aqui do lado. Clica nele agora!",
+   "dados": {
+    "bg": "pexels/criador-2.mp4",
+    "titulo": "Próximo teste do laboratório",
+    "seta": {
+     "ao": "próximo"
+    },
+    "clique": {
+     "ao": "Clica"
+    }
+   }
+  }
+ ]
+}
