@@ -1,11 +1,58 @@
 {
   "type": "object",
   "additionalProperties": false,
-  "required": ["title", "excerpt", "content", "tags"],
+  "required": [
+    "title",
+    "excerpt",
+    "content",
+    "tags",
+    "imagens"
+  ],
   "properties": {
-    "title": {"type": "string"},
-    "excerpt": {"type": "string"},
-    "content": {"type": "string"},
-    "tags": {"type": "array", "items": {"type": "string"}}
+    "title": {
+      "type": "string"
+    },
+    "excerpt": {
+      "type": "string",
+      "maxLength": 240
+    },
+    "content": {
+      "type": "string"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "imagens": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 2,
+      "description": "1 a 2 fotos do Pexels; cada uma ilustra o que UMA seção <h2> transmite (secao = índice do <h2>, a partir de 0). O script busca a foto, escolhe a que ainda não foi usada e insere depois do 1º parágrafo da seção.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "secao",
+          "busca",
+          "alt"
+        ],
+        "properties": {
+          "secao": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "busca": {
+            "type": "string",
+            "description": "Termos do Pexels em inglês, concretos, sobre a ideia da seção (não genéricos como 'technology')."
+          },
+          "alt": {
+            "type": "string",
+            "description": "Descrição da imagem em português, ligada ao conteúdo da seção."
+          }
+        }
+      }
+    }
   }
 }

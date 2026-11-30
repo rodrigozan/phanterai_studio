@@ -1,30 +1,38 @@
-> **Blog desligado em 30/11/2026 (pedido do Rod).** Sem cron, sem artigo e sem link na descrição. O texto abaixo é só histórico.
+# Vídeo agendado → artigo agendado (blog PhanterAI)
 
-# Artigo e descrição do YouTube — PhanterAI
+**Regra do Rod (30/11/2026):** todo vídeo (longo, Short, reel) dos canais **Aprenda YouTube** e **PhanterAI Creative** gera um artigo, **agendado no mesmo horário do vídeo**. Não há cron nem consulta ao YouTube: quem acaba de agendar o vídeo já tem o ID e o `publishAt`, e é isso que entra no blog.
 
-> **Desde 28/11/2026:** só **vídeo longo** (PhanterAI Creative e Aprenda YouTube) vira artigo. Reels e Shorts ficam **sem artigo por enquanto** (pedido do Rod); os prompts `reel-agendado.sh` e `yt-short-agendado.sh` não escrevem nem agendam artigo. As regras abaixo valem para os longos.
+Divisão: **claude-dev** escreve os artigos do **PhanterAI Creative** (`--canal phanterai`); o **outro Claude** escreve os do **Aprenda YouTube** (`--canal aprenda`).
 
-> **Desde 24/11/2026:** vale para os canais **Aprenda YouTube** e **PhanterAI Creative** (todo vídeo, longo, Short ou reel). O `blog-youtube.py` NÃO gera mais o artigo (o Codex saiu do ar): **cada Claude escreve o artigo dos vídeos do próprio canal** (o outro Claude = Aprenda YouTube; o claude-dev = PhanterAI Creative) e grava `out/phanterai/blog/<VIDEO_ID>/article.json` com o schema de `scripts/blog-article.schema.json` (`title`, `excerpt` ≤ 240 caracteres, `content` em HTML, `tags`). O script valida (≥ 500 palavras, link do vídeo, passo a passo, links da descrição) e publica/agenda no blog e vincula a descrição. Sem `article.json`, o job fica em `retry` com a mensagem "Artigo ainda não escrito". `--schedule` pode perder uma corrida com o cron: espere uns segundos e rode de novo.
+## Fluxo (logo depois do upload agendado)
 
-Todo vídeo do canal Aprenda YouTube deve ter um artigo próprio, com pelo menos 500 palavras, passo a passo completo, links usados no roteiro, autor Rod Zandonadi e embed do mesmo vídeo. Quando a narração prometer links ou instruções na descrição, inclua na descrição o endereço desse artigo.
+1. **Escolher 1 a 2 seções** (`<h2>`) e o que cada uma transmite. Cada artigo leva 1 a 2 fotos que refletem a ideia da seção (não decoração genérica).
+2. **Escrever** `out/phanterai/blog/<VIDEO_ID>/article.json` (`scripts/blog-article.schema.json`):
+   - `title`, `excerpt` (≤ 240), `content` (HTML: p, h2–h4, listas, strong, em, a, pre, code, blockquote, tabela), `tags`;
+   - ≥ 500 palavras, passo a passo organizado, link `https://www.youtube.com/watch?v=<id>` e todos os links da descrição do vídeo;
+   - `imagens`: 1 a 2 itens `{secao, busca, alt}`. `secao` = índice do `<h2>` (de 0); `busca` = termos do Pexels **em inglês**, concretos e sobre a ideia da seção ("person checking a checklist on a laptop", não "technology"); `alt` = descrição em português ligada ao conteúdo da seção. **Não ponha `<img>`/`<figure>` no HTML.**
+3. **Agendar o artigo:**
+   ```sh
+   python3 -I scripts/blog-agendar.py VIDEO_ID --publish-at 2026-12-01T15:16:00Z --canal phanterai|aprenda \
+       --descricao-arquivo descricao.txt --episodio public/<marca>/episodes/<pasta>
+   ```
+   `--publish-at` é o **mesmo** `publishAt` enviado ao YouTube (com fuso).
 
-Depois de enviar o vídeo e finalizar capa e metadados, execute no Studio:
+## O que o script faz
 
-```sh
-python3 -I scripts/blog-youtube.py --schedule VIDEO_ID
-```
+- Valida o artigo (500 palavras, link do vídeo, passo a passo, links da descrição, 1 a 2 imagens em seções existentes).
+- Busca no Pexels a foto de cada `busca` (paisagem, ≥ 1200 px, sem repetir foto já usada no blog), cria `<figure>` com crédito depois do 1º parágrafo da seção; a 1ª foto vira a capa.
+- Cria o post no blog com `status: scheduled`, `publishAt` = horário do vídeo e `youtubeVideoId` = ID do vídeo (é daí que sai o embed "Assista ao vídeo"). Slug amigável derivado do título.
+- Põe no começo da descrição do YouTube `Passo a passo e links deste vídeo:` + link do artigo (verifica título, tags, visibilidade e horário depois da alteração).
+- Grava os recibos em `out/phanterai/blog/<VIDEO_ID>/` e, com `--episodio`, `blog-publication.json` e `blog-link.txt` na pasta do episódio. Saída em JSON: `url`, `status`, `post_id`, `publishAt`, `description_linked`.
+- Rodar de novo é seguro: se o artigo já existe, só reconcilia status e horário (não reescreve o texto). Se o horário do vídeo mudar, rode de novo com o novo `--publish-at`.
 
-O comando confirma o agendamento do artigo no horário do vídeo e adiciona no início da descrição:
+Códigos de saída: `0` tudo certo; `3` artigo agendado mas o link na descrição falhou (registre `blog_pendente`; rode de novo para tentar a descrição); outro valor: nada foi criado (leia a mensagem).
 
-```text
-Passo a passo e links deste vídeo:
-https://phanterai.com/blog/youtube-<id em minúsculas>
-```
+## Como o blog publica
 
-O restante da descrição, capítulos, comandos, fontes e recomendações é preservado. O endereço só é inserido depois que o artigo completo está salvo e vinculado ao vídeo correto. O YouTube mantém o vídeo privado até o horário agendado, portanto o embed pode ficar indisponível antes desse horário.
+O blog (API no VPS) trata `scheduled` com `publishAt` vencido como público em todas as consultas (lista, artigo, autor, categorias, contador) e um passo a cada minuto passa o status para `published`. Antes do horário o artigo só aparece no painel como **Agendado**. O mesmo instante vale para o vídeo (YouTube) e o artigo; o embed funciona assim que o vídeo estreia. Se o vídeo for reagendado, rode o script de novo com o novo horário.
 
-Só considere a integração concluída quando o comando retornar `description_linked: true`. Registre `url`, `status`, `post_id` e `description_linked` no resultado do episódio. Os recibos também ficam em `blog-publication.json` e `blog-link.txt` na pasta do roteiro e em `out/phanterai/blog/VIDEO_ID/`.
+Configuração privada: `/root/.config/phanterai-blog/config.json` (`desativado: false`, `link_descriptions_enabled: true`) e `PX_API_KEY` no `.env` do Studio. Nenhuma credencial vai para o git.
 
-Se essa etapa falhar, preserve o agendamento e os IDs existentes; registre `blog_pendente` e o motivo separadamente. Não envie outro vídeo. O cron retoma a vinculação a cada cinco minutos em caso de falha. Se alguém remover o link depois, ele será recolocado após a próxima leitura do vídeo pelo scanner. Descrições acima do limite de 5.000 caracteres exigem ajuste humano e não são truncadas.
-
-Configuração privada: `link_descriptions_enabled: true` em `/root/.config/phanterai-blog/config.json`. O adaptador usa a conexão existente do Phantertools, confirma propriedade do canal e verifica descrição, título, tags, visibilidade e horário após a alteração. Nenhuma credencial pertence ao repositório. Backups privados das descrições anteriores ficam na pasta de saída do vídeo.
+Testes: `python3 -I scripts/test_blog_agendar.py` e `node scripts/test-blog-youtube-description.cjs`.
