@@ -1,0 +1,39 @@
+# Rotinas da Piper (OpenBot): Aprenda YouTube e PhanterAI
+
+Dona única: Piper. Nenhum outro agente cria, roda ou edita estas rotinas, nem usa as chaves delas.
+
+## Como criar
+
+Crie as 8 rotinas abaixo com `create_routine`, fuso `America/Sao_Paulo`, **desativadas**. Se uma já existir com o mesmo nome, atualize em vez de duplicar. Só ative quando o Rod mandar: o cron antigo (Hermes) precisa ser pausado antes, senão o vídeo sai duas vezes.
+
+| Nome | Quando (Brasília) | Comando |
+|---|---|---|
+| pauta-aprendayoutube | todo dia 07:01 | `bash scripts/pauta-aprendayoutube.sh --prompt` |
+| pauta-phanterai | todo dia 07:11 | `bash scripts/pauta-phanterai.sh --prompt` |
+| reel-phanterai-07h | todo dia 03:00 | `bash scripts/reel-agendado.sh 07:00 --prompt` |
+| reel-phanterai-12h | todo dia 03:30 | `bash scripts/reel-agendado.sh 12:00 --prompt` |
+| short-aprenda-10h | todo dia 04:00 | `bash scripts/yt-short-agendado.sh 10:00 --prompt` |
+| short-aprenda-17h | todo dia 04:30 | `bash scripts/yt-short-agendado.sh 17:00 --prompt` |
+| longo-aprenda | domingo, terça e quinta 23:00 | `bash scripts/video-longo-agendado.sh --prompt` |
+| longo-phanteraicreative | segunda e quarta 23:00 | `bash scripts/video-longo-phanteraicreative.sh --prompt` |
+
+## Instrução de cada rotina
+
+Use este texto, trocando `<COMANDO>` pelo comando da tabela:
+
+> Entre em /var/lib/openbot/OpenBot/Shared/repos/phanterai_studio, rode `git pull --ff-only` e depois `<COMANDO>`.
+> Se a saída não tiver a linha `=== PROMPT ===`, não há o que fazer: informe a mensagem do script e encerre sem produzir nada.
+> Se tiver, execute você mesma, do começo ao fim, tudo que vem depois dessa linha. As skills citadas estão em /var/lib/openbot/.claude/skills/. Não passe a tarefa a outro agente e não faça perguntas.
+> Onde o texto disser /root, use /var/lib/openbot. Nunca imprima chaves.
+> Grave o arquivo de resultado que o texto pede, mesmo em falha, e então reporte a falha da rotina.
+> Um render por vez. Nunca republique o que já foi publicado ou agendado.
+
+## Teste antes de ativar
+
+Rode uma vez só a pauta de depois de amanhã (só pesquisa, não publica nem gasta crédito):
+`DATA_USO=AAAA-MM-DD bash scripts/pauta-phanterai.sh --prompt`
+
+## Estado conhecido
+
+- O calendário `marcas/phanterai/calendario/reels.json` acaba em 29/11/2026. Sem entradas novas, os dois reels da PhanterAI não produzem nada.
+- Resultados e pautas da Piper ainda NÃO voltam sozinhos para o root: `scripts/openbot-voltar.sh` está pronto, mas sem teste e sem cron. Até lá, o relatório matinal e o vault não enxergam o que ela produzir.
