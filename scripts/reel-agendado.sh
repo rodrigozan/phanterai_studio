@@ -8,9 +8,9 @@
 #   DATA=2026-11-18 scripts/reel-agendado.sh 07:00 --dry-run
 set -euo pipefail
 
-export HOME=/root
-export PATH="/root/.local/bin:/root/.nvm/versions/node/v22.23.3/bin:/usr/local/bin:/usr/bin:/bin"
-STUDIO=/root/phanterai_studio
+[ "$(id -u)" != 0 ] || export HOME=/root
+export PATH="$HOME/.local/bin:/root/.nvm/versions/node/v22.23.3/bin:/usr/local/bin:/usr/bin:/bin"
+STUDIO="$(cd "$(dirname "$(readlink -f "$0")")/.." && pwd)"
 MARCA="${MARCA:-phanterai}"
 CAL="$STUDIO/marcas/$MARCA/calendario/reels.json"
 LOGDIR="$STUDIO/out/$MARCA/agendador"
@@ -75,6 +75,8 @@ Regras desta rodada
 PY
 )"
 
+PROMPT="${PROMPT//\/root\//$HOME/}"
+if [ "$DRY" = "--prompt" ]; then printf '=== PROMPT ===\n%s\n' "$PROMPT"; exit 0; fi
 if [ "$DRY" = "--dry-run" ]; then
   echo "== $ID =="; echo "$PROMPT"; exit 0
 fi

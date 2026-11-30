@@ -4,11 +4,12 @@
 # Roda todo dia às 07:11 BRT (10:11 UTC) e gera a pauta do DIA SEGUINTE.
 #   scripts/pauta-phanterai.sh [--dry-run]     DATA_USO=AAAA-MM-DD simula outro dia
 set -euo pipefail
-export HOME=/root
-export PATH="/root/.local/bin:/root/.nvm/versions/node/v22.23.3/bin:/usr/local/bin:/usr/bin:/bin"
-export CLAUDE_CONFIG_DIR=/root/.claude-dev
-VAULT=/root/obsidian/brainiac/pauta/phanterai
-LOGDIR=/root/phanterai_studio/out/phanterai/agendador-pauta
+[ "$(id -u)" != 0 ] || export HOME=/root
+export PATH="$HOME/.local/bin:/root/.nvm/versions/node/v22.23.3/bin:/usr/local/bin:/usr/bin:/bin"
+export CLAUDE_CONFIG_DIR="$HOME/.claude-dev"
+STUDIO="$(cd "$(dirname "$(readlink -f "$0")")/.." && pwd)"
+VAULT="$HOME/obsidian/brainiac/pauta/phanterai"
+LOGDIR="$STUDIO/out/phanterai/agendador-pauta"
 DATA_USO="${DATA_USO:-$(TZ=America/Sao_Paulo date -d tomorrow +%F)}"
 SAIDA="$VAULT/$DATA_USO.md"
 LOG="$LOGDIR/phanterai-$DATA_USO.log"
@@ -52,8 +53,10 @@ Se não houver novidade em um tema, não invente. Não cite o nome \"ACTI\".
 
 Salve em $SAIDA. Salve collected.json e a saída do swipe.py na mesma pasta como $DATA_USO-yt-viral.json. Atualize o índice \"Já usados\" do CLAUDE.md da pasta com as skills e repositórios novos. No chat, responda só com o caminho e os 3 melhores itens."
 
+PROMPT="${PROMPT//\/root\//$HOME/}"
 if [ "${1:-}" = "--dry-run" ]; then echo "== $DATA_USO -> $SAIDA =="; echo "$PROMPT"; exit 0; fi
 if pronta; then log "pauta de $DATA_USO já existe ($SAIDA); não refaço"; exit 0; fi
+if [ "${1:-}" = "--prompt" ]; then printf '=== PROMPT ===\n%s\n' "$PROMPT"; exit 0; fi
 MAX=2
 for T in $(seq 1 $MAX); do
   log "iniciando pauta $DATA_USO, tentativa $T/$MAX"

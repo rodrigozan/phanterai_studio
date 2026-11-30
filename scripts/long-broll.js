@@ -19,7 +19,7 @@ const fs = require("node:fs/promises");
 const path = require("node:path");
 const ROOT = path.resolve(__dirname, "..");
 const MARCA = process.env.MARCA || "phanterai";
-const PW = "/root/pw-tools/node_modules/playwright-core";
+const PW = path.join(require("os").homedir(), "pw-tools/node_modules/playwright-core");
 const CHROME = process.env.CHROME_BIN || path.join(process.env.HOME || "/root", ".cache/ms-playwright/chromium-1248/chrome-linux64/chrome");
 
 const existe = (p) => fs.access(p).then(() => true, () => false);

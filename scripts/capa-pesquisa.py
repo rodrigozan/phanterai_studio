@@ -7,7 +7,7 @@ Gera canais.jpg (outliers do nicho) e tema.jpg (busca do tema no último mês) +
 """
 import concurrent.futures as cf, json, os, statistics, subprocess, sys, urllib.parse, urllib.request
 
-YTDLP = "/root/work-wallet/ytv/bin/yt-dlp"
+YTDLP = __import__("os").path.expanduser("~/work-wallet/ytv/bin/yt-dlp")
 CANAIS = {
     "youtube": ["@ThinkMediaTV", "@ThinkMediaPodcast", "@FilmBooth", "@channelmakers", "@NateBlack", "@vidIQ"],
     "ia": ["@JeffSu", "@futurepedia_io", "@KevinStratvert", "@DanKieft", "@SkillLeapAI", "@mreflow", "@nateherk", "@LiamOttley", "@GregIsenberg"],

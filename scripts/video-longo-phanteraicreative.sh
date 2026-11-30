@@ -8,9 +8,9 @@
 #   DATA=2026-11-20 scripts/video-longo-phanteraicreative.sh --dry-run
 set -euo pipefail
 
-export HOME=/root
-export PATH="/root/.local/bin:/root/.nvm/versions/node/v22.23.3/bin:/usr/local/bin:/usr/bin:/bin"
-STUDIO=/root/phanterai_studio
+[ "$(id -u)" != 0 ] || export HOME=/root
+export PATH="$HOME/.local/bin:/root/.nvm/versions/node/v22.23.3/bin:/usr/local/bin:/usr/bin:/bin"
+STUDIO="$(cd "$(dirname "$(readlink -f "$0")")/.." && pwd)"
 MARCA="${MARCA:-phanterai}"
 CANAL=UCOpUYDXKoiQcfypbFD0CNjw   # PhanterAI Creative
 LOGDIR="$STUDIO/out/$MARCA/agendador-longos-phanteraicreative"
@@ -52,11 +52,13 @@ CAPAS (regra do Rod, 27/11/2026): siga $STUDIO/docs/capas.md à risca: pesquise 
 10. Depois de agendar, confira na API e faça commit + push do código novo por nome de arquivo (nunca mídia nem renders).
 11. Ao terminar, grave $FEITO com: slug, titulo_final, fontes (urls), horario_agendado, id e link do YouTube, blog_url, blog_status, description_linked (ou blog_pendente com o motivo), e \"status\" (\"agendado\", \"publicado\" ou \"nao_publicado\" com o motivo). Grave esse arquivo mesmo em caso de falha."
 
+PROMPT="${PROMPT//\/root\//$HOME/}"
 if [ "$DRY" = "--dry-run" ]; then
   echo "== $DATA =="; echo "$PROMPT"; exit 0
 fi
 
 if ok; then log "vídeo longo de $DATA já agendado/publicado ($FEITO); não refaço"; exit 0; fi
+if [ "$DRY" = "--prompt" ]; then printf '=== PROMPT ===\n%s\n' "$PROMPT"; exit 0; fi
 
 # Compartilha o lock dos reels: render pesado e reels não rodam juntos (3 processos já estouraram a memória).
 exec 9>"$REELDIR/.lock"

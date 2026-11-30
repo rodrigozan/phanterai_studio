@@ -29,9 +29,9 @@ from datetime import datetime, timezone
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'out/phanterai/blog'
-CONFIG = Path(os.environ.get('PHANTERAI_BLOG_CONFIG', '/root/.config/phanterai-blog/config.json'))
+CONFIG = Path(os.environ.get('PHANTERAI_BLOG_CONFIG', str(Path.home() / '.config/phanterai-blog/config.json')))
 CANAIS = {'aprenda': 'UCYHsuiYTaYCV_bfuyvW86Kw', 'phanterai': 'UCOpUYDXKoiQcfypbFD0CNjw'}
-BLOG_DATA = Path('/root/phanterai/scripts/data')  # fotos já usadas nos artigos publicados
+BLOG_DATA = Path.home() / 'phanterai/scripts/data'  # fotos já usadas nos artigos publicados
 STOPWORDS = {'a', 'o', 'as', 'os', 'e', 'de', 'do', 'da', 'dos', 'das', 'em', 'no', 'na', 'com', 'por', 'para', 'um', 'uma', 'que', 'ou', 'ao'}
 
 

@@ -26,7 +26,10 @@ module.exports = {buildDescription, hasLink};
 async function main() {
   const fs = require('node:fs');
   const path = require('node:path');
-  const base = process.env.PHANTERTOOLS_ROOT || '/root/phantertools/phantertools_api';
+  const home = require('node:os').homedir();
+  const base = process.env.PHANTERTOOLS_ROOT || path.join(home, 'phantertools/phantertools_api');
+  try { fs.accessSync(path.join(base, '.env'), fs.constants.R_OK); }
+  catch { return viaApi(fs, path, home); }
   const {config} = require(path.join(base, 'dist/config.js'));
   const mongoose = require(path.join(base, 'node_modules/mongoose'));
   const {YoutubeChannel} = require(path.join(base, 'dist/models/YoutubeChannel.js'));
@@ -56,5 +59,29 @@ async function main() {
     process.stdout.write(JSON.stringify({video_id: videoId, url: articleUrl, verified: true, changed,
       checked_at: new Date().toISOString()}));
   } finally { await mongoose.disconnect(); }
+}
+async function viaApi(fs, path, home) {
+  const [videoId, articleUrl, folder] = process.argv.slice(2);
+  const key = fs.readFileSync(path.join(home, '.config/phantertools/operator.key'), 'utf8').trim();
+  const api = (process.env.PHANTERTOOLS_API_URL || 'http://127.0.0.1:3930/api').replace(/\/$/, '');
+  const channelId = process.env.BLOG_CHANNEL_ID || 'UCYHsuiYTaYCV_bfuyvW86Kw';
+  const call = async (url, options = {}) => {
+    const r = await fetch(api + url, {...options, headers: {Authorization: `Bearer ${key}`, 'Content-Type': 'application/json'}});
+    const body = await r.json();
+    if (!r.ok) throw new Error(`${r.status} ${body.message || body.error || ''}`);
+    return body;
+  };
+  const videos = await call(`/youtube/videos?channelId=${channelId}&limit=500`);
+  const video = videos.find((v) => v.youtubeVideoId === videoId);
+  if (!video?.description) throw new Error('Vídeo sem descrição no Phantertools; não edito às cegas');
+  const description = buildDescription(video.description, videoId, articleUrl);
+  const changed = description !== video.description;
+  if (changed) {
+    fs.mkdirSync(folder, {recursive: true, mode: 0o700});
+    fs.writeFileSync(path.join(folder, `description-before-${Date.now()}.json`), JSON.stringify(video, null, 2), {mode: 0o600});
+    const result = await call(`/youtube/videos/${videoId}/snippet`, {method: 'PATCH', body: JSON.stringify({channelId, description})});
+    if (!result.verified) throw new Error('Descrição enviada, mas confirmação incompleta');
+  }
+  process.stdout.write(JSON.stringify({video_id: videoId, url: articleUrl, verified: true, changed, checked_at: new Date().toISOString()}));
 }
 if (require.main === module) main().catch(error => { console.error(error.message); process.exitCode = 1; });

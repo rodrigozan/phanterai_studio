@@ -4,9 +4,9 @@
 # Dois Shorts por dia, 10:00 e 17:00 de Brasília. Tema escolhido pelo Claude, sem calendário.
 #   scripts/yt-short-agendado.sh 10:00 [--dry-run]     DATA=AAAA-MM-DD simula outro dia
 set -euo pipefail
-export HOME=/root
-export PATH="/root/.local/bin:/root/.nvm/versions/node/v22.23.3/bin:/usr/local/bin:/usr/bin:/bin"
-STUDIO=/root/phanterai_studio
+[ "$(id -u)" != 0 ] || export HOME=/root
+export PATH="$HOME/.local/bin:/root/.nvm/versions/node/v22.23.3/bin:/usr/local/bin:/usr/bin:/bin"
+STUDIO="$(cd "$(dirname "$(readlink -f "$0")")/.." && pwd)"
 export MARCA=aprendayoutube   # projeto próprio do canal: marcas/, public/ e out/aprendayoutube
 LOGDIR="$STUDIO/out/$MARCA/agendador-yt-shorts"
 REELDIR="$STUDIO/out/phanterai/agendador"   # lock de render COMUM às marcas (dois renders juntos estouram a memória)
@@ -41,8 +41,10 @@ IDENTIDADE (obrigatória, definida pelo Rod em 23/11/2026): leia $STUDIO/marcas/
 7b. INSTAGRAM @aprendayoutube (mesmo vídeo do YouTube, não renderize outro). Autentique na API do phantertools (http://127.0.0.1:3930/api) com Authorization: Bearer <conteúdo de /root/.config/phantertools/operator.key> e liste GET /instagram/accounts. Use SOMENTE a conta com username \"aprendayoutube\" e status \"connected\". Se ela não existir ou não estiver conectada, NÃO use nenhuma outra conta: pule o Instagram, grave instagram_status \"nao_publicado\" com o motivo (\"conta @aprendayoutube nao conectada\") e siga; o YouTube não depende disso. Se existir: POST /media (vídeo), espere conversionStatus pronto, POST /media (capa JPEG), POST /posts com type reel, status scheduled, scheduledAt = $PUBLISH_AT, a mesma legenda do YouTube com as 5 hashtags no fim, seoTitle, seoKeywords e coverMediaId (fluxo da skill make-reels-phanterai, passo Publicar). Antes de criar, confira em GET /posts que este slug ainda não foi agendado nessa conta (não repita). Se faltar menos de 5 minutos para o horário, agende 6 minutos depois do momento atual, e o YouTube no mesmo instante.
 8. Grave $FEITO com: slug, titulo_final, fontes, horario_agendado, id e link do YouTube, instagram_status (\"agendado\", \"publicado\" ou \"nao_publicado\" com o motivo), instagram_post_id e \"status\" (\"agendado\", \"publicado\" ou \"nao_publicado\" com o motivo; o status geral depende só do YouTube), mesmo em caso de falha."
 
+PROMPT="${PROMPT//\/root\//$HOME/}"
 if [ "$DRY" = "--dry-run" ]; then echo "== $ID =="; echo "$PROMPT"; exit 0; fi
 if ok; then log "short $ID já agendado/publicado; não refaço"; exit 0; fi
+if [ "$DRY" = "--prompt" ]; then printf '=== PROMPT ===\n%s\n' "$PROMPT"; exit 0; fi
 mkdir -p "$REELDIR"; exec 9>"$REELDIR/.lock"
 if ! flock -w 18000 9; then log "outro render ainda rodando depois de 5h; desisti de $ID"; exit 1; fi
 MAX=3; cd "$STUDIO"

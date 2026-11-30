@@ -8,9 +8,9 @@
 #   DATA=2026-11-20 scripts/video-longo-agendado.sh --dry-run
 set -euo pipefail
 
-export HOME=/root
-export PATH="/root/.local/bin:/root/.nvm/versions/node/v22.23.3/bin:/usr/local/bin:/usr/bin:/bin"
-STUDIO=/root/phanterai_studio
+[ "$(id -u)" != 0 ] || export HOME=/root
+export PATH="$HOME/.local/bin:/root/.nvm/versions/node/v22.23.3/bin:/usr/local/bin:/usr/bin:/bin"
+STUDIO="$(cd "$(dirname "$(readlink -f "$0")")/.." && pwd)"
 export MARCA=aprendayoutube   # projeto próprio do canal: marcas/, public/ e out/aprendayoutube
 LOGDIR="$STUDIO/out/$MARCA/agendador-longos"
 REELDIR="$STUDIO/out/phanterai/agendador"   # lock de render COMUM às marcas (dois renders juntos estouram a memória)
@@ -49,11 +49,13 @@ CAPAS (regra do Rod, 27/11/2026): siga $STUDIO/docs/capas.md à risca: pesquise 
 ARTIGO NO BLOG (regra do Rod, 30/11/2026: todo video gera um artigo, agendado no MESMO horario do video; sem cron e sem consultar o YouTube). Logo depois do upload agendado, com o ID do video e o publishAt que voce enviou ao YouTube: (1) ESCOLHA 1 a 2 secoes do artigo (titulos h2) e o que cada uma transmite; (2) escreva out/phanterai/blog/<VIDEO_ID>/article.json no schema scripts/blog-article.schema.json (minimo 500 palavras, passo a passo, link do video, todos os links da descricao, nada inventado) COM o campo imagens: 1 a 2 fotos, cada uma ligada a uma secao h2 (secao = indice do h2 a partir de 0), com busca (termos do Pexels em ingles, concretos, sobre a ideia daquela secao; nunca genericos como technology) e alt (descricao em portugues ligada ao conteudo da secao); NAO ponha img/figure no HTML, o script insere; (3) rode: python3 -I scripts/blog-agendar.py <VIDEO_ID> --publish-at <o mesmo publishAt enviado ao YouTube, com fuso> --canal aprenda --descricao-arquivo <arquivo com a descricao do video> --episodio <pasta do episodio>. Ele cria o artigo agendado no mesmo horario (o proprio blog publica na hora do video), com o embed do video e o link do artigo no comeco da descricao. Registre blog_url, blog_status e description_linked no resultado. Se falhar (codigo diferente de 0), preserve o video e registre blog_pendente com o motivo; nao reenvie o video.
 9. Ao terminar, grave $FEITO com: slug, titulo_final, fontes (urls), horario_agendado, id e link do YouTube, e \"status\" (\"agendado\", \"publicado\" ou \"nao_publicado\" com o motivo). Grave esse arquivo mesmo em caso de falha."
 
+PROMPT="${PROMPT//\/root\//$HOME/}"
 if [ "$DRY" = "--dry-run" ]; then
   echo "== $DATA =="; echo "$PROMPT"; exit 0
 fi
 
 if ok; then log "vídeo longo de $DATA já agendado/publicado ($FEITO); não refaço"; exit 0; fi
+if [ "$DRY" = "--prompt" ]; then printf '=== PROMPT ===\n%s\n' "$PROMPT"; exit 0; fi
 
 # Compartilha o lock dos reels: render pesado e reels não rodam juntos (3 processos já estouraram a memória).
 exec 9>"$REELDIR/.lock"

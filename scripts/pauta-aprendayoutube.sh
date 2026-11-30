@@ -3,10 +3,11 @@
 # Roda todo dia às 07:01 BRT (10:01 UTC) e gera a pauta do DIA SEGUINTE (a que as rodadas de Short/longo vão usar).
 #   scripts/pauta-aprendayoutube.sh [--dry-run]     DATA_USO=AAAA-MM-DD simula outro dia
 set -euo pipefail
-export HOME=/root
-export PATH="/root/.local/bin:/root/.nvm/versions/node/v22.23.3/bin:/usr/local/bin:/usr/bin:/bin"
-VAULT=/root/obsidian/brainiac/pauta/aprendayoutube
-LOGDIR=/root/phanterai_studio/out/aprendayoutube/agendador-pauta
+[ "$(id -u)" != 0 ] || export HOME=/root
+export PATH="$HOME/.local/bin:/root/.nvm/versions/node/v22.23.3/bin:/usr/local/bin:/usr/bin:/bin"
+STUDIO="$(cd "$(dirname "$(readlink -f "$0")")/.." && pwd)"
+VAULT="$HOME/obsidian/brainiac/pauta/aprendayoutube"
+LOGDIR="$STUDIO/out/aprendayoutube/agendador-pauta"
 DATA_USO="${DATA_USO:-$(TZ=America/Sao_Paulo date -d tomorrow +%F)}"
 SAIDA="$VAULT/$DATA_USO.md"
 LOG="$LOGDIR/aprendayoutube-$DATA_USO.log"
@@ -41,8 +42,10 @@ Itens fracos entram com score baixo. Não invente se não houver novidade.
 
 Salve em $SAIDA. Salve collected.json e a saída do swipe.py na mesma pasta como $DATA_USO-yt-viral.json. No chat, responda só com o caminho e os 3 melhores itens."
 
+PROMPT="${PROMPT//\/root\//$HOME/}"
 if [ "${1:-}" = "--dry-run" ]; then echo "== $DATA_USO -> $SAIDA =="; echo "$PROMPT"; exit 0; fi
 if pronta; then log "pauta de $DATA_USO já existe ($SAIDA); não refaço"; exit 0; fi
+if [ "${1:-}" = "--prompt" ]; then printf '=== PROMPT ===\n%s\n' "$PROMPT"; exit 0; fi
 MAX=2
 for T in $(seq 1 $MAX); do
   log "iniciando pauta $DATA_USO, tentativa $T/$MAX"
