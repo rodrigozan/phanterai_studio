@@ -1,0 +1,33 @@
+{
+ "slug": "yt-short-2026-11-30-1000-inscritos-sumiram",
+ "estrutura": {
+  "nome": "investigacao (enigma com suspeitos eliminados)",
+  "por_que": "O tema é uma acusação que o criador já faz sozinho ('o YouTube tirou meus inscritos'). O próprio artigo da Central de Ajuda responde em formato de FAQ desmontando hipóteses; a investigação abre a pergunta no gancho, descarta dois suspeitos com fato oficial e só revela o culpado (spam e contas encerradas) no meio, com a prova de onde conferir. Não é lista de itens paralelos: cada etapa depende da anterior.",
+  "referencias": [
+   "pista de tema: 'why am I losing subscribers' é dúvida recorrente em canais gringos de crescimento (Think Media, vidIQ, Channel Makers) e em fóruns da Comunidade do YouTube",
+   "arcos observados no nicho: vídeos de 'subscriber drop' abrem com o susto do número caindo, passam por teorias (bug, shadowban, algoritmo) e fecham com a 'purga de spam' explicada; Creator Insider e o FAQ oficial respondem em perguntas e respostas",
+   "fonte do conteúdo: support.google.com/youtube/answer/6392782 e /answer/6051134 (sem copiar roteiro, texto ou imagem de ninguém)"
+  ],
+  "alternativas_descartadas": [
+   "Mito vs. Realidade ('o YouTube desinscreve gente'): saiu no Short de 29/11 17h (CTR)",
+   "Erro e correção ('você culpa o algoritmo, confira o Analytics'): perde o suspense da revelação; fica para outro tema"
+  ],
+  "ultimos_5_shorts": "todos lista/'3 regras/funções/checagens' (28/11 10h e 17h, 29/11 10h e 17h, 27/11 17h); investigação não repete nenhum",
+  "gancho": "acusação em pergunta ('O YouTube tá roubando seus inscritos?!'); anteriores: ordem ('NÃO troque sua capa ainda!'), alerta de senha",
+  "cta": "palavra-chave no comentário (SCOOBY); anterior foi pergunta aberta"
+ },
+ "musica": "public/aprendayoutube/music/Coding_at_Night.mp3 (sorteada, diferente de CuriousFocus do Short anterior; loop, 0.17)",
+ "cenas": [
+  {"id": 1, "ini": 0.0, "estrutura": "acusação", "visual": "contador de inscritos (exemplo) caindo, avatares voando, play disparando, carimbo ROUBANDO?!"},
+  {"id": 2, "ini": 2.6, "estrutura": "pergunta + loop aberto", "visual": "gráfico despencando, lupa, 3 fichas de suspeito"},
+  {"id": 3, "ini": 8.16, "estrutura": "suspeito 1 descartado", "visual": "play tremendo, Central de Ajuda com casos, carimbo INOCENTE"},
+  {"id": 4, "ini": 16.64, "estrutura": "suspeito 2 descartado", "visual": "lista de inscritos recentes, um some; chave pública/privada, carimbo privado por padrão"},
+  {"id": 5, "ini": 23.76, "estrutura": "revelação", "visual": "forma amarela tirando a máscara: SPAM e conta encerrada; piada Scooby-Doo (forma estourando)"},
+  {"id": 6, "ini": 30.72, "estrutura": "como funciona", "visual": "scanner em grade de avatares, spam/fechada saem, contagem cai; botão Inscrito -> Inscrever-se"},
+  {"id": 7, "ini": 38.4, "estrutura": "prova", "visual": "Analytics recriado (números de exemplo) com contas encerradas; alerta do Studio"},
+  {"id": 8, "ini": 44.8, "estrutura": "alívio", "visual": "barras de views e tempo de exibição intactas"},
+  {"id": 9, "ini": 49.2, "estrutura": "CTA palavra-chave", "visual": "logo grande, caixa de comentário digitando SCOOBY"}
+ ],
+ "piadas_memes": ["'Tira a máscara... episódio clássico do Scooby-Doo!' (só fala e texto na forma amarela; sem imagem, personagem ou áudio protegido)"],
+ "reacoes_marca": ["play disparando no gancho", "forma amarela como máscara + forma estourando no Scooby-Doo", "play disparando na prova"]
+}
