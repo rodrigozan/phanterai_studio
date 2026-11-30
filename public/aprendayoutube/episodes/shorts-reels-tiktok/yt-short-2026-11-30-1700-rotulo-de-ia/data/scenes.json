@@ -1,0 +1,37 @@
+{
+ "slug": "yt-short-2026-11-30-1700-rotulo-de-ia",
+ "quadro": "Mito vs. Realidade (o mito fecha o vídeo; o miolo é a regra de decisão)",
+ "estrutura": {
+  "nome": "ramificacao (uma regra de decisão -> casos NÃO -> casos SIM -> onde fica o botão -> mito derrubado)",
+  "por_que": "A dúvida do criador é binária ('marco Sim ou Não no Uso de IA?') e a Central de Ajuda responde com UMA regra (realista e alterado de forma significativa = declarar) e exemplos dos dois lados. A ramificação entrega a regra primeiro e deixa o espectador aplicar nos casos, com o veredito SIM/NÃO carimbado em cada um; o mito ('marcar derruba o alcance') fica como loop aberto desde o gancho e só cai no fim. Não é lista: os casos são aplicações da mesma regra, divididos em dois ramos, sem numeração nem ranking.",
+  "referencias": [
+   "Central de Ajuda do YouTube, 'Divulgar o uso de conteúdo de IA generativa' (answer/14328491): arco regra -> exemplos que não precisam -> exemplos que precisam -> como declarar -> rótulos -> riscos de não declarar",
+   "Blog do YouTube, 'Improving AI labels for viewers and creators' (27/05/2026): arco notícia -> o que muda (rótulo em sobreposição no Short, detecção automática) -> 'o rótulo sozinho não muda recomendação nem receita'",
+   "Cobertura gringa da atualização de 05/2026 (9to5Google, TechSpot, The Hollywood Reporter, Decrypt): abrem pela ameaça ('YouTube is cracking down on undisclosed AI'), miolo em 'what counts / what doesn't', fecham com o aviso de penalidade",
+   "Cobertura do lançamento de 2024 (TechCrunch, Axios, Bloomberg, NBC News): mesmo arco notícia -> exemplos -> penalidade, sempre com 'realistic' como palavra-chave",
+   "Formato de Short 'Yes or No?' (quiz rápido com carimbo de veredito) recorrente no nicho de creator education gringo; usado só como pista de arco, sem copiar roteiro, texto ou imagem. Não consegui confirmar 5 vídeos específicos com URL nesta rodada (sem vidIQ e sem busca no YouTube pela API); a análise de arco se apoia nas 4 linhas acima"
+  ],
+  "alternativas_descartadas": [
+   "Mito vs. Realidade puro ('marcar IA mata o alcance'): o quadro Mito vs. Realidade com estrutura de desmentido saiu em 29/11 17h (CTR) e a investigação de 30/11 10h também desmonta uma crença; abrir e fechar só no mito repetiria o molde",
+   "Notícia -> o que muda para você (detecção automática de 05/2026): notícia de 6 meses atrás, perde a tensão; virou só um detalhe da descrição",
+   "Lista 'X coisas que você precisa marcar': os 4 Shorts de 28-29/11 foram lista; proibido repetir"
+  ],
+  "ultimos_5_shorts": "30/11 10h investigação; 29/11 17h, 29/11 10h, 28/11 17h e 28/11 10h lista ('3 regras/funções/checagens'). Ramificação não repete nenhuma.",
+  "gancho": "ameaça/urgência em pergunta ('Usou IA no vídeo? Cuidado com ESSE botão!', 8 palavras); anteriores: acusação em pergunta (10h), número/checagem (CTR)",
+  "cta": "pergunta aberta de experiência ('já marcou SIM alguma vez? Conta aqui nos comentários!'); anterior foi palavra-chave SCOOBY"
+ },
+ "musica": "public/aprendayoutube/music/CuriousFocus.mp3 (sorteada entre Code_and_Coffe e CuriousFocus, diferente de Coding_at_Night do Short anterior; loop, 0.17)",
+ "cenas": [
+  {"id": 1, "ini": 0.0, "estrutura": "gancho (ameaça)", "visual": "painel Atributos > Uso de IA recriado alternando Sim/Não, cursor, play disparando, IA? gigante, CUIDADO, 'com ESSE botão!'"},
+  {"id": 2, "ini": 3.2, "estrutura": "promessa + loop aberto", "visual": "botões SIM/NÃO gigantes, contador 30 segundos, cartão MITO tremendo"},
+  {"id": 3, "ini": 10.08, "estrutura": "a regra", "visual": "'1 regra só' digitando, 'parece REAL?' + olho, carimbo AVISA!"},
+  {"id": 4, "ini": 14.56, "estrutura": "ramo NÃO", "visual": "cartões roteiro/título/capa/legenda/sua voz clonada com selo NÃO; onda de voz"},
+  {"id": 5, "ini": 22.64, "estrutura": "piada (caso irreal)", "visual": "forma amarela 'você' com chifre voando entre estrelas, medidor 'parece real?' caindo a 0%, forma estourando 'nem o Goku acha que é real!'"},
+  {"id": 6, "ini": 27.2, "estrutura": "ramo SIM", "visual": "cartões pessoa real/tornado/música com selo SIM; tornado de barras indo para prédios; notas; play disparando"},
+  {"id": 7, "ini": 37.44, "estrutura": "onde fica", "visual": "Studio recriado com barra de upload, painel Uso de IA subindo, cursor marcando Sim"},
+  {"id": 8, "ini": 41.76, "estrutura": "mito derrubado + risco", "visual": "frase do mito riscada, carimbo MITO!, barras alcance/monetização intactas; alerta 'esconder sempre', vídeo removido, Programa de Parcerias SUSPENSO"},
+  {"id": 9, "ini": 52.4, "estrutura": "CTA pergunta", "visual": "logo grande, caixa de comentário digitando 'já marquei SIM'"}
+ ],
+ "piadas_memes": ["'Você voando num unicórnio? Relaxa... nem o Goku acha que é real!' (só fala e texto na forma amarela; sem imagem, personagem ou áudio protegido)"],
+ "reacoes_marca": ["play disparando no gancho", "forma amarela estourando na piada do Goku", "play disparando no primeiro SIM"]
+}
