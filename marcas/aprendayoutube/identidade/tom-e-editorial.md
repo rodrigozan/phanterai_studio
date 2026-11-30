@@ -26,6 +26,7 @@ Publicar 4 vídeos neste formato antes de julgar. Só dois sinais: CTR da embala
 
 ## Tom e energia (pedido do Rod, 23/11/2026)
 - Tom PRA FRENTE: abre já no ápice, fala como quem conta uma barbaridade pro amigo, sem preâmbulo, sem tom de aula. O título é o gancho e a primeira frase repete a promessa com força.
+- **Proibido fechar com "me segue pra próxima cobaia"** (nem "segue pra próxima cobaia" ou "🧪 próxima cobaia" na tela). Regra do Rod em 30/11/2026: soa ridículo. O CTA é só a pergunta/palavra pra comentar ("Comenta TESTE se..."), sem pedir pra seguir.
 - Narração viva: frases curtas (até 10 palavras), exclamações nos picos, palavra-chave em CAIXA ALTA uma vez por parágrafo, reticências para o suspense, pergunta direta ao espectador ("Tem noção disso?"). Nada de frase longa e plana. O texto é o que dá energia: a voz segue em eleven_v4, stability 0.5, sem style/speed (regra anterior do Rod). Testar stability menor só com autorização dele, por custo de ElevenLabs.
 - **Moldura da conquista pequena** (sempre que usar número do canal): 1) dizer o número com orgulho como gancho; 2) admitir sem fugir "eu sei que esse número pode não ser grande coisa pra você"; 3) trazer a comparação real com o ponto de partida do próprio canal ("mas pra mim foi um crescimento de 225% sobre o mês anterior. Tem noção disso?"); 4) o que foi testado. Humor sobre si, nunca sobre o espectador.
 - Toda comparação sai do arquivo dados-canal-2026-11-22.md e a conta é refeita antes de narrar. Não existe "ninguém se inscreveu", "260%" ou qualquer número fora do arquivo.
