@@ -1,3 +1,5 @@
+> **Blog desligado em 30/11/2026 (pedido do Rod).** Sem cron, sem artigo e sem link na descrição. O texto abaixo é só histórico.
+
 # Artigo e descrição do YouTube — PhanterAI
 
 > **Desde 28/11/2026:** só **vídeo longo** (PhanterAI Creative e Aprenda YouTube) vira artigo. Reels e Shorts ficam **sem artigo por enquanto** (pedido do Rod); os prompts `reel-agendado.sh` e `yt-short-agendado.sh` não escrevem nem agendam artigo. As regras abaixo valem para os longos.

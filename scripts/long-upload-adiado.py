@@ -169,7 +169,9 @@ if not recibo:
 blog_ok = rc == 0 and recibo.get("description_linked") is True
 blog = {"blog_url": recibo.get("url"), "blog_status": recibo.get("status") if blog_ok else "blog_pendente",
         "blog_post_id": recibo.get("post_id"), "description_linked": bool(recibo.get("description_linked"))}
-if not blog_ok:
+if recibo.get("status") == "desativado":
+    blog = {"blog_status": "dispensado"}
+elif not blog_ok:
     blog["blog_motivo"] = f"blog-youtube.py rc={rc}: {out[-300:]}"
 
 v = next((x for x in videos() if x.get("youtubeVideoId") == vid), {})

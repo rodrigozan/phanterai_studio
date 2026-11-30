@@ -613,6 +613,9 @@ def main():
     args = parser.parse_args()
     logging.basicConfig(level=logging.INFO, format='%(asctime)s %(levelname)s %(message)s')
     config = json.loads(CONFIG.read_text())
+    if config.get('desativado'):  # Blog desligado a pedido do Rod (30/11/2026): nada lê o YouTube nem publica.
+        print(json.dumps({'status': 'desativado'}))
+        return
     if args.link:
         print(article_url(args.link, config))
         return

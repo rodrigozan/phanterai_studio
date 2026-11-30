@@ -1,3 +1,5 @@
+> **Blog desligado em 30/11/2026 (pedido do Rod).** Sem cron, sem artigo e sem link na descrição. O texto abaixo é só histórico.
+
 # Vídeo agendado → artigo preparado e agendado
 
 `scripts/blog-youtube-cron.sh` roda a cada minuto no VPS. O detector lê o canal
