@@ -421,7 +421,7 @@
       "titulo": "2027: 10 nichos para ganhar dinheiro no YouTube (com dados)",
       "promessa": "10 nichos com RPM medido, demanda e concorrência, e o que decide o resultado de verdade",
       "fatos": [
-        "Gancho pedido pelo Rod, 01/12/2026, para abrir o vídeo: '2027 será o seu ano de prosperar no YouTube, e para te ajudar, aqui vão os 10 melhores nichos para você criar um canal no YouTube em 2027.' (hookscore 40, WEAK: falta curiosidade). Mantenha a frase e abra um laço logo depois: o nicho define a faixa, não o resultado, e o final mostra o que decide",
+        "Gancho: a frase do Rod abre o vídeo ('2027 será o seu ano de prosperar no YouTube, e para te ajudar, aqui vão os 10 melhores nichos para você criar um canal no YouTube em 2027.'). O Rod está refazendo o gancho; use a versão que ele aprovar no chat.",
         "AIR Media-Tech (300 canais, mai/2025 a mai/2026): mediana de RPM US$ 2,30; Educação e Ciência US$ 10,22; dentro de um nicho o quarto melhor ganha 3 a 8 vezes mais que o quarto pior; os maiores ganhadores estavam em Games, Música, Entretenimento e Educação; 10% dos canais ficaram com 58% da receita",
         "vidIQ estima RPM de US$ 3 a 8 para a maioria dos nichos (modelo, EUA, vídeo longo), acima da mediana medida pela AIR: estimativa não é dinheiro na conta",
         "2027: a partir de 01/02/2027, novos canais precisam de 8 mil horas ou 20 milhões de views de Shorts (hoje 4 mil e 10 milhões); contexto de 20 s, remetendo ao longo de 25/11",
@@ -436,7 +436,7 @@
         "https://www.youtube.com/watch?v=lnwq_q4bGn4"
       ],
       "sinal": "Make Money Matt 8,05x: '10 Best YouTube Niches That Will Survive in 2027 (and 5 That Won't)' (21:48, 160 mil views); só tema e formato, sem copiar a lista",
-      "observacao": "Pedido do Rod em 01/12/2026. Leia a pesquisa completa em marcas/aprendayoutube/calendario/pesquisa-nichos-2027.md: ela traz a tabela dos 10 nichos com os números e as ressalvas. Não prometer ganho: 'melhores nichos para ganhar dinheiro' só vale com a frase 'o nicho define a faixa, não o resultado'. Dizer na fala que AIR e vidIQ são empresas com amostra própria. Não citar número do Brasil (não achei). ⚠️ Conferir no blog do YouTube as regras de 2027 antes de narrar. Capa: até 3 palavras e sem repetir o título (ex.: NICHO PAGA?). Rode yt-package, hookscore e yt-chapters, e valide capítulos. Criado em 01/12 às 23:00.",
+      "observacao": "Pedido do Rod em 01/12/2026, tema mantido. Leia a pesquisa em marcas/aprendayoutube/calendario/pesquisa-nichos-2027.md (tabela dos 10 nichos com números e ressalvas). Tom do canal: vídeo de nichos, direto, sem aula e sem explicar metodologia. Cite os números só como 'segundo a AIR' e 'segundo o vidIQ'; NÃO comente que são empresas, que têm amostra própria ou interesse comercial. Não prometer ganho. Não citar número do Brasil (não achei). ⚠️ Conferir no blog do YouTube as regras de 2027 antes de narrar (contexto de 20 s). Capa: até 3 palavras e sem repetir o título. Rode yt-package, hookscore e yt-chapters. Criado em 01/12 às 23:00.",
       "origem": "viral",
       "skills": [
         "yt-viral",

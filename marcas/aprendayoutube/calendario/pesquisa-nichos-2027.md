@@ -5,8 +5,8 @@ Feita pela Piper em 01/12/2026 para o longo de quarta, 02/12 (pedido do Rod). Sk
 ## Sinal viral
 Make Money Matt, "10 Best YouTube Niches That Will Survive in 2027 (and 5 That Won't)": 21:48, 160 mil views em 01/12, 8,05x a mediana do canal (swipe de 30/11). Outro do mesmo canal: "Top 5 YouTube Niches That Will Survive 2027". É só pista de tema e formato (lista de 10 + contraste); o roteiro, a ordem e os nichos aqui vêm de dados próprios. A fórmula do título é leitura, não prova do motivo do sucesso.
 
-## O achado que organiza o vídeo
-- O nicho define a FAIXA de pagamento, não o resultado. Nos dados da AIR Media-Tech (300 canais, 3.595 canais-mês, mai/2025 a mai/2026), dentro de um mesmo nicho o quarto melhor pago ganha 3 a 8 vezes mais por view que o quarto pior. Em Educação e Ciência: US$ 19,50 contra US$ 2,31 por 1.000 views.
+## Números de apoio (citar como "segundo a AIR" e "segundo o vidIQ")
+- Nos dados da AIR Media-Tech (300 canais, 3.595 canais-mês, mai/2025 a mai/2026), dentro de um mesmo nicho o quarto melhor pago ganha 3 a 8 vezes mais por view que o quarto pior. Em Educação e Ciência: US$ 19,50 contra US$ 2,31 por 1.000 views.
 - Os maiores ganhadores NÃO estavam nos nichos que mais pagam: vieram de Games, Música, Entretenimento e Educação. O que tinham em comum era mecânica: mais views com anúncio, mais anúncios por view, configurações limpas e audiência de países que pagam mais. (AIR)
 - 10% dos canais ficaram com 58% da receita de anúncios; a metade de baixo dividiu 4%. (AIR)
 - Canal pequeno (10 mil a 100 mil inscritos) teve RPM mediano de US$ 2,14 e médio US$ 2,04: inscritos quase não mudam o que a view paga. (AIR)
@@ -47,7 +47,7 @@ Desde 15/07/2025 o YouTube chama de "conteúdo inautêntico" o que é feito em m
 - Blog do YouTube, atualização do YPP 2027: https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/
 - Sinal: https://www.youtube.com/watch?v=lnwq_q4bGn4 (Make Money Matt)
 
-## Limites
-- AIR e vidIQ são empresas que vendem auditoria e ferramenta, com amostra própria (clientes da AIR); não são o YouTube.
+## Limites (para quem produz; não vão na fala)
+- A AIR mede clientes dela e o vidIQ estima por modelo; nenhuma das duas é o YouTube. Na fala, só "segundo a AIR" e "segundo o vidIQ".
 - As categorias da AIR (13) não são os nichos do vidIQ; o cruzamento acima é por proximidade e está marcado.
 - Nenhuma das fontes cobre só o Brasil.
