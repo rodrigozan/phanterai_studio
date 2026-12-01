@@ -5,7 +5,9 @@ import { fileURLToPath } from 'node:url';
 const dir = resolve(process.argv[2] ?? '') + '/';
 if (!process.argv[2]) throw new Error('uso: publicar.mjs <pasta do post>');
 const out = fileURLToPath(new URL('../../../out/phanterai/posts/', import.meta.url)) + basename(dir);
-const KEY = readFileSync('/root/.config/phantertools/operator.key', 'utf8').trim();
+const KEY_FILE = ['/root/.config/phantertools/operator.key', `${process.env.HOME}/.config/phantertools/operator.key`, '/var/lib/openbot/.config/phantertools/operator.key'].find((p) => existsSync(p));
+const KEY = (process.env.PHANTERTOOLS_KEY ?? (KEY_FILE ? readFileSync(KEY_FILE, 'utf8') : '')).trim();
+if (!KEY) throw new Error('sem chave do Phantertools: PHANTERTOOLS_KEY ou ~/.config/phantertools/operator.key');
 const BASE = 'http://127.0.0.1:3930/api';
 async function api(path, init = {}) {
   const r = await fetch(BASE + path, { ...init, headers: { ...(init.headers || {}), Authorization: `Bearer ${KEY}` } });
