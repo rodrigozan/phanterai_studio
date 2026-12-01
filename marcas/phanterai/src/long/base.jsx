@@ -222,17 +222,26 @@ export const Digita = ({ text, em = 0, cpf = 0.9, cor = "#fff" }) => {
 };
 
 // ---------- janela de navegador ----------
-export const Navegador = ({ x = 150, y = 50, w = 1620, h = 820, url, children, em = 0 }) => {
+// `janela` (título) troca a barra do navegador pela barra de um app instalado no computador (ícone + nome, sem endereço).
+export const Navegador = ({ x = 150, y = 50, w = 1620, h = 820, url, children, em = 0, janela, janelaCor = "#C2410C" }) => {
   const frame = useCurrentFrame();
   const ent = interpolate(frame, [em, em + 10], [0, 1], clamp);
   return (
     <div style={{ position: "absolute", left: x, top: y + (1 - ent) * 40, width: w, height: h, borderRadius: 22, background: "#fff", overflow: "hidden", opacity: ent, boxShadow: "0 30px 90px rgba(0,0,0,0.6), 0 0 0 2px #ffffff22" }}>
+      {janela ? (
+        <div style={{ height: 76, background: "#F3F3F3", borderBottom: "1px solid #DDD", display: "flex", alignItems: "center", gap: 16, padding: "0 26px", fontFamily: "'Segoe UI', Arial, sans-serif", fontSize: 28, color: "#222" }}>
+          <div style={{ width: 40, height: 40, borderRadius: 10, background: janelaCor, color: "#fff", fontWeight: 800, fontSize: 24, display: "flex", alignItems: "center", justifyContent: "center" }}>{janela[0]}</div>
+          <span style={{ fontWeight: 600 }}>{janela}</span>
+          <span style={{ marginLeft: "auto", display: "flex", gap: 34, fontSize: 26, color: "#555" }}><span>—</span><span>☐</span><span>✕</span></span>
+        </div>
+      ) : (
       <div style={{ height: 76, background: "#DEE1E6", display: "flex", alignItems: "center", gap: 14, padding: "0 22px" }}>
         {["#FF5F56", "#FFBD2E", "#27C93F"].map((c) => <div key={c} style={{ width: 18, height: 18, borderRadius: "50%", background: c }} />)}
         <div style={{ flex: 1, marginLeft: 24, height: 46, borderRadius: 23, background: "#fff", display: "flex", alignItems: "center", padding: "0 24px", fontFamily: "Arial, sans-serif", fontSize: 26, color: "#202124" }}>
           <span style={{ width: 14, height: 18, borderRadius: 4, background: "#5F6368", marginRight: 14, display: "inline-block" }} />{url}
         </div>
       </div>
+      )}
       <div style={{ position: "relative", width: "100%", height: h - 76, overflow: "hidden", background: "#fff" }}>{children}</div>
     </div>
   );

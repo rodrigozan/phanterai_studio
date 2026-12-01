@@ -3,7 +3,7 @@
 //   gancho-video          l1, l2, pilulas[{ ao, txt, cor }], bg, esc (escurecimento do fundo, padrão 0.5)
 //   cartoes               titulo, itens[{ ao, t, sub, icone, cor }], cols 1|2, w, numerar, check, mono, pilula{ ao, txt, cor, sfx }, bg
 //   fluxo                 titulo, etapas[{ ao, t, sub }] (setas com pulso entre as etapas)
-//   navegador-print       url, digitar{ao}, telas[{ ao, arq }], destaque{ ao, x, y, w, h }, cliques[{ ao, x, y, chip }], zoom{ z, vx, vy }
+//   navegador-print       url (ou janela: título de app instalado, janelaCor), digitar{ao}, telas[{ ao, arq }], destaque{ ao, x, y, w, h }, cliques[{ ao, x, y, chip }], zoom{ z, vx, vy }
 //   instalador-assistente nome, titulo, sub, b{ao} (Next), c{ao} (fim), selo
 //   terminal              titulo, rotulo, linhas[{ t, text, ao, cpf }], selo{ ao, txt }, size, h
 //   claude-pedido         pedido, a{ao}, acoes[{ ao, txt }], perm{ ao, pergunta }, ok{ ao, txt }
@@ -162,7 +162,7 @@ export const NavegadorPrint = ({ slug, d, dur }) => {
     <>
       <FundoMarca />
       <AbsoluteFill style={{ transform: `scale(${kb})` }}>
-        <Navegador x={NAV.x} y={NAV.y} w={NAV.w} h={NAV.h} url={<Digita text={d.url} em={d.digitar?.em ?? 0} cpf={0.55} cor="#202124" />} em={0}>
+        <Navegador x={NAV.x} y={NAV.y} w={NAV.w} h={NAV.h} janela={d.janela} janelaCor={d.janelaCor} url={d.janela ? null : <Digita text={d.url} em={d.digitar?.em ?? 0} cpf={0.55} cor="#202124" />} em={0}>
           {carregou && tela ? (
             <Img src={pasta(slug, `prints/${tela.arq}`)} style={{ position: "absolute", left: -z.vx * z.z * K, top: -z.vy * z.z * K, width: 1600 * z.z * K, opacity: interpolate(frame - (d.digitar?.em ?? 0) - 40, [0, 12], [0, 1], clamp) }} />
           ) : null}
