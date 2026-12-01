@@ -1,0 +1,93 @@
+{
+ "slug": "yt-short-2026-12-01-1700-sub-por-sub",
+ "marca": "aprendayoutube",
+ "formato": "short",
+ "duracao_s": 52.6,
+ "estrutura": {
+  "nome": "mito vs. realidade com carimbos (dois mitos, cada um confrontado com a frase da Central de Ajuda)",
+  "por_que": "A pauta é literalmente um conselho batido ('se inscreve que eu me inscrevo é inofensivo' / 'um sub por sub derruba o canal') e as duas páginas da Central de Ajuda dão a resposta com texto citável. Dois mitos curtos, cada um desmontado com a frase da política e um carimbo, deixam a tela mudando a cada ~1 s e fecham com o que PODE (pedir inscrição) sem virar lista numerada. Os últimos 5 Shorts foram lista (29/11), investigação (30/11 10h), ramificação (30/11 17h) e linha do tempo (01/12 10h); mito vs. realidade não saiu nos 5 últimos.",
+  "referencias": [
+   "r/NewTubers 'Sub 4 Sub Ends!!!!' (post antigo: 'se pedir sub4sub você VAI ser banido', tom de pânico que o Short confronta com o texto)",
+   "r/NewTubers 'How Sub4sub kills your channel' (argumento de retenção/inscrito falso, não de política)",
+   "YouTube 'O Que é SUB4SUB? A Verdade Sobre Troca de Inscritos no YouTube' (arco: o que é, por que é perigoso, como o YouTube pune)",
+   "YouTube 'YouTube não aceita Falso Engajamento | pode encerrar seu canal por violação' (arco: aviso de encerramento)",
+   "YouTube 'YouTube Fake Engagement Policy 2026 Explained' (arco: política lida em ordem, lista de riscos)",
+   "sprizzy.com/blog 'Can You Buy YouTube Subscribers?' e apiq.live (artigos, só trecho: sub-for-sub citado como proibido nominalmente)",
+   "Instagram 'No, YouTube does not allow sub for sub' (carrossel/reel, só título)"
+  ],
+  "analise": "Só títulos, descrições e trechos dos resultados de busca; nenhum vídeo foi assistido. Arco comum: o que é -> é proibido -> vão te banir. O Short troca o fecho do pânico pelo que o texto realmente diz (primeira violação: provável alerta; 3 advertências em 90 dias: pode encerrar) e termina no que é permitido.",
+  "alternativas_descartadas": [
+   "Pergunta e resposta/enigma (já usada na investigação de 30/11 10h)",
+   "Ramificação 'se você é X, faça A' (usada em 30/11 17h)",
+   "Erro e correção (mais genérica: perderia os dois mitos opostos, 'inofensivo' e 'derruba na hora')"
+  ]
+ },
+ "gancho": {
+  "texto": "Sub por sub é PROIBIDO! Está escrito! Abri as duas regras do YouTube, e o castigo não é o que o povo conta...",
+  "formula": "contradição/regra + promessa específica (as 2 regras) + loop aberto (o castigo)",
+  "primeira_frase_palavras": 5,
+  "promessa_ate_s": 7.5,
+  "hookscore": {
+   "Sub por sub é PROIBIDO! Está escrito, e o castigo não é o que o povo conta!": 35,
+   "Se inscreve que eu me inscrevo? Isso derruba canal?!": 34,
+   "Troca de inscritos derruba seu canal? Eu li a regra escrita!": 34,
+   "Você troca inscritos com outros canais? Isso pode custar seu canal!": 34,
+   "Sub por sub pode encerrar seu canal? Eu li a regra!": 34,
+   "Sub por sub é PROIBIDO! Mas o castigo você não imagina!": 35
+  },
+  "nota": "hookscore.py pontua em inglês: todos os ganchos em português saíram WEAK (34 a 35). Escolhido pelas regras da skill make-reels (tensão na 1ª frase de 5 palavras, promessa específica, loop aberto) e por não prometer além da fonte."
+ },
+ "title_py": {
+  "Sub por sub derruba canal? 2 regras": 100,
+  "Sub por sub derruba canal? 2 políticas dizem": 98,
+  "Sub por sub derruba canal? Está na regra": 94,
+  "Sub por sub é proibido? O castigo surpreende": 62
+ },
+ "capa_texto": "PROIBIDO?!",
+ "piadas_memes": [
+  "'Inscrito não é figurinha de álbum!' (C3, na fala e na cena do álbum)",
+  "amigo que 'vive pedindo sub por sub' com o balão 'me inscreve que eu te inscrevo!' (C7)"
+ ],
+ "reacoes_marca": [
+  "play disparando no gancho e no 'LIBERADO'",
+  "forma 'seu canal' que cai e volta (C4)",
+  "play cinza com X no 'encerrado' (C5)",
+  "rosto da forma amarela na CTA (C7)"
+ ],
+ "cta": "manda pra quem vive pedindo sub por sub (compartilhar, sem pedir para seguir)",
+ "musica": "CuriousFocus.mp3 (sorteada entre Coding_at_Night e CuriousFocus; diferente de Code_and_Coffe do Short anterior; loop, 0.17)",
+ "cenas": [
+  {
+   "nome": "C1 gancho: SUB4SUB + PROIBIDO!",
+   "inicio_s": 0.0
+  },
+  {
+   "nome": "C2 mito 1 x realidade (engajamento falso)",
+   "inicio_s": 8.52
+  },
+  {
+   "nome": "C3 spam + figurinha de álbum",
+   "inicio_s": 18.4
+  },
+  {
+   "nome": "C4 mito 2 x realidade (1ª violação, alerta, 90 dias)",
+   "inicio_s": 25.68
+  },
+  {
+   "nome": "C5 3 advertências em 90 dias, PODE encerrar",
+   "inicio_s": 36.16
+  },
+  {
+   "nome": "C6 o que pode: inscrever, curtir, comentar, compartilhar",
+   "inicio_s": 41.68
+  },
+  {
+   "nome": "C7 CTA: manda pra quem...",
+   "inicio_s": 48.64
+  }
+ ],
+ "fontes": [
+  "https://support.google.com/youtube/answer/3399767?hl=pt-BR",
+  "https://support.google.com/youtube/answer/2801973?hl=pt-BR"
+ ]
+}
