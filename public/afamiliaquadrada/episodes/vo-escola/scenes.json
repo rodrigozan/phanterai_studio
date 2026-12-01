@@ -1,0 +1,888 @@
+{
+  "slug": "vo-escola",
+  "title": "Meu avô foi me buscar na escola",
+  "hook": "Meu avô foi me buscar na escola",
+  "ctaComment": "ESCOLA",
+  "loop": {
+    "firstSceneId": "s0",
+    "lastSceneId": "s7"
+  },
+  "characters": [
+    {
+      "id": "narrador",
+      "name": "Narrador",
+      "voiceId": "$NARRATOR",
+      "narrator": true
+    },
+    {
+      "id": "leo",
+      "name": "Léo",
+      "voiceId": "36rVQA1AOIPwpA3Hg1tC",
+      "look": {
+        "build": "kid",
+        "height": 0.95,
+        "skinColor": "#F2C38B",
+        "skinSide": "#D9A66E",
+        "hairColor": "#4A2E1A",
+        "hairStyle": "short",
+        "browColor": "#151515",
+        "accessory": "cap",
+        "capColor": "#2F7FE0",
+        "capBrimColor": "#2459A8",
+        "shirtColor": "#2F7FE0",
+        "pantsColor": "#1F2A44",
+        "shoeColor": "#F5F5F5"
+      }
+    },
+    {
+      "id": "mae",
+      "name": "Dona Neide",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "look": {
+        "build": "adult",
+        "height": 1,
+        "skinColor": "#C68642",
+        "skinSide": "#A86E33",
+        "hairColor": "#2B1B12",
+        "hairStyle": "volume",
+        "accessory": "glasses",
+        "glassesColor": "#1A1A1A",
+        "blushColor": "#F08A8A",
+        "shirtColor": "#E85A5A",
+        "pantsColor": "#4B3A6B",
+        "item": "phone",
+        "itemColor": "#7AD7F0"
+      }
+    },
+    {
+      "id": "pai",
+      "name": "Seu Carlos",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "look": {
+        "build": "adult",
+        "height": 1.02,
+        "skinColor": "#E0AC69",
+        "skinSide": "#C4914F",
+        "hairColor": "#5A3A22",
+        "hairStyle": "bald-sides",
+        "accessory": "none",
+        "mustache": true,
+        "belly": true,
+        "sleeveless": true,
+        "shirtColor": "#F5F5F5",
+        "pantsColor": "#6B7A3A",
+        "shorts": true,
+        "shoeColor": "#2459A8",
+        "item": "remote"
+      }
+    },
+    {
+      "id": "ze",
+      "name": "Vô Zé",
+      "voiceId": "RGbeQtiShYRDVCrd9b9w",
+      "look": {
+        "build": "adult",
+        "height": 0.97,
+        "skinColor": "#D9A066",
+        "skinSide": "#BD8650",
+        "hairColor": "#C9C9C9",
+        "hairStyle": "bald-sides",
+        "browColor": "#EDEDED",
+        "accessory": "round-glasses",
+        "glassesColor": "#D4AF37",
+        "shirtColor": "#8B5A2B",
+        "shirtLineColor": "#5C3A1A",
+        "pantsColor": "#C8B48A",
+        "shoeColor": "#4A2E1A",
+        "stoop": true,
+        "missingTooth": true,
+        "item": "cane",
+        "itemColor": "#8B5A2B"
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "setting": "sala",
+      "props": [],
+      "cast": [
+        "leo"
+      ],
+      "lines": [
+        {
+          "id": "l01",
+          "characterId": "narrador",
+          "focusCharacterId": "leo",
+          "text": "Meu avô foi me buscar na escola. Era para ser simples.",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "avô",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "escola",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "simples",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "simples",
+              "type": "expression",
+              "value": "crying"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "simples",
+              "file": "whoosh"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "setting": "escola",
+      "props": [],
+      "cast": [
+        "ze",
+        "leo"
+      ],
+      "day": 1,
+      "lines": [
+        {
+          "id": "l02",
+          "characterId": "narrador",
+          "focusCharacterId": "ze",
+          "text": "No primeiro dia, ele chegou três horas antes.",
+          "expression": "happy",
+          "item": "cane",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "primeiro",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "chegou",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "horas",
+              "type": "pan",
+              "value": "leo"
+            },
+            {
+              "atWord": "horas",
+              "type": "expression",
+              "value": "leo:embarrassed"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "horas",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "l03",
+          "characterId": "ze",
+          "text": "Ô, menino! Cheguei cedo pra pegar lugar!",
+          "expression": "happy",
+          "pose": "wave",
+          "item": "cane",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "menino",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "cedo",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "lugar",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "lugar",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "lugar",
+              "file": "ding"
+            }
+          ]
+        },
+        {
+          "id": "l04",
+          "characterId": "leo",
+          "text": "Vô, a aula ainda nem começou.",
+          "expression": "embarrassed",
+          "pose": "facepalm",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Vô",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "aula",
+              "type": "shake"
+            },
+            {
+              "atWord": "começou",
+              "type": "expression",
+              "value": "crying"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "começou",
+              "file": "error"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "setting": "escola",
+      "props": [],
+      "cast": [
+        "ze",
+        "leo"
+      ],
+      "day": 2,
+      "lines": [
+        {
+          "id": "l05",
+          "characterId": "narrador",
+          "focusCharacterId": "ze",
+          "text": "No segundo dia, contou a vida inteira pro porteiro.",
+          "expression": "happy",
+          "item": "cane",
+          "shot": "wide",
+          "visualBeats": [
+            {
+              "atWord": "segundo",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "contou",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "porteiro",
+              "type": "cut",
+              "value": "close"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "contou",
+              "file": "whoosh"
+            }
+          ]
+        },
+        {
+          "id": "l06",
+          "characterId": "ze",
+          "text": "No meu tempo era tudo na mão, seu moço!",
+          "expression": "laughing",
+          "pose": "armsUp",
+          "item": "cane",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "tempo",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "tudo",
+              "type": "shake"
+            },
+            {
+              "atWord": "mão",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "moço",
+              "type": "expression",
+              "value": "evil-smile"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "mão",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "l07",
+          "characterId": "leo",
+          "text": "Vô, o porteiro já foi almoçar.",
+          "expression": "embarrassed",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Vô",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "porteiro",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "almoçar",
+              "type": "expression",
+              "value": "crying"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "almoçar",
+              "file": "error"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "setting": "escola",
+      "props": [],
+      "cast": [
+        "ze",
+        "leo"
+      ],
+      "day": 3,
+      "lines": [
+        {
+          "id": "l08",
+          "characterId": "narrador",
+          "focusCharacterId": "ze",
+          "text": "No terceiro dia, deu bronca na diretora.",
+          "expression": "evil-smile",
+          "item": "cane",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "terceiro",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "deu",
+              "type": "cut",
+              "value": "wide"
+            },
+            {
+              "atWord": "diretora",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "diretora",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "terceiro",
+              "file": "riser"
+            }
+          ]
+        },
+        {
+          "id": "l09",
+          "characterId": "ze",
+          "text": "Na minha escola tinha respeito, dona diretora!",
+          "expression": "angry",
+          "pose": "point",
+          "item": "cane",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "minha",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "respeito",
+              "type": "shake"
+            },
+            {
+              "atWord": "dona",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "diretora",
+              "type": "expression",
+              "value": "evil-smile"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "respeito",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "l10",
+          "characterId": "leo",
+          "text": "Vô, ela só pediu pra você sair do pátio.",
+          "expression": "crying",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Vô",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "pediu",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "pátio",
+              "type": "expression",
+              "value": "embarrassed"
+            },
+            {
+              "atWord": "pátio",
+              "type": "pan",
+              "value": "ze"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "pátio",
+              "file": "pop"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "setting": "sala",
+      "props": [],
+      "cast": [
+        "ze",
+        "leo"
+      ],
+      "day": 4,
+      "lines": [
+        {
+          "id": "l11",
+          "characterId": "narrador",
+          "focusCharacterId": "ze",
+          "text": "No quarto dia, me levou pra casa errada.",
+          "expression": "shocked",
+          "item": "cane",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "quarto",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "levou",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "errada",
+              "type": "cut",
+              "value": "wide"
+            },
+            {
+              "atWord": "errada",
+              "type": "pan",
+              "value": "leo"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "levou",
+              "file": "whoosh"
+            }
+          ]
+        },
+        {
+          "id": "l12",
+          "characterId": "leo",
+          "text": "Vô, essa não é a nossa casa!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Vô",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "nossa",
+              "type": "shake"
+            },
+            {
+              "atWord": "casa",
+              "type": "expression",
+              "value": "crying"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "casa",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "l13",
+          "characterId": "ze",
+          "text": "Ô, menino! Mas o sofá é igualzinho!",
+          "expression": "laughing",
+          "pose": "armsUp",
+          "item": "cane",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "menino",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "sofá",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "igualzinho",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "igualzinho",
+              "type": "expression",
+              "value": "evil-smile"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "igualzinho",
+              "file": "ding"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "setting": "cozinha",
+      "props": [],
+      "cast": [
+        "ze",
+        "leo"
+      ],
+      "day": 5,
+      "lines": [
+        {
+          "id": "l14",
+          "characterId": "narrador",
+          "focusCharacterId": "ze",
+          "text": "No quinto dia, parou na padaria só pra um pão.",
+          "expression": "happy",
+          "item": "cane",
+          "shot": "wide",
+          "visualBeats": [
+            {
+              "atWord": "quinto",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "parou",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "padaria",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "pão",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "padaria",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "l15",
+          "characterId": "ze",
+          "text": "É só um pão, menino. Um paozinho só.",
+          "expression": "happy",
+          "item": "cane",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "pão",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "menino",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "paozinho",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "paozinho",
+              "type": "expression",
+              "value": "laughing"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "paozinho",
+              "file": "coin"
+            }
+          ]
+        },
+        {
+          "id": "l16",
+          "characterId": "leo",
+          "text": "Vô, a gente tá aqui faz duas horas!",
+          "expression": "crying",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Vô",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "duas",
+              "type": "shake"
+            },
+            {
+              "atWord": "horas",
+              "type": "expression",
+              "value": "angry"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "horas",
+              "file": "error"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "mae",
+        "ze",
+        "leo"
+      ],
+      "lines": [
+        {
+          "id": "l17",
+          "characterId": "narrador",
+          "focusCharacterId": "mae",
+          "text": "Aí o vô chegou em casa com trinta pães.",
+          "expression": "shocked",
+          "item": "none",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "chegou",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "trinta",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "pães",
+              "type": "pan",
+              "value": "ze"
+            },
+            {
+              "atWord": "pães",
+              "type": "expression",
+              "value": "ze:happy"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "Aí",
+              "file": "ding"
+            }
+          ]
+        },
+        {
+          "id": "l18",
+          "characterId": "mae",
+          "text": "Zé, cadê o Léo?!",
+          "expression": "angry",
+          "item": "none",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Zé",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "cadê",
+              "type": "shake"
+            },
+            {
+              "atWord": "Léo",
+              "type": "expression",
+              "value": "shocked"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "Léo",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "l19",
+          "characterId": "ze",
+          "text": "Ô, menino... esqueci na padaria!",
+          "expression": "shocked",
+          "pose": "point",
+          "item": "cane",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "menino",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "esqueci",
+              "type": "shake"
+            },
+            {
+              "atWord": "padaria",
+              "type": "pan",
+              "value": "leo"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "padaria",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "l20",
+          "characterId": "leo",
+          "text": "Tô aqui! Voltei sozinho!",
+          "expression": "angry",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Tô",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "sozinho",
+              "type": "shake"
+            },
+            {
+              "atWord": "sozinho",
+              "type": "expression",
+              "value": "laughing"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "sozinho",
+              "file": "coin"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "none",
+        "transition": "stop"
+      }
+    },
+    {
+      "id": "s7",
+      "setting": "sala",
+      "props": [],
+      "cast": [
+        "leo"
+      ],
+      "lines": [
+        {
+          "id": "l21",
+          "characterId": "narrador",
+          "focusCharacterId": "leo",
+          "text": "Comenta escola se o seu avô também já te buscou assim. Porque tudo começou quando...",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Comenta",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "avô",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "Porque",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "tudo",
+              "type": "expression",
+              "value": "shocked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

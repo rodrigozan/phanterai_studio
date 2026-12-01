@@ -1,0 +1,850 @@
+{
+  "slug": "mae-promocao",
+  "title": "Minha mãe descobriu a promoção do mercado",
+  "hook": "Minha mãe descobriu a promoção do mercado",
+  "ctaComment": "PROMOÇÃO",
+  "loop": {
+    "firstSceneId": "s0",
+    "lastSceneId": "s7"
+  },
+  "characters": [
+    {
+      "id": "narrador",
+      "name": "Narrador",
+      "voiceId": "$NARRATOR",
+      "narrator": true
+    },
+    {
+      "id": "leo",
+      "name": "Léo",
+      "voiceId": "36rVQA1AOIPwpA3Hg1tC",
+      "look": {
+        "build": "kid",
+        "height": 0.95,
+        "skinColor": "#F2C38B",
+        "skinSide": "#D9A66E",
+        "hairColor": "#4A2E1A",
+        "hairStyle": "short",
+        "browColor": "#151515",
+        "accessory": "cap",
+        "capColor": "#2F7FE0",
+        "capBrimColor": "#2459A8",
+        "shirtColor": "#2F7FE0",
+        "pantsColor": "#1F2A44",
+        "shoeColor": "#F5F5F5"
+      }
+    },
+    {
+      "id": "mae",
+      "name": "Dona Neide",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "look": {
+        "build": "adult",
+        "height": 1,
+        "skinColor": "#C68642",
+        "skinSide": "#A86E33",
+        "hairColor": "#2B1B12",
+        "hairStyle": "volume",
+        "accessory": "glasses",
+        "glassesColor": "#1A1A1A",
+        "blushColor": "#F08A8A",
+        "shirtColor": "#E85A5A",
+        "pantsColor": "#4B3A6B",
+        "item": "phone",
+        "itemColor": "#7AD7F0"
+      }
+    },
+    {
+      "id": "pai",
+      "name": "Seu Carlos",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "look": {
+        "build": "adult",
+        "height": 1.02,
+        "skinColor": "#E0AC69",
+        "skinSide": "#C4914F",
+        "hairColor": "#5A3A22",
+        "hairStyle": "bald-sides",
+        "accessory": "none",
+        "mustache": true,
+        "belly": true,
+        "sleeveless": true,
+        "shirtColor": "#F5F5F5",
+        "pantsColor": "#6B7A3A",
+        "shorts": true,
+        "shoeColor": "#2459A8",
+        "item": "remote"
+      }
+    },
+    {
+      "id": "ze",
+      "name": "Vô Zé",
+      "voiceId": "RGbeQtiShYRDVCrd9b9w",
+      "look": {
+        "build": "adult",
+        "height": 0.97,
+        "skinColor": "#D9A066",
+        "skinSide": "#BD8650",
+        "hairColor": "#C9C9C9",
+        "hairStyle": "bald-sides",
+        "browColor": "#EDEDED",
+        "accessory": "round-glasses",
+        "glassesColor": "#D4AF37",
+        "shirtColor": "#8B5A2B",
+        "shirtLineColor": "#5C3A1A",
+        "pantsColor": "#C8B48A",
+        "shoeColor": "#4A2E1A",
+        "stoop": true,
+        "missingTooth": true,
+        "item": "cane",
+        "itemColor": "#8B5A2B"
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "setting": "sala",
+      "props": [],
+      "cast": [
+        "leo"
+      ],
+      "lines": [
+        {
+          "id": "l01",
+          "characterId": "narrador",
+          "focusCharacterId": "leo",
+          "text": "Minha mãe descobriu a promoção do mercado. E a nossa casa virou depósito.",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "promoção",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "mercado",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "depósito",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "depósito",
+              "type": "expression",
+              "value": "crying"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "depósito",
+              "file": "whoosh"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "setting": "cozinha",
+      "props": [],
+      "cast": [
+        "mae",
+        "leo"
+      ],
+      "day": 1,
+      "lines": [
+        {
+          "id": "l02",
+          "characterId": "narrador",
+          "focusCharacterId": "mae",
+          "text": "No primeiro dia, ela levou três e pagou dois.",
+          "expression": "happy",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "primeiro",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "levou",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "dois",
+              "type": "pan",
+              "value": "leo"
+            },
+            {
+              "atWord": "dois",
+              "type": "expression",
+              "value": "leo:suspicious"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "pagou",
+              "file": "coin"
+            }
+          ]
+        },
+        {
+          "id": "l03",
+          "characterId": "mae",
+          "text": "Gente, olha isso! Leve três, pague dois!",
+          "expression": "happy",
+          "pose": "phone",
+          "item": "phone",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "olha",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Leve",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "dois",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "dois",
+              "type": "expression",
+              "value": "evil-smile"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "dois",
+              "file": "ding"
+            }
+          ]
+        },
+        {
+          "id": "l04",
+          "characterId": "leo",
+          "text": "Mãe, a gente só precisava de um.",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Mãe",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "só",
+              "type": "shake"
+            },
+            {
+              "atWord": "um",
+              "type": "expression",
+              "value": "embarrassed"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "um",
+              "file": "error"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "setting": "sala",
+      "props": [
+        "caixas",
+        "caixas"
+      ],
+      "cast": [
+        "mae",
+        "pai",
+        "leo"
+      ],
+      "day": 2,
+      "lines": [
+        {
+          "id": "l05",
+          "characterId": "narrador",
+          "focusCharacterId": "mae",
+          "text": "No segundo dia, comprou quarenta rolos de papel higiênico.",
+          "expression": "evil-smile",
+          "item": "phone",
+          "shot": "wide",
+          "visualBeats": [
+            {
+              "atWord": "segundo",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "quarenta",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "higiênico",
+              "type": "cut",
+              "value": "close"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "quarenta",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "l06",
+          "characterId": "pai",
+          "text": "Quarenta rolos? Isso aqui é a nossa sala?",
+          "expression": "shocked",
+          "item": "remote",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Quarenta",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "rolos",
+              "type": "shake"
+            },
+            {
+              "atWord": "sala",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "sala",
+              "type": "pan",
+              "value": "mae"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "sala",
+              "file": "error"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "setting": "cozinha",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "mae",
+        "leo"
+      ],
+      "day": 3,
+      "lines": [
+        {
+          "id": "l07",
+          "characterId": "narrador",
+          "focusCharacterId": "mae",
+          "text": "No terceiro dia, comprou cento e vinte latas de milho.",
+          "expression": "shocked",
+          "item": "phone",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "terceiro",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "cento",
+              "type": "cut",
+              "value": "wide"
+            },
+            {
+              "atWord": "milho",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "milho",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "terceiro",
+              "file": "riser"
+            }
+          ]
+        },
+        {
+          "id": "l08",
+          "characterId": "mae",
+          "text": "Tava em promoção, filho! Dá pra fazer milho todo dia.",
+          "expression": "happy",
+          "pose": "phone",
+          "item": "phone",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "promoção",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "filho",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "milho",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "dia",
+              "type": "expression",
+              "value": "laughing"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "promoção",
+              "file": "ding"
+            }
+          ]
+        },
+        {
+          "id": "l09",
+          "characterId": "leo",
+          "text": "Mãe, eu tô cansado de milho.",
+          "expression": "crying",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Mãe",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "cansado",
+              "type": "shake"
+            },
+            {
+              "atWord": "milho",
+              "type": "expression",
+              "value": "angry"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "milho",
+              "file": "error"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "setting": "sala",
+      "props": [
+        "caixas",
+        "caixas",
+        "caixas"
+      ],
+      "cast": [
+        "mae",
+        "pai",
+        "leo"
+      ],
+      "day": 4,
+      "lines": [
+        {
+          "id": "l10",
+          "characterId": "narrador",
+          "focusCharacterId": "mae",
+          "text": "No quarto dia, começou a vender pros vizinhos.",
+          "expression": "evil-smile",
+          "item": "phone",
+          "shot": "wide",
+          "visualBeats": [
+            {
+              "atWord": "quarto",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "começou",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "vizinhos",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "vizinhos",
+              "type": "pan",
+              "value": "mae"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "quarto",
+              "file": "riser"
+            },
+            {
+              "atWord": "vender",
+              "file": "coin"
+            }
+          ]
+        },
+        {
+          "id": "l11",
+          "characterId": "mae",
+          "text": "Gente, olha isso! Mercadinho da Dona Neide!",
+          "expression": "laughing",
+          "pose": "phone",
+          "item": "phone",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "olha",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Mercadinho",
+              "type": "shake"
+            },
+            {
+              "atWord": "Dona",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "Neide",
+              "type": "expression",
+              "value": "evil-smile"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "Mercadinho",
+              "file": "ding"
+            }
+          ]
+        },
+        {
+          "id": "l12",
+          "characterId": "pai",
+          "text": "Apaga essa luz! Tem cliente no meu sofá!",
+          "expression": "angry",
+          "item": "remote",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Apaga",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "cliente",
+              "type": "shake"
+            },
+            {
+              "atWord": "sofá",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "sofá",
+              "type": "expression",
+              "value": "sleepy"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "cliente",
+              "file": "error"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "setting": "quintal",
+      "props": [
+        "caixas",
+        "caixas"
+      ],
+      "cast": [
+        "mae",
+        "leo"
+      ],
+      "day": 5,
+      "lines": [
+        {
+          "id": "l13",
+          "characterId": "narrador",
+          "focusCharacterId": "leo",
+          "text": "No quinto dia, já tinha fila na porta.",
+          "expression": "shocked",
+          "shot": "wide",
+          "visualBeats": [
+            {
+              "atWord": "quinto",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "tinha",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "fila",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "fila",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "fila",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "l14",
+          "characterId": "leo",
+          "text": "Mãe, a fila dobrou o quarteirão!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Mãe",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "dobrou",
+              "type": "shake"
+            },
+            {
+              "atWord": "quarteirão",
+              "type": "expression",
+              "value": "crying"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "quarteirão",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "l15",
+          "characterId": "mae",
+          "text": "Em casa a gente conversa. Agora é caixa de mercado!",
+          "expression": "evil-smile",
+          "pose": "phone",
+          "item": "phone",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "casa",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "conversa",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "caixa",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "mercado",
+              "type": "pan",
+              "value": "leo"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "caixa",
+              "file": "coin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "l16",
+          "characterId": "narrador",
+          "focusCharacterId": "mae",
+          "text": "Aí o caixa fechou o mês.",
+          "expression": "happy",
+          "item": "phone",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "caixa",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "fechou",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "mês",
+              "type": "pan",
+              "value": "mae"
+            },
+            {
+              "atWord": "mês",
+              "type": "expression",
+              "value": "mae:laughing"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "Aí",
+              "file": "ding"
+            }
+          ]
+        },
+        {
+          "id": "l17",
+          "characterId": "mae",
+          "text": "Lucrei três mil reais, filho! E você é o gerente!",
+          "expression": "laughing",
+          "pose": "phone",
+          "item": "phone",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Lucrei",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "mil",
+              "type": "shake"
+            },
+            {
+              "atWord": "filho",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "gerente",
+              "type": "pan",
+              "value": "leo"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "Lucrei",
+              "file": "coin"
+            }
+          ]
+        },
+        {
+          "id": "l18",
+          "characterId": "leo",
+          "text": "Gerente? Mãe, eu tenho onze anos!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Gerente",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "onze",
+              "type": "shake"
+            },
+            {
+              "atWord": "anos",
+              "type": "expression",
+              "value": "crying"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "anos",
+              "file": "error"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "none",
+        "transition": "stop"
+      }
+    },
+    {
+      "id": "s7",
+      "setting": "sala",
+      "props": [],
+      "cast": [
+        "leo"
+      ],
+      "lines": [
+        {
+          "id": "l19",
+          "characterId": "narrador",
+          "focusCharacterId": "leo",
+          "text": "Comenta promoção se a sua mãe também compra o mercado inteiro. Porque tudo começou quando...",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Comenta",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "mãe",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "Porque",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "tudo",
+              "type": "expression",
+              "value": "shocked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

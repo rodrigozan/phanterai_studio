@@ -1,0 +1,812 @@
+{
+  "slug": "mae-faxina",
+  "title": "Minha mãe fez faxina no meu quarto",
+  "hook": "Minha mãe fez faxina no meu quarto",
+  "ctaComment": "FAXINA",
+  "loop": {
+    "firstSceneId": "s0",
+    "lastSceneId": "s7"
+  },
+  "characters": [
+    {
+      "id": "narrador",
+      "name": "Narrador",
+      "voiceId": "$NARRATOR",
+      "narrator": true
+    },
+    {
+      "id": "leo",
+      "name": "Léo",
+      "voiceId": "36rVQA1AOIPwpA3Hg1tC",
+      "look": {
+        "build": "kid",
+        "height": 0.95,
+        "skinColor": "#F2C38B",
+        "skinSide": "#D9A66E",
+        "hairColor": "#4A2E1A",
+        "hairStyle": "short",
+        "browColor": "#151515",
+        "accessory": "cap",
+        "capColor": "#2F7FE0",
+        "capBrimColor": "#2459A8",
+        "shirtColor": "#2F7FE0",
+        "pantsColor": "#1F2A44",
+        "shoeColor": "#F5F5F5"
+      }
+    },
+    {
+      "id": "mae",
+      "name": "Dona Neide",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "look": {
+        "build": "adult",
+        "height": 1,
+        "skinColor": "#C68642",
+        "skinSide": "#A86E33",
+        "hairColor": "#2B1B12",
+        "hairStyle": "volume",
+        "accessory": "glasses",
+        "glassesColor": "#1A1A1A",
+        "blushColor": "#F08A8A",
+        "shirtColor": "#E85A5A",
+        "pantsColor": "#4B3A6B",
+        "item": "phone",
+        "itemColor": "#7AD7F0"
+      }
+    },
+    {
+      "id": "pai",
+      "name": "Seu Carlos",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "look": {
+        "build": "adult",
+        "height": 1.02,
+        "skinColor": "#E0AC69",
+        "skinSide": "#C4914F",
+        "hairColor": "#5A3A22",
+        "hairStyle": "bald-sides",
+        "accessory": "none",
+        "mustache": true,
+        "belly": true,
+        "sleeveless": true,
+        "shirtColor": "#F5F5F5",
+        "pantsColor": "#6B7A3A",
+        "shorts": true,
+        "shoeColor": "#2459A8",
+        "item": "remote"
+      }
+    },
+    {
+      "id": "ze",
+      "name": "Vô Zé",
+      "voiceId": "RGbeQtiShYRDVCrd9b9w",
+      "look": {
+        "build": "adult",
+        "height": 0.97,
+        "skinColor": "#D9A066",
+        "skinSide": "#BD8650",
+        "hairColor": "#C9C9C9",
+        "hairStyle": "bald-sides",
+        "browColor": "#EDEDED",
+        "accessory": "round-glasses",
+        "glassesColor": "#D4AF37",
+        "shirtColor": "#8B5A2B",
+        "shirtLineColor": "#5C3A1A",
+        "pantsColor": "#C8B48A",
+        "shoeColor": "#4A2E1A",
+        "stoop": true,
+        "missingTooth": true,
+        "item": "cane",
+        "itemColor": "#8B5A2B"
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "setting": "sala",
+      "props": [],
+      "cast": [
+        "leo"
+      ],
+      "lines": [
+        {
+          "id": "l01",
+          "characterId": "narrador",
+          "focusCharacterId": "leo",
+          "text": "Minha mãe fez faxina no meu quarto. E eu quase fui junto pro lixo.",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "faxina",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "quarto",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "lixo",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "lixo",
+              "type": "expression",
+              "value": "crying"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "lixo",
+              "file": "whoosh"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "setting": "quarto-leo",
+      "props": [],
+      "cast": [
+        "mae",
+        "leo"
+      ],
+      "day": 1,
+      "lines": [
+        {
+          "id": "l02",
+          "characterId": "narrador",
+          "focusCharacterId": "mae",
+          "text": "No primeiro dia, ela jogou fora um papelzinho.",
+          "expression": "happy",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "primeiro",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "jogou",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "papelzinho",
+              "type": "pan",
+              "value": "leo"
+            },
+            {
+              "atWord": "papelzinho",
+              "type": "expression",
+              "value": "leo:shocked"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "papelzinho",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "l03",
+          "characterId": "leo",
+          "text": "Mãe, era o meu trabalho de ciências!",
+          "expression": "shocked",
+          "pose": "point",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Mãe",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "trabalho",
+              "type": "shake"
+            },
+            {
+              "atWord": "ciências",
+              "type": "expression",
+              "value": "crying"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "ciências",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "l04",
+          "characterId": "mae",
+          "text": "Era só um papel, filho. Olha como ficou limpo!",
+          "expression": "happy",
+          "item": "none",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "papel",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Olha",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "limpo",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "limpo",
+              "type": "expression",
+              "value": "evil-smile"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "limpo",
+              "file": "ding"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "setting": "quarto-leo",
+      "props": [],
+      "cast": [
+        "leo",
+        "mae"
+      ],
+      "day": 2,
+      "lines": [
+        {
+          "id": "l05",
+          "characterId": "narrador",
+          "focusCharacterId": "leo",
+          "text": "No segundo dia, jogou fora a minha coleção.",
+          "expression": "suspicious",
+          "shot": "wide",
+          "visualBeats": [
+            {
+              "atWord": "segundo",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "jogou",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "coleção",
+              "type": "cut",
+              "value": "close"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "jogou",
+              "file": "whoosh"
+            }
+          ]
+        },
+        {
+          "id": "l06",
+          "characterId": "leo",
+          "text": "Mãe, eram trezentas figurinhas!",
+          "expression": "crying",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Mãe",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "trezentas",
+              "type": "shake"
+            },
+            {
+              "atWord": "figurinhas",
+              "type": "pan",
+              "value": "mae"
+            },
+            {
+              "atWord": "figurinhas",
+              "type": "expression",
+              "value": "mae:happy"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "figurinhas",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "l07",
+          "characterId": "mae",
+          "text": "Agora você tem espaço pra respirar.",
+          "expression": "evil-smile",
+          "item": "none",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Agora",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "espaço",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "respirar",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "respirar",
+              "type": "expression",
+              "value": "laughing"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "respirar",
+              "file": "ding"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "setting": "quarto-leo",
+      "props": [],
+      "cast": [
+        "leo",
+        "pai",
+        "mae"
+      ],
+      "day": 3,
+      "lines": [
+        {
+          "id": "l08",
+          "characterId": "narrador",
+          "focusCharacterId": "mae",
+          "text": "No terceiro dia, ela mudou todos os móveis de lugar.",
+          "expression": "evil-smile",
+          "item": "none",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "terceiro",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "mudou",
+              "type": "cut",
+              "value": "wide"
+            },
+            {
+              "atWord": "móveis",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "lugar",
+              "type": "pan",
+              "value": "leo"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "terceiro",
+              "file": "riser"
+            }
+          ]
+        },
+        {
+          "id": "l09",
+          "characterId": "leo",
+          "text": "Mãe, minha cama foi parar em cima do armário!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "cama",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "armário",
+              "type": "shake"
+            },
+            {
+              "atWord": "armário",
+              "type": "expression",
+              "value": "crying"
+            },
+            {
+              "atWord": "armário",
+              "type": "pan",
+              "value": "pai"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "armário",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "l10",
+          "characterId": "pai",
+          "text": "Isso aí é coisa da sua mãe.",
+          "expression": "sleepy",
+          "pose": "crossed",
+          "item": "remote",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Isso",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "coisa",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "mãe",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "mãe",
+              "type": "pan",
+              "value": "mae"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "mãe",
+              "file": "pop"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "setting": "quarto-leo",
+      "props": [],
+      "cast": [
+        "mae",
+        "leo"
+      ],
+      "day": 4,
+      "lines": [
+        {
+          "id": "l11",
+          "characterId": "narrador",
+          "focusCharacterId": "mae",
+          "text": "No quarto dia, pintou a parede de rosa.",
+          "expression": "evil-smile",
+          "item": "none",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "quarto",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "pintou",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "rosa",
+              "type": "cut",
+              "value": "wide"
+            },
+            {
+              "atWord": "rosa",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "quarto",
+              "file": "riser"
+            },
+            {
+              "atWord": "rosa",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "l12",
+          "characterId": "mae",
+          "text": "Rosa choque! Agora combina com a minha blusa!",
+          "expression": "laughing",
+          "item": "none",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Rosa",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "combina",
+              "type": "shake"
+            },
+            {
+              "atWord": "blusa",
+              "type": "pan",
+              "value": "leo"
+            },
+            {
+              "atWord": "blusa",
+              "type": "expression",
+              "value": "leo:embarrassed"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "Rosa",
+              "file": "ding"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "setting": "quarto-leo",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "mae",
+        "leo"
+      ],
+      "day": 5,
+      "lines": [
+        {
+          "id": "l13",
+          "characterId": "narrador",
+          "focusCharacterId": "mae",
+          "text": "No quinto dia, transformou o meu quarto no closet dela.",
+          "expression": "evil-smile",
+          "item": "none",
+          "shot": "wide",
+          "visualBeats": [
+            {
+              "atWord": "quinto",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "transformou",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "closet",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "closet",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "closet",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "l14",
+          "characterId": "mae",
+          "text": "Sapato ali, bolsa aqui. Filho, sai que eu vou me arrumar!",
+          "expression": "happy",
+          "item": "none",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Sapato",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "bolsa",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "sai",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "arrumar",
+              "type": "pan",
+              "value": "leo"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "Sapato",
+              "file": "ding"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "setting": "quintal",
+      "props": [],
+      "cast": [
+        "leo",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "l15",
+          "characterId": "narrador",
+          "focusCharacterId": "leo",
+          "text": "Naquela noite, eu fui dormir no quintal.",
+          "expression": "sleepy",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "Naquela",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "dormir",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "quintal",
+              "type": "pan",
+              "value": "ze"
+            },
+            {
+              "atWord": "quintal",
+              "type": "expression",
+              "value": "ze:laughing"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "Naquela",
+              "file": "ding"
+            }
+          ]
+        },
+        {
+          "id": "l16",
+          "characterId": "ze",
+          "text": "Ô, menino! Aqui não tem faxina e tem estrela de graça!",
+          "expression": "laughing",
+          "pose": "armsUp",
+          "item": "cane",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "menino",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "faxina",
+              "type": "shake"
+            },
+            {
+              "atWord": "estrela",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "graça",
+              "type": "pan",
+              "value": "leo"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "graça",
+              "file": "coin"
+            }
+          ]
+        },
+        {
+          "id": "l17",
+          "characterId": "leo",
+          "text": "Vô... até que aqui tá bom.",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Vô",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "aqui",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "bom",
+              "type": "expression",
+              "value": "laughing"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "bom",
+              "file": "pop"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "none",
+        "transition": "stop"
+      }
+    },
+    {
+      "id": "s7",
+      "setting": "sala",
+      "props": [],
+      "cast": [
+        "leo"
+      ],
+      "lines": [
+        {
+          "id": "l18",
+          "characterId": "narrador",
+          "focusCharacterId": "leo",
+          "text": "Comenta faxina se a sua mãe também já jogou suas coisas fora. Porque tudo começou quando...",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Comenta",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "mãe",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "Porque",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "tudo",
+              "type": "expression",
+              "value": "shocked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

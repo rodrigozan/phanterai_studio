@@ -1,0 +1,858 @@
+{
+  "slug": "pai-dieta",
+  "title": "Meu pai entrou na dieta",
+  "hook": "Meu pai entrou na dieta",
+  "ctaComment": "DIETA",
+  "loop": {
+    "firstSceneId": "s0",
+    "lastSceneId": "s7"
+  },
+  "characters": [
+    {
+      "id": "narrador",
+      "name": "Narrador",
+      "voiceId": "$NARRATOR",
+      "narrator": true
+    },
+    {
+      "id": "leo",
+      "name": "Léo",
+      "voiceId": "36rVQA1AOIPwpA3Hg1tC",
+      "look": {
+        "build": "kid",
+        "height": 0.95,
+        "skinColor": "#F2C38B",
+        "skinSide": "#D9A66E",
+        "hairColor": "#4A2E1A",
+        "hairStyle": "short",
+        "browColor": "#151515",
+        "accessory": "cap",
+        "capColor": "#2F7FE0",
+        "capBrimColor": "#2459A8",
+        "shirtColor": "#2F7FE0",
+        "pantsColor": "#1F2A44",
+        "shoeColor": "#F5F5F5"
+      }
+    },
+    {
+      "id": "mae",
+      "name": "Dona Neide",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "look": {
+        "build": "adult",
+        "height": 1,
+        "skinColor": "#C68642",
+        "skinSide": "#A86E33",
+        "hairColor": "#2B1B12",
+        "hairStyle": "volume",
+        "accessory": "glasses",
+        "glassesColor": "#1A1A1A",
+        "blushColor": "#F08A8A",
+        "shirtColor": "#E85A5A",
+        "pantsColor": "#4B3A6B",
+        "item": "phone",
+        "itemColor": "#7AD7F0"
+      }
+    },
+    {
+      "id": "pai",
+      "name": "Seu Carlos",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "look": {
+        "build": "adult",
+        "height": 1.02,
+        "skinColor": "#E0AC69",
+        "skinSide": "#C4914F",
+        "hairColor": "#5A3A22",
+        "hairStyle": "bald-sides",
+        "accessory": "none",
+        "mustache": true,
+        "belly": true,
+        "sleeveless": true,
+        "shirtColor": "#F5F5F5",
+        "pantsColor": "#6B7A3A",
+        "shorts": true,
+        "shoeColor": "#2459A8",
+        "item": "remote"
+      }
+    },
+    {
+      "id": "ze",
+      "name": "Vô Zé",
+      "voiceId": "RGbeQtiShYRDVCrd9b9w",
+      "look": {
+        "build": "adult",
+        "height": 0.97,
+        "skinColor": "#D9A066",
+        "skinSide": "#BD8650",
+        "hairColor": "#C9C9C9",
+        "hairStyle": "bald-sides",
+        "browColor": "#EDEDED",
+        "accessory": "round-glasses",
+        "glassesColor": "#D4AF37",
+        "shirtColor": "#8B5A2B",
+        "shirtLineColor": "#5C3A1A",
+        "pantsColor": "#C8B48A",
+        "shoeColor": "#4A2E1A",
+        "stoop": true,
+        "missingTooth": true,
+        "item": "cane",
+        "itemColor": "#8B5A2B"
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "setting": "sala",
+      "props": [],
+      "cast": [
+        "leo"
+      ],
+      "lines": [
+        {
+          "id": "l01",
+          "characterId": "narrador",
+          "focusCharacterId": "leo",
+          "text": "Meu pai entrou na dieta. E a casa inteira entrou em pânico.",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "dieta",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "casa",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "pânico",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "pânico",
+              "type": "expression",
+              "value": "crying"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "pânico",
+              "file": "whoosh"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "setting": "cozinha",
+      "props": [],
+      "cast": [
+        "pai",
+        "leo"
+      ],
+      "day": 1,
+      "lines": [
+        {
+          "id": "l02",
+          "characterId": "narrador",
+          "focusCharacterId": "pai",
+          "text": "No primeiro dia, trocou o refrigerante por água.",
+          "expression": "shocked",
+          "item": "remote",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "primeiro",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "trocou",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "água",
+              "type": "pan",
+              "value": "leo"
+            },
+            {
+              "atWord": "água",
+              "type": "expression",
+              "value": "leo:suspicious"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "água",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "l03",
+          "characterId": "pai",
+          "text": "Isso aqui não tem gosto de nada.",
+          "expression": "shocked",
+          "item": "remote",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Isso",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "gosto",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "nada",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "nada",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "nada",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "l04",
+          "characterId": "leo",
+          "text": "Pai, isso é água.",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Pai",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "água",
+              "type": "shake"
+            },
+            {
+              "atWord": "água",
+              "type": "expression",
+              "value": "laughing"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "água",
+              "file": "ding"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "setting": "quintal",
+      "props": [],
+      "cast": [
+        "pai",
+        "leo"
+      ],
+      "day": 2,
+      "lines": [
+        {
+          "id": "l05",
+          "characterId": "narrador",
+          "focusCharacterId": "pai",
+          "text": "No segundo dia, ele correu no quintal.",
+          "expression": "happy",
+          "item": "none",
+          "shot": "wide",
+          "visualBeats": [
+            {
+              "atWord": "segundo",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "correu",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "quintal",
+              "type": "cut",
+              "value": "close"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "correu",
+              "file": "whoosh"
+            }
+          ]
+        },
+        {
+          "id": "l06",
+          "characterId": "pai",
+          "text": "Tô correndo desde cedo, filho!",
+          "expression": "angry",
+          "item": "none",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "correndo",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "cedo",
+              "type": "shake"
+            },
+            {
+              "atWord": "filho",
+              "type": "pan",
+              "value": "leo"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "cedo",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "l07",
+          "characterId": "leo",
+          "text": "Pai, você tá andando.",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Pai",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "andando",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "andando",
+              "type": "expression",
+              "value": "laughing"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "andando",
+              "file": "error"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "setting": "cozinha",
+      "props": [],
+      "cast": [
+        "pai",
+        "mae",
+        "leo"
+      ],
+      "day": 3,
+      "lines": [
+        {
+          "id": "l08",
+          "characterId": "narrador",
+          "focusCharacterId": "pai",
+          "text": "No terceiro dia, pesou a comida na balança.",
+          "expression": "shocked",
+          "item": "none",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "terceiro",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "pesou",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "balança",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "balança",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "terceiro",
+              "file": "riser"
+            }
+          ]
+        },
+        {
+          "id": "l09",
+          "characterId": "mae",
+          "text": "Tem comida em casa, mas só cem gramas!",
+          "expression": "angry",
+          "item": "none",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Tem",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "comida",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "gramas",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "gramas",
+              "type": "pan",
+              "value": "pai"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "gramas",
+              "file": "error"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "setting": "quarto",
+      "props": [],
+      "cast": [
+        "pai",
+        "leo"
+      ],
+      "day": 4,
+      "lines": [
+        {
+          "id": "l10",
+          "characterId": "narrador",
+          "focusCharacterId": "pai",
+          "text": "No quarto dia, escondeu salgadinho no guarda-roupa.",
+          "expression": "evil-smile",
+          "item": "none",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "quarto",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "escondeu",
+              "type": "cut",
+              "value": "wide"
+            },
+            {
+              "atWord": "guarda-roupa",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "guarda-roupa",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "quarto",
+              "file": "riser"
+            },
+            {
+              "atWord": "salgadinho",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "l11",
+          "characterId": "leo",
+          "text": "Pai, o meu uniforme tá com cheiro de queijo.",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Pai",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "uniforme",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "queijo",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "queijo",
+              "type": "pan",
+              "value": "pai"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "queijo",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "l12",
+          "characterId": "pai",
+          "text": "Isso aí é coisa da sua mãe.",
+          "expression": "sleepy",
+          "item": "none",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Isso",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "coisa",
+              "type": "shake"
+            },
+            {
+              "atWord": "mãe",
+              "type": "expression",
+              "value": "embarrassed"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "Isso",
+              "file": "ding"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "brasil",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s5",
+      "setting": "quintal",
+      "props": [],
+      "cast": [
+        "pai",
+        "leo"
+      ],
+      "day": 5,
+      "lines": [
+        {
+          "id": "l13",
+          "characterId": "narrador",
+          "focusCharacterId": "pai",
+          "text": "No quinto dia, a gente achou ele às três da manhã.",
+          "expression": "shocked",
+          "item": "tongs",
+          "shot": "wide",
+          "visualBeats": [
+            {
+              "atWord": "quinto",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "achou",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "manhã",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "manhã",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "manhã",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "l14",
+          "characterId": "pai",
+          "text": "Não é o que parece! É só um churrasquinho de dieta!",
+          "expression": "shocked",
+          "item": "tongs",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "parece",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "churrasquinho",
+              "type": "shake"
+            },
+            {
+              "atWord": "dieta",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "dieta",
+              "type": "expression",
+              "value": "embarrassed"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "churrasquinho",
+              "file": "ding"
+            }
+          ]
+        },
+        {
+          "id": "l15",
+          "characterId": "leo",
+          "text": "Pai, isso é uma picanha inteira!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Pai",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "picanha",
+              "type": "shake"
+            },
+            {
+              "atWord": "inteira",
+              "type": "expression",
+              "value": "laughing"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "picanha",
+              "file": "error"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "setting": "quarto",
+      "props": [],
+      "cast": [
+        "pai",
+        "mae",
+        "ze",
+        "leo"
+      ],
+      "lines": [
+        {
+          "id": "l16",
+          "characterId": "narrador",
+          "focusCharacterId": "mae",
+          "text": "Aí o guarda-roupa abriu de novo.",
+          "expression": "shocked",
+          "item": "none",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "guarda-roupa",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "abriu",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "novo",
+              "type": "pan",
+              "value": "mae"
+            },
+            {
+              "atWord": "novo",
+              "type": "expression",
+              "value": "mae:embarrassed"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "Aí",
+              "file": "ding"
+            }
+          ]
+        },
+        {
+          "id": "l17",
+          "characterId": "mae",
+          "text": "Calma! Aqui só tem o meu bolo.",
+          "expression": "embarrassed",
+          "item": "none",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Calma",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "bolo",
+              "type": "shake"
+            },
+            {
+              "atWord": "bolo",
+              "type": "pan",
+              "value": "ze"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "bolo",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "l18",
+          "characterId": "ze",
+          "text": "Ô, menino! O meu pudim tá ali atrás.",
+          "expression": "laughing",
+          "pose": "point",
+          "item": "cane",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "menino",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "pudim",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "atrás",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "atrás",
+              "type": "pan",
+              "value": "pai"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "pudim",
+              "file": "coin"
+            }
+          ]
+        },
+        {
+          "id": "l19",
+          "characterId": "pai",
+          "text": "Vocês também?!",
+          "expression": "shocked",
+          "item": "none",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Vocês",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "também",
+              "type": "shake"
+            },
+            {
+              "atWord": "também",
+              "type": "expression",
+              "value": "angry"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "também",
+              "file": "error"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "none",
+        "transition": "stop"
+      }
+    },
+    {
+      "id": "s7",
+      "setting": "sala",
+      "props": [],
+      "cast": [
+        "leo"
+      ],
+      "lines": [
+        {
+          "id": "l20",
+          "characterId": "narrador",
+          "focusCharacterId": "leo",
+          "text": "Comenta dieta se na sua casa também tem comida escondida. Porque tudo começou quando...",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Comenta",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "casa",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "Porque",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "tudo",
+              "type": "expression",
+              "value": "shocked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,848 @@
+{
+  "slug": "pai-montagem",
+  "title": "Meu pai foi montar um móvel sem ler o manual",
+  "hook": "Meu pai foi montar um móvel sem ler o manual",
+  "ctaComment": "MANUAL",
+  "loop": {
+    "firstSceneId": "s0",
+    "lastSceneId": "s7"
+  },
+  "characters": [
+    {
+      "id": "narrador",
+      "name": "Narrador",
+      "voiceId": "$NARRATOR",
+      "narrator": true
+    },
+    {
+      "id": "leo",
+      "name": "Léo",
+      "voiceId": "36rVQA1AOIPwpA3Hg1tC",
+      "look": {
+        "build": "kid",
+        "height": 0.95,
+        "skinColor": "#F2C38B",
+        "skinSide": "#D9A66E",
+        "hairColor": "#4A2E1A",
+        "hairStyle": "short",
+        "browColor": "#151515",
+        "accessory": "cap",
+        "capColor": "#2F7FE0",
+        "capBrimColor": "#2459A8",
+        "shirtColor": "#2F7FE0",
+        "pantsColor": "#1F2A44",
+        "shoeColor": "#F5F5F5"
+      }
+    },
+    {
+      "id": "mae",
+      "name": "Dona Neide",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "look": {
+        "build": "adult",
+        "height": 1,
+        "skinColor": "#C68642",
+        "skinSide": "#A86E33",
+        "hairColor": "#2B1B12",
+        "hairStyle": "volume",
+        "accessory": "glasses",
+        "glassesColor": "#1A1A1A",
+        "blushColor": "#F08A8A",
+        "shirtColor": "#E85A5A",
+        "pantsColor": "#4B3A6B",
+        "item": "phone",
+        "itemColor": "#7AD7F0"
+      }
+    },
+    {
+      "id": "pai",
+      "name": "Seu Carlos",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "look": {
+        "build": "adult",
+        "height": 1.02,
+        "skinColor": "#E0AC69",
+        "skinSide": "#C4914F",
+        "hairColor": "#5A3A22",
+        "hairStyle": "bald-sides",
+        "accessory": "none",
+        "mustache": true,
+        "belly": true,
+        "sleeveless": true,
+        "shirtColor": "#F5F5F5",
+        "pantsColor": "#6B7A3A",
+        "shorts": true,
+        "shoeColor": "#2459A8",
+        "item": "remote"
+      }
+    },
+    {
+      "id": "ze",
+      "name": "Vô Zé",
+      "voiceId": "RGbeQtiShYRDVCrd9b9w",
+      "look": {
+        "build": "adult",
+        "height": 0.97,
+        "skinColor": "#D9A066",
+        "skinSide": "#BD8650",
+        "hairColor": "#C9C9C9",
+        "hairStyle": "bald-sides",
+        "browColor": "#EDEDED",
+        "accessory": "round-glasses",
+        "glassesColor": "#D4AF37",
+        "shirtColor": "#8B5A2B",
+        "shirtLineColor": "#5C3A1A",
+        "pantsColor": "#C8B48A",
+        "shoeColor": "#4A2E1A",
+        "stoop": true,
+        "missingTooth": true,
+        "item": "cane",
+        "itemColor": "#8B5A2B"
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "setting": "sala",
+      "props": [],
+      "cast": [
+        "leo"
+      ],
+      "lines": [
+        {
+          "id": "l01",
+          "characterId": "narrador",
+          "focusCharacterId": "leo",
+          "text": "Meu pai foi montar um móvel sem ler o manual. E o móvel ficou com raiva.",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "pai",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "móvel",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "raiva",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "raiva",
+              "type": "expression",
+              "value": "crying"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "raiva",
+              "file": "whoosh"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "setting": "sala",
+      "props": [],
+      "cast": [
+        "pai",
+        "leo"
+      ],
+      "day": 1,
+      "lines": [
+        {
+          "id": "l02",
+          "characterId": "narrador",
+          "focusCharacterId": "pai",
+          "text": "No primeiro dia, jogou o manual no lixo.",
+          "expression": "sleepy",
+          "item": "paper",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "primeiro",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "jogou",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "lixo",
+              "type": "pan",
+              "value": "leo"
+            },
+            {
+              "atWord": "lixo",
+              "type": "expression",
+              "value": "leo:suspicious"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "lixo",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "l03",
+          "characterId": "pai",
+          "text": "Manual é coisa de quem não sabe.",
+          "expression": "sleepy",
+          "item": "paper",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Manual",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "coisa",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "sabe",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "sabe",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "sabe",
+              "file": "ding"
+            }
+          ]
+        },
+        {
+          "id": "l04",
+          "characterId": "leo",
+          "text": "Pai, tem cento e dois parafusos.",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Pai",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "cento",
+              "type": "shake"
+            },
+            {
+              "atWord": "parafusos",
+              "type": "expression",
+              "value": "shocked"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "parafusos",
+              "file": "error"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "setting": "sala",
+      "props": [],
+      "cast": [
+        "pai",
+        "leo"
+      ],
+      "day": 2,
+      "lines": [
+        {
+          "id": "l05",
+          "characterId": "narrador",
+          "focusCharacterId": "pai",
+          "text": "No segundo dia, sobraram doze parafusos.",
+          "expression": "shocked",
+          "item": "remote",
+          "shot": "wide",
+          "visualBeats": [
+            {
+              "atWord": "segundo",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "sobraram",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "parafusos",
+              "type": "cut",
+              "value": "close"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "sobraram",
+              "file": "whoosh"
+            }
+          ]
+        },
+        {
+          "id": "l06",
+          "characterId": "pai",
+          "text": "Esses aí são de enfeite.",
+          "expression": "shocked",
+          "item": "remote",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Esses",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "enfeite",
+              "type": "shake"
+            },
+            {
+              "atWord": "enfeite",
+              "type": "expression",
+              "value": "embarrassed"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "enfeite",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "l07",
+          "characterId": "leo",
+          "text": "Pai, a estante tá tremendo.",
+          "expression": "embarrassed",
+          "pose": "facepalm",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Pai",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "tremendo",
+              "type": "shake"
+            },
+            {
+              "atWord": "tremendo",
+              "type": "expression",
+              "value": "crying"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "tremendo",
+              "file": "error"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "setting": "quarto-leo",
+      "props": [],
+      "cast": [
+        "pai",
+        "leo"
+      ],
+      "day": 3,
+      "lines": [
+        {
+          "id": "l08",
+          "characterId": "narrador",
+          "focusCharacterId": "leo",
+          "text": "No terceiro dia, montou a minha cama de cabeça pra baixo.",
+          "expression": "shocked",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "terceiro",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "montou",
+              "type": "cut",
+              "value": "wide"
+            },
+            {
+              "atWord": "cabeça",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "baixo",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "terceiro",
+              "file": "riser"
+            }
+          ]
+        },
+        {
+          "id": "l09",
+          "characterId": "leo",
+          "text": "Pai, o colchão tá no teto!",
+          "expression": "crying",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Pai",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "colchão",
+              "type": "shake"
+            },
+            {
+              "atWord": "teto",
+              "type": "pan",
+              "value": "pai"
+            },
+            {
+              "atWord": "teto",
+              "type": "expression",
+              "value": "pai:embarrassed"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "teto",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "l10",
+          "characterId": "pai",
+          "text": "Dorme de ponta cabeça. Faz bem pro sangue.",
+          "expression": "sleepy",
+          "item": "remote",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Dorme",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "ponta",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "sangue",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "sangue",
+              "type": "expression",
+              "value": "evil-smile"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "sangue",
+              "file": "ding"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "setting": "cozinha",
+      "props": [],
+      "cast": [
+        "pai",
+        "mae",
+        "leo"
+      ],
+      "day": 4,
+      "lines": [
+        {
+          "id": "l11",
+          "characterId": "narrador",
+          "focusCharacterId": "mae",
+          "text": "No quarto dia, o armário da cozinha ficou sem portas.",
+          "expression": "evil-smile",
+          "item": "none",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "quarto",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "armário",
+              "type": "cut",
+              "value": "wide"
+            },
+            {
+              "atWord": "portas",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "portas",
+              "type": "pan",
+              "value": "mae"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "quarto",
+              "file": "riser"
+            },
+            {
+              "atWord": "portas",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "l12",
+          "characterId": "mae",
+          "text": "Carlos, cadê as portas?",
+          "expression": "angry",
+          "item": "none",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Carlos",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "cadê",
+              "type": "shake"
+            },
+            {
+              "atWord": "portas",
+              "type": "pan",
+              "value": "pai"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "portas",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "l13",
+          "characterId": "pai",
+          "text": "Elas estão em manutenção.",
+          "expression": "embarrassed",
+          "item": "remote",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Elas",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "manutenção",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "manutenção",
+              "type": "expression",
+              "value": "sleepy"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "manutenção",
+              "file": "pop"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "setting": "sala",
+      "props": [],
+      "cast": [
+        "pai",
+        "leo",
+        "ze"
+      ],
+      "day": 5,
+      "lines": [
+        {
+          "id": "l14",
+          "characterId": "narrador",
+          "focusCharacterId": "pai",
+          "text": "No quinto dia, a casa inteira estava torta.",
+          "expression": "shocked",
+          "item": "remote",
+          "shot": "wide",
+          "visualBeats": [
+            {
+              "atWord": "quinto",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "casa",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "torta",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "torta",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "torta",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "l15",
+          "characterId": "leo",
+          "text": "Pai, a mesa tem cinco pernas!",
+          "expression": "crying",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Pai",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "mesa",
+              "type": "shake"
+            },
+            {
+              "atWord": "pernas",
+              "type": "expression",
+              "value": "shocked"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "pernas",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "l16",
+          "characterId": "pai",
+          "text": "Cinco é melhor que quatro!",
+          "expression": "angry",
+          "item": "remote",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Cinco",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "melhor",
+              "type": "shake"
+            },
+            {
+              "atWord": "quatro",
+              "type": "expression",
+              "value": "evil-smile"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "quatro",
+              "file": "ding"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "setting": "sala",
+      "props": [],
+      "cast": [
+        "ze",
+        "pai",
+        "leo"
+      ],
+      "lines": [
+        {
+          "id": "l17",
+          "characterId": "narrador",
+          "focusCharacterId": "ze",
+          "text": "Aí o vô pegou o manual do lixo.",
+          "expression": "happy",
+          "item": "paper",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "vô",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "pegou",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "lixo",
+              "type": "pan",
+              "value": "ze"
+            },
+            {
+              "atWord": "lixo",
+              "type": "expression",
+              "value": "ze:laughing"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "Aí",
+              "file": "ding"
+            }
+          ]
+        },
+        {
+          "id": "l18",
+          "characterId": "ze",
+          "text": "Ô, menino! Parafuso é só seguir o desenho!",
+          "expression": "laughing",
+          "pose": "armsUp",
+          "item": "paper",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "menino",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Parafuso",
+              "type": "shake"
+            },
+            {
+              "atWord": "seguir",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "desenho",
+              "type": "expression",
+              "value": "evil-smile"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "desenho",
+              "file": "coin"
+            }
+          ]
+        },
+        {
+          "id": "l19",
+          "characterId": "pai",
+          "text": "Vô, em dois minutos?!",
+          "expression": "shocked",
+          "item": "remote",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Vô",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "dois",
+              "type": "shake"
+            },
+            {
+              "atWord": "minutos",
+              "type": "expression",
+              "value": "embarrassed"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "minutos",
+              "file": "error"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "none",
+        "transition": "stop"
+      }
+    },
+    {
+      "id": "s7",
+      "setting": "sala",
+      "props": [],
+      "cast": [
+        "leo"
+      ],
+      "lines": [
+        {
+          "id": "l20",
+          "characterId": "narrador",
+          "focusCharacterId": "leo",
+          "text": "Comenta manual se o seu pai também monta sem ler. Porque tudo começou quando...",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Comenta",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "pai",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "Porque",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "tudo",
+              "type": "expression",
+              "value": "shocked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

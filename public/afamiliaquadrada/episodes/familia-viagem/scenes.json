@@ -1,0 +1,910 @@
+{
+  "slug": "familia-viagem",
+  "title": "Minha família inteira foi viajar",
+  "hook": "Minha família inteira foi viajar",
+  "ctaComment": "VIAGEM",
+  "loop": {
+    "firstSceneId": "s0",
+    "lastSceneId": "s7"
+  },
+  "characters": [
+    {
+      "id": "narrador",
+      "name": "Narrador",
+      "voiceId": "$NARRATOR",
+      "narrator": true
+    },
+    {
+      "id": "leo",
+      "name": "Léo",
+      "voiceId": "36rVQA1AOIPwpA3Hg1tC",
+      "look": {
+        "build": "kid",
+        "height": 0.95,
+        "skinColor": "#F2C38B",
+        "skinSide": "#D9A66E",
+        "hairColor": "#4A2E1A",
+        "hairStyle": "short",
+        "browColor": "#151515",
+        "accessory": "cap",
+        "capColor": "#2F7FE0",
+        "capBrimColor": "#2459A8",
+        "shirtColor": "#2F7FE0",
+        "pantsColor": "#1F2A44",
+        "shoeColor": "#F5F5F5"
+      }
+    },
+    {
+      "id": "mae",
+      "name": "Dona Neide",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "look": {
+        "build": "adult",
+        "height": 1,
+        "skinColor": "#C68642",
+        "skinSide": "#A86E33",
+        "hairColor": "#2B1B12",
+        "hairStyle": "volume",
+        "accessory": "glasses",
+        "glassesColor": "#1A1A1A",
+        "blushColor": "#F08A8A",
+        "shirtColor": "#E85A5A",
+        "pantsColor": "#4B3A6B",
+        "item": "phone",
+        "itemColor": "#7AD7F0"
+      }
+    },
+    {
+      "id": "pai",
+      "name": "Seu Carlos",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "look": {
+        "build": "adult",
+        "height": 1.02,
+        "skinColor": "#E0AC69",
+        "skinSide": "#C4914F",
+        "hairColor": "#5A3A22",
+        "hairStyle": "bald-sides",
+        "accessory": "none",
+        "mustache": true,
+        "belly": true,
+        "sleeveless": true,
+        "shirtColor": "#F5F5F5",
+        "pantsColor": "#6B7A3A",
+        "shorts": true,
+        "shoeColor": "#2459A8",
+        "item": "remote"
+      }
+    },
+    {
+      "id": "ze",
+      "name": "Vô Zé",
+      "voiceId": "RGbeQtiShYRDVCrd9b9w",
+      "look": {
+        "build": "adult",
+        "height": 0.97,
+        "skinColor": "#D9A066",
+        "skinSide": "#BD8650",
+        "hairColor": "#C9C9C9",
+        "hairStyle": "bald-sides",
+        "browColor": "#EDEDED",
+        "accessory": "round-glasses",
+        "glassesColor": "#D4AF37",
+        "shirtColor": "#8B5A2B",
+        "shirtLineColor": "#5C3A1A",
+        "pantsColor": "#C8B48A",
+        "shoeColor": "#4A2E1A",
+        "stoop": true,
+        "missingTooth": true,
+        "item": "cane",
+        "itemColor": "#8B5A2B"
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "setting": "sala",
+      "props": [],
+      "cast": [
+        "leo"
+      ],
+      "lines": [
+        {
+          "id": "l01",
+          "characterId": "narrador",
+          "focusCharacterId": "leo",
+          "text": "Minha família inteira foi viajar. E a gente nem saiu da cidade.",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "família",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "viajar",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "cidade",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "cidade",
+              "type": "expression",
+              "value": "crying"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "cidade",
+              "file": "whoosh"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "setting": "quarto",
+      "props": [
+        "caixas",
+        "caixas"
+      ],
+      "cast": [
+        "mae",
+        "leo"
+      ],
+      "day": 1,
+      "lines": [
+        {
+          "id": "l02",
+          "characterId": "narrador",
+          "focusCharacterId": "mae",
+          "text": "No primeiro dia, minha mãe fez dez malas.",
+          "expression": "happy",
+          "item": "phone",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "primeiro",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "fez",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "malas",
+              "type": "pan",
+              "value": "leo"
+            },
+            {
+              "atWord": "malas",
+              "type": "expression",
+              "value": "leo:shocked"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "malas",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "l03",
+          "characterId": "mae",
+          "text": "Gente, olha isso! Dez malas, só o básico!",
+          "expression": "happy",
+          "pose": "phone",
+          "item": "phone",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "olha",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Dez",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "básico",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "básico",
+              "type": "expression",
+              "value": "evil-smile"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "básico",
+              "file": "ding"
+            }
+          ]
+        },
+        {
+          "id": "l04",
+          "characterId": "leo",
+          "text": "Mãe, a viagem é de dois dias!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Mãe",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "viagem",
+              "type": "shake"
+            },
+            {
+              "atWord": "dias",
+              "type": "expression",
+              "value": "crying"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "dias",
+              "file": "error"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "setting": "sala",
+      "props": [],
+      "cast": [
+        "pai",
+        "mae",
+        "leo"
+      ],
+      "day": 2,
+      "lines": [
+        {
+          "id": "l05",
+          "characterId": "narrador",
+          "focusCharacterId": "pai",
+          "text": "No segundo dia, meu pai deu o plano.",
+          "expression": "sleepy",
+          "item": "remote",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "segundo",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "pai",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "plano",
+              "type": "pan",
+              "value": "pai"
+            },
+            {
+              "atWord": "plano",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "plano",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "l06",
+          "characterId": "pai",
+          "text": "É simples. A gente para no caminho.",
+          "expression": "sleepy",
+          "item": "remote",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "simples",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "para",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "caminho",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "caminho",
+              "type": "pan",
+              "value": "mae"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "caminho",
+              "file": "ding"
+            }
+          ]
+        },
+        {
+          "id": "l07",
+          "characterId": "mae",
+          "text": "Parar onde, Carlos?!",
+          "expression": "angry",
+          "item": "none",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Parar",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "onde",
+              "type": "shake"
+            },
+            {
+              "atWord": "Carlos",
+              "type": "expression",
+              "value": "shocked"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "Carlos",
+              "file": "error"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "setting": "sala",
+      "props": [],
+      "cast": [
+        "ze",
+        "leo"
+      ],
+      "day": 3,
+      "lines": [
+        {
+          "id": "l08",
+          "characterId": "narrador",
+          "focusCharacterId": "ze",
+          "text": "No terceiro dia, o vô quis parar no banheiro a cada cinco minutos.",
+          "expression": "happy",
+          "item": "cane",
+          "shot": "wide",
+          "visualBeats": [
+            {
+              "atWord": "terceiro",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "vô",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "banheiro",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "cinco",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "terceiro",
+              "file": "riser"
+            }
+          ]
+        },
+        {
+          "id": "l09",
+          "characterId": "ze",
+          "text": "Ô, menino! Segura o carro que eu já volto!",
+          "expression": "laughing",
+          "pose": "armsUp",
+          "item": "cane",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "menino",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Segura",
+              "type": "shake"
+            },
+            {
+              "atWord": "carro",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "volto",
+              "type": "expression",
+              "value": "evil-smile"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "volto",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "l10",
+          "characterId": "leo",
+          "text": "Vô, a gente já parou onze vezes!",
+          "expression": "crying",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Vô",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "parou",
+              "type": "shake"
+            },
+            {
+              "atWord": "vezes",
+              "type": "expression",
+              "value": "angry"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "vezes",
+              "file": "error"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "brasil",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s4",
+      "setting": "sala",
+      "props": [],
+      "cast": [
+        "pai",
+        "mae",
+        "leo"
+      ],
+      "day": 4,
+      "lines": [
+        {
+          "id": "l11",
+          "characterId": "narrador",
+          "focusCharacterId": "mae",
+          "text": "No quarto dia, o GPS mandou a gente pro lugar errado.",
+          "expression": "shocked",
+          "item": "phone",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "quarto",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "GPS",
+              "type": "cut",
+              "value": "wide"
+            },
+            {
+              "atWord": "errado",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "errado",
+              "type": "pan",
+              "value": "mae"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "quarto",
+              "file": "riser"
+            },
+            {
+              "atWord": "errado",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "l12",
+          "characterId": "mae",
+          "text": "Vira à direita! Não, à esquerda!",
+          "expression": "angry",
+          "pose": "phone",
+          "item": "phone",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Vira",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Não",
+              "type": "shake"
+            },
+            {
+              "atWord": "esquerda",
+              "type": "expression",
+              "value": "shocked"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "Não",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "l13",
+          "characterId": "pai",
+          "text": "O GPS falou recalculando.",
+          "expression": "sleepy",
+          "item": "remote",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "GPS",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "falou",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "recalculando",
+              "type": "expression",
+              "value": "embarrassed"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "recalculando",
+              "file": "ding"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "setting": "quintal",
+      "props": [],
+      "cast": [
+        "pai",
+        "ze",
+        "leo"
+      ],
+      "day": 5,
+      "lines": [
+        {
+          "id": "l14",
+          "characterId": "narrador",
+          "focusCharacterId": "pai",
+          "text": "No quinto dia, o pneu furou.",
+          "expression": "shocked",
+          "item": "remote",
+          "shot": "wide",
+          "visualBeats": [
+            {
+              "atWord": "quinto",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "pneu",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "furou",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "furou",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "furou",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "l15",
+          "characterId": "pai",
+          "text": "Isso aí é coisa da sua mãe!",
+          "expression": "shocked",
+          "item": "remote",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Isso",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "coisa",
+              "type": "shake"
+            },
+            {
+              "atWord": "mãe",
+              "type": "pan",
+              "value": "ze"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "Isso",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "l16",
+          "characterId": "ze",
+          "text": "Ô, menino! No meu tempo era tudo na mão!",
+          "expression": "laughing",
+          "pose": "point",
+          "item": "cane",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "menino",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "tempo",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "mão",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "mão",
+              "type": "expression",
+              "value": "evil-smile"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "mão",
+              "file": "pop"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "setting": "quintal",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "mae",
+        "pai",
+        "ze",
+        "leo"
+      ],
+      "lines": [
+        {
+          "id": "l17",
+          "characterId": "narrador",
+          "focusCharacterId": "leo",
+          "text": "Aí a gente acampou. No quintal de casa.",
+          "expression": "shocked",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "acampou",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "quintal",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "casa",
+              "type": "pan",
+              "value": "mae"
+            },
+            {
+              "atWord": "casa",
+              "type": "expression",
+              "value": "mae:evil-smile"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "Aí",
+              "file": "ding"
+            }
+          ]
+        },
+        {
+          "id": "l18",
+          "characterId": "mae",
+          "text": "Gente, olha isso! Viagem dos sonhos, só com a família!",
+          "expression": "evil-smile",
+          "pose": "phone",
+          "item": "phone",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "olha",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Viagem",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "sonhos",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "família",
+              "type": "expression",
+              "value": "laughing"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "sonhos",
+              "file": "ding"
+            }
+          ]
+        },
+        {
+          "id": "l19",
+          "characterId": "leo",
+          "text": "Mãe, isso é o nosso quintal.",
+          "expression": "crying",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Mãe",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "isso",
+              "type": "shake"
+            },
+            {
+              "atWord": "quintal",
+              "type": "expression",
+              "value": "embarrassed"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "quintal",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "l20",
+          "characterId": "ze",
+          "text": "Ô, menino! Melhor viagem da minha vida!",
+          "expression": "laughing",
+          "pose": "armsUp",
+          "item": "cane",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "menino",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Melhor",
+              "type": "shake"
+            },
+            {
+              "atWord": "vida",
+              "type": "expression",
+              "value": "happy"
+            },
+            {
+              "atWord": "vida",
+              "type": "pan",
+              "value": "pai"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "vida",
+              "file": "coin"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "none",
+        "transition": "stop"
+      }
+    },
+    {
+      "id": "s7",
+      "setting": "sala",
+      "props": [],
+      "cast": [
+        "leo"
+      ],
+      "lines": [
+        {
+          "id": "l21",
+          "characterId": "narrador",
+          "focusCharacterId": "leo",
+          "text": "Comenta viagem se a sua família também viaja assim. Porque tudo começou quando...",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Comenta",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "família",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "Porque",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "tudo",
+              "type": "expression",
+              "value": "shocked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

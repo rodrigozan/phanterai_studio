@@ -1,0 +1,98 @@
+{
+  "slug": "pai-montagem",
+  "approved": true,
+  "warnings": [
+    "volumeDrops"
+  ],
+  "generatedAt": "2026-12-01T20:19:07.707Z",
+  "video": "/var/lib/openbot/OpenBot/Shared/repos/phanterai_studio/out/afamiliaquadrada/pai-montagem.mp4",
+  "metrics": {
+    "visualChangesPer10s": {
+      "value": 18.88,
+      "meta": ">= 13",
+      "pass": true,
+      "detail": {
+        "changes": 90,
+        "seconds": 47.67
+      }
+    },
+    "closeShare": {
+      "value": 0.574,
+      "meta": ">= 0.33",
+      "pass": true
+    },
+    "firstFrameFace": {
+      "value": 0.464,
+      "meta": "0.40-0.50 da altura",
+      "pass": true,
+      "detail": {
+        "shot": "close",
+        "focus": "leo"
+      }
+    },
+    "volumeDrops": {
+      "value": 3,
+      "meta": "nenhuma janela 10 dB abaixo da média (fora da travessura e do silêncio da reviravolta)",
+      "pass": false,
+      "detail": {
+        "meanDb": -23.6,
+        "minDb": -35.1,
+        "drops": [
+          {
+            "t": 0.5,
+            "db": -34.5
+          },
+          {
+            "t": 5,
+            "db": -35.1
+          },
+          {
+            "t": 35.25,
+            "db": -34.5
+          }
+        ]
+      }
+    },
+    "loop": {
+      "value": 0.0003,
+      "meta": "< 0.02",
+      "pass": true
+    },
+    "duration": {
+      "value": 47.68,
+      "meta": "<= 60s",
+      "pass": true
+    },
+    "music": {
+      "value": 0,
+      "meta": "só as 4 faixas, no máximo 3, silêncio só na reviravolta, final em tema",
+      "pass": true,
+      "detail": {
+        "errors": [],
+        "scenes": [
+          "s0:tema",
+          "s1:tema",
+          "s2:tema",
+          "s3:travessura",
+          "s4:escalada",
+          "s5:escalada",
+          "s6:none",
+          "s7:tema"
+        ],
+        "segments": [
+          "tema 0-1074",
+          "travessura 1066-1476",
+          "escalada 1468-2204",
+          "escalada 2234-2560",
+          "tema 2552-2860"
+        ]
+      }
+    },
+    "subscribeCtaMidVideo": {
+      "value": 0,
+      "meta": "proibido",
+      "pass": true,
+      "detail": []
+    }
+  }
+}
