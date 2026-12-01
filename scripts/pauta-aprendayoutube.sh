@@ -17,6 +17,8 @@ pronta() { [ -s "$SAIDA" ] && [ "$(wc -c <"$SAIDA")" -gt 3000 ]; }
 
 PROMPT="Você está gerando a PAUTA DIÁRIA do canal Aprenda YouTube (@aprendayoutube, YouTube e Instagram) do Rod, da Phanter AI. Português, direto. Rodada agendada: ninguém está acompanhando, não faça perguntas, decida e registre. A pauta serve para a produção de $DATA_USO (AMANHÃ). Só pesquisa: não crie roteiro, imagem, áudio, vídeo, nem publique. Não use a ferramenta/MCP do vidIQ (só leia conteúdo público dele como fonte). Não chame APIs pagas.
 
+REGRA DO ROD (01/12/2026): a pauta traz TEMAS VIRAIS E DE CURIOSIDADE (outliers do yt-viral, perguntas que prendem, números que surpreendem, tutoriais que a pessoa quer copiar). Documentação oficial (Help Center, blog, política) serve só para CONFERIR o fato de um tema e para o print; não pautar 'mudança de documentação' como tema. O núcleo da pauta é viral e curiosidade; em cada item informe o que desperta curiosidade e o gancho. Para vídeo use as skills yt-* de /root/.claude/skills/.
+
 1. DEDUP
 Leia as pautas dos últimos 7 dias em $VAULT/ (30 dias para skills, MCPs e repositórios). Não repita nada.
 

@@ -1,0 +1,57 @@
+{
+  "qtd": 2,
+  "videos": {
+    "criador-frustrado": "frustrated youtuber looking at laptop",
+    "escolhendo-caminho": "person choosing between two paths decision",
+    "contando-dinheiro": "counting money laptop desk",
+    "pessoa-comemorando": "excited young man laptop celebrating success",
+    "estudio-microfone": "youtuber recording podcast microphone studio",
+    "editando-video": "video editor timeline monitor night",
+    "cozinhando-camera": "filming cooking food camera tripod",
+    "jogando-video-game": "gamer streaming headset setup",
+    "treino-fitness": "home workout filming smartphone",
+    "tela-analytics": "analytics dashboard growth chart screen",
+    "musica-producao": "music producer studio headphones"
+  },
+  "fotos": {
+    "calendario-2027": "calendar new year planning notebook",
+    "mesa-criador": "content creator desk setup",
+    "pensando-ideia": "thinking person idea notebook",
+    "dinheiro-crescendo": "growth coins stack plant"
+  },
+  "prints": {
+    "vidiq-nichos-indice": "https://vidiq.com/youtube-niches/",
+    "vidiq-ia": "https://vidiq.com/youtube-niches/ai-tools/",
+    "vidiq-financas": "https://vidiq.com/youtube-niches/personal-finance/",
+    "vidiq-programacao": "https://vidiq.com/youtube-niches/programming/",
+    "vidiq-ciencia": "https://vidiq.com/youtube-niches/science/",
+    "vidiq-fitness": "https://vidiq.com/youtube-niches/fitness/",
+    "vidiq-edicao": "https://vidiq.com/youtube-niches/video-editing/",
+    "vidiq-culinaria": "https://vidiq.com/youtube-niches/cooking/",
+    "vidiq-games": "https://vidiq.com/youtube-niches/gaming/",
+    "air-estatisticas": "https://air.io/en/air-data-findings/youtube-monetization-statistics-2026",
+    "canal-make-money-matt": "https://www.youtube.com/@MakeMoneyMatt/videos",
+    "politica-inautentico": "https://support.google.com/youtube/answer/1311392?hl=en",
+    "blog-ypp-2027": "https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/"
+  },
+  "paginas": {
+    "canal-make-money-matt": {
+      "url": "https://www.youtube.com/@MakeMoneyMatt/videos",
+      "dur": 4,
+      "rolar": 700
+    },
+    "vidiq-nichos-rolando": {
+      "url": "https://vidiq.com/youtube-niches/",
+      "dur": 4,
+      "rolar": 900
+    },
+    "air-tabela-rolando": {
+      "url": "https://air.io/en/air-data-findings/youtube-monetization-statistics-2026",
+      "dur": 4,
+      "rolar": 1400
+    }
+  },
+  "miniaturas": {
+    "make-money-matt-10-nichos": "lnwq_q4bGn4"
+  }
+}

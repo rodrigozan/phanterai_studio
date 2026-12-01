@@ -2,7 +2,7 @@
 # calendario-aprendayoutube.sh - planeja a semana seguinte do Aprenda YouTube (@aprendayoutube): 2 Shorts por dia (10:00 e 17:00)
 # e 1 vídeo longo às 12:16 de segunda, quarta e sexta. Só planeja: grava marcas/aprendayoutube/calendario/agenda.json
 # (as rodadas yt-short-agendado.sh e video-longo-agendado.sh leem de lá).
-# Regras do Rod (30/11/2026): temas de DOCUMENTAÇÃO são ~40% do conteúdo da semana; o resto é viral e tutorial.
+# Regra do Rod (01/12/2026): temas virais e de curiosidade; documentação só confere fato (nunca é o tema). Antes (30/11) eram ~40% de documentação.
 # Tudo que for de vídeo passa pelas skills yt-* (yt-plan, yt-viral, yt-script, yt-package, yt-shorts, yt-seo).
 #
 #   scripts/calendario-aprendayoutube.sh --prompt     imprime o prompt (a rotina do OpenBot executa)
@@ -47,9 +47,7 @@ while d <= fim:
     d += timedelta(days=1)
 grade = "\n".join(linhas)
 total = n_short + n_longo
-alvo_doc = round(0.4 * total)
-doc_min, doc_max = max(alvo_doc - 1, 0), alvo_doc + 1
-viral_min = max(round(0.25 * total), 3)
+viral_min = max(round(0.5 * total), 3)
 tut_min = max(round(0.25 * total), 3)
 
 prompt = f"""Você é a Piper e vai montar a AGENDA do canal Aprenda YouTube (@aprendayoutube, YouTube e Instagram) do Rod, da Phanter AI, para {inicio.isoformat()} a {fim.isoformat()}. Português, direto. Rodada agendada: ninguém está acompanhando, não faça perguntas, decida e registre. Só planejamento: não crie roteiro, narração, imagem, vídeo e não publique nada.
@@ -61,12 +59,13 @@ Vagas ({total}, horário de Brasília): {n_short} Shorts e {n_longo} longos.
 
 TEMA do canal (regra do Rod, 23/11/2026): só CRESCER NO YOUTUBE e GERENCIAR CANAIS DO YOUTUBE, com IA como aliada. Leia {studio}/marcas/aprendayoutube/identidade/tom-e-editorial.md (a voz do Cobaia Honesto; o arquivo ~/.claude/youtube/voice.md que a yt-plan pede não existe, e este faz o papel dele) e {studio}/marcas/aprendayoutube/dados-canal-2026-11-22.md (a ÚNICA fonte de número do canal do Rod; nunca invente resultado nem número).
 
-MISTURA OBRIGATÓRIA DA SEMANA (regra do Rod, 30/11/2026: "temas de documentação devem ser 40% do conteúdo semanal"; parar de focar só em links de documentação). Dê a cada vaga um campo "origem":
-- documentacao: o tema vem de página oficial (Help Center do YouTube, blog do YouTube, política, anúncio do Creator Insider). Alvo: {alvo_doc} de {total} (entre {doc_min} e {doc_max}). NUNCA mais de {doc_max}.
-- viral: o tema vem de um outlier medido pelo yt-viral (vídeo que superou a mediana do próprio canal) ou de um fato que viralizou, reescrito no tom do canal. Pelo menos {viral_min}.
-- tutorial: passo a passo prático que o canal executa e testa (ferramenta, script, método). Pelo menos {tut_min} (conte aqui também as "ferramenta" testadas pela rodada).
-- ferramenta e dados: repositório ou ferramenta nova, ou dado de terceiro verificável, no que sobrar.
-Ao terminar, conte as origens, imprima a conta e, se documentacao passar de {doc_max}, troque itens até a conta fechar.
+MISTURA OBRIGATÓRIA DA SEMANA (regra do Rod, 01/12/2026, substitui a de 30/11: "não dá para ficar postando vídeo de documentação, é chato e não traz views ou inscritos"). O tema de TODA vaga é viral ou de curiosidade; documentação (Help Center, blog, política do YouTube) só entra como fonte para conferir o fato e fazer print, NUNCA como tema. Dê a cada vaga um campo "origem":
+- viral: o tema vem de um outlier medido pelo yt-viral ou de algo que viralizou, reescrito no tom do canal, com um gancho que desperta curiosidade. Pelo menos {viral_min} de {total}.
+- tutorial: passo a passo prático que o canal executa e testa (ferramenta, script, método) e que a pessoa quer copiar. Pelo menos {tut_min}.
+- curiosidade: pergunta, comparação ou número que surpreende, com dado de duas fontes (ex.: "qual nicho paga mais em 2027", "quanto paga 1 milhão de views"). O que sobrar.
+- ferramenta e dados: repositório ou ferramenta nova, ou dado de terceiro verificável, só se render curiosidade.
+Não use "documentacao" como origem. Se um tema só se sustenta como leitura de política ou de página de ajuda, ele não entra.
+Mídia de cada item (campo "midia"): liste os prints (URLs das páginas citadas), as páginas de canal a gravar rolando (4 s, mudas), as miniaturas e as buscas do Pexels, para que a rodada de produção rode `long-broll.js`. Nada de vídeo só de animação.
 
 COMO PESQUISAR (só listagens públicas, sem login, sem vidIQ, sem API paga)
 1. DEDUP: leia {studio}/marcas/aprendayoutube/calendario/backlog.md (temas adiados que valem reaproveitar) e {agenda} (últimos 30 dias de títulos), as pautas de {vault}/ dos últimos 7 dias e o que já saiu em {studio}/out/aprendayoutube/agendador-yt-shorts/*.json e agendador-longos/*.json. Não repita tema, quadro nem estrutura dos últimos 5.
@@ -86,7 +85,7 @@ d) Não faça commit nem push. No chat, responda só com os arquivos, a conta da
 """
 prompt = prompt.replace("/root/", os.environ.get("HOME", "/root") + "/")
 if modo == "--dry-run":
-    print(f"== {inicio} a {fim} ({n_short} Shorts, {n_longo} longos; documentação alvo {alvo_doc}, faixa {doc_min}-{doc_max}) ==")
+    print(f"== {inicio} a {fim} ({n_short} Shorts, {n_longo} longos) ==")
 print("=== PROMPT ===")
 print(prompt)
 PY

@@ -10,6 +10,8 @@
  *     "fotos":    { "nome": "busca no Pexels", ... },
  *     "prints":   { "nome": "https://site", ... },          // Playwright 1920x1080 -> prints/<nome>.png
  *     "gatilhos": { "node": "prints/node.png", ... },       // palavra falada -> print que entra no corte
+ *     "paginas":  { "nome": { "url": "https://...", "dur": 4, "rolar": 700 } },   // clipe MUDO de página pública rolando -> clipes/
+ *     "miniaturas": { "nome": "IDdoVideo11c" },                // miniatura oficial de vídeo citado -> miniaturas/
  *     "qtd": 2
  *   }
  * Grava em pexels/ e prints/, e registra autor/link em pexels-manifest.json (videos[] e fotos[]).
@@ -100,7 +102,7 @@ const existe = (p) => fs.access(p).then(() => true, () => false);
       try {
         await page.goto(url, { waitUntil: "domcontentloaded", timeout: 45000 });
         await page.waitForTimeout(3500);
-        for (const sel of ["button:has-text('Accept all')", "button:has-text('Accept')", "button:has-text('Got it')", "button:has-text('Reject all')"]) {
+        for (const sel of ["button:has-text('Accept all')", "button:has-text('I AGREE')", "button:has-text('I DECLINE')", "button:has-text('Decline')", "button:has-text('Accept')", "button:has-text('Got it')", "button:has-text('Reject all')"]) {
           await page.locator(sel).first().click({ timeout: 800 }).catch(() => {});
         }
         await page.screenshot({ path: dest });
@@ -109,5 +111,25 @@ const existe = (p) => fs.access(p).then(() => true, () => false);
       await page.close();
     }
     await browser.close();
+  }
+
+  // ---- clipes de página pública (mudos, rolando) e miniaturas oficiais de vídeos citados
+  //   "paginas":    { "nome": { "url": "https://...", "dur": 4, "rolar": 700 } }  -> clipes/<nome>.mp4 (scripts/long-clipe-canal.mjs pagina)
+  //   "miniaturas": { "nome": "ID do vídeo (11 caracteres)" }                      -> miniaturas/<nome>.jpg (i.ytimg.com)
+  const { spawnSync } = require("node:child_process");
+  for (const [nome, c] of Object.entries(cfg.paginas ?? {})) {
+    await fs.mkdir(path.join(base, "clipes"), { recursive: true });
+    const dest = path.join(base, "clipes", `${nome}.mp4`);
+    if (await existe(dest)) continue;
+    const r = spawnSync("node", [path.join(__dirname, "long-clipe-canal.mjs"), "pagina", c.url, String(c.dur ?? 4), dest, "--rolar", String(c.rolar ?? 700)], { encoding: "utf8" });
+    console.log(r.status === 0 ? "clipe-pagina" : "FALHOU clipe-pagina", nome, c.url, r.status === 0 ? "" : (r.stderr || "").split("\n")[0]);
+  }
+  for (const [nome, vid] of Object.entries(cfg.miniaturas ?? {})) {
+    await fs.mkdir(path.join(base, "miniaturas"), { recursive: true });
+    const dest = path.join(base, "miniaturas", `${nome}.jpg`);
+    if (await existe(dest)) continue;
+    const r = await fetch(`https://i.ytimg.com/vi/${vid}/maxresdefault.jpg`);
+    if (r.ok) { await fs.writeFile(dest, Buffer.from(await r.arrayBuffer())); console.log("miniatura", nome, vid); }
+    else console.log("FALHOU miniatura", nome, vid, "HTTP", r.status);
   }
 })().catch((e) => { console.error(e.message); process.exitCode = 1; });
