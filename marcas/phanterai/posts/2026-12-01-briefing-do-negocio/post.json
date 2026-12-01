@@ -1,0 +1,13 @@
+{
+  "gancho": ["A IA que você abre todo dia", "não sabe nada "],
+  "ganchoDestaque": "do seu negócio.",
+  "instrucao": "Copie estas frases e mande junto com o seu pedido:",
+  "cartoes": [
+    { "rotulo": "PRA ELA APRENDER O NEGÓCIO", "texto": ["“Me faça 5 perguntas sobre o meu", "negócio e monte um briefing.”"] },
+    { "rotulo": "PRA USAR EM TODA CONVERSA", "texto": ["“Use esse briefing como base", "para tudo que eu pedir aqui.”"] },
+    { "rotulo": "PRA NÃO FICAR DESATUALIZADO", "texto": ["“O que mudou este mês? Reescreva", "o briefing com o que for novo.”"] }
+  ],
+  "fecho": ["Salvo uma vez,", "a conversa seguinte", "já começa "],
+  "fechoDestaque": "adiantada.",
+  "pose": "apontando"
+}
