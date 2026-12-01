@@ -1,0 +1,71 @@
+{
+ "slug": "reel-2026-12-01-0700-anthropic-adia-proximo-modelo",
+ "estrutura": {
+  "nome": "Notícia → o que muda para você (com mini-explicação de por que não foi acidente)",
+  "por_que": "O tema é uma decisão com motivo contraintuitivo (atraso sem incidente) e uma consequência prática incerta para o usuário; o arco fato → surpresa do motivo → provas → o que muda serve melhor do que lista. A lacuna 'no final eu digo o que muda pra você' prende até o fim.",
+  "referencias": [
+   "Forbes (30/11/2026): atraso de pelo menos 6 semanas, sem incidente, 'pace the frontier'",
+   "TechCrunch (30/11): de novembro a janeiro, segurança dos pesos e alinhamento",
+   "Politico (30/11): decisão proativa, pode estender; pede lei",
+   "MacRumors (30/11): quer que rivais sigam",
+   "AP (30/11): atraso por segurança",
+   "VentureBeat: o que significa para clientes (arco notícia → impacto)",
+   "Nate Herk (30/11, 2 vídeos citados como sinal): só pista do tema, nada copiado"
+  ],
+  "alternativas_descartadas": [
+   "Lista numerada de 5 ações da Anthropic (cairia no molde em lote e nos 4 reels anteriores, todos lista)",
+   "Mito vs. realidade ('foi acidente?' como mito) — ficou só como virada de 7 s dentro da notícia",
+   "Duelo prudência vs. corrida — virou o CTA"
+  ],
+  "ultimos_5_reels": "anteriores a 29/11 contam como lista; 28-29/11 e resumo 29/11 também em formato de lista/kit; nenhum usou 'notícia → o que muda'"
+ },
+ "gancho": "Seis semanas sem o próximo Claude. Ninguém obrigou! (6 palavras na 1ª frase, número + perda)",
+ "hookscore": {
+  "ferramenta": "yt-script/hookscore.py",
+  "observacao": "o léxico do script é inglês; todos os ganchos em português saíram WEAK (35-43). Melhor pontuado: 'Por que a Anthropic atrasa o próximo Claude em 6 semanas?' (43), descartado por abrir com o tema, proibido pela skill. Escolhido pelas regras da skill: '6 semanas sem o próximo Claude. Ninguém obrigou.' (40)"
+ },
+ "yt_package": {
+  "ferramenta": "yt-package/title.py",
+  "titulo": "Anthropic segura o próximo Claude de propósito",
+  "capa": "6 semanas",
+  "nota": "80/100"
+ },
+ "musica": "public/phanterai/music/CuriousFocus.mp3 (loop, 0.17)",
+ "cenas": [
+  {
+   "trecho": "0-8,7s",
+   "componente": "janela de treino com barra 12→74% que congela, contador +6 semanas, carimbo 'ninguém obrigou', card do ensaio com motivo borrado, cadeado 'o que muda pra você'",
+   "palavra_gatilho": "semanas/Claude/obrigou/motivo/final"
+  },
+  {
+   "trecho": "8,7-16,3s",
+   "componente": "calendário NOV/DEZ/JAN com chip deslizando, pílula +6 semanas, raias da corrida com rivais",
+   "palavra_gatilho": "novembro/janeiro/corrida/dói"
+  },
+  {
+   "trecho": "16,3-25,6s",
+   "componente": "sirene → carimbo NÃO → contador incidentes 0 → barra de segurança subindo → cofre dos pesos com cadeado bloqueando ladrão → slider de alinhamento",
+   "palavra_gatilho": "acidente/incidente/barra/roubo/cérebro/alinhamento"
+  },
+  {
+   "trecho": "25,6-32,9s",
+   "componente": "times capacidade → segurança com pontos migrando (+100), contador 18.000 com lista de falhas corrigidas",
+   "palavra_gatilho": "cem/segurança/dezoito mil/corrigidas"
+  },
+  {
+   "trecho": "32,9-40,7s",
+   "componente": "calendário de 14 dias enchendo, modelo novo travado, IA criando IA cortada com humano no circuito",
+   "palavra_gatilho": "freio/catorze dias/sozinha"
+  },
+  {
+   "trecho": "40,7-53,6s",
+   "componente": "4 linhas de status: Claude de hoje igual, lançamento geral segurado, sem data, janeiro com barra de atraso crescendo",
+   "palavra_gatilho": "hoje/igual/lançamento/data/cresce"
+  },
+  {
+   "trecho": "53,6-59,6s",
+   "componente": "enquete prudência vs corrida (sem números), comentário digitado, botão salvar, seguir",
+   "palavra_gatilho": "frear/prudência/corrida/salva/janeiro"
+  }
+ ]
+}
