@@ -1,0 +1,101 @@
+{
+ "slug": "yt-short-2026-12-01-1000-canal-pausa-seguranca",
+ "marca": "aprendayoutube",
+ "formato": "short",
+ "duracao_s": 53.5,
+ "estrutura": {
+  "nome": "linha do tempo (relógio de 24 h) com bifurcação no fim",
+  "por_que": "O conteúdo é um processo no tempo: o canal trava, a análise corre por até 24 h e termina em duas saídas (conta segura: limites caem na hora; invasão confirmada: e-mail com 3 passos). Um relógio de 24 h conduz a tela do começo ao fim e as duas saídas fecham o vídeo sem lista numerada.",
+  "referencias": [
+   "SKRS 'Why YouTube Might Temporarily Pause Uploads on Your Channel' (12 min: notícia, recursos pausados, 24 h, plano de 5 passos)",
+   "DigitalTreed 'YouTube Locked My Channel?!' (5 min: banner, o que é, pausado x funcionando, pausa x strike x hack, lock-down)",
+   "Sprizzy 'Uploads Frozen and a Video Went Private?' (2:42: congelou, o que para/continua, ordem da recuperação)",
+   "The Tech Drop 'A Security Pause Can Protect Your Channel' (Short de 27 s: anúncio em um parágrafo)",
+   "yougestor.com.br 'Seu canal parou de publicar: como reconhecer uma pausa de segurança' (artigo, só título e trecho)",
+   "miraflow.ai e postify.tech (artigos, só título e trecho)",
+   "Reel 'ALERTA GERAL! Canais do Youtube estão sendo invadidos' (Instagram, só título)"
+  ],
+  "analise": "Só títulos, capítulos e descrições dos resultados de busca; nenhum vídeo foi assistido. Arcos comuns: notícia -> lista dos 5 recursos -> prazo de 24 h -> plano de segurança.",
+  "alternativas_descartadas": [
+   "Notícia -> o que muda para você (é o arco dos vídeos de referência e do Short de 27 s; vira anúncio, sem tensão)",
+   "Mito vs. realidade 'travou = invadido?' (a Central de Ajuda não afirma isso nem desmente; o mito terminaria em inferência; e o Short de 30/11 17h já usou mito no fim)"
+  ]
+ },
+ "gancho": {
+  "texto": "Seu canal travou por 24 horas?! Calma! É proteção... e o relógio tem DUAS saídas!",
+  "formula": "perda/contradição com número (24 horas) + promessa de 2 saídas",
+  "hookscore": {
+   "Seu canal travou por 24 horas?! Calma, é proteção!": 39,
+   "Seu canal foi trancado? Respira, não é castigo!": 33,
+   "Ninguém consegue subir vídeo no seu canal! Nem você!": 34,
+   "Seu canal travou por 24 horas?! Calma... foi o YouTube te salvando!": 40,
+   "Travou seu canal por 24 horas? Você pode perder tudo se ignorar isso!": 39,
+   "Seu canal travou 24 horas e o YouTube fez de propósito!": 39
+  },
+  "veredito": "todos WEAK: o hookscore pontua em inglês e não reconhece fórmulas em português; escolhido pelas regras da skill (primeira frase de 6 palavras com número, promessa específica, loop 'DUAS saídas'); a promessa falada fecha em 6,4 s (depois dos 5 s); na tela, '24 h' em caixa amarela em 1,3 s, 'CALMA!' em 2,7 s, escudo em 3,5 s e portas em 4,9 s"
+ },
+ "piadas_memes": [
+  "'Canal selado, igual vilão de anime!' (só fala e fita 'CANAL SELADO' na tela; sem cena, imagem ou áudio protegido)"
+ ],
+ "cta": "Manda pra quem entra em pânico com aviso do Studio! (compartilhar, sem pedir para seguir)",
+ "musica": "public/aprendayoutube/music/Code_and_Coffe.mp3 (sorteada entre Code_and_Coffe e Coding_at_Night, diferente de CuriousFocus do Short anterior; loop, 0.17)",
+ "fontes": [
+  "https://support.google.com/youtube/answer/17366810"
+ ],
+ "cenas": [
+  {
+   "n": 1,
+   "ini": 0.0,
+   "texto": "Seu canal travou por 24 horas?! Calma! É proteção... e o relógio tem DUAS saídas!",
+   "visual": "relógio girando + cartão do Studio com 'Enviar vídeo' travado, '24 h' em caixa amarela, CALMA!, escudo, duas portas"
+  },
+  {
+   "n": 2,
+   "ini": 7.04,
+   "texto": "Detectou atividade não autorizada? O YouTube pausa recursos do canal!",
+   "visual": "lista de acessos com lupa, carimbo NÃO AUTORIZADA?, botão de pausa gigante, ícones dos recursos"
+  },
+  {
+   "n": 3,
+   "ini": 11.76,
+   "texto": "Ninguém sobe nem atualiza vídeo ou Short, faz live, cria playlist, troca miniatura ou torna privado em público! Nem VOCÊ, o dono! Canal selado, igual vilão de anime!",
+   "visual": "5 cartões de recurso com cadeado, cartão 'VOCÊ, o dono', fita CANAL SELADO"
+  },
+  {
+   "n": 4,
+   "ini": 23.36,
+   "texto": "O canal fica no ar, com vídeos públicos. Mas alguns recentes podem virar privados!",
+   "visual": "grade de 6 vídeos no ar; 2 recentes viram privados"
+  },
+  {
+   "n": 5,
+   "ini": 28.56,
+   "texto": "O relógio? Geralmente até 24 horas! Sem ação imediata... só olhe o e-mail do dono do canal.",
+   "visual": "relógio com contador 0 h a 24 h, cartão 'ação imediata 0', envelope com selo 1"
+  },
+  {
+   "n": 6,
+   "ini": 34.96,
+   "texto": "Conta segura? Os limites caem NA HORA!",
+   "visual": "escudo verde, cadeado abrindo, correntes caindo, NA HORA!"
+  },
+  {
+   "n": 7,
+   "ini": 37.84,
+   "texto": "Invasão confirmada? Os limites ficam, e chega um e-mail: proteja a conta do Google, limpe o que mexeram e chame o suporte.",
+   "visual": "alerta INVASÃO CONFIRMADA?, cadeado fica, envelope abre com checklist de 3 passos"
+  },
+  {
+   "n": 8,
+   "ini": 45.36,
+   "texto": "Travou? Respira! É medida proativa pra proteger seu canal.",
+   "visual": "play respirando, forma 'seu canal' com escudo, medida PROATIVA"
+  },
+  {
+   "n": 9,
+   "ini": 49.92,
+   "texto": "Manda pra quem entra em pânico com aviso do Studio!",
+   "visual": "logo, avião de papel, avatar em pânico, aviso do Studio tremendo"
+  }
+ ]
+}

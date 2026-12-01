@@ -1,0 +1,14 @@
+Fonte: https://support.google.com/youtube/answer/17366810?hl=pt-BR (lida em 01/12/2026)
+Entenda por que alguns recursos do canal estão temporariamente pausados
+Para proteger seu conteúdo e a comunidade do YouTube, pausamos temporariamente os recursos enquanto nossas equipes fazem uma análise de segurança. Isso mantém seu canal on-line e seus vídeos públicos, mas impede que um possível invasor altere seu canal e conteúdo. Essa medida proativa protege seu público e seu canal.
+Quando seu canal está passando por uma revisão de segurança, ninguém pode realizar estas ações:
+- Enviar ou atualizar vídeos e Shorts
+- Mudar o conteúdo de "Privado" para "Não listado" ou "Público"
+- Iniciar uma transmissão ao vivo
+- Criar playlists ou adicionar vídeos a elas
+- Enviar miniaturas personalizadas
+Mensagens de erro também vão aparecer se alguém tentar usar um recurso bloqueado. Além disso, para proteger seus espectadores, podemos definir alguns dos seus vídeos recentes como privados durante a análise.
+Nossas equipes trabalham rapidamente para concluir a investigação de segurança, geralmente em até 24 horas.
+Se a conta estiver segura: se nossa análise não encontrar evidências de acesso não autorizado, vamos remover os limites de segurança imediatamente e restaurar o acesso a todos os recursos.
+Se confirmarmos que houve atividade não autorizada: se confirmarmos que seu canal foi invadido, as limitações vão continuar em vigor. Vamos enviar um e-mail com instruções específicas sobre como proteger sua Conta do Google novamente, limpar as mudanças não autorizadas e entrar em contato com nossa equipe de suporte para remover as restrições.
+(versão en, mesma URL com hl=en: "Check your channel owner's email account for updates... You don't need to take immediate action while the review is in progress.")

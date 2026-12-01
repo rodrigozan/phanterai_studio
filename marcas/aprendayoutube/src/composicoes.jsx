@@ -21,6 +21,7 @@ import { ShortSenhaDoCanal, CapaSenhaDoCanal, SDC_FPS, calculateSenhaDoCanalMeta
 import { ShortCtrBaixo, CapaCtrBaixo, CTR_FPS, calculateCtrBaixoMetadata } from "./short/ShortCtrBaixo";
 import { ShortInscritosSumiram, CapaInscritosSumiram, ISU_FPS, calculateInscritosSumiramMetadata } from "./short/ShortInscritosSumiram";
 import { ShortRotuloIA, CapaRotuloIA, RIA_FPS, calculateRotuloIAMetadata } from "./short/ShortRotuloIA";
+import { ShortPausaSeguranca, CapaPausaSeguranca, PSG_FPS, calculatePausaSegurancaMetadata } from "./short/ShortPausaSeguranca";
 
 export const ComposicoesAprendaYouTube = () => (
   <>
@@ -129,5 +130,7 @@ export const ComposicoesAprendaYouTube = () => (
   <Composition id="AYCapaInscritosSumiram" component={CapaInscritosSumiram} width={1080} height={1920} fps={30} durationInFrames={1} />
   <Composition id="AYRotuloIA" component={ShortRotuloIA} width={1080} height={1920} fps={RIA_FPS} durationInFrames={1800} defaultProps={{ words: [], endSec: 0 }} calculateMetadata={calculateRotuloIAMetadata} />
   <Composition id="AYCapaRotuloIA" component={CapaRotuloIA} width={1080} height={1920} fps={30} durationInFrames={1} />
+  <Composition id="AYPausaSeguranca" component={ShortPausaSeguranca} width={1080} height={1920} fps={PSG_FPS} durationInFrames={1800} defaultProps={{ words: [], endSec: 0 }} calculateMetadata={calculatePausaSegurancaMetadata} />
+  <Composition id="AYCapaPausaSeguranca" component={CapaPausaSeguranca} width={1080} height={1920} fps={30} durationInFrames={1} />
   </>
 );
