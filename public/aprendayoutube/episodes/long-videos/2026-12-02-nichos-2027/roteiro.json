@@ -15,7 +15,7 @@
    "tipo": "gancho-video",
    "pantera": false,
    "broll": false,
-   "fala": "Dez nichos para 2027. Um paga mais de três vezes o segundo colocado, mas tem uma das piores notas de viabilidade. Fica até o final.",
+   "fala": "Dez nichos para 2027. Um paga mais de três vezes o segundo colocado, mas tem uma das piores notas de viabilidade.",
    "dados": {
     "bg": "pexels/tela-analytics-1.mp4",
     "esc": 0.55,
@@ -24,7 +24,7 @@
     "pilulas": [
      {
       "ao": "Dez",
-      "txt": "10 nichos para 2027",
+      "txt": "Ranking com dados reais",
       "cor": "ouro"
      },
      {
