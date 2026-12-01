@@ -4,7 +4,7 @@ Dona única: Piper. Nenhum outro agente cria, roda ou edita estas rotinas, nem u
 
 ## Como criar
 
-Crie as 9 rotinas abaixo com `create_routine`, fuso `America/Sao_Paulo`, **desativadas**. Se uma já existir com o mesmo nome, atualize em vez de duplicar. Só ative quando o Rod mandar: o cron antigo (Hermes) precisa ser pausado antes, senão o vídeo sai duas vezes.
+Crie as 10 rotinas abaixo com `create_routine`, fuso `America/Sao_Paulo`, **desativadas**. Se uma já existir com o mesmo nome, atualize em vez de duplicar. Só ative quando o Rod mandar: o cron antigo (Hermes) precisa ser pausado antes, senão o vídeo sai duas vezes.
 
 | Nome | Quando (Brasília) | Comando |
 |---|---|---|
@@ -17,6 +17,7 @@ Crie as 9 rotinas abaixo com `create_routine`, fuso `America/Sao_Paulo`, **desat
 | longo-aprenda | domingo, terça e quinta 23:00 | `bash scripts/video-longo-agendado.sh --prompt` |
 | longo-phanteraicreative | segunda e quarta 23:00 | `bash scripts/video-longo-phanteraicreative.sh --prompt` |
 | calendario-reels-phanterai | domingo 20:00 | `bash scripts/calendario-reels-phanterai.sh --prompt` |
+| calendario-aprendayoutube | domingo 19:00 | `bash scripts/calendario-aprendayoutube.sh --prompt` |
 
 ## Instrução de cada rotina
 
@@ -39,4 +40,5 @@ Rode uma vez só a pauta de depois de amanhã (só pesquisa, não publica nem ga
 - 30/11/2026, 23h: os 8 jobs do Hermes foram PAUSADOS a pedido do Rod. As 9 rotinas da Piper já estavam ativas no OpenBot: a produção passa a ser dela. Voltar ao Hermes: `hermes cron resume <id>`.
 - Resultados e pautas da Piper ainda NÃO voltam sozinhos para o root: `scripts/openbot-voltar.sh` está pronto, mas sem teste e sem cron. Até lá, o relatório matinal e o vault não enxergam o que ela produzir.
 - Calendário e tutoriais (30/11/2026): `calendario-reels-phanterai` planeja a semana seguinte (14 vagas, 07:00 e 12:00) e grava em `reels.json`, com pelo menos 4 reels `"tipo": "tutorial"` por semana, escolhidos entre tutoriais virais (yt-viral sobre `canais.json` do vault + `marcas/phanterai/calendario/canais-tutoriais.json` + buscas na web). O `reel-agendado.sh` lê o `tipo` e, nos tutoriais, acrescenta ao prompt as regras de passo a passo conferido na fonte primária. Se o calendário já cobre os próximos 6 dias, o script informa e não gera prompt. Ele não faz commit nem push.
-- Calendário do Aprenda YouTube (30/11/2026): `marcas/aprendayoutube/calendario/agenda.json` guarda o tema planejado de cada Short (10:00 e 17:00) e de cada longo (12:16, chave = dia da publicação). `yt-short-agendado.sh` e `video-longo-agendado.sh` leem o arquivo e passam o tema ao Claude como ponto de partida; sem entrada para a data, funcionam como antes (tema pela pauta do dia). Ainda não há rotina que gere a agenda da semana seguinte.
+- Calendário do Aprenda YouTube (30/11/2026): `marcas/aprendayoutube/calendario/agenda.json` guarda o tema planejado de cada Short (10:00 e 17:00) e de cada longo (12:16, chave = dia da publicação). `yt-short-agendado.sh` e `video-longo-agendado.sh` leem o arquivo e passam o tema ao Claude como ponto de partida; sem entrada para a data, funcionam como antes (tema pela pauta do dia). A rotina `calendario-aprendayoutube` (domingo 19:00) gera a agenda da semana seguinte, com documentação em ~40% e o resto viral e tutorial.
+- Skills yt-* (regra do Rod, 30/11/2026): tudo que for de vídeo, em qualquer marca, passa pelas skills `yt-*` de `~/.claude/skills/` (yt-plan, yt-viral, yt-script, yt-package, yt-shorts, yt-seo, yt-chapters, yt-retention, yt-audit, yt-edit, yt-comment). Os planejadores e os prompts de Short, longo e reel já pedem isso.

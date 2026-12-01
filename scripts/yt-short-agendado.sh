@@ -36,6 +36,10 @@ for i in ag.get("itens", []):
         print("- Fatos a conferir na fonte: " + " | ".join(i["fatos"]))
         print("- Fontes: " + ", ".join(i["fontes"]))
         print("- Sinal: " + i["sinal"])
+        print("- Origem do tema: " + i.get("origem", ""))
+        print("- Skills yt- previstas: " + ", ".join(i.get("skills", [])))
+        if i.get("derivado_do_longo"):
+            print("- Corte/gancho do longo de " + i["derivado_do_longo"] + ": use yt-shorts sobre o roteiro e a transcrição desse longo")
         if i.get("observacao"):
             print("- Ressalva da planejadora: " + i["observacao"])
         break
@@ -52,6 +56,7 @@ Short de hoje
 $PLANO
 
 Regras desta rodada
+SKILLS yt- (regra do Rod, 30/11/2026): tudo que for de vídeo passa pelas skills yt-* em $HOME/.claude/skills/; leia o SKILL.md de cada uma antes de usar. (a) yt-script: escreva 3 ganchos e rode python3 $HOME/.claude/skills/yt-script/hookscore.py --hook 'frase' em cada um; fique com o de maior nota e reescreva se o veredito for WEAK. (b) yt-package: rode python3 $HOME/.claude/skills/yt-package/title.py --title 'título' --thumb 'texto da capa' e corrija o que ele marcar (60 caracteres no desktop, 40 no celular, capa sem repetir o título, até 3 palavras). (c) yt-seo: descrição, tags e a frase que a pessoa digita. (d) se o tema planejado tiver derivado_do_longo, use yt-shorts sobre o roteiro e a transcrição desse longo. (e) se houver export de retenção do Studio, yt-retention. (f) grave no JSON de resultado as notas do hookscore e do title.py e a lista das skills yt- usadas.
 PROJETO (27/11/2026): este canal tem projeto próprio em $STUDIO/marcas/aprendayoutube, public/aprendayoutube e out/aprendayoutube, com a identidade do banner do canal (magenta, forma amarela, play). NUNCA use código, mídia, mascote ou cores de marcas/phanterai ou public/phanterai. Todo script de episódio roda com MARCA=aprendayoutube (já exportada).
 1. DESTINO (regra do Rod, 25/11/2026): o MESMO vídeo, criado uma vez, vai para o YouTube (canal Aprenda YouTube) E para o Instagram @aprendayoutube, no mesmo horário. NUNCA publique em @phanteraicreative nem em outra conta do Instagram: o @phanteraicreative é só de conteúdo de IA, feito por outro agendador. Veja o passo 7b.
 2. TEMA (regra do Rod, 23/11/2026): só CRESCER NO YOUTUBE e GERENCIAR CANAIS DO YOUTUBE (com IA como aliada, mas abrangendo tudo de crescimento no YouTube, não só IA: nicho, título e capa, roteiro, retenção, SEO, Shorts, algoritmo, métricas, rotina e automação do canal, monetização). Pesquise os melhores temas nos MELHORES e MAIS FAMOSOS canais do nicho, de preferência gringos (skills yt-*, ex.: yt-viral e yt-shorts, sem vidIQ). O que originou o tema é só pista: não copie roteiro, texto nem imagem. Confira em $STUDIO/out/$MARCA/agendador-yt-shorts/ e nos Shorts já publicados do canal que o tema não se repete.

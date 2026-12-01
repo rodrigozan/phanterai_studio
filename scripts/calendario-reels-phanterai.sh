@@ -51,6 +51,8 @@ Vagas ({vagas}, horário de Brasília):
 
 REGRA DO ROD (30/11/2026): pelo menos 4 reels da semana precisam ENSINAR as pessoas a fazer algo com IA (campo "tipo": "tutorial"). Em dias diferentes, misturando 07:00 e 12:00, nunca dois tutoriais em sequência no mesmo dia. O resto é notícia ou novidade verificada ("tipo": "noticia").
 {resumo}
+REGRA DO ROD (30/11/2026): para tudo que for de vídeo, use as skills yt-* em /root/.claude/skills/ (yt-plan para a forma da semana, yt-viral para os tutoriais virais, yt-script e yt-package nos títulos e ganchos, yt-seo na descrição). Leia o SKILL.md de cada uma e cite no fim quais usou. Rode python3 /root/.claude/skills/yt-package/title.py --title "..." em cada título e ajuste o que ele marcar.
+
 1. DEDUP
 Leia {cal_path} (títulos e slugs dos últimos 30 dias) e as pautas de {vault}/ dos últimos 7 dias (a pauta diária é a fonte das notícias; confira o que o arquivo marca com ⚠️ antes de usar). Não repita tema, ferramenta nem estrutura dos últimos reels.
 

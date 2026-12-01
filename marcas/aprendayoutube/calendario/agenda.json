@@ -22,7 +22,18 @@
         "https://ppc.land/youtube-halts-uploads-on-suspected-hacked-channels-typically-for-24-hours/"
       ],
       "sinal": "pauta Aprenda YouTube de 01/12, item 1",
-      "observacao": "⚠️ A lista das 5 pausas e o prazo de 24 h vieram do PPC Land; confirme no Help Center o que for citado e fale só o que ele confirmar."
+      "observacao": "⚠️ A lista das 5 pausas e o prazo de 24 h vieram do PPC Land; confirme no Help Center o que for citado e fale só o que ele confirmar.",
+      "origem": "documentacao",
+      "skills": [
+        "yt-script",
+        "yt-package",
+        "yt-seo"
+      ],
+      "yt_check": {
+        "titulo_caracteres": 50,
+        "title_py_score": 94,
+        "nota": "título de trabalho; a rodada roda title.py de novo com a capa e hookscore.py no gancho falado"
+      }
     },
     {
       "data": "2026-12-01",
@@ -41,14 +52,25 @@
         "https://support.google.com/youtube/answer/2801973?hl=pt-BR"
       ],
       "sinal": "Matt Par 2,59x 'Stop Doing This On YouTube Before It's Too Late' (sinal fraco: mediana do canal é 29 views)",
-      "observacao": "Citar só o que as duas páginas dizem; não prometer que dá ou não dá strike em cada caso."
+      "observacao": "Citar só o que as duas páginas dizem; não prometer que dá ou não dá strike em cada caso.",
+      "origem": "documentacao",
+      "skills": [
+        "yt-script",
+        "yt-package",
+        "yt-seo"
+      ],
+      "yt_check": {
+        "titulo_caracteres": 60,
+        "title_py_score": 76,
+        "nota": "título de trabalho; a rodada roda title.py de novo com a capa e hookscore.py no gancho falado"
+      }
     },
     {
       "data": "2026-12-02",
       "hora": "10:00",
       "formato": "short",
       "quadro": "Núcleo",
-      "titulo": "Seu vídeo em 27 idiomas sem regravar (e o que ele ainda não faz)",
+      "titulo": "Seu vídeo em 27 idiomas sem regravar (e o que falta)",
       "promessa": "O que a dublagem automática do YouTube entrega hoje",
       "fatos": [
         "O blog do YouTube diz que a dublagem automática está disponível para todos, com 27 idiomas",
@@ -60,7 +82,18 @@
         "https://blog.youtube/creator-and-artist-stories/youtube-auto-dubbing-explained/"
       ],
       "sinal": "Think Media 3,44x, só o formato 'o que tem e o que falta' (o vídeo é sobre outro assunto)",
-      "observacao": "⚠️ Confirmar na fonte quantos idiomas têm a voz expressiva (a pauta cita 8, de um explicador de mai/2026) e se o recurso vale para todos os canais."
+      "observacao": "⚠️ Confirmar na fonte quantos idiomas têm a voz expressiva (a pauta cita 8, de um explicador de mai/2026) e se o recurso vale para todos os canais.",
+      "origem": "documentacao",
+      "skills": [
+        "yt-script",
+        "yt-package",
+        "yt-seo"
+      ],
+      "yt_check": {
+        "titulo_caracteres": 52,
+        "title_py_score": 94,
+        "nota": "título de trabalho; a rodada roda title.py de novo com a capa e hookscore.py no gancho falado"
+      }
     },
     {
       "data": "2026-12-02",
@@ -77,14 +110,25 @@
         "https://support.google.com/youtube/answer/2660027?hl=pt-BR"
       ],
       "sinal": "vidIQ (Threads, 25/11): 'configurações do Studio que poupam tempo e muita gente nunca abre'",
-      "observacao": "Verificado na página de ajuda. Conferir os nomes exatos dos menus em português na versão de hoje. Não usar número do canal."
+      "observacao": "Verificado na página de ajuda. Conferir os nomes exatos dos menus em português na versão de hoje. Não usar número do canal.",
+      "origem": "documentacao",
+      "skills": [
+        "yt-script",
+        "yt-package",
+        "yt-seo"
+      ],
+      "yt_check": {
+        "titulo_caracteres": 47,
+        "title_py_score": 76,
+        "nota": "título de trabalho; a rodada roda title.py de novo com a capa e hookscore.py no gancho falado"
+      }
     },
     {
       "data": "2026-12-03",
       "hora": "10:00",
       "formato": "short",
       "quadro": "Garimpo",
-      "titulo": "O canal que mais ganhou inscritos no mundo numa semana é brasileiro",
+      "titulo": "+2 milhões de inscritos em 7 dias: o canal é brasileiro",
       "promessa": "2 milhões em 7 dias: o que dá para observar (e o que não dá para copiar)",
       "fatos": [
         "Top 50 de inscritos da Tubefilter, semana de 9 a 15/11/2026: 1º lugar Gabrielmiranda_ofc, +2.000.000 inscritos (+186%); na semana anterior estava em 9º",
@@ -95,14 +139,25 @@
         "https://www.youtube.com/channel/UCMXZWmu881oKMoi2ZULHpmw"
       ],
       "sinal": "Paddy Galloway 2,11x ('How TommyInnit Gained 7 Million Subscribers In 1 Year'), mesma fórmula 'The Question'",
-      "observacao": "⚠️ A pauta achou divergência no total de inscritos entre fontes; use só o ganho da semana e cite a Tubefilter. Não afirmar a causa do crescimento. Compare com o canal do Rod só com o arquivo dados-canal-2026-11-22.md."
+      "observacao": "⚠️ A pauta achou divergência no total de inscritos entre fontes; use só o ganho da semana e cite a Tubefilter. Não afirmar a causa do crescimento. Compare com o canal do Rod só com o arquivo dados-canal-2026-11-22.md.",
+      "origem": "viral",
+      "skills": [
+        "yt-script",
+        "yt-package",
+        "yt-seo"
+      ],
+      "yt_check": {
+        "titulo_caracteres": 55,
+        "title_py_score": 94,
+        "nota": "título de trabalho; a rodada roda title.py de novo com a capa e hookscore.py no gancho falado"
+      }
     },
     {
       "data": "2026-12-03",
       "hora": "17:00",
       "formato": "short",
       "quadro": "Núcleo",
-      "titulo": "Corte seu vídeo longo em Shorts no notebook, sem pagar clipador",
+      "titulo": "Corte vídeo longo em Shorts de graça, no notebook",
       "promessa": "O que o clipsmith faz de graça (e o que eu ainda não testei)",
       "fatos": [
         "clipsmith (MIT) transforma vídeo longo em Shorts legendados offline, com modelo local via Ollama, sem chave de API e sem GPU, segundo o repositório",
@@ -112,7 +167,18 @@
         "https://github.com/AbdulSamad94/clipsmith"
       ],
       "sinal": "pauta Aprenda YouTube de 01/12, item 10 (repositório de 37 estrelas em 30/11)",
-      "observacao": "⚠️ Não testado. Se não der para instalar e rodar na rodada, troque por outro tema do núcleo. 'Longo vira Short' já saiu em 30/11."
+      "observacao": "⚠️ Não testado. Se não der para instalar e rodar na rodada, troque por outro tema do núcleo. 'Longo vira Short' já saiu em 30/11.",
+      "origem": "ferramenta",
+      "skills": [
+        "yt-script",
+        "yt-package",
+        "yt-seo"
+      ],
+      "yt_check": {
+        "titulo_caracteres": 49,
+        "title_py_score": 76,
+        "nota": "título de trabalho; a rodada roda title.py de novo com a capa e hookscore.py no gancho falado"
+      }
     },
     {
       "data": "2026-12-04",
@@ -130,7 +196,18 @@
         "https://ppc.land/youtube-music-labels-songs-made-primarily-with-generative-ai/"
       ],
       "sinal": "pauta Aprenda YouTube de 01/12, item 9",
-      "observacao": "⚠️ Não afirmar efeito em recomendação ou monetização: o post oficial não fala disso."
+      "observacao": "⚠️ Não afirmar efeito em recomendação ou monetização: o post oficial não fala disso.",
+      "origem": "documentacao",
+      "skills": [
+        "yt-script",
+        "yt-package",
+        "yt-seo"
+      ],
+      "yt_check": {
+        "titulo_caracteres": 42,
+        "title_py_score": 80,
+        "nota": "título de trabalho; a rodada roda title.py de novo com a capa e hookscore.py no gancho falado"
+      }
     },
     {
       "data": "2026-12-04",
@@ -146,7 +223,18 @@
         "https://github.com/utillayer/youtube-agent-skill"
       ],
       "sinal": "pauta Aprenda YouTube de 01/12, item 11",
-      "observacao": "⚠️ Não instalada nem testada. Mostrar só o que o README descreve ou o que for testado na rodada; sem nota inventada."
+      "observacao": "⚠️ Não instalada nem testada. Mostrar só o que o README descreve ou o que for testado na rodada; sem nota inventada.",
+      "origem": "ferramenta",
+      "skills": [
+        "yt-script",
+        "yt-package",
+        "yt-seo"
+      ],
+      "yt_check": {
+        "titulo_caracteres": 57,
+        "title_py_score": 76,
+        "nota": "título de trabalho; a rodada roda title.py de novo com a capa e hookscore.py no gancho falado"
+      }
     },
     {
       "data": "2026-12-05",
@@ -165,43 +253,79 @@
         "https://support.google.com/youtube/answer/57404?hl=pt-BR"
       ],
       "sinal": "Help Center do YouTube (verificado em 30/11)",
-      "observacao": "Conferir como o cartão aparece em português na versão de hoje. Sem número do canal."
+      "observacao": "Conferir como o cartão aparece em português na versão de hoje. Sem número do canal.",
+      "origem": "documentacao",
+      "skills": [
+        "yt-script",
+        "yt-package",
+        "yt-seo"
+      ],
+      "yt_check": {
+        "titulo_caracteres": 43,
+        "title_py_score": 76,
+        "nota": "título de trabalho; a rodada roda title.py de novo com a capa e hookscore.py no gancho falado"
+      }
     },
     {
       "data": "2026-12-05",
       "hora": "17:00",
       "formato": "short",
-      "quadro": "Núcleo",
-      "titulo": "Ask Studio: pergunte ao YouTube sobre o seu canal",
-      "promessa": "O que mudou no assistente do Studio",
+      "quadro": "Garimpo (tutorial)",
+      "titulo": "Ache o Short pequeno que explodiu no seu nicho (grátis)",
+      "promessa": "O feed público do YouTube e uma divisão: 4 passos, sem ferramenta paga",
       "fatos": [
-        "O Creator Insider de 27/11 anuncia que o Ask Studio agora faz várias tarefas ao mesmo tempo (multitarefa), além de miniaturas personalizadas em Shorts e edição multifaixa no YouTube Create",
-        "Em 30/11 o canal anunciou o 'Ask YouTube' em lives"
+        "O feed público de um canal, em https://www.youtube.com/feeds/videos.xml?channel_id=<ID>, lista os vídeos mais recentes com título, data e views (campo media:statistics)",
+        "Passos: 1) pegar o ID do canal; 2) abrir o feed; 3) tirar a mediana das views; 4) dividir cada vídeo pela mediana: acima de 2x é candidato a outlier (critério da skill yt-viral; mínimo de 4 vídeos por canal)",
+        "O múltiplo é leitura, não prova do motivo do sucesso"
       ],
       "fontes": [
-        "https://www.youtube.com/watch?v=D-FBTLrVsTM",
-        "https://www.youtube.com/shorts/Gj6WTrCSSGI"
+        "https://www.youtube.com/feeds/videos.xml?channel_id=UCGg-UqjRgzhYDPJMr-9HXCg",
+        "/var/lib/openbot/.claude/skills/yt-viral/SKILL.md"
       ],
-      "sinal": "Creator Insider 27/11 (6,4 mil views) e 30/11",
-      "observacao": "⚠️ Só vi os títulos. Assistir ou ler a descrição do vídeo e confirmar o que o Ask Studio faz hoje; se não confirmar, trocar de tema. Miniatura personalizada em Shorts já saiu em 28/11."
+      "sinal": "método do próprio canal (quadro Garimpo da Semana); formato 'how to use X' do Jay Clouse (11,08x)",
+      "observacao": "Feito e testado em 30/11 pela Piper com 12 canais (165 vídeos). Mostrar com UM canal público real, sem copiar vídeo. Confirmar na ajuda do YouTube o caminho para achar o ID do canal antes de narrar.",
+      "origem": "tutorial",
+      "skills": [
+        "yt-viral",
+        "yt-script",
+        "yt-package",
+        "yt-seo"
+      ],
+      "yt_check": {
+        "titulo_caracteres": 55,
+        "title_py_score": 76,
+        "nota": "título de trabalho; a rodada roda title.py de novo com a capa e hookscore.py no gancho falado"
+      }
     },
     {
       "data": "2026-12-06",
       "hora": "10:00",
       "formato": "short",
-      "quadro": "Mito vs. Realidade",
-      "titulo": "Passou na checagem de copyright? Ainda não é garantia",
-      "promessa": "O que a página Checks faz e o que ela não garante",
+      "quadro": "Núcleo (viral)",
+      "titulo": "Quanto paga 1 milhão de views de Short?",
+      "promessa": "O que um criador contou e por que isso não vale para todo mundo",
       "fatos": [
-        "Na página Checks do upload, o YouTube procura conteúdo protegido; você pode corrigir ou disputar uma reivindicação",
-        "A checagem roda em segundo plano, dá para publicar enquanto ela roda e corrigir depois",
-        "O resultado da checagem de copyright não é final"
+        "Um criador de comida (Rob Martinez) disse à Press Publish, em 18/11/2026, que 1 milhão de views de Shorts rende cerca de US$ 100 a 150 no YouTube e cerca de US$ 1 mil no TikTok",
+        "No canal dele, 200 mil views de vídeo longo pagaram o equivalente a 30 milhões de views de Shorts",
+        "É um caso, não uma média; o YouTube não publica uma tabela de valores"
       ],
       "fontes": [
-        "https://support.google.com/youtube/answer/57407?hl=pt-BR"
+        "https://news.thepublishpress.com/p/youtube-changed-what-counts-as-views-again",
+        "https://www.youtube.com/shorts/52aiCiq2Apc"
       ],
-      "sinal": "Help Center do YouTube (verificado em 30/11)",
-      "observacao": "Não prometer que 'sem aviso' significa 'sem reivindicação depois'."
+      "sinal": "Colin and Samir 23,48x: 'How Much 120M Views Pays in India' (Short de 21/11, 411 mil views)",
+      "observacao": "⚠️ Dado de um único criador, vindo de newsletter. Dizer isso na fala e não comparar com o canal do Rod. Não prometer ganho.",
+      "origem": "viral",
+      "skills": [
+        "yt-viral",
+        "yt-package",
+        "yt-script"
+      ],
+      "yt_check": {
+        "titulo_caracteres": 39,
+        "title_py_score": 100,
+        "nota": "título de trabalho; a rodada roda title.py de novo com a capa e hookscore.py no gancho falado"
+      }
     },
     {
       "data": "2026-12-06",
@@ -218,24 +342,48 @@
         "https://air.io/en/air-data-findings/youtube-monetization-statistics-2026"
       ],
       "sinal": "pauta Aprenda YouTube de 01/12, item 2; abre o longo de segunda (07/12)",
-      "observacao": "⚠️ É a base de clientes da AIR, não dado do YouTube: dizer isso na fala. Para canal ainda sem monetização, enquadrar como 'o que acontece quando você chegar lá'."
+      "observacao": "⚠️ É a base de clientes da AIR, não dado do YouTube: dizer isso na fala. Para canal ainda sem monetização, enquadrar como 'o que acontece quando você chegar lá'.",
+      "origem": "dados",
+      "skills": [
+        "yt-script",
+        "yt-package",
+        "yt-seo"
+      ],
+      "yt_check": {
+        "titulo_caracteres": 58,
+        "title_py_score": 76,
+        "nota": "título de trabalho; a rodada roda title.py de novo com a capa e hookscore.py no gancho falado"
+      }
     },
     {
       "data": "2026-12-07",
       "hora": "10:00",
       "formato": "short",
-      "quadro": "Núcleo",
-      "titulo": "Série de Shorts: o YouTube agora agrupa os seus",
-      "promessa": "Como funciona a série e para quem vale",
+      "quadro": "Teste na Prática (tutorial)",
+      "titulo": "Dê nota ao seu gancho em 1 minuto (script grátis)",
+      "promessa": "Um script que pontua a primeira frase do seu vídeo em 5 critérios",
       "fatos": [
-        "O blog do YouTube sobre o Made On YouTube 2026 cita séries de Shorts entre as novidades para criadores (detalhes a confirmar na página)"
+        "A skill yt-script traz o hookscore.py: dá nota de 0 a 100 a um gancho em 5 critérios (especificidade, endereço, risco, curiosidade e brevidade) e compara com 21 fórmulas de gancho",
+        "Roda em Python, sem instalar nada e sem API",
+        "Exemplo rodado em 30/11: 'Meu Short mais visto deu 911 views e o gancho era bobo' tirou 39 (WEAK); o ponto fraco apontado foi a curiosidade (a frase já se responde sozinha)"
       ],
       "fontes": [
-        "https://blog.youtube/intl/pt-br/news-and-events/made-on-youtube-criadores-shorts-tv-ferramentas/",
-        "https://www.youtube.com/watch?v=IaszQaGHi5w"
+        "/var/lib/openbot/.claude/skills/yt-script/hookscore.py",
+        "/var/lib/openbot/.claude/skills/yt-script/hooks.json",
+        "marcas/aprendayoutube/dados-canal-2026-11-22.md"
       ],
-      "sinal": "YouTube Creators 'Made On YouTube 2026 | Creator Roundup' (48,56x)",
-      "observacao": "⚠️ Não abri a página. Ler o post, ver se séries de Shorts já estão disponíveis para o canal e como criar; se não confirmar, trocar de tema."
+      "sinal": "método do canal (yt-script); formato tutorial 'how to use X'",
+      "observacao": "Antes de gravar, rode de novo o exemplo e confira a nota. O 911 vem do arquivo dados-canal-2026-11-22.md. Não dizer que a nota prevê views: é uma régua de escrita.",
+      "origem": "tutorial",
+      "skills": [
+        "yt-script",
+        "yt-package"
+      ],
+      "yt_check": {
+        "titulo_caracteres": 49,
+        "title_py_score": 94,
+        "nota": "título de trabalho; a rodada roda title.py de novo com a capa e hookscore.py no gancho falado"
+      }
     },
     {
       "data": "2026-12-07",
@@ -251,14 +399,26 @@
         "https://github.com/rodrigozan/phanterai_studio"
       ],
       "sinal": "quadro fixo do canal (tom-e-editorial.md)",
-      "observacao": "Tema aberto: o título final sai do achado. Só vale se o vídeo for pequeno e o dado for verificável; sem outlier confiável, trocar por outro tema do núcleo."
+      "observacao": "Tema aberto: o título final sai do achado. Só vale se o vídeo for pequeno e o dado for verificável; sem outlier confiável, trocar por outro tema do núcleo.",
+      "origem": "viral",
+      "skills": [
+        "yt-viral",
+        "yt-script",
+        "yt-package",
+        "yt-seo"
+      ],
+      "yt_check": {
+        "titulo_caracteres": 47,
+        "title_py_score": 76,
+        "nota": "título de trabalho; a rodada roda title.py de novo com a capa e hookscore.py no gancho falado"
+      }
     },
     {
       "data": "2026-12-02",
       "hora": "12:16",
       "formato": "longo",
       "quadro": "Mito vs. Realidade",
-      "titulo": "O YouTube mudou o que é uma view (e o seu dinheiro não mudou)",
+      "titulo": "O YouTube mudou o que é uma view (e o dinheiro não)",
       "promessa": "O que muda no número que você vê e o que continua valendo para ganhar",
       "fatos": [
         "Desde 24/08/2026 a view é contada a partir do primeiro quadro, em Shorts, vídeos longos, podcasts e lives; o blog do YouTube explica a diferença entre view e 'engaged view'",
@@ -272,7 +432,20 @@
         "https://x.com/youtubeinsider/status/2122393795073552865"
       ],
       "sinal": "Colin and Samir 47x e vidIQ 'TV Views Are MULTIPLYING' (fórmula 'o número que mexe com o bolso'); TubeBuddy 6,42x 'The New Era of YouTube SEO'",
-      "observacao": "Dado do canal do Rod: só do dados-canal-2026-11-22.md (8,4 mil views e 2,9 mil engajadas), com a moldura da conquista pequena, e sem repetir a abertura do Short de 24/11 ('Só 2,9 mil ficaram'). ⚠️ O co-view veio de newsletter e de post no X: abrir o anúncio antes de narrar. Dica: este vídeo vai ao ar no dia 02/12, criado em 01/12 às 23:00."
+      "observacao": "Dado do canal do Rod: só do dados-canal-2026-11-22.md (8,4 mil views e 2,9 mil engajadas), com a moldura da conquista pequena, e sem repetir a abertura do Short de 24/11 ('Só 2,9 mil ficaram'). ⚠️ O co-view veio de newsletter e de post no X: abrir o anúncio antes de narrar. Dica: este vídeo vai ao ar no dia 02/12, criado em 01/12 às 23:00.",
+      "origem": "documentacao",
+      "skills": [
+        "yt-plan",
+        "yt-script",
+        "yt-package",
+        "yt-seo",
+        "yt-chapters"
+      ],
+      "yt_check": {
+        "titulo_caracteres": 51,
+        "title_py_score": 76,
+        "nota": "título de trabalho; a rodada roda title.py de novo com a capa e hookscore.py no gancho falado"
+      }
     },
     {
       "data": "2026-12-04",
@@ -291,7 +464,20 @@
         "https://blog.youtube/intl/pt-br/news-and-events/made-on-youtube-criadores-shorts-tv-ferramentas/"
       ],
       "sinal": "Paddy Galloway 2,13x 'How Ryan Trahan's $0.01 Series Broke YouTube (Forever)'; Make Money Matt 9,67x 'How to Survive Being a Small YouTube Channel'",
-      "observacao": "⚠️ Sem número da série a não ser que seja confirmado no blog do YouTube. Fechar propondo uma série de 4 episódios para o canal, como plano e não como resultado. Não repetir a estrutura dos 5 últimos longos. Criado em 03/12 às 23:00."
+      "observacao": "⚠️ Sem número da série a não ser que seja confirmado no blog do YouTube. Fechar propondo uma série de 4 episódios para o canal, como plano e não como resultado. Não repetir a estrutura dos 5 últimos longos. Criado em 03/12 às 23:00.",
+      "origem": "viral",
+      "skills": [
+        "yt-plan",
+        "yt-script",
+        "yt-package",
+        "yt-seo",
+        "yt-chapters"
+      ],
+      "yt_check": {
+        "titulo_caracteres": 50,
+        "title_py_score": 76,
+        "nota": "título de trabalho; a rodada roda title.py de novo com a capa e hookscore.py no gancho falado"
+      }
     },
     {
       "data": "2026-12-07",
@@ -311,7 +497,21 @@
         "https://support.google.com/youtube/answer/2660027?hl=pt-BR"
       ],
       "sinal": "pauta Aprenda YouTube de 01/12, itens 2 e 7; amarra com o Short de 06/12 às 17:00",
-      "observacao": "⚠️ O dado de RPM é de terceiro. Enquadrar para quem ainda não monetiza: audiência e rotina. Sem número do canal além do arquivo de dados. Criado em 06/12 às 23:00."
+      "observacao": "⚠️ O dado de RPM é de terceiro. Enquadrar para quem ainda não monetiza: audiência e rotina. Sem número do canal além do arquivo de dados. Criado em 06/12 às 23:00.",
+      "origem": "tutorial",
+      "skills": [
+        "yt-plan",
+        "yt-script",
+        "yt-package",
+        "yt-seo",
+        "yt-chapters"
+      ],
+      "yt_check": {
+        "titulo_caracteres": 49,
+        "title_py_score": 76,
+        "nota": "título de trabalho; a rodada roda title.py de novo com a capa e hookscore.py no gancho falado"
+      }
     }
-  ]
+  ],
+  "mistura": "documentacao ≈40% do conteúdo da semana (regra do Rod, 30/11/2026); o resto é viral, tutorial/ferramenta testada e dados do canal. As skills yt-* são obrigatórias em tudo que for vídeo."
 }

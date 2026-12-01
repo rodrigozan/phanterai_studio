@@ -76,6 +76,7 @@ Reel de hoje
 {bloco}
 
 Regras desta rodada
+SKILLS yt- (regra do Rod, 30/11/2026): tudo que for de vídeo passa pelas skills yt-* em /root/.claude/skills/ (leia o SKILL.md antes de usar). yt-script: rode hookscore.py --hook 'frase' nos ganchos e reescreva se o veredito for WEAK; yt-package: title.py --title 'título' --thumb 'capa' no título do YouTube; yt-seo: descrição e palavras de busca do Short no YouTube; yt-viral: se precisar de outro tema, escolha por múltiplo sobre a mediana do canal. Grave no resultado as notas e as skills usadas.
 1. Só tema de IA. O sinal acima é só a pista do tema: não é fonte e não é para copiar roteiro, texto nem imagem de lá.
 2. Ache a fonte primária (anúncio oficial, repositório, documentação) e confira cada fato e cada número antes de narrar. Se o número do título não bater com a fonte, ajuste o título para o que a fonte diz.
 3. Se não der para confirmar o tema em fonte primária, NÃO gere narração, NÃO renderize e NÃO publique: grave o motivo no arquivo de resultado e encerre.
