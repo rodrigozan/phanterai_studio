@@ -417,24 +417,29 @@
       "data": "2026-12-02",
       "hora": "12:16",
       "formato": "longo",
-      "quadro": "Mito vs. Realidade",
-      "titulo": "O YouTube mudou o que é uma view (e o dinheiro não)",
-      "promessa": "O que muda no número que você vê e o que continua valendo para ganhar",
+      "quadro": "Núcleo (viral)",
+      "titulo": "2027: 10 nichos para ganhar dinheiro no YouTube (com dados)",
+      "promessa": "10 nichos com RPM medido, demanda e concorrência, e o que decide o resultado de verdade",
       "fatos": [
-        "Desde 24/08/2026 a view é contada a partir do primeiro quadro, em Shorts, vídeos longos, podcasts e lives; o blog do YouTube explica a diferença entre view e 'engaged view'",
-        "A métrica original continua no Analytics > Modo avançado como 'engaged views', e ganhos e acesso ao YPP seguem baseados em engaged Shorts views e engaged watch hours",
-        "Desde 16/11/2026 o YouTube soma à view pública uma estimativa de espectadores na TV (co-views), sem afetar os ganhos do YPP, segundo o anúncio de Rene Ritchie"
+        "Gancho pedido pelo Rod, 01/12/2026, para abrir o vídeo: '2027 será o seu ano de prosperar no YouTube, e para te ajudar, aqui vão os 10 melhores nichos para você criar um canal no YouTube em 2027.' (hookscore 40, WEAK: falta curiosidade). Mantenha a frase e abra um laço logo depois: o nicho define a faixa, não o resultado, e o final mostra o que decide",
+        "AIR Media-Tech (300 canais, mai/2025 a mai/2026): mediana de RPM US$ 2,30; Educação e Ciência US$ 10,22; dentro de um nicho o quarto melhor ganha 3 a 8 vezes mais que o quarto pior; os maiores ganhadores estavam em Games, Música, Entretenimento e Educação; 10% dos canais ficaram com 58% da receita",
+        "vidIQ estima RPM de US$ 3 a 8 para a maioria dos nichos (modelo, EUA, vídeo longo), acima da mediana medida pela AIR: estimativa não é dinheiro na conta",
+        "2027: a partir de 01/02/2027, novos canais precisam de 8 mil horas ou 20 milhões de views de Shorts (hoje 4 mil e 10 milhões); contexto de 20 s, remetendo ao longo de 25/11",
+        "Política de conteúdo inautêntico (Help 1311392): produção em massa, genérica ou repetitiva não monetiza, independentemente da ferramenta"
       ],
       "fontes": [
-        "https://blog.youtube/inside-youtube/engaged-views-youtube-explained/",
-        "https://support.google.com/youtube/thread/433409976/an-update-to-how-we-count-public-views-across-youtube?hl=en",
-        "https://news.thepublishpress.com/p/youtube-changed-what-counts-as-views-again",
-        "https://x.com/youtubeinsider/status/2122393795073552865"
+        "marcas/aprendayoutube/calendario/pesquisa-nichos-2027.md",
+        "https://air.io/en/air-data-findings/youtube-monetization-statistics-2026",
+        "https://vidiq.com/youtube-niches/",
+        "https://support.google.com/youtube/answer/1311392",
+        "https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/",
+        "https://www.youtube.com/watch?v=lnwq_q4bGn4"
       ],
-      "sinal": "Colin and Samir 47x e vidIQ 'TV Views Are MULTIPLYING' (fórmula 'o número que mexe com o bolso'); TubeBuddy 6,42x 'The New Era of YouTube SEO'",
-      "observacao": "Dado do canal do Rod: só do dados-canal-2026-11-22.md (8,4 mil views e 2,9 mil engajadas), com a moldura da conquista pequena, e sem repetir a abertura do Short de 24/11 ('Só 2,9 mil ficaram'). ⚠️ O co-view veio de newsletter e de post no X: abrir o anúncio antes de narrar. Dica: este vídeo vai ao ar no dia 02/12, criado em 01/12 às 23:00.",
-      "origem": "documentacao",
+      "sinal": "Make Money Matt 8,05x: '10 Best YouTube Niches That Will Survive in 2027 (and 5 That Won't)' (21:48, 160 mil views); só tema e formato, sem copiar a lista",
+      "observacao": "Pedido do Rod em 01/12/2026. Leia a pesquisa completa em marcas/aprendayoutube/calendario/pesquisa-nichos-2027.md: ela traz a tabela dos 10 nichos com os números e as ressalvas. Não prometer ganho: 'melhores nichos para ganhar dinheiro' só vale com a frase 'o nicho define a faixa, não o resultado'. Dizer na fala que AIR e vidIQ são empresas com amostra própria. Não citar número do Brasil (não achei). ⚠️ Conferir no blog do YouTube as regras de 2027 antes de narrar. Capa: até 3 palavras e sem repetir o título (ex.: NICHO PAGA?). Rode yt-package, hookscore e yt-chapters, e valide capítulos. Criado em 01/12 às 23:00.",
+      "origem": "viral",
       "skills": [
+        "yt-viral",
         "yt-plan",
         "yt-script",
         "yt-package",
@@ -442,9 +447,9 @@
         "yt-chapters"
       ],
       "yt_check": {
-        "titulo_caracteres": 51,
-        "title_py_score": 76,
-        "nota": "título de trabalho; a rodada roda title.py de novo com a capa e hookscore.py no gancho falado"
+        "titulo_caracteres": 58,
+        "title_py_score": 94,
+        "nota": "título de trabalho; a rodada roda title.py de novo com a capa"
       }
     },
     {
