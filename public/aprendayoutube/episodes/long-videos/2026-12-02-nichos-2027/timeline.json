@@ -1,0 +1,11717 @@
+{
+ "slug": "2026-12-02-nichos-2027",
+ "fps": 30,
+ "lead": 0.5,
+ "musica": "Coding_at_Night.mp3",
+ "musicaVolume": 0.17,
+ "totalFrames": 11768,
+ "scenes": [
+  {
+   "id": "C01",
+   "tipo": "gancho-video",
+   "pantera": false,
+   "fala": "Dez nichos para 2027. Um paga mais de três vezes o segundo colocado, mas tem uma das piores notas de viabilidade. Fica até o final.",
+   "dados": {
+    "bg": "pexels/tela-analytics-1.mp4",
+    "esc": 0.55,
+    "l1": "10 nichos",
+    "l2": "para 2027",
+    "pilulas": [
+     {
+      "ao": "Dez",
+      "txt": "10 nichos para 2027",
+      "cor": "ouro",
+      "em": 0
+     },
+     {
+      "ao": "três",
+      "txt": "Um paga 3x o segundo",
+      "cor": "ciano",
+      "em": 120
+     },
+     {
+      "ao": "piores",
+      "txt": "e tem uma das piores notas",
+      "cor": "vermelho",
+      "em": 211
+     }
+    ],
+    "bgDur": 28
+   },
+   "words": [
+    {
+     "w": "Dez",
+     "s": 0,
+     "e": 0.32
+    },
+    {
+     "w": "nichos",
+     "s": 0.4,
+     "e": 0.8
+    },
+    {
+     "w": "para",
+     "s": 0.88,
+     "e": 1.04
+    },
+    {
+     "w": "2027.",
+     "s": 1.2,
+     "e": 2.68
+    },
+    {
+     "w": "Um",
+     "s": 2.88,
+     "e": 3.04
+    },
+    {
+     "w": "paga",
+     "s": 3.2,
+     "e": 3.44
+    },
+    {
+     "w": "mais",
+     "s": 3.48,
+     "e": 3.68
+    },
+    {
+     "w": "de",
+     "s": 3.8,
+     "e": 3.92
+    },
+    {
+     "w": "três",
+     "s": 4,
+     "e": 4.32
+    },
+    {
+     "w": "vezes",
+     "s": 4.4,
+     "e": 4.72
+    },
+    {
+     "w": "o",
+     "s": 4.76,
+     "e": 4.8
+    },
+    {
+     "w": "segundo",
+     "s": 4.88,
+     "e": 5.2
+    },
+    {
+     "w": "colocado,",
+     "s": 5.28,
+     "e": 6.08
+    },
+    {
+     "w": "mas",
+     "s": 6.24,
+     "e": 6.4
+    },
+    {
+     "w": "tem",
+     "s": 6.48,
+     "e": 6.56
+    },
+    {
+     "w": "uma",
+     "s": 6.64,
+     "e": 6.72
+    },
+    {
+     "w": "das",
+     "s": 6.84,
+     "e": 6.96
+    },
+    {
+     "w": "piores",
+     "s": 7.04,
+     "e": 7.52
+    },
+    {
+     "w": "notas",
+     "s": 7.64,
+     "e": 7.84
+    },
+    {
+     "w": "de",
+     "s": 7.92,
+     "e": 7.96
+    },
+    {
+     "w": "viabilidade.",
+     "s": 8,
+     "e": 8.92
+    },
+    {
+     "w": "Fica",
+     "s": 9.12,
+     "e": 9.28
+    },
+    {
+     "w": "até",
+     "s": 9.32,
+     "e": 9.44
+    },
+    {
+     "w": "o",
+     "s": 9.48,
+     "e": 9.52
+    },
+    {
+     "w": "final.",
+     "s": 9.68,
+     "e": 10.08
+    }
+   ],
+   "startFrame": 15,
+   "endFrame": 326
+  },
+  {
+   "id": "C02",
+   "tipo": "cartoes",
+   "pantera": false,
+   "fala": "Fala galera, Rod Zandonadi na área! Hoje eu vou te mostrar dez nichos do YouTube para 2027, do que paga menos ao que paga mais por mil visualizações, segundo a AIR. Cada um com a nota de viabilidade do vidIQ: procura, concorrência e crescimento. No final eu cruzo tudo e mostro como escolher o seu. Então, sem mais delongas, bora pro vídeo!",
+   "dados": {
+    "bg": "pexels/pessoa-comemorando-1.mp4",
+    "titulo": "O que vem aí",
+    "cols": 1,
+    "w": 1250,
+    "itens": [
+     {
+      "ao": "dez",
+      "t": "10 nichos para 2027",
+      "sub": "do que paga menos ao que paga mais",
+      "icone": "10",
+      "cor": "ouro",
+      "em": 120
+     },
+     {
+      "ao": "AIR",
+      "t": "Dinheiro por mil views",
+      "sub": "segundo a AIR",
+      "icone": "$",
+      "cor": "ciano",
+      "em": 346
+     },
+     {
+      "ao": "vidIQ",
+      "t": "Nota de viabilidade",
+      "sub": "procura, concorrência e crescimento (vidIQ)",
+      "icone": "★",
+      "cor": "verde",
+      "em": 427
+     },
+     {
+      "ao": "cruzo",
+      "t": "No final: como escolher o seu",
+      "sub": "cruzando as colunas",
+      "icone": "?",
+      "cor": "laranja",
+      "em": 554
+     }
+    ],
+    "pilula": {
+     "ao": "bora",
+     "txt": "Bora pro vídeo!",
+     "cor": "vermelho",
+     "em": 695
+    },
+    "bgDur": 13
+   },
+   "words": [
+    {
+     "w": "Fala",
+     "s": 0,
+     "e": 0.24
+    },
+    {
+     "w": "galera,",
+     "s": 0.36,
+     "e": 0.88
+    },
+    {
+     "w": "Rod",
+     "s": 1.04,
+     "e": 1.2
+    },
+    {
+     "w": "Zandonadi",
+     "s": 1.28,
+     "e": 1.92
+    },
+    {
+     "w": "na",
+     "s": 2,
+     "e": 2.08
+    },
+    {
+     "w": "área!",
+     "s": 2.16,
+     "e": 2.68
+    },
+    {
+     "w": "Hoje",
+     "s": 2.88,
+     "e": 3.04
+    },
+    {
+     "w": "eu",
+     "s": 3.08,
+     "e": 3.12
+    },
+    {
+     "w": "vou",
+     "s": 3.147,
+     "e": 3.2
+    },
+    {
+     "w": "te",
+     "s": 3.28,
+     "e": 3.36
+    },
+    {
+     "w": "mostrar",
+     "s": 3.4,
+     "e": 3.84
+    },
+    {
+     "w": "dez",
+     "s": 4,
+     "e": 4.24
+    },
+    {
+     "w": "nichos",
+     "s": 4.4,
+     "e": 4.72
+    },
+    {
+     "w": "do",
+     "s": 4.76,
+     "e": 4.8
+    },
+    {
+     "w": "YouTube",
+     "s": 4.88,
+     "e": 5.28
+    },
+    {
+     "w": "para",
+     "s": 5.36,
+     "e": 5.6
+    },
+    {
+     "w": "2027,",
+     "s": 5.68,
+     "e": 7.12
+    },
+    {
+     "w": "do",
+     "s": 7.16,
+     "e": 7.2
+    },
+    {
+     "w": "que",
+     "s": 7.28,
+     "e": 7.36
+    },
+    {
+     "w": "paga",
+     "s": 7.44,
+     "e": 7.68
+    },
+    {
+     "w": "menos",
+     "s": 7.84,
+     "e": 8.16
+    },
+    {
+     "w": "ao",
+     "s": 8.32,
+     "e": 8.4
+    },
+    {
+     "w": "que",
+     "s": 8.44,
+     "e": 8.48
+    },
+    {
+     "w": "paga",
+     "s": 8.64,
+     "e": 8.8
+    },
+    {
+     "w": "mais",
+     "s": 8.96,
+     "e": 9.28
+    },
+    {
+     "w": "por",
+     "s": 9.36,
+     "e": 9.52
+    },
+    {
+     "w": "mil",
+     "s": 9.6,
+     "e": 9.76
+    },
+    {
+     "w": "visualizações,",
+     "s": 9.92,
+     "e": 10.8
+    },
+    {
+     "w": "segundo",
+     "s": 10.92,
+     "e": 11.2
+    },
+    {
+     "w": "a",
+     "s": 11.28,
+     "e": 11.36
+    },
+    {
+     "w": "AIR.",
+     "s": 11.52,
+     "e": 11.92
+    },
+    {
+     "w": "Cada",
+     "s": 12.16,
+     "e": 12.4
+    },
+    {
+     "w": "um",
+     "s": 12.48,
+     "e": 12.56
+    },
+    {
+     "w": "com",
+     "s": 12.64,
+     "e": 12.72
+    },
+    {
+     "w": "a",
+     "s": 12.8,
+     "e": 12.84
+    },
+    {
+     "w": "nota",
+     "s": 12.88,
+     "e": 13.12
+    },
+    {
+     "w": "de",
+     "s": 13.16,
+     "e": 13.2
+    },
+    {
+     "w": "viabilidade",
+     "s": 13.36,
+     "e": 14
+    },
+    {
+     "w": "do",
+     "s": 14.08,
+     "e": 14.16
+    },
+    {
+     "w": "vidIQ:",
+     "s": 14.24,
+     "e": 15.12
+    },
+    {
+     "w": "procura,",
+     "s": 15.24,
+     "e": 15.84
+    },
+    {
+     "w": "concorrência",
+     "s": 15.92,
+     "e": 16.56
+    },
+    {
+     "w": "e",
+     "s": 16.64,
+     "e": 16.72
+    },
+    {
+     "w": "crescimento.",
+     "s": 16.8,
+     "e": 17.52
+    },
+    {
+     "w": "No",
+     "s": 17.92,
+     "e": 18
+    },
+    {
+     "w": "final",
+     "s": 18.08,
+     "e": 18.32
+    },
+    {
+     "w": "eu",
+     "s": 18.36,
+     "e": 18.4
+    },
+    {
+     "w": "cruzo",
+     "s": 18.48,
+     "e": 18.72
+    },
+    {
+     "w": "tudo",
+     "s": 18.88,
+     "e": 19.2
+    },
+    {
+     "w": "e",
+     "s": 19.28,
+     "e": 19.36
+    },
+    {
+     "w": "mostro",
+     "s": 19.44,
+     "e": 19.76
+    },
+    {
+     "w": "como",
+     "s": 19.92,
+     "e": 20.16
+    },
+    {
+     "w": "escolher",
+     "s": 20.24,
+     "e": 20.56
+    },
+    {
+     "w": "o",
+     "s": 20.587,
+     "e": 20.613
+    },
+    {
+     "w": "seu.",
+     "s": 20.64,
+     "e": 21.36
+    },
+    {
+     "w": "Então,",
+     "s": 21.48,
+     "e": 21.92
+    },
+    {
+     "w": "sem",
+     "s": 22,
+     "e": 22.16
+    },
+    {
+     "w": "mais",
+     "s": 22.2,
+     "e": 22.32
+    },
+    {
+     "w": "delongas,",
+     "s": 22.44,
+     "e": 23.12
+    },
+    {
+     "w": "bora",
+     "s": 23.16,
+     "e": 23.28
+    },
+    {
+     "w": "pro",
+     "s": 23.36,
+     "e": 23.44
+    },
+    {
+     "w": "vídeo!",
+     "s": 23.52,
+     "e": 24.08
+    }
+   ],
+   "startFrame": 326,
+   "endFrame": 1056
+  },
+  {
+   "id": "C03",
+   "tipo": "ranking-nicho",
+   "pantera": false,
+   "fala": "Número dez: saúde e fitness. Muita gente procura: a procura é setenta e três de cem, segundo o vidIQ, e a nota de viabilidade é cinquenta e cinco. Só que a mediana de dinheiro, segundo a AIR, é de um dólar e vinte e três centavos por mil visualizações. É a mais baixa desta lista. Todo mundo quer ver treino. O músculo cresce, mas a conta não.",
+   "dados": {
+    "n": 10,
+    "nome": "Saúde e fitness",
+    "bg": "pexels/treino-fitness-1.mp4",
+    "telas": [
+     {
+      "ao": "Número",
+      "tipo": "print",
+      "arq": "vidiq-fitness.png",
+      "w": 1920,
+      "h": 1080,
+      "z": 2.6,
+      "vx": 960,
+      "vy": 180,
+      "url": "vidiq.com/youtube-niches/fitness",
+      "destaques": [
+       {
+        "x": 1048,
+        "y": 415,
+        "w": 445,
+        "h": 34,
+        "ao": "setenta",
+        "em": 162
+       },
+       {
+        "x": 1050,
+        "y": 270,
+        "w": 195,
+        "h": 90,
+        "ao": "cinquenta",
+        "em": 295
+       }
+      ],
+      "em": 0
+     },
+     {
+      "ao": "mediana",
+      "tipo": "print",
+      "arq": "air-tabela-nichos-c.png",
+      "w": 760,
+      "h": 690,
+      "z": 1.6,
+      "vx": 0,
+      "vy": 387,
+      "url": "air.io  ›  YouTube monetization statistics 2026",
+      "destaques": [
+       {
+        "ao": "mediana",
+        "x": 0,
+        "y": 637,
+        "w": 760,
+        "h": 48,
+        "em": 350
+       }
+      ],
+      "em": 350
+     }
+    ],
+    "cards": [
+     {
+      "ao": "setenta",
+      "t": "73/100",
+      "sub": "procura · vidIQ",
+      "cor": "azul",
+      "em": 162
+     },
+     {
+      "ao": "cinquenta",
+      "t": "55/100",
+      "sub": "nota de viabilidade · vidIQ",
+      "cor": "azul",
+      "em": 295
+     },
+     {
+      "ao": "dólar",
+      "t": "US$ 1,23",
+      "sub": "por mil views · AIR",
+      "em": 444
+     }
+    ],
+    "pilula": {
+     "ao": "baixa",
+     "txt": "A mais baixa da lista",
+     "em": 564
+    },
+    "bgDur": 13
+   },
+   "words": [
+    {
+     "w": "Número",
+     "s": 0,
+     "e": 0.32
+    },
+    {
+     "w": "dez:",
+     "s": 0.4,
+     "e": 0.88
+    },
+    {
+     "w": "saúde",
+     "s": 1.28,
+     "e": 1.84
+    },
+    {
+     "w": "e",
+     "s": 1.88,
+     "e": 1.92
+    },
+    {
+     "w": "fitness.",
+     "s": 2.08,
+     "e": 2.72
+    },
+    {
+     "w": "Muita",
+     "s": 3.12,
+     "e": 3.36
+    },
+    {
+     "w": "gente",
+     "s": 3.44,
+     "e": 3.6
+    },
+    {
+     "w": "procura:",
+     "s": 3.68,
+     "e": 4.48
+    },
+    {
+     "w": "a",
+     "s": 4.52,
+     "e": 4.56
+    },
+    {
+     "w": "procura",
+     "s": 4.64,
+     "e": 5.04
+    },
+    {
+     "w": "é",
+     "s": 5.12,
+     "e": 5.28
+    },
+    {
+     "w": "setenta",
+     "s": 5.4,
+     "e": 5.76
+    },
+    {
+     "w": "e",
+     "s": 5.84,
+     "e": 5.92
+    },
+    {
+     "w": "três",
+     "s": 6,
+     "e": 6.16
+    },
+    {
+     "w": "de",
+     "s": 6.24,
+     "e": 6.48
+    },
+    {
+     "w": "cem,",
+     "s": 6.6,
+     "e": 6.88
+    },
+    {
+     "w": "segundo",
+     "s": 6.96,
+     "e": 7.28
+    },
+    {
+     "w": "o",
+     "s": 7.32,
+     "e": 7.36
+    },
+    {
+     "w": "vidIQ,",
+     "s": 7.44,
+     "e": 8.4
+    },
+    {
+     "w": "e",
+     "s": 8.48,
+     "e": 8.52
+    },
+    {
+     "w": "a",
+     "s": 8.56,
+     "e": 8.6
+    },
+    {
+     "w": "nota",
+     "s": 8.64,
+     "e": 8.8
+    },
+    {
+     "w": "de",
+     "s": 8.88,
+     "e": 8.92
+    },
+    {
+     "w": "viabilidade",
+     "s": 8.96,
+     "e": 9.68
+    },
+    {
+     "w": "é",
+     "s": 9.72,
+     "e": 9.76
+    },
+    {
+     "w": "cinquenta",
+     "s": 9.84,
+     "e": 10.24
+    },
+    {
+     "w": "e",
+     "s": 10.32,
+     "e": 10.4
+    },
+    {
+     "w": "cinco.",
+     "s": 10.48,
+     "e": 11.36
+    },
+    {
+     "w": "Só",
+     "s": 11.4,
+     "e": 11.48
+    },
+    {
+     "w": "que",
+     "s": 11.52,
+     "e": 11.56
+    },
+    {
+     "w": "a",
+     "s": 11.6,
+     "e": 11.64
+    },
+    {
+     "w": "mediana",
+     "s": 11.68,
+     "e": 12.08
+    },
+    {
+     "w": "de",
+     "s": 12.16,
+     "e": 12.24
+    },
+    {
+     "w": "dinheiro,",
+     "s": 12.36,
+     "e": 12.88
+    },
+    {
+     "w": "segundo",
+     "s": 12.96,
+     "e": 13.28
+    },
+    {
+     "w": "a",
+     "s": 13.32,
+     "e": 13.36
+    },
+    {
+     "w": "AIR,",
+     "s": 13.44,
+     "e": 14.16
+    },
+    {
+     "w": "é",
+     "s": 14.2,
+     "e": 14.24
+    },
+    {
+     "w": "de",
+     "s": 14.32,
+     "e": 14.48
+    },
+    {
+     "w": "um",
+     "s": 14.56,
+     "e": 14.72
+    },
+    {
+     "w": "dólar",
+     "s": 14.8,
+     "e": 15.12
+    },
+    {
+     "w": "e",
+     "s": 15.2,
+     "e": 15.24
+    },
+    {
+     "w": "vinte",
+     "s": 15.28,
+     "e": 15.44
+    },
+    {
+     "w": "e",
+     "s": 15.52,
+     "e": 15.6
+    },
+    {
+     "w": "três",
+     "s": 15.64,
+     "e": 15.72
+    },
+    {
+     "w": "centavos",
+     "s": 15.76,
+     "e": 16.32
+    },
+    {
+     "w": "por",
+     "s": 16.48,
+     "e": 16.56
+    },
+    {
+     "w": "mil",
+     "s": 16.72,
+     "e": 16.88
+    },
+    {
+     "w": "visualizações.",
+     "s": 16.96,
+     "e": 18.04
+    },
+    {
+     "w": "É",
+     "s": 18.24,
+     "e": 18.32
+    },
+    {
+     "w": "a",
+     "s": 18.373,
+     "e": 18.427
+    },
+    {
+     "w": "mais",
+     "s": 18.48,
+     "e": 18.72
+    },
+    {
+     "w": "baixa",
+     "s": 18.8,
+     "e": 19.12
+    },
+    {
+     "w": "desta",
+     "s": 19.24,
+     "e": 19.4
+    },
+    {
+     "w": "lista.",
+     "s": 19.44,
+     "e": 19.84
+    },
+    {
+     "w": "Todo",
+     "s": 20.32,
+     "e": 20.48
+    },
+    {
+     "w": "mundo",
+     "s": 20.56,
+     "e": 20.72
+    },
+    {
+     "w": "quer",
+     "s": 20.8,
+     "e": 20.88
+    },
+    {
+     "w": "ver",
+     "s": 20.96,
+     "e": 21.04
+    },
+    {
+     "w": "treino.",
+     "s": 21.12,
+     "e": 21.52
+    },
+    {
+     "w": "O",
+     "s": 21.76,
+     "e": 21.84
+    },
+    {
+     "w": "músculo",
+     "s": 21.92,
+     "e": 22.32
+    },
+    {
+     "w": "cresce,",
+     "s": 22.36,
+     "e": 22.96
+    },
+    {
+     "w": "mas",
+     "s": 23.04,
+     "e": 23.12
+    },
+    {
+     "w": "a",
+     "s": 23.2,
+     "e": 23.28
+    },
+    {
+     "w": "conta",
+     "s": 23.36,
+     "e": 23.64
+    },
+    {
+     "w": "não.",
+     "s": 23.68,
+     "e": 24.16
+    }
+   ],
+   "startFrame": 1056,
+   "endFrame": 1789
+  },
+  {
+   "id": "C04",
+   "tipo": "ranking-nicho",
+   "pantera": false,
+   "fala": "Número nove: finanças pessoais. Aqui o vidIQ dá a maior nota que eu achei: sessenta e quatro de cem, com monetização dez de dez e concorrência quarenta e sete. Mas o dinheiro medido pela AIR é de dois dólares e um centavo por mil visualizações, e só três canais entram nessa conta. Quem já está lá? O Finance With Sharan, com mais de três milhões e setecentos mil inscritos. É nicho de gente grande.",
+   "dados": {
+    "n": 9,
+    "nome": "Finanças pessoais",
+    "bg": "pexels/contando-dinheiro-1.mp4",
+    "telas": [
+     {
+      "ao": "Número",
+      "tipo": "print",
+      "arq": "vidiq-financas.png",
+      "w": 1920,
+      "h": 1080,
+      "z": 2.6,
+      "vx": 960,
+      "vy": 180,
+      "url": "vidiq.com/youtube-niches/personal-finance",
+      "destaques": [
+       {
+        "x": 1050,
+        "y": 270,
+        "w": 195,
+        "h": 90,
+        "ao": "sessenta",
+        "em": 182
+       },
+       {
+        "x": 1048,
+        "y": 514,
+        "w": 445,
+        "h": 34,
+        "ao": "monetização",
+        "em": 240
+       },
+       {
+        "x": 1048,
+        "y": 448,
+        "w": 445,
+        "h": 34,
+        "ao": "quarenta",
+        "em": 319
+       }
+      ],
+      "em": 0
+     },
+     {
+      "ao": "dólares",
+      "tipo": "print",
+      "arq": "air-tabela-nichos-c.png",
+      "w": 760,
+      "h": 690,
+      "z": 1.6,
+      "vx": 0,
+      "vy": 387,
+      "url": "air.io  ›  YouTube monetization statistics 2026",
+      "destaques": [
+       {
+        "ao": "dólares",
+        "x": 0,
+        "y": 588,
+        "w": 760,
+        "h": 48,
+        "em": 446
+       }
+      ],
+      "em": 446
+     },
+     {
+      "ao": "Sharan",
+      "tipo": "clipe",
+      "arq": "clipes/canal-finance-with-sharan.mp4",
+      "rotulo": "Finance With Sharan · 3,74 mi de inscritos",
+      "url": "youtube.com",
+      "frames": 120,
+      "em": 672
+     }
+    ],
+    "cards": [
+     {
+      "ao": "sessenta",
+      "t": "64/100",
+      "sub": "a maior nota · vidIQ",
+      "cor": "azul",
+      "em": 182
+     },
+     {
+      "ao": "quarenta",
+      "t": "47/100",
+      "sub": "concorrência · vidIQ",
+      "cor": "azul",
+      "em": 319
+     },
+     {
+      "ao": "dólares",
+      "t": "US$ 2,01",
+      "sub": "por mil views · AIR (3 canais)",
+      "em": 446
+     }
+    ],
+    "pilula": {
+     "ao": "grande",
+     "txt": "Nicho de gente grande",
+     "em": 821
+    },
+    "bgDur": 10
+   },
+   "words": [
+    {
+     "w": "Número",
+     "s": 0,
+     "e": 0.32
+    },
+    {
+     "w": "nove:",
+     "s": 0.4,
+     "e": 1.12
+    },
+    {
+     "w": "finanças",
+     "s": 1.24,
+     "e": 1.68
+    },
+    {
+     "w": "pessoais.",
+     "s": 1.76,
+     "e": 2.72
+    },
+    {
+     "w": "Aqui",
+     "s": 2.96,
+     "e": 3.36
+    },
+    {
+     "w": "o",
+     "s": 3.44,
+     "e": 3.52
+    },
+    {
+     "w": "vidIQ",
+     "s": 3.6,
+     "e": 4.16
+    },
+    {
+     "w": "dá",
+     "s": 4.2,
+     "e": 4.32
+    },
+    {
+     "w": "a",
+     "s": 4.347,
+     "e": 4.373
+    },
+    {
+     "w": "maior",
+     "s": 4.4,
+     "e": 4.8
+    },
+    {
+     "w": "nota",
+     "s": 4.88,
+     "e": 5.12
+    },
+    {
+     "w": "que",
+     "s": 5.16,
+     "e": 5.2
+    },
+    {
+     "w": "eu",
+     "s": 5.24,
+     "e": 5.28
+    },
+    {
+     "w": "achei:",
+     "s": 5.4,
+     "e": 5.92
+    },
+    {
+     "w": "sessenta",
+     "s": 6.08,
+     "e": 6.48
+    },
+    {
+     "w": "e",
+     "s": 6.56,
+     "e": 6.64
+    },
+    {
+     "w": "quatro",
+     "s": 6.68,
+     "e": 6.88
+    },
+    {
+     "w": "de",
+     "s": 6.96,
+     "e": 7.2
+    },
+    {
+     "w": "cem,",
+     "s": 7.32,
+     "e": 7.84
+    },
+    {
+     "w": "com",
+     "s": 7.88,
+     "e": 7.92
+    },
+    {
+     "w": "monetização",
+     "s": 8,
+     "e": 8.72
+    },
+    {
+     "w": "dez",
+     "s": 8.96,
+     "e": 9.2
+    },
+    {
+     "w": "de",
+     "s": 9.28,
+     "e": 9.36
+    },
+    {
+     "w": "dez",
+     "s": 9.56,
+     "e": 9.76
+    },
+    {
+     "w": "e",
+     "s": 9.84,
+     "e": 9.88
+    },
+    {
+     "w": "concorrência",
+     "s": 9.92,
+     "e": 10.56
+    },
+    {
+     "w": "quarenta",
+     "s": 10.64,
+     "e": 11
+    },
+    {
+     "w": "e",
+     "s": 11.04,
+     "e": 11.12
+    },
+    {
+     "w": "sete.",
+     "s": 11.2,
+     "e": 12.08
+    },
+    {
+     "w": "Mas",
+     "s": 12.16,
+     "e": 12.24
+    },
+    {
+     "w": "o",
+     "s": 12.28,
+     "e": 12.32
+    },
+    {
+     "w": "dinheiro",
+     "s": 12.4,
+     "e": 12.64
+    },
+    {
+     "w": "medido",
+     "s": 12.72,
+     "e": 13.04
+    },
+    {
+     "w": "pela",
+     "s": 13.12,
+     "e": 13.28
+    },
+    {
+     "w": "AIR",
+     "s": 13.44,
+     "e": 14.08
+    },
+    {
+     "w": "é",
+     "s": 14.16,
+     "e": 14.2
+    },
+    {
+     "w": "de",
+     "s": 14.24,
+     "e": 14.48
+    },
+    {
+     "w": "dois",
+     "s": 14.56,
+     "e": 14.72
+    },
+    {
+     "w": "dólares",
+     "s": 14.88,
+     "e": 15.28
+    },
+    {
+     "w": "e",
+     "s": 15.36,
+     "e": 15.4
+    },
+    {
+     "w": "um",
+     "s": 15.44,
+     "e": 15.52
+    },
+    {
+     "w": "centavo",
+     "s": 15.6,
+     "e": 16.08
+    },
+    {
+     "w": "por",
+     "s": 16.24,
+     "e": 16.32
+    },
+    {
+     "w": "mil",
+     "s": 16.48,
+     "e": 16.64
+    },
+    {
+     "w": "visualizações,",
+     "s": 16.8,
+     "e": 17.84
+    },
+    {
+     "w": "e",
+     "s": 17.88,
+     "e": 17.92
+    },
+    {
+     "w": "só",
+     "s": 18,
+     "e": 18.08
+    },
+    {
+     "w": "três",
+     "s": 18.32,
+     "e": 18.56
+    },
+    {
+     "w": "canais",
+     "s": 18.64,
+     "e": 19.04
+    },
+    {
+     "w": "entram",
+     "s": 19.12,
+     "e": 19.28
+    },
+    {
+     "w": "nessa",
+     "s": 19.36,
+     "e": 19.6
+    },
+    {
+     "w": "conta.",
+     "s": 19.72,
+     "e": 20.32
+    },
+    {
+     "w": "Quem",
+     "s": 20.373,
+     "e": 20.48
+    },
+    {
+     "w": "já",
+     "s": 20.52,
+     "e": 20.6
+    },
+    {
+     "w": "está",
+     "s": 20.64,
+     "e": 20.84
+    },
+    {
+     "w": "lá?",
+     "s": 20.88,
+     "e": 21.52
+    },
+    {
+     "w": "O",
+     "s": 21.56,
+     "e": 21.6
+    },
+    {
+     "w": "Finance",
+     "s": 21.76,
+     "e": 22.16
+    },
+    {
+     "w": "With",
+     "s": 22.24,
+     "e": 22.32
+    },
+    {
+     "w": "Sharan,",
+     "s": 22.4,
+     "e": 22.88
+    },
+    {
+     "w": "com",
+     "s": 22.96,
+     "e": 23.04
+    },
+    {
+     "w": "mais",
+     "s": 23.08,
+     "e": 23.2
+    },
+    {
+     "w": "de",
+     "s": 23.28,
+     "e": 23.44
+    },
+    {
+     "w": "três",
+     "s": 23.52,
+     "e": 23.76
+    },
+    {
+     "w": "milhões",
+     "s": 23.84,
+     "e": 24.24
+    },
+    {
+     "w": "e",
+     "s": 24.28,
+     "e": 24.32
+    },
+    {
+     "w": "setecentos",
+     "s": 24.4,
+     "e": 24.96
+    },
+    {
+     "w": "mil",
+     "s": 25.12,
+     "e": 25.28
+    },
+    {
+     "w": "inscritos.",
+     "s": 25.36,
+     "e": 26.32
+    },
+    {
+     "w": "É",
+     "s": 26.4,
+     "e": 26.48
+    },
+    {
+     "w": "nicho",
+     "s": 26.56,
+     "e": 26.88
+    },
+    {
+     "w": "de",
+     "s": 26.92,
+     "e": 26.96
+    },
+    {
+     "w": "gente",
+     "s": 27.04,
+     "e": 27.28
+    },
+    {
+     "w": "grande.",
+     "s": 27.36,
+     "e": 28
+    }
+   ],
+   "startFrame": 1789,
+   "endFrame": 2637
+  },
+  {
+   "id": "C05",
+   "tipo": "ranking-nicho",
+   "pantera": false,
+   "fala": "Número oito: games. Dois dólares e cinco centavos por mil visualizações, segundo a AIR. O vidIQ dá nota cinquenta e um, com procura sessenta e seis e monetização de só três em dez. Só que olha um detalhe: entre os canais que mais ganharam na amostra da AIR, tinha canal de games. Se jogar bastasse para ganhar, eu já tinha me aposentado!",
+   "dados": {
+    "n": 8,
+    "nome": "Games",
+    "bg": "pexels/jogando-video-game-1.mp4",
+    "telas": [
+     {
+      "ao": "Número",
+      "tipo": "print",
+      "arq": "air-tabela-nichos-c.png",
+      "w": 760,
+      "h": 690,
+      "z": 1.6,
+      "vx": 0,
+      "vy": 387,
+      "url": "air.io  ›  YouTube monetization statistics 2026",
+      "destaques": [
+       {
+        "ao": "Número",
+        "x": 0,
+        "y": 539,
+        "w": 760,
+        "h": 48,
+        "em": 0
+       }
+      ],
+      "em": 0
+     },
+     {
+      "ao": "vidIQ",
+      "tipo": "print",
+      "arq": "vidiq-games.png",
+      "w": 1920,
+      "h": 1080,
+      "z": 2.6,
+      "vx": 960,
+      "vy": 180,
+      "url": "vidiq.com/youtube-niches/gaming",
+      "destaques": [
+       {
+        "x": 1050,
+        "y": 270,
+        "w": 195,
+        "h": 90,
+        "ao": "cinquenta",
+        "em": 250
+       },
+       {
+        "x": 1048,
+        "y": 415,
+        "w": 445,
+        "h": 34,
+        "ao": "procura",
+        "em": 286
+       },
+       {
+        "x": 1048,
+        "y": 514,
+        "w": 445,
+        "h": 34,
+        "ao": "monetização",
+        "em": 334
+       }
+      ],
+      "em": 220
+     }
+    ],
+    "cards": [
+     {
+      "ao": "dólares",
+      "t": "US$ 2,05",
+      "sub": "por mil views · AIR",
+      "em": 74
+     },
+     {
+      "ao": "cinquenta",
+      "t": "51/100",
+      "sub": "nota de viabilidade · vidIQ",
+      "cor": "azul",
+      "em": 250
+     },
+     {
+      "ao": "monetização",
+      "t": "3/10",
+      "sub": "monetização · vidIQ",
+      "cor": "azul",
+      "em": 334
+     }
+    ],
+    "pilula": {
+     "ao": "ganharam",
+     "txt": "Games entre os que mais ganharam",
+     "em": 494
+    },
+    "bgDur": 18
+   },
+   "words": [
+    {
+     "w": "Número",
+     "s": 0,
+     "e": 0.32
+    },
+    {
+     "w": "oito:",
+     "s": 0.4,
+     "e": 1.04
+    },
+    {
+     "w": "games.",
+     "s": 1.32,
+     "e": 1.76
+    },
+    {
+     "w": "Dois",
+     "s": 2.16,
+     "e": 2.32
+    },
+    {
+     "w": "dólares",
+     "s": 2.48,
+     "e": 2.88
+    },
+    {
+     "w": "e",
+     "s": 2.96,
+     "e": 3.04
+    },
+    {
+     "w": "cinco",
+     "s": 3.12,
+     "e": 3.28
+    },
+    {
+     "w": "centavos",
+     "s": 3.36,
+     "e": 3.92
+    },
+    {
+     "w": "por",
+     "s": 4,
+     "e": 4.16
+    },
+    {
+     "w": "mil",
+     "s": 4.24,
+     "e": 4.4
+    },
+    {
+     "w": "visualizações,",
+     "s": 4.56,
+     "e": 5.44
+    },
+    {
+     "w": "segundo",
+     "s": 5.52,
+     "e": 5.84
+    },
+    {
+     "w": "a",
+     "s": 5.92,
+     "e": 6
+    },
+    {
+     "w": "AIR.",
+     "s": 6.08,
+     "e": 6.88
+    },
+    {
+     "w": "O",
+     "s": 7.12,
+     "e": 7.2
+    },
+    {
+     "w": "vidIQ",
+     "s": 7.32,
+     "e": 7.84
+    },
+    {
+     "w": "dá",
+     "s": 7.88,
+     "e": 8
+    },
+    {
+     "w": "nota",
+     "s": 8.12,
+     "e": 8.24
+    },
+    {
+     "w": "cinquenta",
+     "s": 8.32,
+     "e": 8.88
+    },
+    {
+     "w": "e",
+     "s": 8.92,
+     "e": 8.96
+    },
+    {
+     "w": "um,",
+     "s": 9.04,
+     "e": 9.253
+    },
+    {
+     "w": "com",
+     "s": 9.36,
+     "e": 9.44
+    },
+    {
+     "w": "procura",
+     "s": 9.52,
+     "e": 9.84
+    },
+    {
+     "w": "sessenta",
+     "s": 9.92,
+     "e": 10.32
+    },
+    {
+     "w": "e",
+     "s": 10.4,
+     "e": 10.48
+    },
+    {
+     "w": "seis",
+     "s": 10.56,
+     "e": 10.72
+    },
+    {
+     "w": "e",
+     "s": 11.04,
+     "e": 11.08
+    },
+    {
+     "w": "monetização",
+     "s": 11.12,
+     "e": 11.84
+    },
+    {
+     "w": "de",
+     "s": 11.92,
+     "e": 12
+    },
+    {
+     "w": "só",
+     "s": 12.04,
+     "e": 12.16
+    },
+    {
+     "w": "três",
+     "s": 12.4,
+     "e": 12.64
+    },
+    {
+     "w": "em",
+     "s": 12.72,
+     "e": 12.88
+    },
+    {
+     "w": "dez.",
+     "s": 13.08,
+     "e": 13.36
+    },
+    {
+     "w": "Só",
+     "s": 13.84,
+     "e": 13.96
+    },
+    {
+     "w": "que",
+     "s": 14,
+     "e": 14.08
+    },
+    {
+     "w": "olha",
+     "s": 14.12,
+     "e": 14.24
+    },
+    {
+     "w": "um",
+     "s": 14.28,
+     "e": 14.32
+    },
+    {
+     "w": "detalhe:",
+     "s": 14.44,
+     "e": 15.28
+    },
+    {
+     "w": "entre",
+     "s": 15.36,
+     "e": 15.44
+    },
+    {
+     "w": "os",
+     "s": 15.52,
+     "e": 15.6
+    },
+    {
+     "w": "canais",
+     "s": 15.68,
+     "e": 15.92
+    },
+    {
+     "w": "que",
+     "s": 16.04,
+     "e": 16.16
+    },
+    {
+     "w": "mais",
+     "s": 16.2,
+     "e": 16.4
+    },
+    {
+     "w": "ganharam",
+     "s": 16.48,
+     "e": 16.88
+    },
+    {
+     "w": "na",
+     "s": 16.92,
+     "e": 16.96
+    },
+    {
+     "w": "amostra",
+     "s": 17.08,
+     "e": 17.44
+    },
+    {
+     "w": "da",
+     "s": 17.48,
+     "e": 17.52
+    },
+    {
+     "w": "AIR,",
+     "s": 17.6,
+     "e": 18.32
+    },
+    {
+     "w": "tinha",
+     "s": 18.36,
+     "e": 18.56
+    },
+    {
+     "w": "canal",
+     "s": 18.64,
+     "e": 18.88
+    },
+    {
+     "w": "de",
+     "s": 18.96,
+     "e": 19.04
+    },
+    {
+     "w": "games.",
+     "s": 19.12,
+     "e": 19.68
+    },
+    {
+     "w": "Se",
+     "s": 20.16,
+     "e": 20.24
+    },
+    {
+     "w": "jogar",
+     "s": 20.32,
+     "e": 20.56
+    },
+    {
+     "w": "bastasse",
+     "s": 20.64,
+     "e": 21.12
+    },
+    {
+     "w": "para",
+     "s": 21.2,
+     "e": 21.28
+    },
+    {
+     "w": "ganhar,",
+     "s": 21.36,
+     "e": 21.84
+    },
+    {
+     "w": "eu",
+     "s": 21.92,
+     "e": 22
+    },
+    {
+     "w": "já",
+     "s": 22.04,
+     "e": 22.16
+    },
+    {
+     "w": "tinha",
+     "s": 22.24,
+     "e": 22.4
+    },
+    {
+     "w": "me",
+     "s": 22.44,
+     "e": 22.48
+    },
+    {
+     "w": "aposentado!",
+     "s": 22.56,
+     "e": 23.6
+    }
+   ],
+   "startFrame": 2637,
+   "endFrame": 3353
+  },
+  {
+   "id": "C06",
+   "tipo": "ranking-nicho",
+   "pantera": false,
+   "fala": "Número sete: culinária. Dois dólares e vinte e cinco por mil visualizações, segundo a AIR, com poucos canais nessa conta. Olha o calendário: no último trimestre do ano, o dinheiro por mil visualizações de culinária subiu trinta e nove por cento. O vidIQ dá nota cinquenta, procura sessenta e dois e estima de três a oito dólares por mil views.",
+   "dados": {
+    "n": 7,
+    "nome": "Culinária",
+    "bg": "pexels/cozinhando-camera-1.mp4",
+    "telas": [
+     {
+      "ao": "Número",
+      "tipo": "print",
+      "arq": "air-tabela-nichos-c.png",
+      "w": 760,
+      "h": 690,
+      "z": 1.6,
+      "vx": 0,
+      "vy": 363,
+      "url": "air.io  ›  YouTube monetization statistics 2026",
+      "destaques": [
+       {
+        "ao": "Número",
+        "x": 0,
+        "y": 490,
+        "w": 760,
+        "h": 48,
+        "em": 0
+       }
+      ],
+      "em": 0
+     },
+     {
+      "ao": "vidIQ",
+      "tipo": "print",
+      "arq": "vidiq-culinaria.png",
+      "w": 1920,
+      "h": 1080,
+      "z": 2.6,
+      "vx": 960,
+      "vy": 180,
+      "url": "vidiq.com/youtube-niches/cooking",
+      "destaques": [
+       {
+        "x": 1050,
+        "y": 270,
+        "w": 195,
+        "h": 90,
+        "ao": "cinquenta",
+        "em": 528
+       },
+       {
+        "x": 1048,
+        "y": 415,
+        "w": 445,
+        "h": 34,
+        "ao": "procura",
+        "em": 554
+       }
+      ],
+      "em": 500
+     }
+    ],
+    "cards": [
+     {
+      "ao": "dólares",
+      "t": "US$ 2,25",
+      "sub": "por mil views · AIR",
+      "em": 82
+     },
+     {
+      "ao": "trinta",
+      "t": "+39%",
+      "sub": "no 4º trimestre · AIR",
+      "em": 437
+     },
+     {
+      "ao": "cinquenta",
+      "t": "50/100",
+      "sub": "nota de viabilidade · vidIQ",
+      "cor": "azul",
+      "em": 528
+     }
+    ],
+    "pilula": {
+     "ao": "calendário",
+     "txt": "Paga mais perto das festas",
+     "em": 274
+    },
+    "bgDur": 14
+   },
+   "words": [
+    {
+     "w": "Número",
+     "s": 0,
+     "e": 0.32
+    },
+    {
+     "w": "sete:",
+     "s": 0.4,
+     "e": 0.88
+    },
+    {
+     "w": "culinária.",
+     "s": 1.2,
+     "e": 2.16
+    },
+    {
+     "w": "Dois",
+     "s": 2.4,
+     "e": 2.56
+    },
+    {
+     "w": "dólares",
+     "s": 2.72,
+     "e": 3.04
+    },
+    {
+     "w": "e",
+     "s": 3.12,
+     "e": 3.16
+    },
+    {
+     "w": "vinte",
+     "s": 3.2,
+     "e": 3.36
+    },
+    {
+     "w": "e",
+     "s": 3.44,
+     "e": 3.52
+    },
+    {
+     "w": "cinco",
+     "s": 3.6,
+     "e": 3.76
+    },
+    {
+     "w": "por",
+     "s": 3.92,
+     "e": 4.08
+    },
+    {
+     "w": "mil",
+     "s": 4.24,
+     "e": 4.4
+    },
+    {
+     "w": "visualizações,",
+     "s": 4.56,
+     "e": 5.36
+    },
+    {
+     "w": "segundo",
+     "s": 5.44,
+     "e": 5.68
+    },
+    {
+     "w": "a",
+     "s": 5.76,
+     "e": 5.84
+    },
+    {
+     "w": "AIR,",
+     "s": 5.88,
+     "e": 6.4
+    },
+    {
+     "w": "com",
+     "s": 6.72,
+     "e": 6.8
+    },
+    {
+     "w": "poucos",
+     "s": 7.04,
+     "e": 7.28
+    },
+    {
+     "w": "canais",
+     "s": 7.36,
+     "e": 7.68
+    },
+    {
+     "w": "nessa",
+     "s": 7.76,
+     "e": 7.92
+    },
+    {
+     "w": "conta.",
+     "s": 8,
+     "e": 8.4
+    },
+    {
+     "w": "Olha",
+     "s": 8.88,
+     "e": 8.987
+    },
+    {
+     "w": "o",
+     "s": 9.013,
+     "e": 9.04
+    },
+    {
+     "w": "calendário:",
+     "s": 9.12,
+     "e": 10
+    },
+    {
+     "w": "no",
+     "s": 10.04,
+     "e": 10.08
+    },
+    {
+     "w": "último",
+     "s": 10.16,
+     "e": 10.4
+    },
+    {
+     "w": "trimestre",
+     "s": 10.48,
+     "e": 10.96
+    },
+    {
+     "w": "do",
+     "s": 11.04,
+     "e": 11.12
+    },
+    {
+     "w": "ano,",
+     "s": 11.2,
+     "e": 11.52
+    },
+    {
+     "w": "o",
+     "s": 11.56,
+     "e": 11.6
+    },
+    {
+     "w": "dinheiro",
+     "s": 11.68,
+     "e": 12
+    },
+    {
+     "w": "por",
+     "s": 12.08,
+     "e": 12.24
+    },
+    {
+     "w": "mil",
+     "s": 12.32,
+     "e": 12.48
+    },
+    {
+     "w": "visualizações",
+     "s": 12.64,
+     "e": 13.28
+    },
+    {
+     "w": "de",
+     "s": 13.32,
+     "e": 13.36
+    },
+    {
+     "w": "culinária",
+     "s": 13.44,
+     "e": 14
+    },
+    {
+     "w": "subiu",
+     "s": 14.12,
+     "e": 14.32
+    },
+    {
+     "w": "trinta",
+     "s": 14.56,
+     "e": 14.88
+    },
+    {
+     "w": "e",
+     "s": 14.96,
+     "e": 15.04
+    },
+    {
+     "w": "nove",
+     "s": 15.08,
+     "e": 15.2
+    },
+    {
+     "w": "por",
+     "s": 15.36,
+     "e": 15.52
+    },
+    {
+     "w": "cento.",
+     "s": 15.6,
+     "e": 16
+    },
+    {
+     "w": "O",
+     "s": 16.48,
+     "e": 16.56
+    },
+    {
+     "w": "vidIQ",
+     "s": 16.68,
+     "e": 17.12
+    },
+    {
+     "w": "dá",
+     "s": 17.16,
+     "e": 17.24
+    },
+    {
+     "w": "nota",
+     "s": 17.28,
+     "e": 17.52
+    },
+    {
+     "w": "cinquenta,",
+     "s": 17.6,
+     "e": 18.4
+    },
+    {
+     "w": "procura",
+     "s": 18.48,
+     "e": 18.72
+    },
+    {
+     "w": "sessenta",
+     "s": 18.8,
+     "e": 19.2
+    },
+    {
+     "w": "e",
+     "s": 19.28,
+     "e": 19.36
+    },
+    {
+     "w": "dois",
+     "s": 19.44,
+     "e": 19.6
+    },
+    {
+     "w": "e",
+     "s": 20,
+     "e": 20.08
+    },
+    {
+     "w": "estima",
+     "s": 20.2,
+     "e": 20.48
+    },
+    {
+     "w": "de",
+     "s": 20.6,
+     "e": 20.72
+    },
+    {
+     "w": "três",
+     "s": 20.8,
+     "e": 21.04
+    },
+    {
+     "w": "a",
+     "s": 21.2,
+     "e": 21.36
+    },
+    {
+     "w": "oito",
+     "s": 21.4,
+     "e": 21.52
+    },
+    {
+     "w": "dólares",
+     "s": 21.68,
+     "e": 22.08
+    },
+    {
+     "w": "por",
+     "s": 22.16,
+     "e": 22.24
+    },
+    {
+     "w": "mil",
+     "s": 22.32,
+     "e": 22.48
+    },
+    {
+     "w": "views.",
+     "s": 22.56,
+     "e": 23.2
+    }
+   ],
+   "startFrame": 3353,
+   "endFrame": 4057
+  },
+  {
+   "id": "C07",
+   "tipo": "ranking-nicho",
+   "pantera": false,
+   "fala": "Número seis: música. Dois dólares e vinte e oito por mil visualizações, segundo a AIR. E uma curiosidade dos Shorts: em canais pequenos de música, cerca de mil e cem views de Short valem o mesmo que mil de vídeo longo, porque o YouTube paga os donos dos direitos das músicas. Música também aparece entre os nichos dos canais que mais ganharam na amostra da AIR.",
+   "dados": {
+    "n": 6,
+    "nome": "Música",
+    "bg": "pexels/musica-producao-1.mp4",
+    "telas": [
+     {
+      "ao": "Número",
+      "tipo": "print",
+      "arq": "air-tabela-nichos-c.png",
+      "w": 760,
+      "h": 690,
+      "z": 1.6,
+      "vx": 0,
+      "vy": 314,
+      "url": "air.io  ›  YouTube monetization statistics 2026",
+      "destaques": [
+       {
+        "ao": "Número",
+        "x": 0,
+        "y": 441,
+        "w": 760,
+        "h": 48,
+        "em": 0
+       }
+      ],
+      "em": 0
+     }
+    ],
+    "cards": [
+     {
+      "ao": "dólares",
+      "t": "US$ 2,28",
+      "sub": "por mil views · AIR",
+      "em": 82
+     },
+     {
+      "ao": "mil#2",
+      "t": "1.100 = 1.000",
+      "sub": "views de Short = views de vídeo longo · AIR",
+      "em": 348
+     }
+    ],
+    "pilula": {
+     "ao": "direitos",
+     "txt": "Os direitos entram na conta",
+     "em": 523
+    },
+    "bgDur": 11
+   },
+   "words": [
+    {
+     "w": "Número",
+     "s": 0,
+     "e": 0.32
+    },
+    {
+     "w": "seis:",
+     "s": 0.48,
+     "e": 0.96
+    },
+    {
+     "w": "música.",
+     "s": 1.36,
+     "e": 1.92
+    },
+    {
+     "w": "Dois",
+     "s": 2.4,
+     "e": 2.56
+    },
+    {
+     "w": "dólares",
+     "s": 2.72,
+     "e": 3.04
+    },
+    {
+     "w": "e",
+     "s": 3.12,
+     "e": 3.16
+    },
+    {
+     "w": "vinte",
+     "s": 3.2,
+     "e": 3.36
+    },
+    {
+     "w": "e",
+     "s": 3.44,
+     "e": 3.52
+    },
+    {
+     "w": "oito",
+     "s": 3.6,
+     "e": 3.76
+    },
+    {
+     "w": "por",
+     "s": 3.92,
+     "e": 4.08
+    },
+    {
+     "w": "mil",
+     "s": 4.24,
+     "e": 4.4
+    },
+    {
+     "w": "visualizações,",
+     "s": 4.56,
+     "e": 5.52
+    },
+    {
+     "w": "segundo",
+     "s": 5.6,
+     "e": 5.84
+    },
+    {
+     "w": "a",
+     "s": 5.92,
+     "e": 6
+    },
+    {
+     "w": "AIR.",
+     "s": 6.08,
+     "e": 6.8
+    },
+    {
+     "w": "E",
+     "s": 7.28,
+     "e": 7.32
+    },
+    {
+     "w": "uma",
+     "s": 7.36,
+     "e": 7.44
+    },
+    {
+     "w": "curiosidade",
+     "s": 7.52,
+     "e": 8.08
+    },
+    {
+     "w": "dos",
+     "s": 8.16,
+     "e": 8.24
+    },
+    {
+     "w": "Shorts:",
+     "s": 8.32,
+     "e": 8.8
+    },
+    {
+     "w": "em",
+     "s": 9.2,
+     "e": 9.28
+    },
+    {
+     "w": "canais",
+     "s": 9.36,
+     "e": 9.6
+    },
+    {
+     "w": "pequenos",
+     "s": 9.68,
+     "e": 10.16
+    },
+    {
+     "w": "de",
+     "s": 10.2,
+     "e": 10.24
+    },
+    {
+     "w": "música,",
+     "s": 10.32,
+     "e": 10.96
+    },
+    {
+     "w": "cerca",
+     "s": 11.08,
+     "e": 11.28
+    },
+    {
+     "w": "de",
+     "s": 11.36,
+     "e": 11.44
+    },
+    {
+     "w": "mil",
+     "s": 11.6,
+     "e": 11.76
+    },
+    {
+     "w": "e",
+     "s": 11.84,
+     "e": 11.92
+    },
+    {
+     "w": "cem",
+     "s": 12,
+     "e": 12.08
+    },
+    {
+     "w": "views",
+     "s": 12.16,
+     "e": 12.48
+    },
+    {
+     "w": "de",
+     "s": 12.52,
+     "e": 12.56
+    },
+    {
+     "w": "Short",
+     "s": 12.72,
+     "e": 13.12
+    },
+    {
+     "w": "valem",
+     "s": 13.28,
+     "e": 13.52
+    },
+    {
+     "w": "o",
+     "s": 13.6,
+     "e": 13.68
+    },
+    {
+     "w": "mesmo",
+     "s": 13.8,
+     "e": 14
+    },
+    {
+     "w": "que",
+     "s": 14.08,
+     "e": 14.16
+    },
+    {
+     "w": "mil",
+     "s": 14.32,
+     "e": 14.56
+    },
+    {
+     "w": "de",
+     "s": 14.6,
+     "e": 14.64
+    },
+    {
+     "w": "vídeo",
+     "s": 14.72,
+     "e": 14.96
+    },
+    {
+     "w": "longo,",
+     "s": 15.08,
+     "e": 15.6
+    },
+    {
+     "w": "porque",
+     "s": 15.68,
+     "e": 15.84
+    },
+    {
+     "w": "o",
+     "s": 15.867,
+     "e": 15.893
+    },
+    {
+     "w": "YouTube",
+     "s": 15.92,
+     "e": 16.32
+    },
+    {
+     "w": "paga",
+     "s": 16.48,
+     "e": 16.72
+    },
+    {
+     "w": "os",
+     "s": 16.8,
+     "e": 16.88
+    },
+    {
+     "w": "donos",
+     "s": 16.96,
+     "e": 17.2
+    },
+    {
+     "w": "dos",
+     "s": 17.28,
+     "e": 17.36
+    },
+    {
+     "w": "direitos",
+     "s": 17.44,
+     "e": 17.84
+    },
+    {
+     "w": "das",
+     "s": 17.92,
+     "e": 18.08
+    },
+    {
+     "w": "músicas.",
+     "s": 18.16,
+     "e": 18.72
+    },
+    {
+     "w": "Música",
+     "s": 19.2,
+     "e": 19.52
+    },
+    {
+     "w": "também",
+     "s": 19.6,
+     "e": 19.84
+    },
+    {
+     "w": "aparece",
+     "s": 19.92,
+     "e": 20.4
+    },
+    {
+     "w": "entre",
+     "s": 20.48,
+     "e": 20.56
+    },
+    {
+     "w": "os",
+     "s": 20.64,
+     "e": 20.72
+    },
+    {
+     "w": "nichos",
+     "s": 20.76,
+     "e": 21.12
+    },
+    {
+     "w": "dos",
+     "s": 21.2,
+     "e": 21.28
+    },
+    {
+     "w": "canais",
+     "s": 21.36,
+     "e": 21.68
+    },
+    {
+     "w": "que",
+     "s": 21.8,
+     "e": 21.92
+    },
+    {
+     "w": "mais",
+     "s": 22,
+     "e": 22.16
+    },
+    {
+     "w": "ganharam",
+     "s": 22.24,
+     "e": 22.72
+    },
+    {
+     "w": "na",
+     "s": 22.8,
+     "e": 22.88
+    },
+    {
+     "w": "amostra",
+     "s": 23,
+     "e": 23.28
+    },
+    {
+     "w": "da",
+     "s": 23.36,
+     "e": 23.44
+    },
+    {
+     "w": "AIR.",
+     "s": 23.6,
+     "e": 24.4
+    }
+   ],
+   "startFrame": 4057,
+   "endFrame": 4797
+  },
+  {
+   "id": "C08",
+   "tipo": "cta",
+   "pantera": false,
+   "fala": "Antes do número cinco, um pedido rápido: deixa o like e se inscreve no canal. Isso ajuda demais a trazer mais vídeos como esse. Vamos lá!",
+   "dados": {
+    "bg": "pexels/pessoa-comemorando-2.mp4",
+    "like": {
+     "ao": "like",
+     "em": 91
+    },
+    "sub": {
+     "ao": "inscreve",
+     "em": 112
+    },
+    "sub2": "nichos com número real",
+    "bgDur": 13
+   },
+   "words": [
+    {
+     "w": "Antes",
+     "s": 0,
+     "e": 0.32
+    },
+    {
+     "w": "do",
+     "s": 0.36,
+     "e": 0.4
+    },
+    {
+     "w": "número",
+     "s": 0.48,
+     "e": 0.8
+    },
+    {
+     "w": "cinco,",
+     "s": 0.88,
+     "e": 1.36
+    },
+    {
+     "w": "um",
+     "s": 1.4,
+     "e": 1.44
+    },
+    {
+     "w": "pedido",
+     "s": 1.52,
+     "e": 1.76
+    },
+    {
+     "w": "rápido:",
+     "s": 1.84,
+     "e": 2.64
+    },
+    {
+     "w": "deixa",
+     "s": 2.72,
+     "e": 2.88
+    },
+    {
+     "w": "o",
+     "s": 2.96,
+     "e": 3
+    },
+    {
+     "w": "like",
+     "s": 3.04,
+     "e": 3.36
+    },
+    {
+     "w": "e",
+     "s": 3.44,
+     "e": 3.52
+    },
+    {
+     "w": "se",
+     "s": 3.56,
+     "e": 3.6
+    },
+    {
+     "w": "inscreve",
+     "s": 3.72,
+     "e": 4.08
+    },
+    {
+     "w": "no",
+     "s": 4.16,
+     "e": 4.24
+    },
+    {
+     "w": "canal.",
+     "s": 4.32,
+     "e": 4.88
+    },
+    {
+     "w": "Isso",
+     "s": 4.92,
+     "e": 5.04
+    },
+    {
+     "w": "ajuda",
+     "s": 5.12,
+     "e": 5.36
+    },
+    {
+     "w": "demais",
+     "s": 5.44,
+     "e": 5.92
+    },
+    {
+     "w": "a",
+     "s": 5.96,
+     "e": 6
+    },
+    {
+     "w": "trazer",
+     "s": 6.04,
+     "e": 6.4
+    },
+    {
+     "w": "mais",
+     "s": 6.48,
+     "e": 6.72
+    },
+    {
+     "w": "vídeos",
+     "s": 6.8,
+     "e": 7.04
+    },
+    {
+     "w": "como",
+     "s": 7.16,
+     "e": 7.28
+    },
+    {
+     "w": "esse.",
+     "s": 7.44,
+     "e": 7.92
+    },
+    {
+     "w": "Vamos",
+     "s": 8,
+     "e": 8.16
+    },
+    {
+     "w": "lá!",
+     "s": 8.24,
+     "e": 8.56
+    }
+   ],
+   "startFrame": 4797,
+   "endFrame": 5062
+  },
+  {
+   "id": "C09",
+   "tipo": "ranking-nicho",
+   "pantera": false,
+   "fala": "Número cinco: programação. Na categoria de tecnologia, a AIR mediu dois dólares e trinta e três por mil visualizações, e só trinta e quatro por cento das views mostraram anúncio. Por isso o dinheiro por view fica abaixo do que as estimativas prometem. O vidIQ dá nota cinquenta e três, procura sessenta e dois e concorrência quarenta e nove, a menor entre os três nichos de tecnologia.",
+   "dados": {
+    "n": 5,
+    "nome": "Programação",
+    "bg": "pexels/tela-analytics-2.mp4",
+    "telas": [
+     {
+      "ao": "Número",
+      "tipo": "print",
+      "arq": "air-tabela-nichos-c.png",
+      "w": 760,
+      "h": 690,
+      "z": 1.6,
+      "vx": 0,
+      "vy": 265,
+      "url": "air.io  ›  YouTube monetization statistics 2026",
+      "destaques": [
+       {
+        "ao": "Número",
+        "x": 0,
+        "y": 392,
+        "w": 760,
+        "h": 48,
+        "em": 0
+       }
+      ],
+      "em": 0
+     },
+     {
+      "ao": "vidIQ",
+      "tipo": "print",
+      "arq": "vidiq-programacao.png",
+      "w": 1920,
+      "h": 1080,
+      "z": 2.6,
+      "vx": 960,
+      "vy": 180,
+      "url": "vidiq.com/youtube-niches/programming",
+      "destaques": [
+       {
+        "x": 1050,
+        "y": 270,
+        "w": 195,
+        "h": 90,
+        "ao": "cinquenta",
+        "em": 533
+       },
+       {
+        "x": 1048,
+        "y": 415,
+        "w": 445,
+        "h": 34,
+        "ao": "procura",
+        "em": 574
+       },
+       {
+        "x": 1048,
+        "y": 448,
+        "w": 445,
+        "h": 34,
+        "ao": "quarenta",
+        "em": 641
+       }
+      ],
+      "em": 502
+     }
+    ],
+    "cards": [
+     {
+      "ao": "dólares",
+      "t": "US$ 2,33",
+      "sub": "por mil views · AIR",
+      "em": 175
+     },
+     {
+      "ao": "quatro",
+      "t": "34%",
+      "sub": "das views com anúncio · AIR",
+      "em": 294
+     },
+     {
+      "ao": "cinquenta",
+      "t": "53/100",
+      "sub": "nota de viabilidade · vidIQ",
+      "cor": "azul",
+      "em": 533
+     }
+    ],
+    "pilula": {
+     "ao": "menor",
+     "txt": "Menor concorrência da tecnologia",
+     "em": 677
+    },
+    "bgDur": 11
+   },
+   "words": [
+    {
+     "w": "Número",
+     "s": 0,
+     "e": 0.32
+    },
+    {
+     "w": "cinco:",
+     "s": 0.4,
+     "e": 0.8
+    },
+    {
+     "w": "programação.",
+     "s": 1.12,
+     "e": 2
+    },
+    {
+     "w": "Na",
+     "s": 2.48,
+     "e": 2.56
+    },
+    {
+     "w": "categoria",
+     "s": 2.64,
+     "e": 3.04
+    },
+    {
+     "w": "de",
+     "s": 3.08,
+     "e": 3.12
+    },
+    {
+     "w": "tecnologia,",
+     "s": 3.2,
+     "e": 4.16
+    },
+    {
+     "w": "a",
+     "s": 4.2,
+     "e": 4.24
+    },
+    {
+     "w": "AIR",
+     "s": 4.4,
+     "e": 4.96
+    },
+    {
+     "w": "mediu",
+     "s": 5.04,
+     "e": 5.44
+    },
+    {
+     "w": "dois",
+     "s": 5.52,
+     "e": 5.76
+    },
+    {
+     "w": "dólares",
+     "s": 5.84,
+     "e": 6.24
+    },
+    {
+     "w": "e",
+     "s": 6.32,
+     "e": 6.4
+    },
+    {
+     "w": "trinta",
+     "s": 6.48,
+     "e": 6.72
+    },
+    {
+     "w": "e",
+     "s": 6.8,
+     "e": 6.88
+    },
+    {
+     "w": "três",
+     "s": 6.92,
+     "e": 7.04
+    },
+    {
+     "w": "por",
+     "s": 7.2,
+     "e": 7.36
+    },
+    {
+     "w": "mil",
+     "s": 7.52,
+     "e": 7.6
+    },
+    {
+     "w": "visualizações,",
+     "s": 7.68,
+     "e": 8.88
+    },
+    {
+     "w": "e",
+     "s": 8.96,
+     "e": 9.04
+    },
+    {
+     "w": "só",
+     "s": 9.08,
+     "e": 9.2
+    },
+    {
+     "w": "trinta",
+     "s": 9.36,
+     "e": 9.68
+    },
+    {
+     "w": "e",
+     "s": 9.72,
+     "e": 9.76
+    },
+    {
+     "w": "quatro",
+     "s": 9.8,
+     "e": 10
+    },
+    {
+     "w": "por",
+     "s": 10.08,
+     "e": 10.24
+    },
+    {
+     "w": "cento",
+     "s": 10.32,
+     "e": 10.44
+    },
+    {
+     "w": "das",
+     "s": 10.48,
+     "e": 10.72
+    },
+    {
+     "w": "views",
+     "s": 10.88,
+     "e": 11.04
+    },
+    {
+     "w": "mostraram",
+     "s": 11.12,
+     "e": 11.52
+    },
+    {
+     "w": "anúncio.",
+     "s": 11.6,
+     "e": 12.16
+    },
+    {
+     "w": "Por",
+     "s": 12.56,
+     "e": 12.64
+    },
+    {
+     "w": "isso",
+     "s": 12.72,
+     "e": 12.96
+    },
+    {
+     "w": "o",
+     "s": 13.04,
+     "e": 13.12
+    },
+    {
+     "w": "dinheiro",
+     "s": 13.2,
+     "e": 13.44
+    },
+    {
+     "w": "por",
+     "s": 13.52,
+     "e": 13.6
+    },
+    {
+     "w": "view",
+     "s": 13.68,
+     "e": 13.92
+    },
+    {
+     "w": "fica",
+     "s": 13.96,
+     "e": 14.16
+    },
+    {
+     "w": "abaixo",
+     "s": 14.32,
+     "e": 14.64
+    },
+    {
+     "w": "do",
+     "s": 14.68,
+     "e": 14.72
+    },
+    {
+     "w": "que",
+     "s": 14.8,
+     "e": 14.853
+    },
+    {
+     "w": "as",
+     "s": 14.907,
+     "e": 14.96
+    },
+    {
+     "w": "estimativas",
+     "s": 15.04,
+     "e": 15.52
+    },
+    {
+     "w": "prometem.",
+     "s": 15.6,
+     "e": 16.24
+    },
+    {
+     "w": "O",
+     "s": 16.64,
+     "e": 16.68
+    },
+    {
+     "w": "vidIQ",
+     "s": 16.72,
+     "e": 17.28
+    },
+    {
+     "w": "dá",
+     "s": 17.32,
+     "e": 17.44
+    },
+    {
+     "w": "nota",
+     "s": 17.56,
+     "e": 17.68
+    },
+    {
+     "w": "cinquenta",
+     "s": 17.76,
+     "e": 18.24
+    },
+    {
+     "w": "e",
+     "s": 18.32,
+     "e": 18.4
+    },
+    {
+     "w": "três,",
+     "s": 18.48,
+     "e": 19.04
+    },
+    {
+     "w": "procura",
+     "s": 19.12,
+     "e": 19.36
+    },
+    {
+     "w": "sessenta",
+     "s": 19.44,
+     "e": 19.84
+    },
+    {
+     "w": "e",
+     "s": 19.92,
+     "e": 20
+    },
+    {
+     "w": "dois",
+     "s": 20.08,
+     "e": 20.36
+    },
+    {
+     "w": "e",
+     "s": 20.56,
+     "e": 20.64
+    },
+    {
+     "w": "concorrência",
+     "s": 20.72,
+     "e": 21.28
+    },
+    {
+     "w": "quarenta",
+     "s": 21.36,
+     "e": 21.72
+    },
+    {
+     "w": "e",
+     "s": 21.76,
+     "e": 21.84
+    },
+    {
+     "w": "nove,",
+     "s": 21.88,
+     "e": 22.48
+    },
+    {
+     "w": "a",
+     "s": 22.507,
+     "e": 22.533
+    },
+    {
+     "w": "menor",
+     "s": 22.56,
+     "e": 22.96
+    },
+    {
+     "w": "entre",
+     "s": 23.08,
+     "e": 23.2
+    },
+    {
+     "w": "os",
+     "s": 23.28,
+     "e": 23.36
+    },
+    {
+     "w": "três",
+     "s": 23.44,
+     "e": 23.6
+    },
+    {
+     "w": "nichos",
+     "s": 23.68,
+     "e": 24
+    },
+    {
+     "w": "de",
+     "s": 24.04,
+     "e": 24.08
+    },
+    {
+     "w": "tecnologia.",
+     "s": 24.16,
+     "e": 25.12
+    }
+   ],
+   "startFrame": 5062,
+   "endFrame": 5824
+  },
+  {
+   "id": "C10",
+   "tipo": "ranking-nicho",
+   "pantera": false,
+   "fala": "Número quatro: ferramentas de IA. Mesma categoria de tecnologia, mesmos dois dólares e trinta e três. Mas olha a procura: setenta e nove de cem, segundo o vidIQ, e a busca por ai tools marca cem de cem. A nota é cinquenta e dois, porque a concorrência também é alta: cinquenta e oito. Entre os canais de exemplo do vidIQ estão o Liqui AI e o Ryan Collins, com mais de quatrocentos mil inscritos cada.",
+   "dados": {
+    "n": 4,
+    "nome": "Ferramentas de IA",
+    "bg": "pexels/estudio-microfone-1.mp4",
+    "telas": [
+     {
+      "ao": "Número",
+      "tipo": "print",
+      "arq": "vidiq-ia.png",
+      "w": 1920,
+      "h": 1080,
+      "z": 2.6,
+      "vx": 960,
+      "vy": 180,
+      "url": "vidiq.com/youtube-niches/ai-tools",
+      "destaques": [
+       {
+        "x": 1048,
+        "y": 415,
+        "w": 445,
+        "h": 34,
+        "ao": "setenta",
+        "em": 264
+       },
+       {
+        "x": 1050,
+        "y": 270,
+        "w": 195,
+        "h": 90,
+        "ao": "cinquenta",
+        "em": 468
+       },
+       {
+        "x": 1048,
+        "y": 448,
+        "w": 445,
+        "h": 34,
+        "ao": "cinquenta#2",
+        "em": 560
+       }
+      ],
+      "em": 0
+     },
+     {
+      "ao": "Liqui",
+      "tipo": "clipe",
+      "arq": "clipes/canal-liqui-ai.mp4",
+      "rotulo": "Liqui AI · 428 mil inscritos",
+      "url": "youtube.com",
+      "frames": 120,
+      "em": 670
+     }
+    ],
+    "cards": [
+     {
+      "ao": "setenta",
+      "t": "79/100",
+      "sub": "procura · vidIQ",
+      "cor": "azul",
+      "em": 264
+     },
+     {
+      "ao": "cinquenta",
+      "t": "52/100",
+      "sub": "nota de viabilidade · vidIQ",
+      "cor": "azul",
+      "em": 468
+     },
+     {
+      "ao": "cinquenta#2",
+      "t": "58/100",
+      "sub": "concorrência · vidIQ",
+      "cor": "azul",
+      "em": 560
+     }
+    ],
+    "pilula": {
+     "ao": "busca",
+     "txt": "ai tools: procura 100/100",
+     "em": 353
+    },
+    "bgDur": 20
+   },
+   "words": [
+    {
+     "w": "Número",
+     "s": 0,
+     "e": 0.32
+    },
+    {
+     "w": "quatro:",
+     "s": 0.4,
+     "e": 1.12
+    },
+    {
+     "w": "ferramentas",
+     "s": 1.16,
+     "e": 1.84
+    },
+    {
+     "w": "de",
+     "s": 1.92,
+     "e": 2
+    },
+    {
+     "w": "IA.",
+     "s": 2.16,
+     "e": 2.64
+    },
+    {
+     "w": "Mesma",
+     "s": 3.04,
+     "e": 3.28
+    },
+    {
+     "w": "categoria",
+     "s": 3.36,
+     "e": 3.76
+    },
+    {
+     "w": "de",
+     "s": 3.8,
+     "e": 3.84
+    },
+    {
+     "w": "tecnologia,",
+     "s": 3.92,
+     "e": 4.96
+    },
+    {
+     "w": "mesmos",
+     "s": 5.04,
+     "e": 5.44
+    },
+    {
+     "w": "dois",
+     "s": 5.52,
+     "e": 5.68
+    },
+    {
+     "w": "dólares",
+     "s": 5.84,
+     "e": 6.16
+    },
+    {
+     "w": "e",
+     "s": 6.24,
+     "e": 6.32
+    },
+    {
+     "w": "trinta",
+     "s": 6.373,
+     "e": 6.48
+    },
+    {
+     "w": "e",
+     "s": 6.56,
+     "e": 6.64
+    },
+    {
+     "w": "três.",
+     "s": 6.72,
+     "e": 7.24
+    },
+    {
+     "w": "Mas",
+     "s": 7.44,
+     "e": 7.6
+    },
+    {
+     "w": "olha",
+     "s": 7.64,
+     "e": 7.707
+    },
+    {
+     "w": "a",
+     "s": 7.733,
+     "e": 7.76
+    },
+    {
+     "w": "procura:",
+     "s": 7.84,
+     "e": 8.64
+    },
+    {
+     "w": "setenta",
+     "s": 8.8,
+     "e": 9.2
+    },
+    {
+     "w": "e",
+     "s": 9.24,
+     "e": 9.28
+    },
+    {
+     "w": "nove",
+     "s": 9.36,
+     "e": 9.52
+    },
+    {
+     "w": "de",
+     "s": 9.6,
+     "e": 9.84
+    },
+    {
+     "w": "cem,",
+     "s": 9.96,
+     "e": 10.24
+    },
+    {
+     "w": "segundo",
+     "s": 10.32,
+     "e": 10.56
+    },
+    {
+     "w": "o",
+     "s": 10.587,
+     "e": 10.613
+    },
+    {
+     "w": "vidIQ,",
+     "s": 10.64,
+     "e": 11.28
+    },
+    {
+     "w": "e",
+     "s": 11.6,
+     "e": 11.64
+    },
+    {
+     "w": "a",
+     "s": 11.68,
+     "e": 11.72
+    },
+    {
+     "w": "busca",
+     "s": 11.76,
+     "e": 12.08
+    },
+    {
+     "w": "por",
+     "s": 12.16,
+     "e": 12.32
+    },
+    {
+     "w": "ai",
+     "s": 12.4,
+     "e": 12.72
+    },
+    {
+     "w": "tools",
+     "s": 12.8,
+     "e": 13.2
+    },
+    {
+     "w": "marca",
+     "s": 13.28,
+     "e": 13.6
+    },
+    {
+     "w": "cem",
+     "s": 13.76,
+     "e": 14
+    },
+    {
+     "w": "de",
+     "s": 14.08,
+     "e": 14.32
+    },
+    {
+     "w": "cem.",
+     "s": 14.44,
+     "e": 15.04
+    },
+    {
+     "w": "A",
+     "s": 15.12,
+     "e": 15.16
+    },
+    {
+     "w": "nota",
+     "s": 15.2,
+     "e": 15.44
+    },
+    {
+     "w": "é",
+     "s": 15.48,
+     "e": 15.52
+    },
+    {
+     "w": "cinquenta",
+     "s": 15.6,
+     "e": 16
+    },
+    {
+     "w": "e",
+     "s": 16.08,
+     "e": 16.16
+    },
+    {
+     "w": "dois,",
+     "s": 16.2,
+     "e": 16.56
+    },
+    {
+     "w": "porque",
+     "s": 16.64,
+     "e": 16.8
+    },
+    {
+     "w": "a",
+     "s": 16.84,
+     "e": 16.88
+    },
+    {
+     "w": "concorrência",
+     "s": 16.96,
+     "e": 17.36
+    },
+    {
+     "w": "também",
+     "s": 17.52,
+     "e": 17.84
+    },
+    {
+     "w": "é",
+     "s": 17.92,
+     "e": 18
+    },
+    {
+     "w": "alta:",
+     "s": 18.16,
+     "e": 18.56
+    },
+    {
+     "w": "cinquenta",
+     "s": 18.68,
+     "e": 19.04
+    },
+    {
+     "w": "e",
+     "s": 19.08,
+     "e": 19.12
+    },
+    {
+     "w": "oito.",
+     "s": 19.2,
+     "e": 20
+    },
+    {
+     "w": "Entre",
+     "s": 20.08,
+     "e": 20.16
+    },
+    {
+     "w": "os",
+     "s": 20.24,
+     "e": 20.32
+    },
+    {
+     "w": "canais",
+     "s": 20.4,
+     "e": 20.64
+    },
+    {
+     "w": "de",
+     "s": 20.693,
+     "e": 20.747
+    },
+    {
+     "w": "exemplo",
+     "s": 20.8,
+     "e": 21.12
+    },
+    {
+     "w": "do",
+     "s": 21.2,
+     "e": 21.24
+    },
+    {
+     "w": "vidIQ",
+     "s": 21.28,
+     "e": 21.84
+    },
+    {
+     "w": "estão",
+     "s": 21.96,
+     "e": 22.16
+    },
+    {
+     "w": "o",
+     "s": 22.2,
+     "e": 22.24
+    },
+    {
+     "w": "Liqui",
+     "s": 22.32,
+     "e": 22.64
+    },
+    {
+     "w": "AI",
+     "s": 22.72,
+     "e": 23.12
+    },
+    {
+     "w": "e",
+     "s": 23.2,
+     "e": 23.24
+    },
+    {
+     "w": "o",
+     "s": 23.28,
+     "e": 23.36
+    },
+    {
+     "w": "Ryan",
+     "s": 23.52,
+     "e": 23.68
+    },
+    {
+     "w": "Collins,",
+     "s": 23.76,
+     "e": 24.28
+    },
+    {
+     "w": "com",
+     "s": 24.32,
+     "e": 24.4
+    },
+    {
+     "w": "mais",
+     "s": 24.48,
+     "e": 24.64
+    },
+    {
+     "w": "de",
+     "s": 24.68,
+     "e": 24.72
+    },
+    {
+     "w": "quatrocentos",
+     "s": 24.8,
+     "e": 25.52
+    },
+    {
+     "w": "mil",
+     "s": 25.68,
+     "e": 25.76
+    },
+    {
+     "w": "inscritos",
+     "s": 25.84,
+     "e": 26.32
+    },
+    {
+     "w": "cada.",
+     "s": 26.4,
+     "e": 26.96
+    }
+   ],
+   "startFrame": 5824,
+   "endFrame": 6641
+  },
+  {
+   "id": "C11",
+   "tipo": "ranking-nicho",
+   "pantera": false,
+   "fala": "Número três: edição de vídeo. Mesma categoria de tecnologia, dois dólares e trinta e três por mil visualizações. Aqui está a maior procura de todos os nichos que eu medi: oitenta e cinco de cem, segundo o vidIQ, e o maior potencial de crescimento: setenta e um. A nota é cinquenta e oito, a segunda maior da lista. Entre os canais de exemplo está o Nihaal Edits, com um milhão de inscritos.",
+   "dados": {
+    "n": 3,
+    "nome": "Edição de vídeo",
+    "bg": "pexels/editando-video-1.mp4",
+    "telas": [
+     {
+      "ao": "Número",
+      "tipo": "print",
+      "arq": "vidiq-edicao.png",
+      "w": 1920,
+      "h": 1080,
+      "z": 2.6,
+      "vx": 960,
+      "vy": 180,
+      "url": "vidiq.com/youtube-niches/video-editing",
+      "destaques": [
+       {
+        "x": 1048,
+        "y": 415,
+        "w": 445,
+        "h": 34,
+        "ao": "oitenta",
+        "em": 360
+       },
+       {
+        "x": 1048,
+        "y": 481,
+        "w": 445,
+        "h": 34,
+        "ao": "setenta",
+        "em": 509
+       },
+       {
+        "x": 1050,
+        "y": 270,
+        "w": 195,
+        "h": 90,
+        "ao": "cinquenta",
+        "em": 564
+       }
+      ],
+      "em": 0
+     },
+     {
+      "ao": "Nihaal",
+      "tipo": "clipe",
+      "arq": "clipes/canal-nihaal-edits.mp4",
+      "rotulo": "Nihaal Edits · 1 mi de inscritos",
+      "url": "youtube.com",
+      "frames": 120,
+      "em": 703
+     }
+    ],
+    "cards": [
+     {
+      "ao": "oitenta",
+      "t": "85/100",
+      "sub": "a maior procura · vidIQ",
+      "cor": "azul",
+      "em": 360
+     },
+     {
+      "ao": "setenta",
+      "t": "71/100",
+      "sub": "crescimento · vidIQ",
+      "cor": "azul",
+      "em": 509
+     },
+     {
+      "ao": "cinquenta",
+      "t": "58/100",
+      "sub": "a segunda maior nota · vidIQ",
+      "cor": "azul",
+      "em": 564
+     }
+    ],
+    "pilula": {
+     "ao": "maior",
+     "txt": "A maior procura da lista",
+     "em": 271
+    },
+    "bgDur": 15
+   },
+   "words": [
+    {
+     "w": "Número",
+     "s": 0,
+     "e": 0.32
+    },
+    {
+     "w": "três:",
+     "s": 0.4,
+     "e": 0.88
+    },
+    {
+     "w": "edição",
+     "s": 1.2,
+     "e": 1.6
+    },
+    {
+     "w": "de",
+     "s": 1.68,
+     "e": 1.84
+    },
+    {
+     "w": "vídeo.",
+     "s": 1.96,
+     "e": 2.32
+    },
+    {
+     "w": "Mesma",
+     "s": 2.72,
+     "e": 2.96
+    },
+    {
+     "w": "categoria",
+     "s": 3.04,
+     "e": 3.52
+    },
+    {
+     "w": "de",
+     "s": 3.56,
+     "e": 3.6
+    },
+    {
+     "w": "tecnologia,",
+     "s": 3.68,
+     "e": 4.64
+    },
+    {
+     "w": "dois",
+     "s": 4.72,
+     "e": 4.88
+    },
+    {
+     "w": "dólares",
+     "s": 5.04,
+     "e": 5.36
+    },
+    {
+     "w": "e",
+     "s": 5.44,
+     "e": 5.52
+    },
+    {
+     "w": "trinta",
+     "s": 5.6,
+     "e": 5.84
+    },
+    {
+     "w": "e",
+     "s": 5.92,
+     "e": 6
+    },
+    {
+     "w": "três",
+     "s": 6.04,
+     "e": 6.16
+    },
+    {
+     "w": "por",
+     "s": 6.4,
+     "e": 6.56
+    },
+    {
+     "w": "mil",
+     "s": 6.72,
+     "e": 6.88
+    },
+    {
+     "w": "visualizações.",
+     "s": 7.04,
+     "e": 8.08
+    },
+    {
+     "w": "Aqui",
+     "s": 8.32,
+     "e": 8.56
+    },
+    {
+     "w": "está",
+     "s": 8.64,
+     "e": 8.907
+    },
+    {
+     "w": "a",
+     "s": 8.933,
+     "e": 8.96
+    },
+    {
+     "w": "maior",
+     "s": 9.04,
+     "e": 9.36
+    },
+    {
+     "w": "procura",
+     "s": 9.44,
+     "e": 9.92
+    },
+    {
+     "w": "de",
+     "s": 10.04,
+     "e": 10.16
+    },
+    {
+     "w": "todos",
+     "s": 10.32,
+     "e": 10.48
+    },
+    {
+     "w": "os",
+     "s": 10.56,
+     "e": 10.64
+    },
+    {
+     "w": "nichos",
+     "s": 10.72,
+     "e": 10.96
+    },
+    {
+     "w": "que",
+     "s": 11.04,
+     "e": 11.067
+    },
+    {
+     "w": "eu",
+     "s": 11.093,
+     "e": 11.12
+    },
+    {
+     "w": "medi:",
+     "s": 11.32,
+     "e": 11.84
+    },
+    {
+     "w": "oitenta",
+     "s": 12,
+     "e": 12.4
+    },
+    {
+     "w": "e",
+     "s": 12.48,
+     "e": 12.56
+    },
+    {
+     "w": "cinco",
+     "s": 12.64,
+     "e": 12.8
+    },
+    {
+     "w": "de",
+     "s": 12.88,
+     "e": 13.12
+    },
+    {
+     "w": "cem,",
+     "s": 13.24,
+     "e": 13.52
+    },
+    {
+     "w": "segundo",
+     "s": 13.6,
+     "e": 13.84
+    },
+    {
+     "w": "o",
+     "s": 13.88,
+     "e": 13.92
+    },
+    {
+     "w": "vidIQ,",
+     "s": 14,
+     "e": 14.88
+    },
+    {
+     "w": "e",
+     "s": 14.92,
+     "e": 14.96
+    },
+    {
+     "w": "o",
+     "s": 15,
+     "e": 15.04
+    },
+    {
+     "w": "maior",
+     "s": 15.12,
+     "e": 15.36
+    },
+    {
+     "w": "potencial",
+     "s": 15.44,
+     "e": 15.92
+    },
+    {
+     "w": "de",
+     "s": 16,
+     "e": 16.04
+    },
+    {
+     "w": "crescimento:",
+     "s": 16.08,
+     "e": 16.88
+    },
+    {
+     "w": "setenta",
+     "s": 16.96,
+     "e": 17.44
+    },
+    {
+     "w": "e",
+     "s": 17.52,
+     "e": 17.56
+    },
+    {
+     "w": "um.",
+     "s": 17.6,
+     "e": 18.16
+    },
+    {
+     "w": "A",
+     "s": 18.2,
+     "e": 18.24
+    },
+    {
+     "w": "nota",
+     "s": 18.32,
+     "e": 18.64
+    },
+    {
+     "w": "é",
+     "s": 18.68,
+     "e": 18.72
+    },
+    {
+     "w": "cinquenta",
+     "s": 18.8,
+     "e": 19.28
+    },
+    {
+     "w": "e",
+     "s": 19.32,
+     "e": 19.36
+    },
+    {
+     "w": "oito,",
+     "s": 19.44,
+     "e": 19.92
+    },
+    {
+     "w": "a",
+     "s": 19.96,
+     "e": 20
+    },
+    {
+     "w": "segunda",
+     "s": 20.08,
+     "e": 20.4
+    },
+    {
+     "w": "maior",
+     "s": 20.48,
+     "e": 20.72
+    },
+    {
+     "w": "da",
+     "s": 20.8,
+     "e": 20.88
+    },
+    {
+     "w": "lista.",
+     "s": 21.08,
+     "e": 21.52
+    },
+    {
+     "w": "Entre",
+     "s": 21.76,
+     "e": 21.92
+    },
+    {
+     "w": "os",
+     "s": 22,
+     "e": 22.08
+    },
+    {
+     "w": "canais",
+     "s": 22.16,
+     "e": 22.4
+    },
+    {
+     "w": "de",
+     "s": 22.44,
+     "e": 22.48
+    },
+    {
+     "w": "exemplo",
+     "s": 22.56,
+     "e": 22.96
+    },
+    {
+     "w": "está",
+     "s": 23.08,
+     "e": 23.28
+    },
+    {
+     "w": "o",
+     "s": 23.32,
+     "e": 23.36
+    },
+    {
+     "w": "Nihaal",
+     "s": 23.44,
+     "e": 23.84
+    },
+    {
+     "w": "Edits,",
+     "s": 23.92,
+     "e": 24.48
+    },
+    {
+     "w": "com",
+     "s": 24.56,
+     "e": 24.64
+    },
+    {
+     "w": "um",
+     "s": 24.8,
+     "e": 24.88
+    },
+    {
+     "w": "milhão",
+     "s": 24.96,
+     "e": 25.28
+    },
+    {
+     "w": "de",
+     "s": 25.32,
+     "e": 25.36
+    },
+    {
+     "w": "inscritos.",
+     "s": 25.44,
+     "e": 26.32
+    }
+   ],
+   "startFrame": 6641,
+   "endFrame": 7438
+  },
+  {
+   "id": "C12",
+   "tipo": "ranking-nicho",
+   "pantera": false,
+   "fala": "Número dois: estilo de vida. Dois dólares e noventa e oito por mil visualizações, segundo a AIR. Olha esse detalhe: no estilo de vida, o canal pequeno, de dez mil a cem mil inscritos, ganhou mais por visualização do que o canal médio: três dólares e oitenta e dois contra dois dólares e quatro centavos.",
+   "dados": {
+    "n": 2,
+    "nome": "Estilo de vida",
+    "bg": "pexels/mesa-criador-1.jpg",
+    "telas": [
+     {
+      "ao": "Número",
+      "tipo": "print",
+      "arq": "air-tabela-nichos-c.png",
+      "w": 760,
+      "h": 690,
+      "z": 1.6,
+      "vx": 0,
+      "vy": 45,
+      "url": "air.io  ›  YouTube monetization statistics 2026",
+      "destaques": [
+       {
+        "ao": "Número",
+        "x": 0,
+        "y": 172,
+        "w": 760,
+        "h": 48,
+        "em": 0
+       }
+      ],
+      "em": 0
+     }
+    ],
+    "cards": [
+     {
+      "ao": "dólares",
+      "t": "US$ 2,98",
+      "sub": "por mil views · AIR",
+      "em": 89
+     },
+     {
+      "ao": "três",
+      "t": "US$ 3,82",
+      "sub": "canal pequeno · AIR",
+      "em": 480
+     },
+     {
+      "ao": "contra",
+      "t": "US$ 2,04",
+      "sub": "canal médio · AIR",
+      "em": 530
+     }
+    ],
+    "pilula": {
+     "ao": "pequeno",
+     "txt": "Aqui o canal pequeno ganhou mais",
+     "em": 300
+    }
+   },
+   "words": [
+    {
+     "w": "Número",
+     "s": 0,
+     "e": 0.32
+    },
+    {
+     "w": "dois:",
+     "s": 0.4,
+     "e": 1.12
+    },
+    {
+     "w": "estilo",
+     "s": 1.28,
+     "e": 1.6
+    },
+    {
+     "w": "de",
+     "s": 1.68,
+     "e": 1.76
+    },
+    {
+     "w": "vida.",
+     "s": 1.84,
+     "e": 2.24
+    },
+    {
+     "w": "Dois",
+     "s": 2.64,
+     "e": 2.8
+    },
+    {
+     "w": "dólares",
+     "s": 2.96,
+     "e": 3.36
+    },
+    {
+     "w": "e",
+     "s": 3.387,
+     "e": 3.413
+    },
+    {
+     "w": "noventa",
+     "s": 3.44,
+     "e": 3.76
+    },
+    {
+     "w": "e",
+     "s": 3.8,
+     "e": 3.84
+    },
+    {
+     "w": "oito",
+     "s": 3.92,
+     "e": 4.08
+    },
+    {
+     "w": "por",
+     "s": 4.24,
+     "e": 4.4
+    },
+    {
+     "w": "mil",
+     "s": 4.56,
+     "e": 4.72
+    },
+    {
+     "w": "visualizações,",
+     "s": 4.8,
+     "e": 5.84
+    },
+    {
+     "w": "segundo",
+     "s": 5.92,
+     "e": 6.16
+    },
+    {
+     "w": "a",
+     "s": 6.24,
+     "e": 6.32
+    },
+    {
+     "w": "AIR.",
+     "s": 6.44,
+     "e": 6.72
+    },
+    {
+     "w": "Olha",
+     "s": 7.2,
+     "e": 7.36
+    },
+    {
+     "w": "esse",
+     "s": 7.44,
+     "e": 7.52
+    },
+    {
+     "w": "detalhe:",
+     "s": 7.64,
+     "e": 8.48
+    },
+    {
+     "w": "no",
+     "s": 8.52,
+     "e": 8.56
+    },
+    {
+     "w": "estilo",
+     "s": 8.64,
+     "e": 8.88
+    },
+    {
+     "w": "de",
+     "s": 8.96,
+     "e": 9.04
+    },
+    {
+     "w": "vida,",
+     "s": 9.12,
+     "e": 9.52
+    },
+    {
+     "w": "o",
+     "s": 9.6,
+     "e": 9.64
+    },
+    {
+     "w": "canal",
+     "s": 9.68,
+     "e": 9.92
+    },
+    {
+     "w": "pequeno,",
+     "s": 10,
+     "e": 10.64
+    },
+    {
+     "w": "de",
+     "s": 10.68,
+     "e": 10.72
+    },
+    {
+     "w": "dez",
+     "s": 10.88,
+     "e": 11.12
+    },
+    {
+     "w": "mil",
+     "s": 11.28,
+     "e": 11.44
+    },
+    {
+     "w": "a",
+     "s": 11.52,
+     "e": 11.68
+    },
+    {
+     "w": "cem",
+     "s": 11.76,
+     "e": 11.84
+    },
+    {
+     "w": "mil",
+     "s": 12,
+     "e": 12.08
+    },
+    {
+     "w": "inscritos,",
+     "s": 12.16,
+     "e": 12.88
+    },
+    {
+     "w": "ganhou",
+     "s": 12.96,
+     "e": 13.28
+    },
+    {
+     "w": "mais",
+     "s": 13.36,
+     "e": 13.6
+    },
+    {
+     "w": "por",
+     "s": 13.68,
+     "e": 13.76
+    },
+    {
+     "w": "visualização",
+     "s": 13.84,
+     "e": 14.56
+    },
+    {
+     "w": "do",
+     "s": 14.64,
+     "e": 14.72
+    },
+    {
+     "w": "que",
+     "s": 14.747,
+     "e": 14.773
+    },
+    {
+     "w": "o",
+     "s": 14.8,
+     "e": 14.84
+    },
+    {
+     "w": "canal",
+     "s": 14.88,
+     "e": 15.12
+    },
+    {
+     "w": "médio:",
+     "s": 15.2,
+     "e": 15.92
+    },
+    {
+     "w": "três",
+     "s": 16,
+     "e": 16.16
+    },
+    {
+     "w": "dólares",
+     "s": 16.32,
+     "e": 16.64
+    },
+    {
+     "w": "e",
+     "s": 16.72,
+     "e": 16.76
+    },
+    {
+     "w": "oitenta",
+     "s": 16.8,
+     "e": 17.04
+    },
+    {
+     "w": "e",
+     "s": 17.12,
+     "e": 17.2
+    },
+    {
+     "w": "dois",
+     "s": 17.28,
+     "e": 17.52
+    },
+    {
+     "w": "contra",
+     "s": 17.68,
+     "e": 18
+    },
+    {
+     "w": "dois",
+     "s": 18.16,
+     "e": 18.32
+    },
+    {
+     "w": "dólares",
+     "s": 18.48,
+     "e": 18.8
+    },
+    {
+     "w": "e",
+     "s": 18.88,
+     "e": 19.04
+    },
+    {
+     "w": "quatro",
+     "s": 19.08,
+     "e": 19.28
+    },
+    {
+     "w": "centavos.",
+     "s": 19.36,
+     "e": 20.32
+    }
+   ],
+   "startFrame": 7438,
+   "endFrame": 8056
+  },
+  {
+   "id": "C13",
+   "tipo": "ranking-nicho",
+   "pantera": false,
+   "fala": "E o número um: educação e ciência. Dez dólares e vinte e dois por mil visualizações, segundo a AIR. É mais de três vezes o segundo colocado desta lista, o estilo de vida, e mais de quatro vezes a mediana geral, de dois dólares e trinta. Transporte e notícias ficaram de fora, porque a AIR mediu poucos canais neles. Agora o outro lado. No vidIQ, olhando ciência, a nota é cinquenta, a mais baixa da lista junto com culinária, e a concorrência é a mais alta: cinquenta e nove. Entre os canais de exemplo está o NileBlue, com mais de três milhões de inscritos.",
+   "dados": {
+    "n": 1,
+    "nome": "Educação e ciência",
+    "bg": "pexels/pensando-ideia-1.jpg",
+    "telas": [
+     {
+      "ao": "número",
+      "tipo": "print",
+      "arq": "air-tabela-nichos-c.png",
+      "w": 760,
+      "h": 690,
+      "z": 1.6,
+      "vx": 0,
+      "vy": 0,
+      "url": "air.io  ›  YouTube monetization statistics 2026",
+      "destaques": [
+       {
+        "ao": "número",
+        "x": 0,
+        "y": 74,
+        "w": 760,
+        "h": 48,
+        "em": 6
+       }
+      ],
+      "em": 6
+     },
+     {
+      "ao": "vidIQ",
+      "tipo": "print",
+      "arq": "vidiq-ciencia.png",
+      "w": 1920,
+      "h": 1080,
+      "z": 2.6,
+      "vx": 960,
+      "vy": 180,
+      "url": "vidiq.com/youtube-niches/science",
+      "destaques": [
+       {
+        "x": 1050,
+        "y": 270,
+        "w": 195,
+        "h": 90,
+        "ao": "cinquenta",
+        "em": 760
+       },
+       {
+        "x": 1048,
+        "y": 448,
+        "w": 445,
+        "h": 34,
+        "ao": "concorrência",
+        "em": 869
+       }
+      ],
+      "em": 690
+     },
+     {
+      "ao": "NileBlue",
+      "tipo": "clipe",
+      "arq": "clipes/canal-nileblue.mp4",
+      "rotulo": "NileBlue · 3,67 mi de inscritos",
+      "url": "youtube.com",
+      "frames": 120,
+      "em": 1014
+     }
+    ],
+    "cards": [
+     {
+      "ao": "dólares",
+      "t": "US$ 10,22",
+      "sub": "por mil views · AIR",
+      "em": 103
+     },
+     {
+      "ao": "cinquenta",
+      "t": "50/100",
+      "sub": "nota de viabilidade · vidIQ",
+      "cor": "azul",
+      "em": 760
+     },
+     {
+      "ao": "concorrência",
+      "t": "59/100",
+      "sub": "a maior concorrência · vidIQ",
+      "cor": "azul",
+      "em": 869
+     }
+    ],
+    "pilula": {
+     "ao": "três",
+     "txt": "Mais de 3x o segundo da lista",
+     "em": 247
+    }
+   },
+   "words": [
+    {
+     "w": "E",
+     "s": 0,
+     "e": 0.08
+    },
+    {
+     "w": "o",
+     "s": 0.12,
+     "e": 0.16
+    },
+    {
+     "w": "número",
+     "s": 0.2,
+     "e": 0.4
+    },
+    {
+     "w": "um:",
+     "s": 0.48,
+     "e": 1.04
+    },
+    {
+     "w": "educação",
+     "s": 1.12,
+     "e": 1.76
+    },
+    {
+     "w": "e",
+     "s": 1.92,
+     "e": 2
+    },
+    {
+     "w": "ciência.",
+     "s": 2.08,
+     "e": 2.88
+    },
+    {
+     "w": "Dez",
+     "s": 3.12,
+     "e": 3.36
+    },
+    {
+     "w": "dólares",
+     "s": 3.44,
+     "e": 3.84
+    },
+    {
+     "w": "e",
+     "s": 3.92,
+     "e": 3.96
+    },
+    {
+     "w": "vinte",
+     "s": 4,
+     "e": 4.16
+    },
+    {
+     "w": "e",
+     "s": 4.213,
+     "e": 4.267
+    },
+    {
+     "w": "dois",
+     "s": 4.32,
+     "e": 4.48
+    },
+    {
+     "w": "por",
+     "s": 4.64,
+     "e": 4.8
+    },
+    {
+     "w": "mil",
+     "s": 4.96,
+     "e": 5.12
+    },
+    {
+     "w": "visualizações,",
+     "s": 5.2,
+     "e": 6.16
+    },
+    {
+     "w": "segundo",
+     "s": 6.24,
+     "e": 6.48
+    },
+    {
+     "w": "a",
+     "s": 6.56,
+     "e": 6.64
+    },
+    {
+     "w": "AIR.",
+     "s": 6.68,
+     "e": 7.2
+    },
+    {
+     "w": "É",
+     "s": 7.68,
+     "e": 7.76
+    },
+    {
+     "w": "mais",
+     "s": 7.8,
+     "e": 7.92
+    },
+    {
+     "w": "de",
+     "s": 8,
+     "e": 8.16
+    },
+    {
+     "w": "três",
+     "s": 8.24,
+     "e": 8.48
+    },
+    {
+     "w": "vezes",
+     "s": 8.64,
+     "e": 8.96
+    },
+    {
+     "w": "o",
+     "s": 9,
+     "e": 9.04
+    },
+    {
+     "w": "segundo",
+     "s": 9.12,
+     "e": 9.44
+    },
+    {
+     "w": "colocado",
+     "s": 9.52,
+     "e": 10
+    },
+    {
+     "w": "desta",
+     "s": 10.12,
+     "e": 10.28
+    },
+    {
+     "w": "lista,",
+     "s": 10.32,
+     "e": 10.8
+    },
+    {
+     "w": "o",
+     "s": 10.84,
+     "e": 10.88
+    },
+    {
+     "w": "estilo",
+     "s": 10.96,
+     "e": 11.2
+    },
+    {
+     "w": "de",
+     "s": 11.24,
+     "e": 11.28
+    },
+    {
+     "w": "vida,",
+     "s": 11.36,
+     "e": 11.84
+    },
+    {
+     "w": "e",
+     "s": 12,
+     "e": 12.08
+    },
+    {
+     "w": "mais",
+     "s": 12.16,
+     "e": 12.32
+    },
+    {
+     "w": "de",
+     "s": 12.36,
+     "e": 12.4
+    },
+    {
+     "w": "quatro",
+     "s": 12.64,
+     "e": 12.96
+    },
+    {
+     "w": "vezes",
+     "s": 13.04,
+     "e": 13.36
+    },
+    {
+     "w": "a",
+     "s": 13.44,
+     "e": 13.48
+    },
+    {
+     "w": "mediana",
+     "s": 13.52,
+     "e": 13.92
+    },
+    {
+     "w": "geral,",
+     "s": 14.04,
+     "e": 14.48
+    },
+    {
+     "w": "de",
+     "s": 14.52,
+     "e": 14.56
+    },
+    {
+     "w": "dois",
+     "s": 14.72,
+     "e": 14.88
+    },
+    {
+     "w": "dólares",
+     "s": 15.04,
+     "e": 15.36
+    },
+    {
+     "w": "e",
+     "s": 15.44,
+     "e": 15.52
+    },
+    {
+     "w": "trinta.",
+     "s": 15.56,
+     "e": 16.4
+    },
+    {
+     "w": "Transporte",
+     "s": 16.48,
+     "e": 16.987
+    },
+    {
+     "w": "e",
+     "s": 17.013,
+     "e": 17.04
+    },
+    {
+     "w": "notícias",
+     "s": 17.16,
+     "e": 17.6
+    },
+    {
+     "w": "ficaram",
+     "s": 17.68,
+     "e": 17.92
+    },
+    {
+     "w": "de",
+     "s": 18,
+     "e": 18.08
+    },
+    {
+     "w": "fora,",
+     "s": 18.16,
+     "e": 18.64
+    },
+    {
+     "w": "porque",
+     "s": 18.72,
+     "e": 18.88
+    },
+    {
+     "w": "a",
+     "s": 18.92,
+     "e": 18.96
+    },
+    {
+     "w": "AIR",
+     "s": 19.04,
+     "e": 19.28
+    },
+    {
+     "w": "mediu",
+     "s": 19.4,
+     "e": 19.68
+    },
+    {
+     "w": "poucos",
+     "s": 19.72,
+     "e": 20
+    },
+    {
+     "w": "canais",
+     "s": 20.08,
+     "e": 20.48
+    },
+    {
+     "w": "neles.",
+     "s": 20.56,
+     "e": 21.16
+    },
+    {
+     "w": "Agora",
+     "s": 21.44,
+     "e": 21.707
+    },
+    {
+     "w": "o",
+     "s": 21.733,
+     "e": 21.76
+    },
+    {
+     "w": "outro",
+     "s": 21.84,
+     "e": 22.08
+    },
+    {
+     "w": "lado.",
+     "s": 22.12,
+     "e": 22.64
+    },
+    {
+     "w": "No",
+     "s": 22.8,
+     "e": 22.88
+    },
+    {
+     "w": "vidIQ,",
+     "s": 23,
+     "e": 23.68
+    },
+    {
+     "w": "olhando",
+     "s": 23.72,
+     "e": 24
+    },
+    {
+     "w": "ciência,",
+     "s": 24.08,
+     "e": 24.72
+    },
+    {
+     "w": "a",
+     "s": 24.76,
+     "e": 24.8
+    },
+    {
+     "w": "nota",
+     "s": 24.88,
+     "e": 25.04
+    },
+    {
+     "w": "é",
+     "s": 25.12,
+     "e": 25.2
+    },
+    {
+     "w": "cinquenta,",
+     "s": 25.32,
+     "e": 26.08
+    },
+    {
+     "w": "a",
+     "s": 26.12,
+     "e": 26.16
+    },
+    {
+     "w": "mais",
+     "s": 26.24,
+     "e": 26.48
+    },
+    {
+     "w": "baixa",
+     "s": 26.64,
+     "e": 26.88
+    },
+    {
+     "w": "da",
+     "s": 26.96,
+     "e": 27.04
+    },
+    {
+     "w": "lista",
+     "s": 27.2,
+     "e": 27.36
+    },
+    {
+     "w": "junto",
+     "s": 27.52,
+     "e": 27.68
+    },
+    {
+     "w": "com",
+     "s": 27.76,
+     "e": 27.84
+    },
+    {
+     "w": "culinária,",
+     "s": 27.92,
+     "e": 28.8
+    },
+    {
+     "w": "e",
+     "s": 28.84,
+     "e": 28.88
+    },
+    {
+     "w": "a",
+     "s": 28.907,
+     "e": 28.933
+    },
+    {
+     "w": "concorrência",
+     "s": 28.96,
+     "e": 29.6
+    },
+    {
+     "w": "é",
+     "s": 29.68,
+     "e": 29.707
+    },
+    {
+     "w": "a",
+     "s": 29.733,
+     "e": 29.76
+    },
+    {
+     "w": "mais",
+     "s": 29.92,
+     "e": 30.16
+    },
+    {
+     "w": "alta:",
+     "s": 30.32,
+     "e": 30.72
+    },
+    {
+     "w": "cinquenta",
+     "s": 30.84,
+     "e": 31.2
+    },
+    {
+     "w": "e",
+     "s": 31.24,
+     "e": 31.28
+    },
+    {
+     "w": "nove.",
+     "s": 31.36,
+     "e": 32.24
+    },
+    {
+     "w": "Entre",
+     "s": 32.32,
+     "e": 32.4
+    },
+    {
+     "w": "os",
+     "s": 32.44,
+     "e": 32.48
+    },
+    {
+     "w": "canais",
+     "s": 32.56,
+     "e": 32.8
+    },
+    {
+     "w": "de",
+     "s": 32.84,
+     "e": 32.88
+    },
+    {
+     "w": "exemplo",
+     "s": 32.96,
+     "e": 33.36
+    },
+    {
+     "w": "está",
+     "s": 33.44,
+     "e": 33.653
+    },
+    {
+     "w": "o",
+     "s": 33.707,
+     "e": 33.76
+    },
+    {
+     "w": "NileBlue,",
+     "s": 33.8,
+     "e": 34.56
+    },
+    {
+     "w": "com",
+     "s": 34.64,
+     "e": 34.72
+    },
+    {
+     "w": "mais",
+     "s": 34.76,
+     "e": 34.88
+    },
+    {
+     "w": "de",
+     "s": 34.96,
+     "e": 35.12
+    },
+    {
+     "w": "três",
+     "s": 35.2,
+     "e": 35.36
+    },
+    {
+     "w": "milhões",
+     "s": 35.52,
+     "e": 35.84
+    },
+    {
+     "w": "de",
+     "s": 35.88,
+     "e": 35.92
+    },
+    {
+     "w": "inscritos.",
+     "s": 36,
+     "e": 36.8
+    }
+   ],
+   "startFrame": 8056,
+   "endFrame": 9168
+  },
+  {
+   "id": "C14",
+   "tipo": "cartoes",
+   "pantera": false,
+   "fala": "Então qual escolher? Cruza as três colunas: quanto o nicho paga, quanta gente procura, e se você aguenta falar disso cem vezes. Pelo vidIQ, finanças tem a maior nota, sessenta e quatro, e a menor concorrência. Edição de vídeo tem a maior procura, oitenta e cinco. Educação e ciência paga mais, mas tem a concorrência mais alta. Quem junta nota alta e concorrência menor, pelos números de hoje, é finanças e edição de vídeo. Mas a escolha é sua, e agora você tem número.",
+   "dados": {
+    "bg": "pexels/escolhendo-caminho-1.mp4",
+    "titulo": "Cruza as 3 colunas",
+    "cols": 1,
+    "w": 1350,
+    "itens": [
+     {
+      "ao": "quanto",
+      "t": "Quanto o nicho paga",
+      "sub": "educação e ciência: US$ 10,22 (AIR)",
+      "icone": "$",
+      "cor": "ouro",
+      "em": 102
+     },
+     {
+      "ao": "quanta",
+      "t": "Quanta gente procura",
+      "sub": "edição de vídeo: 85/100 (vidIQ)",
+      "icone": "?",
+      "cor": "ciano",
+      "em": 139
+     },
+     {
+      "ao": "aguenta",
+      "t": "Se você aguenta falar disso 100 vezes",
+      "sub": "essa coluna só você preenche",
+      "icone": "✓",
+      "cor": "verde",
+      "em": 197
+     },
+     {
+      "ao": "finanças",
+      "t": "Maior nota e menor concorrência",
+      "sub": "finanças: 64/100 e 47/100 (vidIQ)",
+      "icone": "★",
+      "cor": "laranja",
+      "em": 302
+     }
+    ],
+    "bgDur": 12
+   },
+   "words": [
+    {
+     "w": "Então",
+     "s": 0,
+     "e": 0.4
+    },
+    {
+     "w": "qual",
+     "s": 0.64,
+     "e": 0.8
+    },
+    {
+     "w": "escolher?",
+     "s": 0.88,
+     "e": 1.6
+    },
+    {
+     "w": "Cruza",
+     "s": 1.84,
+     "e": 2.08
+    },
+    {
+     "w": "as",
+     "s": 2.16,
+     "e": 2.24
+    },
+    {
+     "w": "três",
+     "s": 2.32,
+     "e": 2.48
+    },
+    {
+     "w": "colunas:",
+     "s": 2.56,
+     "e": 3.36
+    },
+    {
+     "w": "quanto",
+     "s": 3.4,
+     "e": 3.6
+    },
+    {
+     "w": "o",
+     "s": 3.64,
+     "e": 3.68
+    },
+    {
+     "w": "nicho",
+     "s": 3.72,
+     "e": 4
+    },
+    {
+     "w": "paga,",
+     "s": 4.04,
+     "e": 4.56
+    },
+    {
+     "w": "quanta",
+     "s": 4.64,
+     "e": 4.96
+    },
+    {
+     "w": "gente",
+     "s": 5.04,
+     "e": 5.2
+    },
+    {
+     "w": "procura,",
+     "s": 5.28,
+     "e": 5.84
+    },
+    {
+     "w": "e",
+     "s": 6.08,
+     "e": 6.16
+    },
+    {
+     "w": "se",
+     "s": 6.2,
+     "e": 6.24
+    },
+    {
+     "w": "você",
+     "s": 6.32,
+     "e": 6.48
+    },
+    {
+     "w": "aguenta",
+     "s": 6.56,
+     "e": 6.96
+    },
+    {
+     "w": "falar",
+     "s": 7.04,
+     "e": 7.28
+    },
+    {
+     "w": "disso",
+     "s": 7.36,
+     "e": 7.6
+    },
+    {
+     "w": "cem",
+     "s": 7.76,
+     "e": 8
+    },
+    {
+     "w": "vezes.",
+     "s": 8.08,
+     "e": 8.8
+    },
+    {
+     "w": "Pelo",
+     "s": 9.04,
+     "e": 9.2
+    },
+    {
+     "w": "vidIQ,",
+     "s": 9.32,
+     "e": 10
+    },
+    {
+     "w": "finanças",
+     "s": 10.08,
+     "e": 10.64
+    },
+    {
+     "w": "tem",
+     "s": 10.72,
+     "e": 10.8
+    },
+    {
+     "w": "a",
+     "s": 10.827,
+     "e": 10.853
+    },
+    {
+     "w": "maior",
+     "s": 10.88,
+     "e": 11.2
+    },
+    {
+     "w": "nota,",
+     "s": 11.28,
+     "e": 11.76
+    },
+    {
+     "w": "sessenta",
+     "s": 11.88,
+     "e": 12.16
+    },
+    {
+     "w": "e",
+     "s": 12.24,
+     "e": 12.32
+    },
+    {
+     "w": "quatro,",
+     "s": 12.36,
+     "e": 12.88
+    },
+    {
+     "w": "e",
+     "s": 12.92,
+     "e": 12.96
+    },
+    {
+     "w": "a",
+     "s": 13,
+     "e": 13.04
+    },
+    {
+     "w": "menor",
+     "s": 13.16,
+     "e": 13.36
+    },
+    {
+     "w": "concorrência.",
+     "s": 13.44,
+     "e": 14.4
+    },
+    {
+     "w": "Edição",
+     "s": 14.64,
+     "e": 15.04
+    },
+    {
+     "w": "de",
+     "s": 15.08,
+     "e": 15.12
+    },
+    {
+     "w": "vídeo",
+     "s": 15.2,
+     "e": 15.52
+    },
+    {
+     "w": "tem",
+     "s": 15.6,
+     "e": 15.68
+    },
+    {
+     "w": "a",
+     "s": 15.707,
+     "e": 15.733
+    },
+    {
+     "w": "maior",
+     "s": 15.76,
+     "e": 16.08
+    },
+    {
+     "w": "procura,",
+     "s": 16.16,
+     "e": 16.8
+    },
+    {
+     "w": "oitenta",
+     "s": 16.92,
+     "e": 17.28
+    },
+    {
+     "w": "e",
+     "s": 17.36,
+     "e": 17.44
+    },
+    {
+     "w": "cinco.",
+     "s": 17.52,
+     "e": 17.84
+    },
+    {
+     "w": "Educação",
+     "s": 18.24,
+     "e": 18.72
+    },
+    {
+     "w": "e",
+     "s": 18.773,
+     "e": 18.827
+    },
+    {
+     "w": "ciência",
+     "s": 18.88,
+     "e": 19.28
+    },
+    {
+     "w": "paga",
+     "s": 19.36,
+     "e": 19.6
+    },
+    {
+     "w": "mais,",
+     "s": 19.68,
+     "e": 20.16
+    },
+    {
+     "w": "mas",
+     "s": 20.28,
+     "e": 20.4
+    },
+    {
+     "w": "tem",
+     "s": 20.44,
+     "e": 20.48
+    },
+    {
+     "w": "a",
+     "s": 20.52,
+     "e": 20.56
+    },
+    {
+     "w": "concorrência",
+     "s": 20.64,
+     "e": 21.12
+    },
+    {
+     "w": "mais",
+     "s": 21.2,
+     "e": 21.44
+    },
+    {
+     "w": "alta.",
+     "s": 21.52,
+     "e": 22.08
+    },
+    {
+     "w": "Quem",
+     "s": 22.32,
+     "e": 22.48
+    },
+    {
+     "w": "junta",
+     "s": 22.56,
+     "e": 22.8
+    },
+    {
+     "w": "nota",
+     "s": 22.88,
+     "e": 23.2
+    },
+    {
+     "w": "alta",
+     "s": 23.28,
+     "e": 23.52
+    },
+    {
+     "w": "e",
+     "s": 23.56,
+     "e": 23.6
+    },
+    {
+     "w": "concorrência",
+     "s": 23.68,
+     "e": 24.16
+    },
+    {
+     "w": "menor,",
+     "s": 24.24,
+     "e": 24.72
+    },
+    {
+     "w": "pelos",
+     "s": 24.8,
+     "e": 24.96
+    },
+    {
+     "w": "números",
+     "s": 25,
+     "e": 25.28
+    },
+    {
+     "w": "de",
+     "s": 25.36,
+     "e": 25.44
+    },
+    {
+     "w": "hoje,",
+     "s": 25.52,
+     "e": 26
+    },
+    {
+     "w": "é",
+     "s": 26.08,
+     "e": 26.12
+    },
+    {
+     "w": "finanças",
+     "s": 26.16,
+     "e": 26.88
+    },
+    {
+     "w": "e",
+     "s": 26.92,
+     "e": 26.96
+    },
+    {
+     "w": "edição",
+     "s": 27.08,
+     "e": 27.36
+    },
+    {
+     "w": "de",
+     "s": 27.44,
+     "e": 27.48
+    },
+    {
+     "w": "vídeo.",
+     "s": 27.52,
+     "e": 28.24
+    },
+    {
+     "w": "Mas",
+     "s": 28.32,
+     "e": 28.4
+    },
+    {
+     "w": "a",
+     "s": 28.427,
+     "e": 28.453
+    },
+    {
+     "w": "escolha",
+     "s": 28.48,
+     "e": 28.8
+    },
+    {
+     "w": "é",
+     "s": 28.88,
+     "e": 28.907
+    },
+    {
+     "w": "sua,",
+     "s": 28.933,
+     "e": 29.44
+    },
+    {
+     "w": "e",
+     "s": 29.467,
+     "e": 29.493
+    },
+    {
+     "w": "agora",
+     "s": 29.52,
+     "e": 29.84
+    },
+    {
+     "w": "você",
+     "s": 29.92,
+     "e": 30.16
+    },
+    {
+     "w": "tem",
+     "s": 30.24,
+     "e": 30.32
+    },
+    {
+     "w": "número.",
+     "s": 30.36,
+     "e": 30.88
+    }
+   ],
+   "startFrame": 9168,
+   "endFrame": 10105
+  },
+  {
+   "id": "C15",
+   "tipo": "navegador-print",
+   "pantera": false,
+   "fala": "Quer testar o seu nicho antes de gravar? O vidIQ tem um teste grátis: você digita o assunto e ele mostra nota, procura e concorrência. Depois, compara com a mediana de dinheiro da AIR para o tipo de canal mais perto do seu. Em poucos minutos você descobre se o nicho tem fila.",
+   "dados": {
+    "url": "vidiq.com/youtube-niches/ai-tools",
+    "selo": "Teste grátis no vidIQ",
+    "digitar": {
+     "ao": "Quer",
+     "em": 0
+    },
+    "telas": [
+     {
+      "ao": "Quer",
+      "arq": "vidiq-ia.png",
+      "em": 0
+     },
+     {
+      "ao": "mediana",
+      "arq": "air-estatisticas.png",
+      "em": 307
+     }
+    ],
+    "destaque": {
+     "ao": "teste",
+     "x": 325,
+     "y": 460,
+     "w": 173,
+     "h": 42,
+     "ate": {
+      "ao": "Depois",
+      "em": 274
+     },
+     "em": 106
+    },
+    "zoom": {
+     "z": 1,
+     "vx": 0,
+     "vy": 0
+    }
+   },
+   "words": [
+    {
+     "w": "Quer",
+     "s": 0,
+     "e": 0.16
+    },
+    {
+     "w": "testar",
+     "s": 0.28,
+     "e": 0.48
+    },
+    {
+     "w": "o",
+     "s": 0.52,
+     "e": 0.56
+    },
+    {
+     "w": "seu",
+     "s": 0.64,
+     "e": 0.76
+    },
+    {
+     "w": "nicho",
+     "s": 0.8,
+     "e": 1.12
+    },
+    {
+     "w": "antes",
+     "s": 1.24,
+     "e": 1.36
+    },
+    {
+     "w": "de",
+     "s": 1.44,
+     "e": 1.48
+    },
+    {
+     "w": "gravar?",
+     "s": 1.52,
+     "e": 2
+    },
+    {
+     "w": "O",
+     "s": 2.4,
+     "e": 2.48
+    },
+    {
+     "w": "vidIQ",
+     "s": 2.6,
+     "e": 3.12
+    },
+    {
+     "w": "tem",
+     "s": 3.2,
+     "e": 3.28
+    },
+    {
+     "w": "um",
+     "s": 3.32,
+     "e": 3.36
+    },
+    {
+     "w": "teste",
+     "s": 3.52,
+     "e": 3.68
+    },
+    {
+     "w": "grátis:",
+     "s": 3.76,
+     "e": 4.64
+    },
+    {
+     "w": "você",
+     "s": 4.72,
+     "e": 4.88
+    },
+    {
+     "w": "digita",
+     "s": 4.96,
+     "e": 5.28
+    },
+    {
+     "w": "o",
+     "s": 5.32,
+     "e": 5.36
+    },
+    {
+     "w": "assunto",
+     "s": 5.48,
+     "e": 5.92
+    },
+    {
+     "w": "e",
+     "s": 6,
+     "e": 6.053
+    },
+    {
+     "w": "ele",
+     "s": 6.107,
+     "e": 6.16
+    },
+    {
+     "w": "mostra",
+     "s": 6.24,
+     "e": 6.56
+    },
+    {
+     "w": "nota,",
+     "s": 6.64,
+     "e": 7.2
+    },
+    {
+     "w": "procura",
+     "s": 7.32,
+     "e": 7.76
+    },
+    {
+     "w": "e",
+     "s": 7.84,
+     "e": 7.92
+    },
+    {
+     "w": "concorrência.",
+     "s": 8,
+     "e": 8.72
+    },
+    {
+     "w": "Depois,",
+     "s": 9.12,
+     "e": 9.6
+    },
+    {
+     "w": "compara",
+     "s": 9.72,
+     "e": 10
+    },
+    {
+     "w": "com",
+     "s": 10.08,
+     "e": 10.107
+    },
+    {
+     "w": "a",
+     "s": 10.133,
+     "e": 10.16
+    },
+    {
+     "w": "mediana",
+     "s": 10.24,
+     "e": 10.64
+    },
+    {
+     "w": "de",
+     "s": 10.72,
+     "e": 10.8
+    },
+    {
+     "w": "dinheiro",
+     "s": 10.88,
+     "e": 11.2
+    },
+    {
+     "w": "da",
+     "s": 11.28,
+     "e": 11.36
+    },
+    {
+     "w": "AIR",
+     "s": 11.52,
+     "e": 12.08
+    },
+    {
+     "w": "para",
+     "s": 12.16,
+     "e": 12.24
+    },
+    {
+     "w": "o",
+     "s": 12.32,
+     "e": 12.36
+    },
+    {
+     "w": "tipo",
+     "s": 12.4,
+     "e": 12.64
+    },
+    {
+     "w": "de",
+     "s": 12.68,
+     "e": 12.72
+    },
+    {
+     "w": "canal",
+     "s": 12.8,
+     "e": 13.12
+    },
+    {
+     "w": "mais",
+     "s": 13.2,
+     "e": 13.44
+    },
+    {
+     "w": "perto",
+     "s": 13.52,
+     "e": 13.84
+    },
+    {
+     "w": "do",
+     "s": 13.88,
+     "e": 13.92
+    },
+    {
+     "w": "seu.",
+     "s": 14,
+     "e": 14.32
+    },
+    {
+     "w": "Em",
+     "s": 14.72,
+     "e": 14.88
+    },
+    {
+     "w": "poucos",
+     "s": 14.92,
+     "e": 15.2
+    },
+    {
+     "w": "minutos",
+     "s": 15.28,
+     "e": 15.68
+    },
+    {
+     "w": "você",
+     "s": 15.72,
+     "e": 15.92
+    },
+    {
+     "w": "descobre",
+     "s": 16.04,
+     "e": 16.4
+    },
+    {
+     "w": "se",
+     "s": 16.44,
+     "e": 16.48
+    },
+    {
+     "w": "o",
+     "s": 16.52,
+     "e": 16.56
+    },
+    {
+     "w": "nicho",
+     "s": 16.6,
+     "e": 16.88
+    },
+    {
+     "w": "tem",
+     "s": 16.96,
+     "e": 17.04
+    },
+    {
+     "w": "fila.",
+     "s": 17.12,
+     "e": 17.68
+    }
+   ],
+   "startFrame": 10105,
+   "endFrame": 10644
+  },
+  {
+   "id": "C16",
+   "tipo": "navegador-print",
+   "pantera": false,
+   "fala": "Duas coisas sobre 2027. O YouTube anunciou que, a partir de primeiro de fevereiro, canais novos vão precisar de oito mil horas de exibição ou vinte milhões de views de Shorts para entrar no programa de parcerias. E canal sem rosto, feito com IA em série, repetindo o mesmo modelo, cai na política de conteúdo inautêntico do YouTube. Então escolha um nicho que você consegue fazer com a sua opinião.",
+   "dados": {
+    "url": "blog.youtube e support.google.com/youtube",
+    "selo": "Blog oficial do YouTube",
+    "digitar": {
+     "ao": "Duas",
+     "em": 0
+    },
+    "telas": [
+     {
+      "ao": "Duas",
+      "arq": "blog-ypp-8000.png",
+      "em": 0
+     },
+     {
+      "ao": "inautêntico",
+      "arq": "politica-ia-generica.png",
+      "em": 612
+     }
+    ],
+    "destaque": {
+     "ao": "oito",
+     "x": 827,
+     "y": 400,
+     "w": 573,
+     "h": 100,
+     "ate": {
+      "ao": "inautêntico",
+      "em": 612
+     },
+     "em": 233
+    },
+    "zoom": {
+     "z": 1,
+     "vx": 0,
+     "vy": 0
+    }
+   },
+   "words": [
+    {
+     "w": "Duas",
+     "s": 0,
+     "e": 0.32
+    },
+    {
+     "w": "coisas",
+     "s": 0.4,
+     "e": 0.8
+    },
+    {
+     "w": "sobre",
+     "s": 0.88,
+     "e": 1.12
+    },
+    {
+     "w": "2027.",
+     "s": 1.2,
+     "e": 2.32
+    },
+    {
+     "w": "O",
+     "s": 2.72,
+     "e": 2.8
+    },
+    {
+     "w": "YouTube",
+     "s": 3,
+     "e": 3.2
+    },
+    {
+     "w": "anunciou",
+     "s": 3.24,
+     "e": 3.76
+    },
+    {
+     "w": "que,",
+     "s": 3.84,
+     "e": 3.947
+    },
+    {
+     "w": "a",
+     "s": 3.973,
+     "e": 4
+    },
+    {
+     "w": "partir",
+     "s": 4.08,
+     "e": 4.32
+    },
+    {
+     "w": "de",
+     "s": 4.4,
+     "e": 4.56
+    },
+    {
+     "w": "primeiro",
+     "s": 4.72,
+     "e": 4.96
+    },
+    {
+     "w": "de",
+     "s": 5.04,
+     "e": 5.08
+    },
+    {
+     "w": "fevereiro,",
+     "s": 5.12,
+     "e": 5.8
+    },
+    {
+     "w": "canais",
+     "s": 5.92,
+     "e": 6.24
+    },
+    {
+     "w": "novos",
+     "s": 6.32,
+     "e": 6.64
+    },
+    {
+     "w": "vão",
+     "s": 6.72,
+     "e": 6.88
+    },
+    {
+     "w": "precisar",
+     "s": 6.96,
+     "e": 7.36
+    },
+    {
+     "w": "de",
+     "s": 7.44,
+     "e": 7.68
+    },
+    {
+     "w": "oito",
+     "s": 7.76,
+     "e": 8
+    },
+    {
+     "w": "mil",
+     "s": 8.08,
+     "e": 8.24
+    },
+    {
+     "w": "horas",
+     "s": 8.32,
+     "e": 8.56
+    },
+    {
+     "w": "de",
+     "s": 8.6,
+     "e": 8.64
+    },
+    {
+     "w": "exibição",
+     "s": 8.72,
+     "e": 9.28
+    },
+    {
+     "w": "ou",
+     "s": 9.68,
+     "e": 9.92
+    },
+    {
+     "w": "vinte",
+     "s": 10.08,
+     "e": 10.32
+    },
+    {
+     "w": "milhões",
+     "s": 10.4,
+     "e": 10.72
+    },
+    {
+     "w": "de",
+     "s": 10.76,
+     "e": 10.8
+    },
+    {
+     "w": "views",
+     "s": 10.88,
+     "e": 11.12
+    },
+    {
+     "w": "de",
+     "s": 11.16,
+     "e": 11.2
+    },
+    {
+     "w": "Shorts",
+     "s": 11.36,
+     "e": 11.76
+    },
+    {
+     "w": "para",
+     "s": 11.84,
+     "e": 11.92
+    },
+    {
+     "w": "entrar",
+     "s": 12,
+     "e": 12.24
+    },
+    {
+     "w": "no",
+     "s": 12.32,
+     "e": 12.4
+    },
+    {
+     "w": "programa",
+     "s": 12.56,
+     "e": 12.76
+    },
+    {
+     "w": "de",
+     "s": 12.8,
+     "e": 12.88
+    },
+    {
+     "w": "parcerias.",
+     "s": 12.96,
+     "e": 13.6
+    },
+    {
+     "w": "E",
+     "s": 14.08,
+     "e": 14.16
+    },
+    {
+     "w": "canal",
+     "s": 14.24,
+     "e": 14.48
+    },
+    {
+     "w": "sem",
+     "s": 14.6,
+     "e": 14.72
+    },
+    {
+     "w": "rosto,",
+     "s": 14.84,
+     "e": 15.28
+    },
+    {
+     "w": "feito",
+     "s": 15.36,
+     "e": 15.6
+    },
+    {
+     "w": "com",
+     "s": 15.68,
+     "e": 15.76
+    },
+    {
+     "w": "IA",
+     "s": 15.92,
+     "e": 16.32
+    },
+    {
+     "w": "em",
+     "s": 16.4,
+     "e": 16.48
+    },
+    {
+     "w": "série,",
+     "s": 16.64,
+     "e": 17.12
+    },
+    {
+     "w": "repetindo",
+     "s": 17.2,
+     "e": 17.6
+    },
+    {
+     "w": "o",
+     "s": 17.653,
+     "e": 17.707
+    },
+    {
+     "w": "mesmo",
+     "s": 17.76,
+     "e": 18
+    },
+    {
+     "w": "modelo,",
+     "s": 18.24,
+     "e": 18.56
+    },
+    {
+     "w": "cai",
+     "s": 18.88,
+     "e": 19.04
+    },
+    {
+     "w": "na",
+     "s": 19.12,
+     "e": 19.2
+    },
+    {
+     "w": "política",
+     "s": 19.28,
+     "e": 19.6
+    },
+    {
+     "w": "de",
+     "s": 19.68,
+     "e": 19.72
+    },
+    {
+     "w": "conteúdo",
+     "s": 19.76,
+     "e": 20.24
+    },
+    {
+     "w": "inautêntico",
+     "s": 20.4,
+     "e": 21.2
+    },
+    {
+     "w": "do",
+     "s": 21.24,
+     "e": 21.28
+    },
+    {
+     "w": "YouTube.",
+     "s": 21.52,
+     "e": 21.84
+    },
+    {
+     "w": "Então",
+     "s": 22.24,
+     "e": 22.48
+    },
+    {
+     "w": "escolha",
+     "s": 22.6,
+     "e": 22.96
+    },
+    {
+     "w": "um",
+     "s": 23,
+     "e": 23.04
+    },
+    {
+     "w": "nicho",
+     "s": 23.08,
+     "e": 23.36
+    },
+    {
+     "w": "que",
+     "s": 23.4,
+     "e": 23.44
+    },
+    {
+     "w": "você",
+     "s": 23.52,
+     "e": 23.68
+    },
+    {
+     "w": "consegue",
+     "s": 23.76,
+     "e": 24.08
+    },
+    {
+     "w": "fazer",
+     "s": 24.16,
+     "e": 24.48
+    },
+    {
+     "w": "com",
+     "s": 24.52,
+     "e": 24.56
+    },
+    {
+     "w": "a",
+     "s": 24.64,
+     "e": 24.72
+    },
+    {
+     "w": "sua",
+     "s": 24.8,
+     "e": 24.96
+    },
+    {
+     "w": "opinião.",
+     "s": 25.04,
+     "e": 25.68
+    }
+   ],
+   "startFrame": 10644,
+   "endFrame": 11422
+  },
+  {
+   "id": "C17",
+   "tipo": "pergunta-final",
+   "pantera": false,
+   "fala": "E aí, qual nicho você vai investir em 2027? Conta aqui nos comentários, que eu quero saber onde você vai colocar o seu ano.",
+   "dados": {
+    "bg": "pexels/dinheiro-crescendo-1.jpg",
+    "l1": "Qual nicho você",
+    "l2": "vai escolher em 2027?",
+    "nichos": [
+     {
+      "nome": "Saúde e fitness"
+     },
+     {
+      "nome": "Finanças"
+     },
+     {
+      "nome": "Games"
+     },
+     {
+      "nome": "Culinária"
+     },
+     {
+      "nome": "Música"
+     },
+     {
+      "nome": "Programação"
+     },
+     {
+      "nome": "Ferramentas de IA"
+     },
+     {
+      "nome": "Edição de vídeo"
+     },
+     {
+      "nome": "Estilo de vida"
+     },
+     {
+      "nome": "Educação e ciência"
+     }
+    ],
+    "pilula": {
+     "ao": "comentários",
+     "txt": "Conta nos comentários",
+     "em": 122
+    }
+   },
+   "words": [
+    {
+     "w": "E",
+     "s": 0,
+     "e": 0.16
+    },
+    {
+     "w": "aí,",
+     "s": 0.2,
+     "e": 0.64
+    },
+    {
+     "w": "qual",
+     "s": 0.72,
+     "e": 0.88
+    },
+    {
+     "w": "nicho",
+     "s": 0.96,
+     "e": 1.28
+    },
+    {
+     "w": "você",
+     "s": 1.32,
+     "e": 1.52
+    },
+    {
+     "w": "vai",
+     "s": 1.6,
+     "e": 1.68
+    },
+    {
+     "w": "investir",
+     "s": 1.84,
+     "e": 2.08
+    },
+    {
+     "w": "em",
+     "s": 2.12,
+     "e": 2.16
+    },
+    {
+     "w": "2027?",
+     "s": 2.2,
+     "e": 3.52
+    },
+    {
+     "w": "Conta",
+     "s": 3.64,
+     "e": 3.76
+    },
+    {
+     "w": "aqui",
+     "s": 3.787,
+     "e": 3.84
+    },
+    {
+     "w": "nos",
+     "s": 3.92,
+     "e": 4
+    },
+    {
+     "w": "comentários,",
+     "s": 4.08,
+     "e": 4.8
+    },
+    {
+     "w": "que",
+     "s": 4.84,
+     "e": 4.88
+    },
+    {
+     "w": "eu",
+     "s": 4.92,
+     "e": 4.96
+    },
+    {
+     "w": "quero",
+     "s": 5.013,
+     "e": 5.12
+    },
+    {
+     "w": "saber",
+     "s": 5.2,
+     "e": 5.52
+    },
+    {
+     "w": "onde",
+     "s": 5.68,
+     "e": 6
+    },
+    {
+     "w": "você",
+     "s": 6.08,
+     "e": 6.24
+    },
+    {
+     "w": "vai",
+     "s": 6.32,
+     "e": 6.4
+    },
+    {
+     "w": "colocar",
+     "s": 6.48,
+     "e": 6.72
+    },
+    {
+     "w": "o",
+     "s": 6.76,
+     "e": 6.8
+    },
+    {
+     "w": "seu",
+     "s": 6.88,
+     "e": 7.04
+    },
+    {
+     "w": "ano.",
+     "s": 7.12,
+     "e": 7.6
+    }
+   ],
+   "startFrame": 11422,
+   "endFrame": 11768
+  }
+ ],
+ "cortes": [],
+ "words": [
+  {
+   "w": "Dez",
+   "start": 0.5,
+   "end": 0.82
+  },
+  {
+   "w": "nichos",
+   "start": 0.9,
+   "end": 1.3
+  },
+  {
+   "w": "para",
+   "start": 1.38,
+   "end": 1.54
+  },
+  {
+   "w": "2027.",
+   "start": 1.7,
+   "end": 3.18
+  },
+  {
+   "w": "Um",
+   "start": 3.38,
+   "end": 3.54
+  },
+  {
+   "w": "paga",
+   "start": 3.7,
+   "end": 3.94
+  },
+  {
+   "w": "mais",
+   "start": 3.98,
+   "end": 4.18
+  },
+  {
+   "w": "de",
+   "start": 4.3,
+   "end": 4.42
+  },
+  {
+   "w": "três",
+   "start": 4.5,
+   "end": 4.82
+  },
+  {
+   "w": "vezes",
+   "start": 4.9,
+   "end": 5.22
+  },
+  {
+   "w": "o",
+   "start": 5.26,
+   "end": 5.3
+  },
+  {
+   "w": "segundo",
+   "start": 5.38,
+   "end": 5.7
+  },
+  {
+   "w": "colocado,",
+   "start": 5.78,
+   "end": 6.58
+  },
+  {
+   "w": "mas",
+   "start": 6.74,
+   "end": 6.9
+  },
+  {
+   "w": "tem",
+   "start": 6.98,
+   "end": 7.06
+  },
+  {
+   "w": "uma",
+   "start": 7.14,
+   "end": 7.22
+  },
+  {
+   "w": "das",
+   "start": 7.34,
+   "end": 7.46
+  },
+  {
+   "w": "piores",
+   "start": 7.54,
+   "end": 8.02
+  },
+  {
+   "w": "notas",
+   "start": 8.14,
+   "end": 8.34
+  },
+  {
+   "w": "de",
+   "start": 8.42,
+   "end": 8.46
+  },
+  {
+   "w": "viabilidade.",
+   "start": 8.5,
+   "end": 9.42
+  },
+  {
+   "w": "Fica",
+   "start": 9.62,
+   "end": 9.78
+  },
+  {
+   "w": "até",
+   "start": 9.82,
+   "end": 9.94
+  },
+  {
+   "w": "o",
+   "start": 9.98,
+   "end": 10.02
+  },
+  {
+   "w": "final.",
+   "start": 10.18,
+   "end": 10.58
+  },
+  {
+   "w": "Fala",
+   "start": 10.85,
+   "end": 11.09
+  },
+  {
+   "w": "galera,",
+   "start": 11.21,
+   "end": 11.73
+  },
+  {
+   "w": "Rod",
+   "start": 11.89,
+   "end": 12.05
+  },
+  {
+   "w": "Zandonadi",
+   "start": 12.13,
+   "end": 12.77
+  },
+  {
+   "w": "na",
+   "start": 12.85,
+   "end": 12.93
+  },
+  {
+   "w": "área!",
+   "start": 13.01,
+   "end": 13.53
+  },
+  {
+   "w": "Hoje",
+   "start": 13.73,
+   "end": 13.89
+  },
+  {
+   "w": "eu",
+   "start": 13.93,
+   "end": 13.97
+  },
+  {
+   "w": "vou",
+   "start": 13.997,
+   "end": 14.05
+  },
+  {
+   "w": "te",
+   "start": 14.13,
+   "end": 14.21
+  },
+  {
+   "w": "mostrar",
+   "start": 14.25,
+   "end": 14.69
+  },
+  {
+   "w": "dez",
+   "start": 14.85,
+   "end": 15.09
+  },
+  {
+   "w": "nichos",
+   "start": 15.25,
+   "end": 15.57
+  },
+  {
+   "w": "do",
+   "start": 15.61,
+   "end": 15.65
+  },
+  {
+   "w": "YouTube",
+   "start": 15.73,
+   "end": 16.13
+  },
+  {
+   "w": "para",
+   "start": 16.21,
+   "end": 16.45
+  },
+  {
+   "w": "2027,",
+   "start": 16.53,
+   "end": 17.97
+  },
+  {
+   "w": "do",
+   "start": 18.01,
+   "end": 18.05
+  },
+  {
+   "w": "que",
+   "start": 18.13,
+   "end": 18.21
+  },
+  {
+   "w": "paga",
+   "start": 18.29,
+   "end": 18.53
+  },
+  {
+   "w": "menos",
+   "start": 18.69,
+   "end": 19.01
+  },
+  {
+   "w": "ao",
+   "start": 19.17,
+   "end": 19.25
+  },
+  {
+   "w": "que",
+   "start": 19.29,
+   "end": 19.33
+  },
+  {
+   "w": "paga",
+   "start": 19.49,
+   "end": 19.65
+  },
+  {
+   "w": "mais",
+   "start": 19.81,
+   "end": 20.13
+  },
+  {
+   "w": "por",
+   "start": 20.21,
+   "end": 20.37
+  },
+  {
+   "w": "mil",
+   "start": 20.45,
+   "end": 20.61
+  },
+  {
+   "w": "visualizações,",
+   "start": 20.77,
+   "end": 21.65
+  },
+  {
+   "w": "segundo",
+   "start": 21.77,
+   "end": 22.05
+  },
+  {
+   "w": "a",
+   "start": 22.13,
+   "end": 22.21
+  },
+  {
+   "w": "AIR.",
+   "start": 22.37,
+   "end": 22.77
+  },
+  {
+   "w": "Cada",
+   "start": 23.01,
+   "end": 23.25
+  },
+  {
+   "w": "um",
+   "start": 23.33,
+   "end": 23.41
+  },
+  {
+   "w": "com",
+   "start": 23.49,
+   "end": 23.57
+  },
+  {
+   "w": "a",
+   "start": 23.65,
+   "end": 23.69
+  },
+  {
+   "w": "nota",
+   "start": 23.73,
+   "end": 23.97
+  },
+  {
+   "w": "de",
+   "start": 24.01,
+   "end": 24.05
+  },
+  {
+   "w": "viabilidade",
+   "start": 24.21,
+   "end": 24.85
+  },
+  {
+   "w": "do",
+   "start": 24.93,
+   "end": 25.01
+  },
+  {
+   "w": "vidIQ:",
+   "start": 25.09,
+   "end": 25.97
+  },
+  {
+   "w": "procura,",
+   "start": 26.09,
+   "end": 26.69
+  },
+  {
+   "w": "concorrência",
+   "start": 26.77,
+   "end": 27.41
+  },
+  {
+   "w": "e",
+   "start": 27.49,
+   "end": 27.57
+  },
+  {
+   "w": "crescimento.",
+   "start": 27.65,
+   "end": 28.37
+  },
+  {
+   "w": "No",
+   "start": 28.77,
+   "end": 28.85
+  },
+  {
+   "w": "final",
+   "start": 28.93,
+   "end": 29.17
+  },
+  {
+   "w": "eu",
+   "start": 29.21,
+   "end": 29.25
+  },
+  {
+   "w": "cruzo",
+   "start": 29.33,
+   "end": 29.57
+  },
+  {
+   "w": "tudo",
+   "start": 29.73,
+   "end": 30.05
+  },
+  {
+   "w": "e",
+   "start": 30.13,
+   "end": 30.21
+  },
+  {
+   "w": "mostro",
+   "start": 30.29,
+   "end": 30.61
+  },
+  {
+   "w": "como",
+   "start": 30.77,
+   "end": 31.01
+  },
+  {
+   "w": "escolher",
+   "start": 31.09,
+   "end": 31.41
+  },
+  {
+   "w": "o",
+   "start": 31.437,
+   "end": 31.463
+  },
+  {
+   "w": "seu.",
+   "start": 31.49,
+   "end": 32.21
+  },
+  {
+   "w": "Então,",
+   "start": 32.33,
+   "end": 32.77
+  },
+  {
+   "w": "sem",
+   "start": 32.85,
+   "end": 33.01
+  },
+  {
+   "w": "mais",
+   "start": 33.05,
+   "end": 33.17
+  },
+  {
+   "w": "delongas,",
+   "start": 33.29,
+   "end": 33.97
+  },
+  {
+   "w": "bora",
+   "start": 34.01,
+   "end": 34.13
+  },
+  {
+   "w": "pro",
+   "start": 34.21,
+   "end": 34.29
+  },
+  {
+   "w": "vídeo!",
+   "start": 34.37,
+   "end": 34.93
+  },
+  {
+   "w": "Número",
+   "start": 35.2,
+   "end": 35.52
+  },
+  {
+   "w": "dez:",
+   "start": 35.6,
+   "end": 36.08
+  },
+  {
+   "w": "saúde",
+   "start": 36.48,
+   "end": 37.04
+  },
+  {
+   "w": "e",
+   "start": 37.08,
+   "end": 37.12
+  },
+  {
+   "w": "fitness.",
+   "start": 37.28,
+   "end": 37.92
+  },
+  {
+   "w": "Muita",
+   "start": 38.32,
+   "end": 38.56
+  },
+  {
+   "w": "gente",
+   "start": 38.64,
+   "end": 38.8
+  },
+  {
+   "w": "procura:",
+   "start": 38.88,
+   "end": 39.68
+  },
+  {
+   "w": "a",
+   "start": 39.72,
+   "end": 39.76
+  },
+  {
+   "w": "procura",
+   "start": 39.84,
+   "end": 40.24
+  },
+  {
+   "w": "é",
+   "start": 40.32,
+   "end": 40.48
+  },
+  {
+   "w": "setenta",
+   "start": 40.6,
+   "end": 40.96
+  },
+  {
+   "w": "e",
+   "start": 41.04,
+   "end": 41.12
+  },
+  {
+   "w": "três",
+   "start": 41.2,
+   "end": 41.36
+  },
+  {
+   "w": "de",
+   "start": 41.44,
+   "end": 41.68
+  },
+  {
+   "w": "cem,",
+   "start": 41.8,
+   "end": 42.08
+  },
+  {
+   "w": "segundo",
+   "start": 42.16,
+   "end": 42.48
+  },
+  {
+   "w": "o",
+   "start": 42.52,
+   "end": 42.56
+  },
+  {
+   "w": "vidIQ,",
+   "start": 42.64,
+   "end": 43.6
+  },
+  {
+   "w": "e",
+   "start": 43.68,
+   "end": 43.72
+  },
+  {
+   "w": "a",
+   "start": 43.76,
+   "end": 43.8
+  },
+  {
+   "w": "nota",
+   "start": 43.84,
+   "end": 44
+  },
+  {
+   "w": "de",
+   "start": 44.08,
+   "end": 44.12
+  },
+  {
+   "w": "viabilidade",
+   "start": 44.16,
+   "end": 44.88
+  },
+  {
+   "w": "é",
+   "start": 44.92,
+   "end": 44.96
+  },
+  {
+   "w": "cinquenta",
+   "start": 45.04,
+   "end": 45.44
+  },
+  {
+   "w": "e",
+   "start": 45.52,
+   "end": 45.6
+  },
+  {
+   "w": "cinco.",
+   "start": 45.68,
+   "end": 46.56
+  },
+  {
+   "w": "Só",
+   "start": 46.6,
+   "end": 46.68
+  },
+  {
+   "w": "que",
+   "start": 46.72,
+   "end": 46.76
+  },
+  {
+   "w": "a",
+   "start": 46.8,
+   "end": 46.84
+  },
+  {
+   "w": "mediana",
+   "start": 46.88,
+   "end": 47.28
+  },
+  {
+   "w": "de",
+   "start": 47.36,
+   "end": 47.44
+  },
+  {
+   "w": "dinheiro,",
+   "start": 47.56,
+   "end": 48.08
+  },
+  {
+   "w": "segundo",
+   "start": 48.16,
+   "end": 48.48
+  },
+  {
+   "w": "a",
+   "start": 48.52,
+   "end": 48.56
+  },
+  {
+   "w": "AIR,",
+   "start": 48.64,
+   "end": 49.36
+  },
+  {
+   "w": "é",
+   "start": 49.4,
+   "end": 49.44
+  },
+  {
+   "w": "de",
+   "start": 49.52,
+   "end": 49.68
+  },
+  {
+   "w": "um",
+   "start": 49.76,
+   "end": 49.92
+  },
+  {
+   "w": "dólar",
+   "start": 50,
+   "end": 50.32
+  },
+  {
+   "w": "e",
+   "start": 50.4,
+   "end": 50.44
+  },
+  {
+   "w": "vinte",
+   "start": 50.48,
+   "end": 50.64
+  },
+  {
+   "w": "e",
+   "start": 50.72,
+   "end": 50.8
+  },
+  {
+   "w": "três",
+   "start": 50.84,
+   "end": 50.92
+  },
+  {
+   "w": "centavos",
+   "start": 50.96,
+   "end": 51.52
+  },
+  {
+   "w": "por",
+   "start": 51.68,
+   "end": 51.76
+  },
+  {
+   "w": "mil",
+   "start": 51.92,
+   "end": 52.08
+  },
+  {
+   "w": "visualizações.",
+   "start": 52.16,
+   "end": 53.24
+  },
+  {
+   "w": "É",
+   "start": 53.44,
+   "end": 53.52
+  },
+  {
+   "w": "a",
+   "start": 53.573,
+   "end": 53.627
+  },
+  {
+   "w": "mais",
+   "start": 53.68,
+   "end": 53.92
+  },
+  {
+   "w": "baixa",
+   "start": 54,
+   "end": 54.32
+  },
+  {
+   "w": "desta",
+   "start": 54.44,
+   "end": 54.6
+  },
+  {
+   "w": "lista.",
+   "start": 54.64,
+   "end": 55.04
+  },
+  {
+   "w": "Todo",
+   "start": 55.52,
+   "end": 55.68
+  },
+  {
+   "w": "mundo",
+   "start": 55.76,
+   "end": 55.92
+  },
+  {
+   "w": "quer",
+   "start": 56,
+   "end": 56.08
+  },
+  {
+   "w": "ver",
+   "start": 56.16,
+   "end": 56.24
+  },
+  {
+   "w": "treino.",
+   "start": 56.32,
+   "end": 56.72
+  },
+  {
+   "w": "O",
+   "start": 56.96,
+   "end": 57.04
+  },
+  {
+   "w": "músculo",
+   "start": 57.12,
+   "end": 57.52
+  },
+  {
+   "w": "cresce,",
+   "start": 57.56,
+   "end": 58.16
+  },
+  {
+   "w": "mas",
+   "start": 58.24,
+   "end": 58.32
+  },
+  {
+   "w": "a",
+   "start": 58.4,
+   "end": 58.48
+  },
+  {
+   "w": "conta",
+   "start": 58.56,
+   "end": 58.84
+  },
+  {
+   "w": "não.",
+   "start": 58.88,
+   "end": 59.36
+  },
+  {
+   "w": "Número",
+   "start": 59.63,
+   "end": 59.95
+  },
+  {
+   "w": "nove:",
+   "start": 60.03,
+   "end": 60.75
+  },
+  {
+   "w": "finanças",
+   "start": 60.87,
+   "end": 61.31
+  },
+  {
+   "w": "pessoais.",
+   "start": 61.39,
+   "end": 62.35
+  },
+  {
+   "w": "Aqui",
+   "start": 62.59,
+   "end": 62.99
+  },
+  {
+   "w": "o",
+   "start": 63.07,
+   "end": 63.15
+  },
+  {
+   "w": "vidIQ",
+   "start": 63.23,
+   "end": 63.79
+  },
+  {
+   "w": "dá",
+   "start": 63.83,
+   "end": 63.95
+  },
+  {
+   "w": "a",
+   "start": 63.977,
+   "end": 64.003
+  },
+  {
+   "w": "maior",
+   "start": 64.03,
+   "end": 64.43
+  },
+  {
+   "w": "nota",
+   "start": 64.51,
+   "end": 64.75
+  },
+  {
+   "w": "que",
+   "start": 64.79,
+   "end": 64.83
+  },
+  {
+   "w": "eu",
+   "start": 64.87,
+   "end": 64.91
+  },
+  {
+   "w": "achei:",
+   "start": 65.03,
+   "end": 65.55
+  },
+  {
+   "w": "sessenta",
+   "start": 65.71,
+   "end": 66.11
+  },
+  {
+   "w": "e",
+   "start": 66.19,
+   "end": 66.27
+  },
+  {
+   "w": "quatro",
+   "start": 66.31,
+   "end": 66.51
+  },
+  {
+   "w": "de",
+   "start": 66.59,
+   "end": 66.83
+  },
+  {
+   "w": "cem,",
+   "start": 66.95,
+   "end": 67.47
+  },
+  {
+   "w": "com",
+   "start": 67.51,
+   "end": 67.55
+  },
+  {
+   "w": "monetização",
+   "start": 67.63,
+   "end": 68.35
+  },
+  {
+   "w": "dez",
+   "start": 68.59,
+   "end": 68.83
+  },
+  {
+   "w": "de",
+   "start": 68.91,
+   "end": 68.99
+  },
+  {
+   "w": "dez",
+   "start": 69.19,
+   "end": 69.39
+  },
+  {
+   "w": "e",
+   "start": 69.47,
+   "end": 69.51
+  },
+  {
+   "w": "concorrência",
+   "start": 69.55,
+   "end": 70.19
+  },
+  {
+   "w": "quarenta",
+   "start": 70.27,
+   "end": 70.63
+  },
+  {
+   "w": "e",
+   "start": 70.67,
+   "end": 70.75
+  },
+  {
+   "w": "sete.",
+   "start": 70.83,
+   "end": 71.71
+  },
+  {
+   "w": "Mas",
+   "start": 71.79,
+   "end": 71.87
+  },
+  {
+   "w": "o",
+   "start": 71.91,
+   "end": 71.95
+  },
+  {
+   "w": "dinheiro",
+   "start": 72.03,
+   "end": 72.27
+  },
+  {
+   "w": "medido",
+   "start": 72.35,
+   "end": 72.67
+  },
+  {
+   "w": "pela",
+   "start": 72.75,
+   "end": 72.91
+  },
+  {
+   "w": "AIR",
+   "start": 73.07,
+   "end": 73.71
+  },
+  {
+   "w": "é",
+   "start": 73.79,
+   "end": 73.83
+  },
+  {
+   "w": "de",
+   "start": 73.87,
+   "end": 74.11
+  },
+  {
+   "w": "dois",
+   "start": 74.19,
+   "end": 74.35
+  },
+  {
+   "w": "dólares",
+   "start": 74.51,
+   "end": 74.91
+  },
+  {
+   "w": "e",
+   "start": 74.99,
+   "end": 75.03
+  },
+  {
+   "w": "um",
+   "start": 75.07,
+   "end": 75.15
+  },
+  {
+   "w": "centavo",
+   "start": 75.23,
+   "end": 75.71
+  },
+  {
+   "w": "por",
+   "start": 75.87,
+   "end": 75.95
+  },
+  {
+   "w": "mil",
+   "start": 76.11,
+   "end": 76.27
+  },
+  {
+   "w": "visualizações,",
+   "start": 76.43,
+   "end": 77.47
+  },
+  {
+   "w": "e",
+   "start": 77.51,
+   "end": 77.55
+  },
+  {
+   "w": "só",
+   "start": 77.63,
+   "end": 77.71
+  },
+  {
+   "w": "três",
+   "start": 77.95,
+   "end": 78.19
+  },
+  {
+   "w": "canais",
+   "start": 78.27,
+   "end": 78.67
+  },
+  {
+   "w": "entram",
+   "start": 78.75,
+   "end": 78.91
+  },
+  {
+   "w": "nessa",
+   "start": 78.99,
+   "end": 79.23
+  },
+  {
+   "w": "conta.",
+   "start": 79.35,
+   "end": 79.95
+  },
+  {
+   "w": "Quem",
+   "start": 80.003,
+   "end": 80.11
+  },
+  {
+   "w": "já",
+   "start": 80.15,
+   "end": 80.23
+  },
+  {
+   "w": "está",
+   "start": 80.27,
+   "end": 80.47
+  },
+  {
+   "w": "lá?",
+   "start": 80.51,
+   "end": 81.15
+  },
+  {
+   "w": "O",
+   "start": 81.19,
+   "end": 81.23
+  },
+  {
+   "w": "Finance",
+   "start": 81.39,
+   "end": 81.79
+  },
+  {
+   "w": "With",
+   "start": 81.87,
+   "end": 81.95
+  },
+  {
+   "w": "Sharan,",
+   "start": 82.03,
+   "end": 82.51
+  },
+  {
+   "w": "com",
+   "start": 82.59,
+   "end": 82.67
+  },
+  {
+   "w": "mais",
+   "start": 82.71,
+   "end": 82.83
+  },
+  {
+   "w": "de",
+   "start": 82.91,
+   "end": 83.07
+  },
+  {
+   "w": "três",
+   "start": 83.15,
+   "end": 83.39
+  },
+  {
+   "w": "milhões",
+   "start": 83.47,
+   "end": 83.87
+  },
+  {
+   "w": "e",
+   "start": 83.91,
+   "end": 83.95
+  },
+  {
+   "w": "setecentos",
+   "start": 84.03,
+   "end": 84.59
+  },
+  {
+   "w": "mil",
+   "start": 84.75,
+   "end": 84.91
+  },
+  {
+   "w": "inscritos.",
+   "start": 84.99,
+   "end": 85.95
+  },
+  {
+   "w": "É",
+   "start": 86.03,
+   "end": 86.11
+  },
+  {
+   "w": "nicho",
+   "start": 86.19,
+   "end": 86.51
+  },
+  {
+   "w": "de",
+   "start": 86.55,
+   "end": 86.59
+  },
+  {
+   "w": "gente",
+   "start": 86.67,
+   "end": 86.91
+  },
+  {
+   "w": "grande.",
+   "start": 86.99,
+   "end": 87.63
+  },
+  {
+   "w": "Número",
+   "start": 87.9,
+   "end": 88.22
+  },
+  {
+   "w": "oito:",
+   "start": 88.3,
+   "end": 88.94
+  },
+  {
+   "w": "games.",
+   "start": 89.22,
+   "end": 89.66
+  },
+  {
+   "w": "Dois",
+   "start": 90.06,
+   "end": 90.22
+  },
+  {
+   "w": "dólares",
+   "start": 90.38,
+   "end": 90.78
+  },
+  {
+   "w": "e",
+   "start": 90.86,
+   "end": 90.94
+  },
+  {
+   "w": "cinco",
+   "start": 91.02,
+   "end": 91.18
+  },
+  {
+   "w": "centavos",
+   "start": 91.26,
+   "end": 91.82
+  },
+  {
+   "w": "por",
+   "start": 91.9,
+   "end": 92.06
+  },
+  {
+   "w": "mil",
+   "start": 92.14,
+   "end": 92.3
+  },
+  {
+   "w": "visualizações,",
+   "start": 92.46,
+   "end": 93.34
+  },
+  {
+   "w": "segundo",
+   "start": 93.42,
+   "end": 93.74
+  },
+  {
+   "w": "a",
+   "start": 93.82,
+   "end": 93.9
+  },
+  {
+   "w": "AIR.",
+   "start": 93.98,
+   "end": 94.78
+  },
+  {
+   "w": "O",
+   "start": 95.02,
+   "end": 95.1
+  },
+  {
+   "w": "vidIQ",
+   "start": 95.22,
+   "end": 95.74
+  },
+  {
+   "w": "dá",
+   "start": 95.78,
+   "end": 95.9
+  },
+  {
+   "w": "nota",
+   "start": 96.02,
+   "end": 96.14
+  },
+  {
+   "w": "cinquenta",
+   "start": 96.22,
+   "end": 96.78
+  },
+  {
+   "w": "e",
+   "start": 96.82,
+   "end": 96.86
+  },
+  {
+   "w": "um,",
+   "start": 96.94,
+   "end": 97.153
+  },
+  {
+   "w": "com",
+   "start": 97.26,
+   "end": 97.34
+  },
+  {
+   "w": "procura",
+   "start": 97.42,
+   "end": 97.74
+  },
+  {
+   "w": "sessenta",
+   "start": 97.82,
+   "end": 98.22
+  },
+  {
+   "w": "e",
+   "start": 98.3,
+   "end": 98.38
+  },
+  {
+   "w": "seis",
+   "start": 98.46,
+   "end": 98.62
+  },
+  {
+   "w": "e",
+   "start": 98.94,
+   "end": 98.98
+  },
+  {
+   "w": "monetização",
+   "start": 99.02,
+   "end": 99.74
+  },
+  {
+   "w": "de",
+   "start": 99.82,
+   "end": 99.9
+  },
+  {
+   "w": "só",
+   "start": 99.94,
+   "end": 100.06
+  },
+  {
+   "w": "três",
+   "start": 100.3,
+   "end": 100.54
+  },
+  {
+   "w": "em",
+   "start": 100.62,
+   "end": 100.78
+  },
+  {
+   "w": "dez.",
+   "start": 100.98,
+   "end": 101.26
+  },
+  {
+   "w": "Só",
+   "start": 101.74,
+   "end": 101.86
+  },
+  {
+   "w": "que",
+   "start": 101.9,
+   "end": 101.98
+  },
+  {
+   "w": "olha",
+   "start": 102.02,
+   "end": 102.14
+  },
+  {
+   "w": "um",
+   "start": 102.18,
+   "end": 102.22
+  },
+  {
+   "w": "detalhe:",
+   "start": 102.34,
+   "end": 103.18
+  },
+  {
+   "w": "entre",
+   "start": 103.26,
+   "end": 103.34
+  },
+  {
+   "w": "os",
+   "start": 103.42,
+   "end": 103.5
+  },
+  {
+   "w": "canais",
+   "start": 103.58,
+   "end": 103.82
+  },
+  {
+   "w": "que",
+   "start": 103.94,
+   "end": 104.06
+  },
+  {
+   "w": "mais",
+   "start": 104.1,
+   "end": 104.3
+  },
+  {
+   "w": "ganharam",
+   "start": 104.38,
+   "end": 104.78
+  },
+  {
+   "w": "na",
+   "start": 104.82,
+   "end": 104.86
+  },
+  {
+   "w": "amostra",
+   "start": 104.98,
+   "end": 105.34
+  },
+  {
+   "w": "da",
+   "start": 105.38,
+   "end": 105.42
+  },
+  {
+   "w": "AIR,",
+   "start": 105.5,
+   "end": 106.22
+  },
+  {
+   "w": "tinha",
+   "start": 106.26,
+   "end": 106.46
+  },
+  {
+   "w": "canal",
+   "start": 106.54,
+   "end": 106.78
+  },
+  {
+   "w": "de",
+   "start": 106.86,
+   "end": 106.94
+  },
+  {
+   "w": "games.",
+   "start": 107.02,
+   "end": 107.58
+  },
+  {
+   "w": "Se",
+   "start": 108.06,
+   "end": 108.14
+  },
+  {
+   "w": "jogar",
+   "start": 108.22,
+   "end": 108.46
+  },
+  {
+   "w": "bastasse",
+   "start": 108.54,
+   "end": 109.02
+  },
+  {
+   "w": "para",
+   "start": 109.1,
+   "end": 109.18
+  },
+  {
+   "w": "ganhar,",
+   "start": 109.26,
+   "end": 109.74
+  },
+  {
+   "w": "eu",
+   "start": 109.82,
+   "end": 109.9
+  },
+  {
+   "w": "já",
+   "start": 109.94,
+   "end": 110.06
+  },
+  {
+   "w": "tinha",
+   "start": 110.14,
+   "end": 110.3
+  },
+  {
+   "w": "me",
+   "start": 110.34,
+   "end": 110.38
+  },
+  {
+   "w": "aposentado!",
+   "start": 110.46,
+   "end": 111.5
+  },
+  {
+   "w": "Número",
+   "start": 111.77,
+   "end": 112.09
+  },
+  {
+   "w": "sete:",
+   "start": 112.17,
+   "end": 112.65
+  },
+  {
+   "w": "culinária.",
+   "start": 112.97,
+   "end": 113.93
+  },
+  {
+   "w": "Dois",
+   "start": 114.17,
+   "end": 114.33
+  },
+  {
+   "w": "dólares",
+   "start": 114.49,
+   "end": 114.81
+  },
+  {
+   "w": "e",
+   "start": 114.89,
+   "end": 114.93
+  },
+  {
+   "w": "vinte",
+   "start": 114.97,
+   "end": 115.13
+  },
+  {
+   "w": "e",
+   "start": 115.21,
+   "end": 115.29
+  },
+  {
+   "w": "cinco",
+   "start": 115.37,
+   "end": 115.53
+  },
+  {
+   "w": "por",
+   "start": 115.69,
+   "end": 115.85
+  },
+  {
+   "w": "mil",
+   "start": 116.01,
+   "end": 116.17
+  },
+  {
+   "w": "visualizações,",
+   "start": 116.33,
+   "end": 117.13
+  },
+  {
+   "w": "segundo",
+   "start": 117.21,
+   "end": 117.45
+  },
+  {
+   "w": "a",
+   "start": 117.53,
+   "end": 117.61
+  },
+  {
+   "w": "AIR,",
+   "start": 117.65,
+   "end": 118.17
+  },
+  {
+   "w": "com",
+   "start": 118.49,
+   "end": 118.57
+  },
+  {
+   "w": "poucos",
+   "start": 118.81,
+   "end": 119.05
+  },
+  {
+   "w": "canais",
+   "start": 119.13,
+   "end": 119.45
+  },
+  {
+   "w": "nessa",
+   "start": 119.53,
+   "end": 119.69
+  },
+  {
+   "w": "conta.",
+   "start": 119.77,
+   "end": 120.17
+  },
+  {
+   "w": "Olha",
+   "start": 120.65,
+   "end": 120.757
+  },
+  {
+   "w": "o",
+   "start": 120.783,
+   "end": 120.81
+  },
+  {
+   "w": "calendário:",
+   "start": 120.89,
+   "end": 121.77
+  },
+  {
+   "w": "no",
+   "start": 121.81,
+   "end": 121.85
+  },
+  {
+   "w": "último",
+   "start": 121.93,
+   "end": 122.17
+  },
+  {
+   "w": "trimestre",
+   "start": 122.25,
+   "end": 122.73
+  },
+  {
+   "w": "do",
+   "start": 122.81,
+   "end": 122.89
+  },
+  {
+   "w": "ano,",
+   "start": 122.97,
+   "end": 123.29
+  },
+  {
+   "w": "o",
+   "start": 123.33,
+   "end": 123.37
+  },
+  {
+   "w": "dinheiro",
+   "start": 123.45,
+   "end": 123.77
+  },
+  {
+   "w": "por",
+   "start": 123.85,
+   "end": 124.01
+  },
+  {
+   "w": "mil",
+   "start": 124.09,
+   "end": 124.25
+  },
+  {
+   "w": "visualizações",
+   "start": 124.41,
+   "end": 125.05
+  },
+  {
+   "w": "de",
+   "start": 125.09,
+   "end": 125.13
+  },
+  {
+   "w": "culinária",
+   "start": 125.21,
+   "end": 125.77
+  },
+  {
+   "w": "subiu",
+   "start": 125.89,
+   "end": 126.09
+  },
+  {
+   "w": "trinta",
+   "start": 126.33,
+   "end": 126.65
+  },
+  {
+   "w": "e",
+   "start": 126.73,
+   "end": 126.81
+  },
+  {
+   "w": "nove",
+   "start": 126.85,
+   "end": 126.97
+  },
+  {
+   "w": "por",
+   "start": 127.13,
+   "end": 127.29
+  },
+  {
+   "w": "cento.",
+   "start": 127.37,
+   "end": 127.77
+  },
+  {
+   "w": "O",
+   "start": 128.25,
+   "end": 128.33
+  },
+  {
+   "w": "vidIQ",
+   "start": 128.45,
+   "end": 128.89
+  },
+  {
+   "w": "dá",
+   "start": 128.93,
+   "end": 129.01
+  },
+  {
+   "w": "nota",
+   "start": 129.05,
+   "end": 129.29
+  },
+  {
+   "w": "cinquenta,",
+   "start": 129.37,
+   "end": 130.17
+  },
+  {
+   "w": "procura",
+   "start": 130.25,
+   "end": 130.49
+  },
+  {
+   "w": "sessenta",
+   "start": 130.57,
+   "end": 130.97
+  },
+  {
+   "w": "e",
+   "start": 131.05,
+   "end": 131.13
+  },
+  {
+   "w": "dois",
+   "start": 131.21,
+   "end": 131.37
+  },
+  {
+   "w": "e",
+   "start": 131.77,
+   "end": 131.85
+  },
+  {
+   "w": "estima",
+   "start": 131.97,
+   "end": 132.25
+  },
+  {
+   "w": "de",
+   "start": 132.37,
+   "end": 132.49
+  },
+  {
+   "w": "três",
+   "start": 132.57,
+   "end": 132.81
+  },
+  {
+   "w": "a",
+   "start": 132.97,
+   "end": 133.13
+  },
+  {
+   "w": "oito",
+   "start": 133.17,
+   "end": 133.29
+  },
+  {
+   "w": "dólares",
+   "start": 133.45,
+   "end": 133.85
+  },
+  {
+   "w": "por",
+   "start": 133.93,
+   "end": 134.01
+  },
+  {
+   "w": "mil",
+   "start": 134.09,
+   "end": 134.25
+  },
+  {
+   "w": "views.",
+   "start": 134.33,
+   "end": 134.97
+  },
+  {
+   "w": "Número",
+   "start": 135.24,
+   "end": 135.56
+  },
+  {
+   "w": "seis:",
+   "start": 135.72,
+   "end": 136.2
+  },
+  {
+   "w": "música.",
+   "start": 136.6,
+   "end": 137.16
+  },
+  {
+   "w": "Dois",
+   "start": 137.64,
+   "end": 137.8
+  },
+  {
+   "w": "dólares",
+   "start": 137.96,
+   "end": 138.28
+  },
+  {
+   "w": "e",
+   "start": 138.36,
+   "end": 138.4
+  },
+  {
+   "w": "vinte",
+   "start": 138.44,
+   "end": 138.6
+  },
+  {
+   "w": "e",
+   "start": 138.68,
+   "end": 138.76
+  },
+  {
+   "w": "oito",
+   "start": 138.84,
+   "end": 139
+  },
+  {
+   "w": "por",
+   "start": 139.16,
+   "end": 139.32
+  },
+  {
+   "w": "mil",
+   "start": 139.48,
+   "end": 139.64
+  },
+  {
+   "w": "visualizações,",
+   "start": 139.8,
+   "end": 140.76
+  },
+  {
+   "w": "segundo",
+   "start": 140.84,
+   "end": 141.08
+  },
+  {
+   "w": "a",
+   "start": 141.16,
+   "end": 141.24
+  },
+  {
+   "w": "AIR.",
+   "start": 141.32,
+   "end": 142.04
+  },
+  {
+   "w": "E",
+   "start": 142.52,
+   "end": 142.56
+  },
+  {
+   "w": "uma",
+   "start": 142.6,
+   "end": 142.68
+  },
+  {
+   "w": "curiosidade",
+   "start": 142.76,
+   "end": 143.32
+  },
+  {
+   "w": "dos",
+   "start": 143.4,
+   "end": 143.48
+  },
+  {
+   "w": "Shorts:",
+   "start": 143.56,
+   "end": 144.04
+  },
+  {
+   "w": "em",
+   "start": 144.44,
+   "end": 144.52
+  },
+  {
+   "w": "canais",
+   "start": 144.6,
+   "end": 144.84
+  },
+  {
+   "w": "pequenos",
+   "start": 144.92,
+   "end": 145.4
+  },
+  {
+   "w": "de",
+   "start": 145.44,
+   "end": 145.48
+  },
+  {
+   "w": "música,",
+   "start": 145.56,
+   "end": 146.2
+  },
+  {
+   "w": "cerca",
+   "start": 146.32,
+   "end": 146.52
+  },
+  {
+   "w": "de",
+   "start": 146.6,
+   "end": 146.68
+  },
+  {
+   "w": "mil",
+   "start": 146.84,
+   "end": 147
+  },
+  {
+   "w": "e",
+   "start": 147.08,
+   "end": 147.16
+  },
+  {
+   "w": "cem",
+   "start": 147.24,
+   "end": 147.32
+  },
+  {
+   "w": "views",
+   "start": 147.4,
+   "end": 147.72
+  },
+  {
+   "w": "de",
+   "start": 147.76,
+   "end": 147.8
+  },
+  {
+   "w": "Short",
+   "start": 147.96,
+   "end": 148.36
+  },
+  {
+   "w": "valem",
+   "start": 148.52,
+   "end": 148.76
+  },
+  {
+   "w": "o",
+   "start": 148.84,
+   "end": 148.92
+  },
+  {
+   "w": "mesmo",
+   "start": 149.04,
+   "end": 149.24
+  },
+  {
+   "w": "que",
+   "start": 149.32,
+   "end": 149.4
+  },
+  {
+   "w": "mil",
+   "start": 149.56,
+   "end": 149.8
+  },
+  {
+   "w": "de",
+   "start": 149.84,
+   "end": 149.88
+  },
+  {
+   "w": "vídeo",
+   "start": 149.96,
+   "end": 150.2
+  },
+  {
+   "w": "longo,",
+   "start": 150.32,
+   "end": 150.84
+  },
+  {
+   "w": "porque",
+   "start": 150.92,
+   "end": 151.08
+  },
+  {
+   "w": "o",
+   "start": 151.107,
+   "end": 151.133
+  },
+  {
+   "w": "YouTube",
+   "start": 151.16,
+   "end": 151.56
+  },
+  {
+   "w": "paga",
+   "start": 151.72,
+   "end": 151.96
+  },
+  {
+   "w": "os",
+   "start": 152.04,
+   "end": 152.12
+  },
+  {
+   "w": "donos",
+   "start": 152.2,
+   "end": 152.44
+  },
+  {
+   "w": "dos",
+   "start": 152.52,
+   "end": 152.6
+  },
+  {
+   "w": "direitos",
+   "start": 152.68,
+   "end": 153.08
+  },
+  {
+   "w": "das",
+   "start": 153.16,
+   "end": 153.32
+  },
+  {
+   "w": "músicas.",
+   "start": 153.4,
+   "end": 153.96
+  },
+  {
+   "w": "Música",
+   "start": 154.44,
+   "end": 154.76
+  },
+  {
+   "w": "também",
+   "start": 154.84,
+   "end": 155.08
+  },
+  {
+   "w": "aparece",
+   "start": 155.16,
+   "end": 155.64
+  },
+  {
+   "w": "entre",
+   "start": 155.72,
+   "end": 155.8
+  },
+  {
+   "w": "os",
+   "start": 155.88,
+   "end": 155.96
+  },
+  {
+   "w": "nichos",
+   "start": 156,
+   "end": 156.36
+  },
+  {
+   "w": "dos",
+   "start": 156.44,
+   "end": 156.52
+  },
+  {
+   "w": "canais",
+   "start": 156.6,
+   "end": 156.92
+  },
+  {
+   "w": "que",
+   "start": 157.04,
+   "end": 157.16
+  },
+  {
+   "w": "mais",
+   "start": 157.24,
+   "end": 157.4
+  },
+  {
+   "w": "ganharam",
+   "start": 157.48,
+   "end": 157.96
+  },
+  {
+   "w": "na",
+   "start": 158.04,
+   "end": 158.12
+  },
+  {
+   "w": "amostra",
+   "start": 158.24,
+   "end": 158.52
+  },
+  {
+   "w": "da",
+   "start": 158.6,
+   "end": 158.68
+  },
+  {
+   "w": "AIR.",
+   "start": 158.84,
+   "end": 159.64
+  },
+  {
+   "w": "Antes",
+   "start": 159.91,
+   "end": 160.23
+  },
+  {
+   "w": "do",
+   "start": 160.27,
+   "end": 160.31
+  },
+  {
+   "w": "número",
+   "start": 160.39,
+   "end": 160.71
+  },
+  {
+   "w": "cinco,",
+   "start": 160.79,
+   "end": 161.27
+  },
+  {
+   "w": "um",
+   "start": 161.31,
+   "end": 161.35
+  },
+  {
+   "w": "pedido",
+   "start": 161.43,
+   "end": 161.67
+  },
+  {
+   "w": "rápido:",
+   "start": 161.75,
+   "end": 162.55
+  },
+  {
+   "w": "deixa",
+   "start": 162.63,
+   "end": 162.79
+  },
+  {
+   "w": "o",
+   "start": 162.87,
+   "end": 162.91
+  },
+  {
+   "w": "like",
+   "start": 162.95,
+   "end": 163.27
+  },
+  {
+   "w": "e",
+   "start": 163.35,
+   "end": 163.43
+  },
+  {
+   "w": "se",
+   "start": 163.47,
+   "end": 163.51
+  },
+  {
+   "w": "inscreve",
+   "start": 163.63,
+   "end": 163.99
+  },
+  {
+   "w": "no",
+   "start": 164.07,
+   "end": 164.15
+  },
+  {
+   "w": "canal.",
+   "start": 164.23,
+   "end": 164.79
+  },
+  {
+   "w": "Isso",
+   "start": 164.83,
+   "end": 164.95
+  },
+  {
+   "w": "ajuda",
+   "start": 165.03,
+   "end": 165.27
+  },
+  {
+   "w": "demais",
+   "start": 165.35,
+   "end": 165.83
+  },
+  {
+   "w": "a",
+   "start": 165.87,
+   "end": 165.91
+  },
+  {
+   "w": "trazer",
+   "start": 165.95,
+   "end": 166.31
+  },
+  {
+   "w": "mais",
+   "start": 166.39,
+   "end": 166.63
+  },
+  {
+   "w": "vídeos",
+   "start": 166.71,
+   "end": 166.95
+  },
+  {
+   "w": "como",
+   "start": 167.07,
+   "end": 167.19
+  },
+  {
+   "w": "esse.",
+   "start": 167.35,
+   "end": 167.83
+  },
+  {
+   "w": "Vamos",
+   "start": 167.91,
+   "end": 168.07
+  },
+  {
+   "w": "lá!",
+   "start": 168.15,
+   "end": 168.47
+  },
+  {
+   "w": "Número",
+   "start": 168.74,
+   "end": 169.06
+  },
+  {
+   "w": "cinco:",
+   "start": 169.14,
+   "end": 169.54
+  },
+  {
+   "w": "programação.",
+   "start": 169.86,
+   "end": 170.74
+  },
+  {
+   "w": "Na",
+   "start": 171.22,
+   "end": 171.3
+  },
+  {
+   "w": "categoria",
+   "start": 171.38,
+   "end": 171.78
+  },
+  {
+   "w": "de",
+   "start": 171.82,
+   "end": 171.86
+  },
+  {
+   "w": "tecnologia,",
+   "start": 171.94,
+   "end": 172.9
+  },
+  {
+   "w": "a",
+   "start": 172.94,
+   "end": 172.98
+  },
+  {
+   "w": "AIR",
+   "start": 173.14,
+   "end": 173.7
+  },
+  {
+   "w": "mediu",
+   "start": 173.78,
+   "end": 174.18
+  },
+  {
+   "w": "dois",
+   "start": 174.26,
+   "end": 174.5
+  },
+  {
+   "w": "dólares",
+   "start": 174.58,
+   "end": 174.98
+  },
+  {
+   "w": "e",
+   "start": 175.06,
+   "end": 175.14
+  },
+  {
+   "w": "trinta",
+   "start": 175.22,
+   "end": 175.46
+  },
+  {
+   "w": "e",
+   "start": 175.54,
+   "end": 175.62
+  },
+  {
+   "w": "três",
+   "start": 175.66,
+   "end": 175.78
+  },
+  {
+   "w": "por",
+   "start": 175.94,
+   "end": 176.1
+  },
+  {
+   "w": "mil",
+   "start": 176.26,
+   "end": 176.34
+  },
+  {
+   "w": "visualizações,",
+   "start": 176.42,
+   "end": 177.62
+  },
+  {
+   "w": "e",
+   "start": 177.7,
+   "end": 177.78
+  },
+  {
+   "w": "só",
+   "start": 177.82,
+   "end": 177.94
+  },
+  {
+   "w": "trinta",
+   "start": 178.1,
+   "end": 178.42
+  },
+  {
+   "w": "e",
+   "start": 178.46,
+   "end": 178.5
+  },
+  {
+   "w": "quatro",
+   "start": 178.54,
+   "end": 178.74
+  },
+  {
+   "w": "por",
+   "start": 178.82,
+   "end": 178.98
+  },
+  {
+   "w": "cento",
+   "start": 179.06,
+   "end": 179.18
+  },
+  {
+   "w": "das",
+   "start": 179.22,
+   "end": 179.46
+  },
+  {
+   "w": "views",
+   "start": 179.62,
+   "end": 179.78
+  },
+  {
+   "w": "mostraram",
+   "start": 179.86,
+   "end": 180.26
+  },
+  {
+   "w": "anúncio.",
+   "start": 180.34,
+   "end": 180.9
+  },
+  {
+   "w": "Por",
+   "start": 181.3,
+   "end": 181.38
+  },
+  {
+   "w": "isso",
+   "start": 181.46,
+   "end": 181.7
+  },
+  {
+   "w": "o",
+   "start": 181.78,
+   "end": 181.86
+  },
+  {
+   "w": "dinheiro",
+   "start": 181.94,
+   "end": 182.18
+  },
+  {
+   "w": "por",
+   "start": 182.26,
+   "end": 182.34
+  },
+  {
+   "w": "view",
+   "start": 182.42,
+   "end": 182.66
+  },
+  {
+   "w": "fica",
+   "start": 182.7,
+   "end": 182.9
+  },
+  {
+   "w": "abaixo",
+   "start": 183.06,
+   "end": 183.38
+  },
+  {
+   "w": "do",
+   "start": 183.42,
+   "end": 183.46
+  },
+  {
+   "w": "que",
+   "start": 183.54,
+   "end": 183.593
+  },
+  {
+   "w": "as",
+   "start": 183.647,
+   "end": 183.7
+  },
+  {
+   "w": "estimativas",
+   "start": 183.78,
+   "end": 184.26
+  },
+  {
+   "w": "prometem.",
+   "start": 184.34,
+   "end": 184.98
+  },
+  {
+   "w": "O",
+   "start": 185.38,
+   "end": 185.42
+  },
+  {
+   "w": "vidIQ",
+   "start": 185.46,
+   "end": 186.02
+  },
+  {
+   "w": "dá",
+   "start": 186.06,
+   "end": 186.18
+  },
+  {
+   "w": "nota",
+   "start": 186.3,
+   "end": 186.42
+  },
+  {
+   "w": "cinquenta",
+   "start": 186.5,
+   "end": 186.98
+  },
+  {
+   "w": "e",
+   "start": 187.06,
+   "end": 187.14
+  },
+  {
+   "w": "três,",
+   "start": 187.22,
+   "end": 187.78
+  },
+  {
+   "w": "procura",
+   "start": 187.86,
+   "end": 188.1
+  },
+  {
+   "w": "sessenta",
+   "start": 188.18,
+   "end": 188.58
+  },
+  {
+   "w": "e",
+   "start": 188.66,
+   "end": 188.74
+  },
+  {
+   "w": "dois",
+   "start": 188.82,
+   "end": 189.1
+  },
+  {
+   "w": "e",
+   "start": 189.3,
+   "end": 189.38
+  },
+  {
+   "w": "concorrência",
+   "start": 189.46,
+   "end": 190.02
+  },
+  {
+   "w": "quarenta",
+   "start": 190.1,
+   "end": 190.46
+  },
+  {
+   "w": "e",
+   "start": 190.5,
+   "end": 190.58
+  },
+  {
+   "w": "nove,",
+   "start": 190.62,
+   "end": 191.22
+  },
+  {
+   "w": "a",
+   "start": 191.247,
+   "end": 191.273
+  },
+  {
+   "w": "menor",
+   "start": 191.3,
+   "end": 191.7
+  },
+  {
+   "w": "entre",
+   "start": 191.82,
+   "end": 191.94
+  },
+  {
+   "w": "os",
+   "start": 192.02,
+   "end": 192.1
+  },
+  {
+   "w": "três",
+   "start": 192.18,
+   "end": 192.34
+  },
+  {
+   "w": "nichos",
+   "start": 192.42,
+   "end": 192.74
+  },
+  {
+   "w": "de",
+   "start": 192.78,
+   "end": 192.82
+  },
+  {
+   "w": "tecnologia.",
+   "start": 192.9,
+   "end": 193.86
+  },
+  {
+   "w": "Número",
+   "start": 194.13,
+   "end": 194.45
+  },
+  {
+   "w": "quatro:",
+   "start": 194.53,
+   "end": 195.25
+  },
+  {
+   "w": "ferramentas",
+   "start": 195.29,
+   "end": 195.97
+  },
+  {
+   "w": "de",
+   "start": 196.05,
+   "end": 196.13
+  },
+  {
+   "w": "IA.",
+   "start": 196.29,
+   "end": 196.77
+  },
+  {
+   "w": "Mesma",
+   "start": 197.17,
+   "end": 197.41
+  },
+  {
+   "w": "categoria",
+   "start": 197.49,
+   "end": 197.89
+  },
+  {
+   "w": "de",
+   "start": 197.93,
+   "end": 197.97
+  },
+  {
+   "w": "tecnologia,",
+   "start": 198.05,
+   "end": 199.09
+  },
+  {
+   "w": "mesmos",
+   "start": 199.17,
+   "end": 199.57
+  },
+  {
+   "w": "dois",
+   "start": 199.65,
+   "end": 199.81
+  },
+  {
+   "w": "dólares",
+   "start": 199.97,
+   "end": 200.29
+  },
+  {
+   "w": "e",
+   "start": 200.37,
+   "end": 200.45
+  },
+  {
+   "w": "trinta",
+   "start": 200.503,
+   "end": 200.61
+  },
+  {
+   "w": "e",
+   "start": 200.69,
+   "end": 200.77
+  },
+  {
+   "w": "três.",
+   "start": 200.85,
+   "end": 201.37
+  },
+  {
+   "w": "Mas",
+   "start": 201.57,
+   "end": 201.73
+  },
+  {
+   "w": "olha",
+   "start": 201.77,
+   "end": 201.837
+  },
+  {
+   "w": "a",
+   "start": 201.863,
+   "end": 201.89
+  },
+  {
+   "w": "procura:",
+   "start": 201.97,
+   "end": 202.77
+  },
+  {
+   "w": "setenta",
+   "start": 202.93,
+   "end": 203.33
+  },
+  {
+   "w": "e",
+   "start": 203.37,
+   "end": 203.41
+  },
+  {
+   "w": "nove",
+   "start": 203.49,
+   "end": 203.65
+  },
+  {
+   "w": "de",
+   "start": 203.73,
+   "end": 203.97
+  },
+  {
+   "w": "cem,",
+   "start": 204.09,
+   "end": 204.37
+  },
+  {
+   "w": "segundo",
+   "start": 204.45,
+   "end": 204.69
+  },
+  {
+   "w": "o",
+   "start": 204.717,
+   "end": 204.743
+  },
+  {
+   "w": "vidIQ,",
+   "start": 204.77,
+   "end": 205.41
+  },
+  {
+   "w": "e",
+   "start": 205.73,
+   "end": 205.77
+  },
+  {
+   "w": "a",
+   "start": 205.81,
+   "end": 205.85
+  },
+  {
+   "w": "busca",
+   "start": 205.89,
+   "end": 206.21
+  },
+  {
+   "w": "por",
+   "start": 206.29,
+   "end": 206.45
+  },
+  {
+   "w": "ai",
+   "start": 206.53,
+   "end": 206.85
+  },
+  {
+   "w": "tools",
+   "start": 206.93,
+   "end": 207.33
+  },
+  {
+   "w": "marca",
+   "start": 207.41,
+   "end": 207.73
+  },
+  {
+   "w": "cem",
+   "start": 207.89,
+   "end": 208.13
+  },
+  {
+   "w": "de",
+   "start": 208.21,
+   "end": 208.45
+  },
+  {
+   "w": "cem.",
+   "start": 208.57,
+   "end": 209.17
+  },
+  {
+   "w": "A",
+   "start": 209.25,
+   "end": 209.29
+  },
+  {
+   "w": "nota",
+   "start": 209.33,
+   "end": 209.57
+  },
+  {
+   "w": "é",
+   "start": 209.61,
+   "end": 209.65
+  },
+  {
+   "w": "cinquenta",
+   "start": 209.73,
+   "end": 210.13
+  },
+  {
+   "w": "e",
+   "start": 210.21,
+   "end": 210.29
+  },
+  {
+   "w": "dois,",
+   "start": 210.33,
+   "end": 210.69
+  },
+  {
+   "w": "porque",
+   "start": 210.77,
+   "end": 210.93
+  },
+  {
+   "w": "a",
+   "start": 210.97,
+   "end": 211.01
+  },
+  {
+   "w": "concorrência",
+   "start": 211.09,
+   "end": 211.49
+  },
+  {
+   "w": "também",
+   "start": 211.65,
+   "end": 211.97
+  },
+  {
+   "w": "é",
+   "start": 212.05,
+   "end": 212.13
+  },
+  {
+   "w": "alta:",
+   "start": 212.29,
+   "end": 212.69
+  },
+  {
+   "w": "cinquenta",
+   "start": 212.81,
+   "end": 213.17
+  },
+  {
+   "w": "e",
+   "start": 213.21,
+   "end": 213.25
+  },
+  {
+   "w": "oito.",
+   "start": 213.33,
+   "end": 214.13
+  },
+  {
+   "w": "Entre",
+   "start": 214.21,
+   "end": 214.29
+  },
+  {
+   "w": "os",
+   "start": 214.37,
+   "end": 214.45
+  },
+  {
+   "w": "canais",
+   "start": 214.53,
+   "end": 214.77
+  },
+  {
+   "w": "de",
+   "start": 214.823,
+   "end": 214.877
+  },
+  {
+   "w": "exemplo",
+   "start": 214.93,
+   "end": 215.25
+  },
+  {
+   "w": "do",
+   "start": 215.33,
+   "end": 215.37
+  },
+  {
+   "w": "vidIQ",
+   "start": 215.41,
+   "end": 215.97
+  },
+  {
+   "w": "estão",
+   "start": 216.09,
+   "end": 216.29
+  },
+  {
+   "w": "o",
+   "start": 216.33,
+   "end": 216.37
+  },
+  {
+   "w": "Liqui",
+   "start": 216.45,
+   "end": 216.77
+  },
+  {
+   "w": "AI",
+   "start": 216.85,
+   "end": 217.25
+  },
+  {
+   "w": "e",
+   "start": 217.33,
+   "end": 217.37
+  },
+  {
+   "w": "o",
+   "start": 217.41,
+   "end": 217.49
+  },
+  {
+   "w": "Ryan",
+   "start": 217.65,
+   "end": 217.81
+  },
+  {
+   "w": "Collins,",
+   "start": 217.89,
+   "end": 218.41
+  },
+  {
+   "w": "com",
+   "start": 218.45,
+   "end": 218.53
+  },
+  {
+   "w": "mais",
+   "start": 218.61,
+   "end": 218.77
+  },
+  {
+   "w": "de",
+   "start": 218.81,
+   "end": 218.85
+  },
+  {
+   "w": "quatrocentos",
+   "start": 218.93,
+   "end": 219.65
+  },
+  {
+   "w": "mil",
+   "start": 219.81,
+   "end": 219.89
+  },
+  {
+   "w": "inscritos",
+   "start": 219.97,
+   "end": 220.45
+  },
+  {
+   "w": "cada.",
+   "start": 220.53,
+   "end": 221.09
+  },
+  {
+   "w": "Número",
+   "start": 221.36,
+   "end": 221.68
+  },
+  {
+   "w": "três:",
+   "start": 221.76,
+   "end": 222.24
+  },
+  {
+   "w": "edição",
+   "start": 222.56,
+   "end": 222.96
+  },
+  {
+   "w": "de",
+   "start": 223.04,
+   "end": 223.2
+  },
+  {
+   "w": "vídeo.",
+   "start": 223.32,
+   "end": 223.68
+  },
+  {
+   "w": "Mesma",
+   "start": 224.08,
+   "end": 224.32
+  },
+  {
+   "w": "categoria",
+   "start": 224.4,
+   "end": 224.88
+  },
+  {
+   "w": "de",
+   "start": 224.92,
+   "end": 224.96
+  },
+  {
+   "w": "tecnologia,",
+   "start": 225.04,
+   "end": 226
+  },
+  {
+   "w": "dois",
+   "start": 226.08,
+   "end": 226.24
+  },
+  {
+   "w": "dólares",
+   "start": 226.4,
+   "end": 226.72
+  },
+  {
+   "w": "e",
+   "start": 226.8,
+   "end": 226.88
+  },
+  {
+   "w": "trinta",
+   "start": 226.96,
+   "end": 227.2
+  },
+  {
+   "w": "e",
+   "start": 227.28,
+   "end": 227.36
+  },
+  {
+   "w": "três",
+   "start": 227.4,
+   "end": 227.52
+  },
+  {
+   "w": "por",
+   "start": 227.76,
+   "end": 227.92
+  },
+  {
+   "w": "mil",
+   "start": 228.08,
+   "end": 228.24
+  },
+  {
+   "w": "visualizações.",
+   "start": 228.4,
+   "end": 229.44
+  },
+  {
+   "w": "Aqui",
+   "start": 229.68,
+   "end": 229.92
+  },
+  {
+   "w": "está",
+   "start": 230,
+   "end": 230.267
+  },
+  {
+   "w": "a",
+   "start": 230.293,
+   "end": 230.32
+  },
+  {
+   "w": "maior",
+   "start": 230.4,
+   "end": 230.72
+  },
+  {
+   "w": "procura",
+   "start": 230.8,
+   "end": 231.28
+  },
+  {
+   "w": "de",
+   "start": 231.4,
+   "end": 231.52
+  },
+  {
+   "w": "todos",
+   "start": 231.68,
+   "end": 231.84
+  },
+  {
+   "w": "os",
+   "start": 231.92,
+   "end": 232
+  },
+  {
+   "w": "nichos",
+   "start": 232.08,
+   "end": 232.32
+  },
+  {
+   "w": "que",
+   "start": 232.4,
+   "end": 232.427
+  },
+  {
+   "w": "eu",
+   "start": 232.453,
+   "end": 232.48
+  },
+  {
+   "w": "medi:",
+   "start": 232.68,
+   "end": 233.2
+  },
+  {
+   "w": "oitenta",
+   "start": 233.36,
+   "end": 233.76
+  },
+  {
+   "w": "e",
+   "start": 233.84,
+   "end": 233.92
+  },
+  {
+   "w": "cinco",
+   "start": 234,
+   "end": 234.16
+  },
+  {
+   "w": "de",
+   "start": 234.24,
+   "end": 234.48
+  },
+  {
+   "w": "cem,",
+   "start": 234.6,
+   "end": 234.88
+  },
+  {
+   "w": "segundo",
+   "start": 234.96,
+   "end": 235.2
+  },
+  {
+   "w": "o",
+   "start": 235.24,
+   "end": 235.28
+  },
+  {
+   "w": "vidIQ,",
+   "start": 235.36,
+   "end": 236.24
+  },
+  {
+   "w": "e",
+   "start": 236.28,
+   "end": 236.32
+  },
+  {
+   "w": "o",
+   "start": 236.36,
+   "end": 236.4
+  },
+  {
+   "w": "maior",
+   "start": 236.48,
+   "end": 236.72
+  },
+  {
+   "w": "potencial",
+   "start": 236.8,
+   "end": 237.28
+  },
+  {
+   "w": "de",
+   "start": 237.36,
+   "end": 237.4
+  },
+  {
+   "w": "crescimento:",
+   "start": 237.44,
+   "end": 238.24
+  },
+  {
+   "w": "setenta",
+   "start": 238.32,
+   "end": 238.8
+  },
+  {
+   "w": "e",
+   "start": 238.88,
+   "end": 238.92
+  },
+  {
+   "w": "um.",
+   "start": 238.96,
+   "end": 239.52
+  },
+  {
+   "w": "A",
+   "start": 239.56,
+   "end": 239.6
+  },
+  {
+   "w": "nota",
+   "start": 239.68,
+   "end": 240
+  },
+  {
+   "w": "é",
+   "start": 240.04,
+   "end": 240.08
+  },
+  {
+   "w": "cinquenta",
+   "start": 240.16,
+   "end": 240.64
+  },
+  {
+   "w": "e",
+   "start": 240.68,
+   "end": 240.72
+  },
+  {
+   "w": "oito,",
+   "start": 240.8,
+   "end": 241.28
+  },
+  {
+   "w": "a",
+   "start": 241.32,
+   "end": 241.36
+  },
+  {
+   "w": "segunda",
+   "start": 241.44,
+   "end": 241.76
+  },
+  {
+   "w": "maior",
+   "start": 241.84,
+   "end": 242.08
+  },
+  {
+   "w": "da",
+   "start": 242.16,
+   "end": 242.24
+  },
+  {
+   "w": "lista.",
+   "start": 242.44,
+   "end": 242.88
+  },
+  {
+   "w": "Entre",
+   "start": 243.12,
+   "end": 243.28
+  },
+  {
+   "w": "os",
+   "start": 243.36,
+   "end": 243.44
+  },
+  {
+   "w": "canais",
+   "start": 243.52,
+   "end": 243.76
+  },
+  {
+   "w": "de",
+   "start": 243.8,
+   "end": 243.84
+  },
+  {
+   "w": "exemplo",
+   "start": 243.92,
+   "end": 244.32
+  },
+  {
+   "w": "está",
+   "start": 244.44,
+   "end": 244.64
+  },
+  {
+   "w": "o",
+   "start": 244.68,
+   "end": 244.72
+  },
+  {
+   "w": "Nihaal",
+   "start": 244.8,
+   "end": 245.2
+  },
+  {
+   "w": "Edits,",
+   "start": 245.28,
+   "end": 245.84
+  },
+  {
+   "w": "com",
+   "start": 245.92,
+   "end": 246
+  },
+  {
+   "w": "um",
+   "start": 246.16,
+   "end": 246.24
+  },
+  {
+   "w": "milhão",
+   "start": 246.32,
+   "end": 246.64
+  },
+  {
+   "w": "de",
+   "start": 246.68,
+   "end": 246.72
+  },
+  {
+   "w": "inscritos.",
+   "start": 246.8,
+   "end": 247.68
+  },
+  {
+   "w": "Número",
+   "start": 247.95,
+   "end": 248.27
+  },
+  {
+   "w": "dois:",
+   "start": 248.35,
+   "end": 249.07
+  },
+  {
+   "w": "estilo",
+   "start": 249.23,
+   "end": 249.55
+  },
+  {
+   "w": "de",
+   "start": 249.63,
+   "end": 249.71
+  },
+  {
+   "w": "vida.",
+   "start": 249.79,
+   "end": 250.19
+  },
+  {
+   "w": "Dois",
+   "start": 250.59,
+   "end": 250.75
+  },
+  {
+   "w": "dólares",
+   "start": 250.91,
+   "end": 251.31
+  },
+  {
+   "w": "e",
+   "start": 251.337,
+   "end": 251.363
+  },
+  {
+   "w": "noventa",
+   "start": 251.39,
+   "end": 251.71
+  },
+  {
+   "w": "e",
+   "start": 251.75,
+   "end": 251.79
+  },
+  {
+   "w": "oito",
+   "start": 251.87,
+   "end": 252.03
+  },
+  {
+   "w": "por",
+   "start": 252.19,
+   "end": 252.35
+  },
+  {
+   "w": "mil",
+   "start": 252.51,
+   "end": 252.67
+  },
+  {
+   "w": "visualizações,",
+   "start": 252.75,
+   "end": 253.79
+  },
+  {
+   "w": "segundo",
+   "start": 253.87,
+   "end": 254.11
+  },
+  {
+   "w": "a",
+   "start": 254.19,
+   "end": 254.27
+  },
+  {
+   "w": "AIR.",
+   "start": 254.39,
+   "end": 254.67
+  },
+  {
+   "w": "Olha",
+   "start": 255.15,
+   "end": 255.31
+  },
+  {
+   "w": "esse",
+   "start": 255.39,
+   "end": 255.47
+  },
+  {
+   "w": "detalhe:",
+   "start": 255.59,
+   "end": 256.43
+  },
+  {
+   "w": "no",
+   "start": 256.47,
+   "end": 256.51
+  },
+  {
+   "w": "estilo",
+   "start": 256.59,
+   "end": 256.83
+  },
+  {
+   "w": "de",
+   "start": 256.91,
+   "end": 256.99
+  },
+  {
+   "w": "vida,",
+   "start": 257.07,
+   "end": 257.47
+  },
+  {
+   "w": "o",
+   "start": 257.55,
+   "end": 257.59
+  },
+  {
+   "w": "canal",
+   "start": 257.63,
+   "end": 257.87
+  },
+  {
+   "w": "pequeno,",
+   "start": 257.95,
+   "end": 258.59
+  },
+  {
+   "w": "de",
+   "start": 258.63,
+   "end": 258.67
+  },
+  {
+   "w": "dez",
+   "start": 258.83,
+   "end": 259.07
+  },
+  {
+   "w": "mil",
+   "start": 259.23,
+   "end": 259.39
+  },
+  {
+   "w": "a",
+   "start": 259.47,
+   "end": 259.63
+  },
+  {
+   "w": "cem",
+   "start": 259.71,
+   "end": 259.79
+  },
+  {
+   "w": "mil",
+   "start": 259.95,
+   "end": 260.03
+  },
+  {
+   "w": "inscritos,",
+   "start": 260.11,
+   "end": 260.83
+  },
+  {
+   "w": "ganhou",
+   "start": 260.91,
+   "end": 261.23
+  },
+  {
+   "w": "mais",
+   "start": 261.31,
+   "end": 261.55
+  },
+  {
+   "w": "por",
+   "start": 261.63,
+   "end": 261.71
+  },
+  {
+   "w": "visualização",
+   "start": 261.79,
+   "end": 262.51
+  },
+  {
+   "w": "do",
+   "start": 262.59,
+   "end": 262.67
+  },
+  {
+   "w": "que",
+   "start": 262.697,
+   "end": 262.723
+  },
+  {
+   "w": "o",
+   "start": 262.75,
+   "end": 262.79
+  },
+  {
+   "w": "canal",
+   "start": 262.83,
+   "end": 263.07
+  },
+  {
+   "w": "médio:",
+   "start": 263.15,
+   "end": 263.87
+  },
+  {
+   "w": "três",
+   "start": 263.95,
+   "end": 264.11
+  },
+  {
+   "w": "dólares",
+   "start": 264.27,
+   "end": 264.59
+  },
+  {
+   "w": "e",
+   "start": 264.67,
+   "end": 264.71
+  },
+  {
+   "w": "oitenta",
+   "start": 264.75,
+   "end": 264.99
+  },
+  {
+   "w": "e",
+   "start": 265.07,
+   "end": 265.15
+  },
+  {
+   "w": "dois",
+   "start": 265.23,
+   "end": 265.47
+  },
+  {
+   "w": "contra",
+   "start": 265.63,
+   "end": 265.95
+  },
+  {
+   "w": "dois",
+   "start": 266.11,
+   "end": 266.27
+  },
+  {
+   "w": "dólares",
+   "start": 266.43,
+   "end": 266.75
+  },
+  {
+   "w": "e",
+   "start": 266.83,
+   "end": 266.99
+  },
+  {
+   "w": "quatro",
+   "start": 267.03,
+   "end": 267.23
+  },
+  {
+   "w": "centavos.",
+   "start": 267.31,
+   "end": 268.27
+  },
+  {
+   "w": "E",
+   "start": 268.54,
+   "end": 268.62
+  },
+  {
+   "w": "o",
+   "start": 268.66,
+   "end": 268.7
+  },
+  {
+   "w": "número",
+   "start": 268.74,
+   "end": 268.94
+  },
+  {
+   "w": "um:",
+   "start": 269.02,
+   "end": 269.58
+  },
+  {
+   "w": "educação",
+   "start": 269.66,
+   "end": 270.3
+  },
+  {
+   "w": "e",
+   "start": 270.46,
+   "end": 270.54
+  },
+  {
+   "w": "ciência.",
+   "start": 270.62,
+   "end": 271.42
+  },
+  {
+   "w": "Dez",
+   "start": 271.66,
+   "end": 271.9
+  },
+  {
+   "w": "dólares",
+   "start": 271.98,
+   "end": 272.38
+  },
+  {
+   "w": "e",
+   "start": 272.46,
+   "end": 272.5
+  },
+  {
+   "w": "vinte",
+   "start": 272.54,
+   "end": 272.7
+  },
+  {
+   "w": "e",
+   "start": 272.753,
+   "end": 272.807
+  },
+  {
+   "w": "dois",
+   "start": 272.86,
+   "end": 273.02
+  },
+  {
+   "w": "por",
+   "start": 273.18,
+   "end": 273.34
+  },
+  {
+   "w": "mil",
+   "start": 273.5,
+   "end": 273.66
+  },
+  {
+   "w": "visualizações,",
+   "start": 273.74,
+   "end": 274.7
+  },
+  {
+   "w": "segundo",
+   "start": 274.78,
+   "end": 275.02
+  },
+  {
+   "w": "a",
+   "start": 275.1,
+   "end": 275.18
+  },
+  {
+   "w": "AIR.",
+   "start": 275.22,
+   "end": 275.74
+  },
+  {
+   "w": "É",
+   "start": 276.22,
+   "end": 276.3
+  },
+  {
+   "w": "mais",
+   "start": 276.34,
+   "end": 276.46
+  },
+  {
+   "w": "de",
+   "start": 276.54,
+   "end": 276.7
+  },
+  {
+   "w": "três",
+   "start": 276.78,
+   "end": 277.02
+  },
+  {
+   "w": "vezes",
+   "start": 277.18,
+   "end": 277.5
+  },
+  {
+   "w": "o",
+   "start": 277.54,
+   "end": 277.58
+  },
+  {
+   "w": "segundo",
+   "start": 277.66,
+   "end": 277.98
+  },
+  {
+   "w": "colocado",
+   "start": 278.06,
+   "end": 278.54
+  },
+  {
+   "w": "desta",
+   "start": 278.66,
+   "end": 278.82
+  },
+  {
+   "w": "lista,",
+   "start": 278.86,
+   "end": 279.34
+  },
+  {
+   "w": "o",
+   "start": 279.38,
+   "end": 279.42
+  },
+  {
+   "w": "estilo",
+   "start": 279.5,
+   "end": 279.74
+  },
+  {
+   "w": "de",
+   "start": 279.78,
+   "end": 279.82
+  },
+  {
+   "w": "vida,",
+   "start": 279.9,
+   "end": 280.38
+  },
+  {
+   "w": "e",
+   "start": 280.54,
+   "end": 280.62
+  },
+  {
+   "w": "mais",
+   "start": 280.7,
+   "end": 280.86
+  },
+  {
+   "w": "de",
+   "start": 280.9,
+   "end": 280.94
+  },
+  {
+   "w": "quatro",
+   "start": 281.18,
+   "end": 281.5
+  },
+  {
+   "w": "vezes",
+   "start": 281.58,
+   "end": 281.9
+  },
+  {
+   "w": "a",
+   "start": 281.98,
+   "end": 282.02
+  },
+  {
+   "w": "mediana",
+   "start": 282.06,
+   "end": 282.46
+  },
+  {
+   "w": "geral,",
+   "start": 282.58,
+   "end": 283.02
+  },
+  {
+   "w": "de",
+   "start": 283.06,
+   "end": 283.1
+  },
+  {
+   "w": "dois",
+   "start": 283.26,
+   "end": 283.42
+  },
+  {
+   "w": "dólares",
+   "start": 283.58,
+   "end": 283.9
+  },
+  {
+   "w": "e",
+   "start": 283.98,
+   "end": 284.06
+  },
+  {
+   "w": "trinta.",
+   "start": 284.1,
+   "end": 284.94
+  },
+  {
+   "w": "Transporte",
+   "start": 285.02,
+   "end": 285.527
+  },
+  {
+   "w": "e",
+   "start": 285.553,
+   "end": 285.58
+  },
+  {
+   "w": "notícias",
+   "start": 285.7,
+   "end": 286.14
+  },
+  {
+   "w": "ficaram",
+   "start": 286.22,
+   "end": 286.46
+  },
+  {
+   "w": "de",
+   "start": 286.54,
+   "end": 286.62
+  },
+  {
+   "w": "fora,",
+   "start": 286.7,
+   "end": 287.18
+  },
+  {
+   "w": "porque",
+   "start": 287.26,
+   "end": 287.42
+  },
+  {
+   "w": "a",
+   "start": 287.46,
+   "end": 287.5
+  },
+  {
+   "w": "AIR",
+   "start": 287.58,
+   "end": 287.82
+  },
+  {
+   "w": "mediu",
+   "start": 287.94,
+   "end": 288.22
+  },
+  {
+   "w": "poucos",
+   "start": 288.26,
+   "end": 288.54
+  },
+  {
+   "w": "canais",
+   "start": 288.62,
+   "end": 289.02
+  },
+  {
+   "w": "neles.",
+   "start": 289.1,
+   "end": 289.7
+  },
+  {
+   "w": "Agora",
+   "start": 289.98,
+   "end": 290.247
+  },
+  {
+   "w": "o",
+   "start": 290.273,
+   "end": 290.3
+  },
+  {
+   "w": "outro",
+   "start": 290.38,
+   "end": 290.62
+  },
+  {
+   "w": "lado.",
+   "start": 290.66,
+   "end": 291.18
+  },
+  {
+   "w": "No",
+   "start": 291.34,
+   "end": 291.42
+  },
+  {
+   "w": "vidIQ,",
+   "start": 291.54,
+   "end": 292.22
+  },
+  {
+   "w": "olhando",
+   "start": 292.26,
+   "end": 292.54
+  },
+  {
+   "w": "ciência,",
+   "start": 292.62,
+   "end": 293.26
+  },
+  {
+   "w": "a",
+   "start": 293.3,
+   "end": 293.34
+  },
+  {
+   "w": "nota",
+   "start": 293.42,
+   "end": 293.58
+  },
+  {
+   "w": "é",
+   "start": 293.66,
+   "end": 293.74
+  },
+  {
+   "w": "cinquenta,",
+   "start": 293.86,
+   "end": 294.62
+  },
+  {
+   "w": "a",
+   "start": 294.66,
+   "end": 294.7
+  },
+  {
+   "w": "mais",
+   "start": 294.78,
+   "end": 295.02
+  },
+  {
+   "w": "baixa",
+   "start": 295.18,
+   "end": 295.42
+  },
+  {
+   "w": "da",
+   "start": 295.5,
+   "end": 295.58
+  },
+  {
+   "w": "lista",
+   "start": 295.74,
+   "end": 295.9
+  },
+  {
+   "w": "junto",
+   "start": 296.06,
+   "end": 296.22
+  },
+  {
+   "w": "com",
+   "start": 296.3,
+   "end": 296.38
+  },
+  {
+   "w": "culinária,",
+   "start": 296.46,
+   "end": 297.34
+  },
+  {
+   "w": "e",
+   "start": 297.38,
+   "end": 297.42
+  },
+  {
+   "w": "a",
+   "start": 297.447,
+   "end": 297.473
+  },
+  {
+   "w": "concorrência",
+   "start": 297.5,
+   "end": 298.14
+  },
+  {
+   "w": "é",
+   "start": 298.22,
+   "end": 298.247
+  },
+  {
+   "w": "a",
+   "start": 298.273,
+   "end": 298.3
+  },
+  {
+   "w": "mais",
+   "start": 298.46,
+   "end": 298.7
+  },
+  {
+   "w": "alta:",
+   "start": 298.86,
+   "end": 299.26
+  },
+  {
+   "w": "cinquenta",
+   "start": 299.38,
+   "end": 299.74
+  },
+  {
+   "w": "e",
+   "start": 299.78,
+   "end": 299.82
+  },
+  {
+   "w": "nove.",
+   "start": 299.9,
+   "end": 300.78
+  },
+  {
+   "w": "Entre",
+   "start": 300.86,
+   "end": 300.94
+  },
+  {
+   "w": "os",
+   "start": 300.98,
+   "end": 301.02
+  },
+  {
+   "w": "canais",
+   "start": 301.1,
+   "end": 301.34
+  },
+  {
+   "w": "de",
+   "start": 301.38,
+   "end": 301.42
+  },
+  {
+   "w": "exemplo",
+   "start": 301.5,
+   "end": 301.9
+  },
+  {
+   "w": "está",
+   "start": 301.98,
+   "end": 302.193
+  },
+  {
+   "w": "o",
+   "start": 302.247,
+   "end": 302.3
+  },
+  {
+   "w": "NileBlue,",
+   "start": 302.34,
+   "end": 303.1
+  },
+  {
+   "w": "com",
+   "start": 303.18,
+   "end": 303.26
+  },
+  {
+   "w": "mais",
+   "start": 303.3,
+   "end": 303.42
+  },
+  {
+   "w": "de",
+   "start": 303.5,
+   "end": 303.66
+  },
+  {
+   "w": "três",
+   "start": 303.74,
+   "end": 303.9
+  },
+  {
+   "w": "milhões",
+   "start": 304.06,
+   "end": 304.38
+  },
+  {
+   "w": "de",
+   "start": 304.42,
+   "end": 304.46
+  },
+  {
+   "w": "inscritos.",
+   "start": 304.54,
+   "end": 305.34
+  },
+  {
+   "w": "Então",
+   "start": 305.61,
+   "end": 306.01
+  },
+  {
+   "w": "qual",
+   "start": 306.25,
+   "end": 306.41
+  },
+  {
+   "w": "escolher?",
+   "start": 306.49,
+   "end": 307.21
+  },
+  {
+   "w": "Cruza",
+   "start": 307.45,
+   "end": 307.69
+  },
+  {
+   "w": "as",
+   "start": 307.77,
+   "end": 307.85
+  },
+  {
+   "w": "três",
+   "start": 307.93,
+   "end": 308.09
+  },
+  {
+   "w": "colunas:",
+   "start": 308.17,
+   "end": 308.97
+  },
+  {
+   "w": "quanto",
+   "start": 309.01,
+   "end": 309.21
+  },
+  {
+   "w": "o",
+   "start": 309.25,
+   "end": 309.29
+  },
+  {
+   "w": "nicho",
+   "start": 309.33,
+   "end": 309.61
+  },
+  {
+   "w": "paga,",
+   "start": 309.65,
+   "end": 310.17
+  },
+  {
+   "w": "quanta",
+   "start": 310.25,
+   "end": 310.57
+  },
+  {
+   "w": "gente",
+   "start": 310.65,
+   "end": 310.81
+  },
+  {
+   "w": "procura,",
+   "start": 310.89,
+   "end": 311.45
+  },
+  {
+   "w": "e",
+   "start": 311.69,
+   "end": 311.77
+  },
+  {
+   "w": "se",
+   "start": 311.81,
+   "end": 311.85
+  },
+  {
+   "w": "você",
+   "start": 311.93,
+   "end": 312.09
+  },
+  {
+   "w": "aguenta",
+   "start": 312.17,
+   "end": 312.57
+  },
+  {
+   "w": "falar",
+   "start": 312.65,
+   "end": 312.89
+  },
+  {
+   "w": "disso",
+   "start": 312.97,
+   "end": 313.21
+  },
+  {
+   "w": "cem",
+   "start": 313.37,
+   "end": 313.61
+  },
+  {
+   "w": "vezes.",
+   "start": 313.69,
+   "end": 314.41
+  },
+  {
+   "w": "Pelo",
+   "start": 314.65,
+   "end": 314.81
+  },
+  {
+   "w": "vidIQ,",
+   "start": 314.93,
+   "end": 315.61
+  },
+  {
+   "w": "finanças",
+   "start": 315.69,
+   "end": 316.25
+  },
+  {
+   "w": "tem",
+   "start": 316.33,
+   "end": 316.41
+  },
+  {
+   "w": "a",
+   "start": 316.437,
+   "end": 316.463
+  },
+  {
+   "w": "maior",
+   "start": 316.49,
+   "end": 316.81
+  },
+  {
+   "w": "nota,",
+   "start": 316.89,
+   "end": 317.37
+  },
+  {
+   "w": "sessenta",
+   "start": 317.49,
+   "end": 317.77
+  },
+  {
+   "w": "e",
+   "start": 317.85,
+   "end": 317.93
+  },
+  {
+   "w": "quatro,",
+   "start": 317.97,
+   "end": 318.49
+  },
+  {
+   "w": "e",
+   "start": 318.53,
+   "end": 318.57
+  },
+  {
+   "w": "a",
+   "start": 318.61,
+   "end": 318.65
+  },
+  {
+   "w": "menor",
+   "start": 318.77,
+   "end": 318.97
+  },
+  {
+   "w": "concorrência.",
+   "start": 319.05,
+   "end": 320.01
+  },
+  {
+   "w": "Edição",
+   "start": 320.25,
+   "end": 320.65
+  },
+  {
+   "w": "de",
+   "start": 320.69,
+   "end": 320.73
+  },
+  {
+   "w": "vídeo",
+   "start": 320.81,
+   "end": 321.13
+  },
+  {
+   "w": "tem",
+   "start": 321.21,
+   "end": 321.29
+  },
+  {
+   "w": "a",
+   "start": 321.317,
+   "end": 321.343
+  },
+  {
+   "w": "maior",
+   "start": 321.37,
+   "end": 321.69
+  },
+  {
+   "w": "procura,",
+   "start": 321.77,
+   "end": 322.41
+  },
+  {
+   "w": "oitenta",
+   "start": 322.53,
+   "end": 322.89
+  },
+  {
+   "w": "e",
+   "start": 322.97,
+   "end": 323.05
+  },
+  {
+   "w": "cinco.",
+   "start": 323.13,
+   "end": 323.45
+  },
+  {
+   "w": "Educação",
+   "start": 323.85,
+   "end": 324.33
+  },
+  {
+   "w": "e",
+   "start": 324.383,
+   "end": 324.437
+  },
+  {
+   "w": "ciência",
+   "start": 324.49,
+   "end": 324.89
+  },
+  {
+   "w": "paga",
+   "start": 324.97,
+   "end": 325.21
+  },
+  {
+   "w": "mais,",
+   "start": 325.29,
+   "end": 325.77
+  },
+  {
+   "w": "mas",
+   "start": 325.89,
+   "end": 326.01
+  },
+  {
+   "w": "tem",
+   "start": 326.05,
+   "end": 326.09
+  },
+  {
+   "w": "a",
+   "start": 326.13,
+   "end": 326.17
+  },
+  {
+   "w": "concorrência",
+   "start": 326.25,
+   "end": 326.73
+  },
+  {
+   "w": "mais",
+   "start": 326.81,
+   "end": 327.05
+  },
+  {
+   "w": "alta.",
+   "start": 327.13,
+   "end": 327.69
+  },
+  {
+   "w": "Quem",
+   "start": 327.93,
+   "end": 328.09
+  },
+  {
+   "w": "junta",
+   "start": 328.17,
+   "end": 328.41
+  },
+  {
+   "w": "nota",
+   "start": 328.49,
+   "end": 328.81
+  },
+  {
+   "w": "alta",
+   "start": 328.89,
+   "end": 329.13
+  },
+  {
+   "w": "e",
+   "start": 329.17,
+   "end": 329.21
+  },
+  {
+   "w": "concorrência",
+   "start": 329.29,
+   "end": 329.77
+  },
+  {
+   "w": "menor,",
+   "start": 329.85,
+   "end": 330.33
+  },
+  {
+   "w": "pelos",
+   "start": 330.41,
+   "end": 330.57
+  },
+  {
+   "w": "números",
+   "start": 330.61,
+   "end": 330.89
+  },
+  {
+   "w": "de",
+   "start": 330.97,
+   "end": 331.05
+  },
+  {
+   "w": "hoje,",
+   "start": 331.13,
+   "end": 331.61
+  },
+  {
+   "w": "é",
+   "start": 331.69,
+   "end": 331.73
+  },
+  {
+   "w": "finanças",
+   "start": 331.77,
+   "end": 332.49
+  },
+  {
+   "w": "e",
+   "start": 332.53,
+   "end": 332.57
+  },
+  {
+   "w": "edição",
+   "start": 332.69,
+   "end": 332.97
+  },
+  {
+   "w": "de",
+   "start": 333.05,
+   "end": 333.09
+  },
+  {
+   "w": "vídeo.",
+   "start": 333.13,
+   "end": 333.85
+  },
+  {
+   "w": "Mas",
+   "start": 333.93,
+   "end": 334.01
+  },
+  {
+   "w": "a",
+   "start": 334.037,
+   "end": 334.063
+  },
+  {
+   "w": "escolha",
+   "start": 334.09,
+   "end": 334.41
+  },
+  {
+   "w": "é",
+   "start": 334.49,
+   "end": 334.517
+  },
+  {
+   "w": "sua,",
+   "start": 334.543,
+   "end": 335.05
+  },
+  {
+   "w": "e",
+   "start": 335.077,
+   "end": 335.103
+  },
+  {
+   "w": "agora",
+   "start": 335.13,
+   "end": 335.45
+  },
+  {
+   "w": "você",
+   "start": 335.53,
+   "end": 335.77
+  },
+  {
+   "w": "tem",
+   "start": 335.85,
+   "end": 335.93
+  },
+  {
+   "w": "número.",
+   "start": 335.97,
+   "end": 336.49
+  },
+  {
+   "w": "Quer",
+   "start": 336.84,
+   "end": 337
+  },
+  {
+   "w": "testar",
+   "start": 337.12,
+   "end": 337.32
+  },
+  {
+   "w": "o",
+   "start": 337.36,
+   "end": 337.4
+  },
+  {
+   "w": "seu",
+   "start": 337.48,
+   "end": 337.6
+  },
+  {
+   "w": "nicho",
+   "start": 337.64,
+   "end": 337.96
+  },
+  {
+   "w": "antes",
+   "start": 338.08,
+   "end": 338.2
+  },
+  {
+   "w": "de",
+   "start": 338.28,
+   "end": 338.32
+  },
+  {
+   "w": "gravar?",
+   "start": 338.36,
+   "end": 338.84
+  },
+  {
+   "w": "O",
+   "start": 339.24,
+   "end": 339.32
+  },
+  {
+   "w": "vidIQ",
+   "start": 339.44,
+   "end": 339.96
+  },
+  {
+   "w": "tem",
+   "start": 340.04,
+   "end": 340.12
+  },
+  {
+   "w": "um",
+   "start": 340.16,
+   "end": 340.2
+  },
+  {
+   "w": "teste",
+   "start": 340.36,
+   "end": 340.52
+  },
+  {
+   "w": "grátis:",
+   "start": 340.6,
+   "end": 341.48
+  },
+  {
+   "w": "você",
+   "start": 341.56,
+   "end": 341.72
+  },
+  {
+   "w": "digita",
+   "start": 341.8,
+   "end": 342.12
+  },
+  {
+   "w": "o",
+   "start": 342.16,
+   "end": 342.2
+  },
+  {
+   "w": "assunto",
+   "start": 342.32,
+   "end": 342.76
+  },
+  {
+   "w": "e",
+   "start": 342.84,
+   "end": 342.893
+  },
+  {
+   "w": "ele",
+   "start": 342.947,
+   "end": 343
+  },
+  {
+   "w": "mostra",
+   "start": 343.08,
+   "end": 343.4
+  },
+  {
+   "w": "nota,",
+   "start": 343.48,
+   "end": 344.04
+  },
+  {
+   "w": "procura",
+   "start": 344.16,
+   "end": 344.6
+  },
+  {
+   "w": "e",
+   "start": 344.68,
+   "end": 344.76
+  },
+  {
+   "w": "concorrência.",
+   "start": 344.84,
+   "end": 345.56
+  },
+  {
+   "w": "Depois,",
+   "start": 345.96,
+   "end": 346.44
+  },
+  {
+   "w": "compara",
+   "start": 346.56,
+   "end": 346.84
+  },
+  {
+   "w": "com",
+   "start": 346.92,
+   "end": 346.947
+  },
+  {
+   "w": "a",
+   "start": 346.973,
+   "end": 347
+  },
+  {
+   "w": "mediana",
+   "start": 347.08,
+   "end": 347.48
+  },
+  {
+   "w": "de",
+   "start": 347.56,
+   "end": 347.64
+  },
+  {
+   "w": "dinheiro",
+   "start": 347.72,
+   "end": 348.04
+  },
+  {
+   "w": "da",
+   "start": 348.12,
+   "end": 348.2
+  },
+  {
+   "w": "AIR",
+   "start": 348.36,
+   "end": 348.92
+  },
+  {
+   "w": "para",
+   "start": 349,
+   "end": 349.08
+  },
+  {
+   "w": "o",
+   "start": 349.16,
+   "end": 349.2
+  },
+  {
+   "w": "tipo",
+   "start": 349.24,
+   "end": 349.48
+  },
+  {
+   "w": "de",
+   "start": 349.52,
+   "end": 349.56
+  },
+  {
+   "w": "canal",
+   "start": 349.64,
+   "end": 349.96
+  },
+  {
+   "w": "mais",
+   "start": 350.04,
+   "end": 350.28
+  },
+  {
+   "w": "perto",
+   "start": 350.36,
+   "end": 350.68
+  },
+  {
+   "w": "do",
+   "start": 350.72,
+   "end": 350.76
+  },
+  {
+   "w": "seu.",
+   "start": 350.84,
+   "end": 351.16
+  },
+  {
+   "w": "Em",
+   "start": 351.56,
+   "end": 351.72
+  },
+  {
+   "w": "poucos",
+   "start": 351.76,
+   "end": 352.04
+  },
+  {
+   "w": "minutos",
+   "start": 352.12,
+   "end": 352.52
+  },
+  {
+   "w": "você",
+   "start": 352.56,
+   "end": 352.76
+  },
+  {
+   "w": "descobre",
+   "start": 352.88,
+   "end": 353.24
+  },
+  {
+   "w": "se",
+   "start": 353.28,
+   "end": 353.32
+  },
+  {
+   "w": "o",
+   "start": 353.36,
+   "end": 353.4
+  },
+  {
+   "w": "nicho",
+   "start": 353.44,
+   "end": 353.72
+  },
+  {
+   "w": "tem",
+   "start": 353.8,
+   "end": 353.88
+  },
+  {
+   "w": "fila.",
+   "start": 353.96,
+   "end": 354.52
+  },
+  {
+   "w": "Duas",
+   "start": 354.79,
+   "end": 355.11
+  },
+  {
+   "w": "coisas",
+   "start": 355.19,
+   "end": 355.59
+  },
+  {
+   "w": "sobre",
+   "start": 355.67,
+   "end": 355.91
+  },
+  {
+   "w": "2027.",
+   "start": 355.99,
+   "end": 357.11
+  },
+  {
+   "w": "O",
+   "start": 357.51,
+   "end": 357.59
+  },
+  {
+   "w": "YouTube",
+   "start": 357.79,
+   "end": 357.99
+  },
+  {
+   "w": "anunciou",
+   "start": 358.03,
+   "end": 358.55
+  },
+  {
+   "w": "que,",
+   "start": 358.63,
+   "end": 358.737
+  },
+  {
+   "w": "a",
+   "start": 358.763,
+   "end": 358.79
+  },
+  {
+   "w": "partir",
+   "start": 358.87,
+   "end": 359.11
+  },
+  {
+   "w": "de",
+   "start": 359.19,
+   "end": 359.35
+  },
+  {
+   "w": "primeiro",
+   "start": 359.51,
+   "end": 359.75
+  },
+  {
+   "w": "de",
+   "start": 359.83,
+   "end": 359.87
+  },
+  {
+   "w": "fevereiro,",
+   "start": 359.91,
+   "end": 360.59
+  },
+  {
+   "w": "canais",
+   "start": 360.71,
+   "end": 361.03
+  },
+  {
+   "w": "novos",
+   "start": 361.11,
+   "end": 361.43
+  },
+  {
+   "w": "vão",
+   "start": 361.51,
+   "end": 361.67
+  },
+  {
+   "w": "precisar",
+   "start": 361.75,
+   "end": 362.15
+  },
+  {
+   "w": "de",
+   "start": 362.23,
+   "end": 362.47
+  },
+  {
+   "w": "oito",
+   "start": 362.55,
+   "end": 362.79
+  },
+  {
+   "w": "mil",
+   "start": 362.87,
+   "end": 363.03
+  },
+  {
+   "w": "horas",
+   "start": 363.11,
+   "end": 363.35
+  },
+  {
+   "w": "de",
+   "start": 363.39,
+   "end": 363.43
+  },
+  {
+   "w": "exibição",
+   "start": 363.51,
+   "end": 364.07
+  },
+  {
+   "w": "ou",
+   "start": 364.47,
+   "end": 364.71
+  },
+  {
+   "w": "vinte",
+   "start": 364.87,
+   "end": 365.11
+  },
+  {
+   "w": "milhões",
+   "start": 365.19,
+   "end": 365.51
+  },
+  {
+   "w": "de",
+   "start": 365.55,
+   "end": 365.59
+  },
+  {
+   "w": "views",
+   "start": 365.67,
+   "end": 365.91
+  },
+  {
+   "w": "de",
+   "start": 365.95,
+   "end": 365.99
+  },
+  {
+   "w": "Shorts",
+   "start": 366.15,
+   "end": 366.55
+  },
+  {
+   "w": "para",
+   "start": 366.63,
+   "end": 366.71
+  },
+  {
+   "w": "entrar",
+   "start": 366.79,
+   "end": 367.03
+  },
+  {
+   "w": "no",
+   "start": 367.11,
+   "end": 367.19
+  },
+  {
+   "w": "programa",
+   "start": 367.35,
+   "end": 367.55
+  },
+  {
+   "w": "de",
+   "start": 367.59,
+   "end": 367.67
+  },
+  {
+   "w": "parcerias.",
+   "start": 367.75,
+   "end": 368.39
+  },
+  {
+   "w": "E",
+   "start": 368.87,
+   "end": 368.95
+  },
+  {
+   "w": "canal",
+   "start": 369.03,
+   "end": 369.27
+  },
+  {
+   "w": "sem",
+   "start": 369.39,
+   "end": 369.51
+  },
+  {
+   "w": "rosto,",
+   "start": 369.63,
+   "end": 370.07
+  },
+  {
+   "w": "feito",
+   "start": 370.15,
+   "end": 370.39
+  },
+  {
+   "w": "com",
+   "start": 370.47,
+   "end": 370.55
+  },
+  {
+   "w": "IA",
+   "start": 370.71,
+   "end": 371.11
+  },
+  {
+   "w": "em",
+   "start": 371.19,
+   "end": 371.27
+  },
+  {
+   "w": "série,",
+   "start": 371.43,
+   "end": 371.91
+  },
+  {
+   "w": "repetindo",
+   "start": 371.99,
+   "end": 372.39
+  },
+  {
+   "w": "o",
+   "start": 372.443,
+   "end": 372.497
+  },
+  {
+   "w": "mesmo",
+   "start": 372.55,
+   "end": 372.79
+  },
+  {
+   "w": "modelo,",
+   "start": 373.03,
+   "end": 373.35
+  },
+  {
+   "w": "cai",
+   "start": 373.67,
+   "end": 373.83
+  },
+  {
+   "w": "na",
+   "start": 373.91,
+   "end": 373.99
+  },
+  {
+   "w": "política",
+   "start": 374.07,
+   "end": 374.39
+  },
+  {
+   "w": "de",
+   "start": 374.47,
+   "end": 374.51
+  },
+  {
+   "w": "conteúdo",
+   "start": 374.55,
+   "end": 375.03
+  },
+  {
+   "w": "inautêntico",
+   "start": 375.19,
+   "end": 375.99
+  },
+  {
+   "w": "do",
+   "start": 376.03,
+   "end": 376.07
+  },
+  {
+   "w": "YouTube.",
+   "start": 376.31,
+   "end": 376.63
+  },
+  {
+   "w": "Então",
+   "start": 377.03,
+   "end": 377.27
+  },
+  {
+   "w": "escolha",
+   "start": 377.39,
+   "end": 377.75
+  },
+  {
+   "w": "um",
+   "start": 377.79,
+   "end": 377.83
+  },
+  {
+   "w": "nicho",
+   "start": 377.87,
+   "end": 378.15
+  },
+  {
+   "w": "que",
+   "start": 378.19,
+   "end": 378.23
+  },
+  {
+   "w": "você",
+   "start": 378.31,
+   "end": 378.47
+  },
+  {
+   "w": "consegue",
+   "start": 378.55,
+   "end": 378.87
+  },
+  {
+   "w": "fazer",
+   "start": 378.95,
+   "end": 379.27
+  },
+  {
+   "w": "com",
+   "start": 379.31,
+   "end": 379.35
+  },
+  {
+   "w": "a",
+   "start": 379.43,
+   "end": 379.51
+  },
+  {
+   "w": "sua",
+   "start": 379.59,
+   "end": 379.75
+  },
+  {
+   "w": "opinião.",
+   "start": 379.83,
+   "end": 380.47
+  },
+  {
+   "w": "E",
+   "start": 380.74,
+   "end": 380.9
+  },
+  {
+   "w": "aí,",
+   "start": 380.94,
+   "end": 381.38
+  },
+  {
+   "w": "qual",
+   "start": 381.46,
+   "end": 381.62
+  },
+  {
+   "w": "nicho",
+   "start": 381.7,
+   "end": 382.02
+  },
+  {
+   "w": "você",
+   "start": 382.06,
+   "end": 382.26
+  },
+  {
+   "w": "vai",
+   "start": 382.34,
+   "end": 382.42
+  },
+  {
+   "w": "investir",
+   "start": 382.58,
+   "end": 382.82
+  },
+  {
+   "w": "em",
+   "start": 382.86,
+   "end": 382.9
+  },
+  {
+   "w": "2027?",
+   "start": 382.94,
+   "end": 384.26
+  },
+  {
+   "w": "Conta",
+   "start": 384.38,
+   "end": 384.5
+  },
+  {
+   "w": "aqui",
+   "start": 384.527,
+   "end": 384.58
+  },
+  {
+   "w": "nos",
+   "start": 384.66,
+   "end": 384.74
+  },
+  {
+   "w": "comentários,",
+   "start": 384.82,
+   "end": 385.54
+  },
+  {
+   "w": "que",
+   "start": 385.58,
+   "end": 385.62
+  },
+  {
+   "w": "eu",
+   "start": 385.66,
+   "end": 385.7
+  },
+  {
+   "w": "quero",
+   "start": 385.753,
+   "end": 385.86
+  },
+  {
+   "w": "saber",
+   "start": 385.94,
+   "end": 386.26
+  },
+  {
+   "w": "onde",
+   "start": 386.42,
+   "end": 386.74
+  },
+  {
+   "w": "você",
+   "start": 386.82,
+   "end": 386.98
+  },
+  {
+   "w": "vai",
+   "start": 387.06,
+   "end": 387.14
+  },
+  {
+   "w": "colocar",
+   "start": 387.22,
+   "end": 387.46
+  },
+  {
+   "w": "o",
+   "start": 387.5,
+   "end": 387.54
+  },
+  {
+   "w": "seu",
+   "start": 387.62,
+   "end": 387.78
+  },
+  {
+   "w": "ano.",
+   "start": 387.86,
+   "end": 388.34
+  }
+ ]
+}

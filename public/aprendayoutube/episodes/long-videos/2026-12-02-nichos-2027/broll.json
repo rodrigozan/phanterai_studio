@@ -14,7 +14,6 @@
     "musica-producao": "music producer studio headphones"
   },
   "fotos": {
-    "calendario-2027": "calendar new year planning notebook",
     "mesa-criador": "content creator desk setup",
     "pensando-ideia": "thinking person idea notebook",
     "dinheiro-crescendo": "growth coins stack plant"
@@ -35,20 +34,25 @@
     "blog-ypp-2027": "https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/"
   },
   "paginas": {
-    "canal-make-money-matt": {
-      "url": "https://www.youtube.com/@MakeMoneyMatt/videos",
+    "canal-finance-with-sharan": {
+      "url": "https://www.youtube.com/channel/UCwVEhEzsjLym_u1he4XWFkg/videos",
       "dur": 4,
-      "rolar": 700
+      "rolar": 600
     },
-    "vidiq-nichos-rolando": {
-      "url": "https://vidiq.com/youtube-niches/",
+    "canal-liqui-ai": {
+      "url": "https://www.youtube.com/channel/UCO59_5OmxcBkKfG412X9uiw/videos",
       "dur": 4,
-      "rolar": 900
+      "rolar": 600
     },
-    "air-tabela-rolando": {
-      "url": "https://air.io/en/air-data-findings/youtube-monetization-statistics-2026",
+    "canal-nihaal-edits": {
+      "url": "https://www.youtube.com/@NihaalEdits/videos",
       "dur": 4,
-      "rolar": 1400
+      "rolar": 600
+    },
+    "canal-nileblue": {
+      "url": "https://www.youtube.com/@NileBlue/videos",
+      "dur": 4,
+      "rolar": 600
     }
   },
   "miniaturas": {

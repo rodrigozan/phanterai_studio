@@ -2,6 +2,7 @@
 // Todos são genéricos (texto vem do roteiro). Formato dos `dados` no cabeçalho de cenas-c.jsx e cenas-d.jsx.
 import * as C from "./cenas-c";
 import * as D from "./cenas-d";
+import * as E from "./cenas-e";
 import { Cta } from "./cenas-cta";
 
 export const CENAS = {
@@ -20,4 +21,6 @@ export const CENAS = {
   "desktop-pedido": D.DesktopPedido,
   "blender-janela": D.BlenderJanela,
   "instalador-sistemas": D.InstaladorSistemas,
+  "ranking-nicho": E.RankingNicho,
+  "pergunta-final": E.PerguntaFinal,
 };

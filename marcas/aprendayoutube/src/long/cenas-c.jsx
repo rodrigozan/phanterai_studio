@@ -3,7 +3,7 @@
 //   gancho-video          l1, l2, pilulas[{ ao, txt, cor }], bg, esc (escurecimento do fundo, padrão 0.5)
 //   cartoes               titulo, itens[{ ao, t, sub, icone, cor }], cols 1|2, w, numerar, check, mono, pilula{ ao, txt, cor, sfx }, bg
 //   fluxo                 titulo, etapas[{ ao, t, sub }] (setas com pulso entre as etapas)
-//   navegador-print       url, digitar{ao}, telas[{ ao, arq }], destaque{ ao, x, y, w, h }, cliques[{ ao, x, y, chip }], zoom{ z, vx, vy }
+//   navegador-print       url, digitar{ao}, telas[{ ao, arq }], destaque{ ao, x, y, w, h, ate{ao} (opcional: some nesse momento) }, cliques[{ ao, x, y, chip }], zoom{ z, vx, vy }
 //   instalador-assistente nome, titulo, sub, b{ao} (Next), c{ao} (fim), selo
 //   terminal              titulo, rotulo, linhas[{ t, text, ao, cpf }], selo{ ao, txt }, size, h
 //   claude-pedido         pedido, a{ao}, acoes[{ ao, txt }], perm{ ao, pergunta }, ok{ ao, txt }
@@ -154,7 +154,7 @@ export const NavegadorPrint = ({ slug, d, dur }) => {
   if (d.destaque) { const p = naTela(d.destaque.x + d.destaque.w / 2, d.destaque.y + d.destaque.h, z0.vy); pontos.push({ f: d.destaque.em, x: p.x, y: p.y }); }
   cliques.forEach((c) => { const p = naTela(c.x, c.y, vyClique); pontos.push({ f: c.em - 8, x: p.x + 10, y: p.y + 4 }, { f: c.em, x: p.x, y: p.y }, { f: c.em + 30, x: p.x, y: p.y }); });
   pontos.sort((a, b) => a.f - b.f);
-  const hl = d.destaque && frame >= d.destaque.em ? naTela(d.destaque.x, d.destaque.y) : null;
+  const hl = d.destaque && frame >= d.destaque.em && (!d.destaque.ate || frame < d.destaque.ate.em) ? naTela(d.destaque.x, d.destaque.y) : null;
   return (
     <>
       <FundoMarca />

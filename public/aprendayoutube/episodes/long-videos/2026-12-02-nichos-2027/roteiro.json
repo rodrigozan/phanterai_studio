@@ -1,0 +1,1082 @@
+{
+ "slug": "2026-12-02-nichos-2027",
+ "titulo": "2027: 10 nichos para ganhar dinheiro no YouTube (com dados)",
+ "quadro": "Curiosidade (ranking)",
+ "fontes": [
+  "https://air.io/en/air-data-findings/youtube-monetization-statistics-2026",
+  "https://vidiq.com/youtube-niches/",
+  "https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/",
+  "https://support.google.com/youtube/answer/1311392"
+ ],
+ "cauda": 4.0,
+ "cenas": [
+  {
+   "id": "C01",
+   "tipo": "gancho-video",
+   "pantera": false,
+   "broll": false,
+   "fala": "Dez nichos para 2027. Um paga mais de três vezes o segundo colocado, mas tem uma das piores notas de viabilidade. Fica até o final.",
+   "dados": {
+    "bg": "pexels/tela-analytics-1.mp4",
+    "esc": 0.55,
+    "l1": "10 nichos",
+    "l2": "para 2027",
+    "pilulas": [
+     {
+      "ao": "Dez",
+      "txt": "10 nichos para 2027",
+      "cor": "ouro"
+     },
+     {
+      "ao": "três",
+      "txt": "Um paga 3x o segundo",
+      "cor": "ciano"
+     },
+     {
+      "ao": "piores",
+      "txt": "e tem uma das piores notas",
+      "cor": "vermelho"
+     }
+    ]
+   }
+  },
+  {
+   "id": "C02",
+   "tipo": "cartoes",
+   "pantera": false,
+   "broll": false,
+   "fala": "Fala galera, Rod Zandonadi na área! Hoje eu vou te mostrar dez nichos do YouTube para 2027, do que paga menos ao que paga mais por mil visualizações, segundo a AIR. Cada um com a nota de viabilidade do vidIQ: procura, concorrência e crescimento. No final eu cruzo tudo e mostro como escolher o seu. Então, sem mais delongas, bora pro vídeo!",
+   "dados": {
+    "bg": "pexels/pessoa-comemorando-1.mp4",
+    "titulo": "O que vem aí",
+    "cols": 1,
+    "w": 1250,
+    "itens": [
+     {
+      "ao": "dez",
+      "t": "10 nichos para 2027",
+      "sub": "do que paga menos ao que paga mais",
+      "icone": "10",
+      "cor": "ouro"
+     },
+     {
+      "ao": "AIR",
+      "t": "Dinheiro por mil views",
+      "sub": "segundo a AIR",
+      "icone": "$",
+      "cor": "ciano"
+     },
+     {
+      "ao": "vidIQ",
+      "t": "Nota de viabilidade",
+      "sub": "procura, concorrência e crescimento (vidIQ)",
+      "icone": "★",
+      "cor": "verde"
+     },
+     {
+      "ao": "cruzo",
+      "t": "No final: como escolher o seu",
+      "sub": "cruzando as colunas",
+      "icone": "?",
+      "cor": "laranja"
+     }
+    ],
+    "pilula": {
+     "ao": "bora",
+     "txt": "Bora pro vídeo!",
+     "cor": "vermelho"
+    }
+   }
+  },
+  {
+   "id": "C03",
+   "tipo": "ranking-nicho",
+   "pantera": false,
+   "broll": false,
+   "fala": "Número dez: saúde e fitness. Muita gente procura: a procura é setenta e três de cem, segundo o vidIQ, e a nota de viabilidade é cinquenta e cinco. Só que a mediana de dinheiro, segundo a AIR, é de um dólar e vinte e três centavos por mil visualizações. É a mais baixa desta lista. Todo mundo quer ver treino. O músculo cresce, mas a conta não.",
+   "dados": {
+    "n": 10,
+    "nome": "Saúde e fitness",
+    "bg": "pexels/treino-fitness-1.mp4",
+    "telas": [
+     {
+      "ao": "Número",
+      "tipo": "print",
+      "arq": "vidiq-fitness.png",
+      "w": 1920,
+      "h": 1080,
+      "z": 2.6,
+      "vx": 960,
+      "vy": 180,
+      "url": "vidiq.com/youtube-niches/fitness",
+      "destaques": [
+       {
+        "x": 1048,
+        "y": 415,
+        "w": 445,
+        "h": 34,
+        "ao": "setenta"
+       },
+       {
+        "x": 1050,
+        "y": 270,
+        "w": 195,
+        "h": 90,
+        "ao": "cinquenta"
+       }
+      ]
+     },
+     {
+      "ao": "mediana",
+      "tipo": "print",
+      "arq": "air-tabela-nichos-c.png",
+      "w": 760,
+      "h": 690,
+      "z": 1.6,
+      "vx": 0,
+      "vy": 387,
+      "url": "air.io  ›  YouTube monetization statistics 2026",
+      "destaques": [
+       {
+        "ao": "mediana",
+        "x": 0,
+        "y": 637,
+        "w": 760,
+        "h": 48
+       }
+      ]
+     }
+    ],
+    "cards": [
+     {
+      "ao": "setenta",
+      "t": "73/100",
+      "sub": "procura · vidIQ",
+      "cor": "azul"
+     },
+     {
+      "ao": "cinquenta",
+      "t": "55/100",
+      "sub": "nota de viabilidade · vidIQ",
+      "cor": "azul"
+     },
+     {
+      "ao": "dólar",
+      "t": "US$ 1,23",
+      "sub": "por mil views · AIR"
+     }
+    ],
+    "pilula": {
+     "ao": "baixa",
+     "txt": "A mais baixa da lista"
+    }
+   }
+  },
+  {
+   "id": "C04",
+   "tipo": "ranking-nicho",
+   "pantera": false,
+   "broll": false,
+   "fala": "Número nove: finanças pessoais. Aqui o vidIQ dá a maior nota que eu achei: sessenta e quatro de cem, com monetização dez de dez e concorrência quarenta e sete. Mas o dinheiro medido pela AIR é de dois dólares e um centavo por mil visualizações, e só três canais entram nessa conta. Quem já está lá? O Finance With Sharan, com mais de três milhões e setecentos mil inscritos. É nicho de gente grande.",
+   "dados": {
+    "n": 9,
+    "nome": "Finanças pessoais",
+    "bg": "pexels/contando-dinheiro-1.mp4",
+    "telas": [
+     {
+      "ao": "Número",
+      "tipo": "print",
+      "arq": "vidiq-financas.png",
+      "w": 1920,
+      "h": 1080,
+      "z": 2.6,
+      "vx": 960,
+      "vy": 180,
+      "url": "vidiq.com/youtube-niches/personal-finance",
+      "destaques": [
+       {
+        "x": 1050,
+        "y": 270,
+        "w": 195,
+        "h": 90,
+        "ao": "sessenta"
+       },
+       {
+        "x": 1048,
+        "y": 514,
+        "w": 445,
+        "h": 34,
+        "ao": "monetização"
+       },
+       {
+        "x": 1048,
+        "y": 448,
+        "w": 445,
+        "h": 34,
+        "ao": "quarenta"
+       }
+      ]
+     },
+     {
+      "ao": "dólares",
+      "tipo": "print",
+      "arq": "air-tabela-nichos-c.png",
+      "w": 760,
+      "h": 690,
+      "z": 1.6,
+      "vx": 0,
+      "vy": 387,
+      "url": "air.io  ›  YouTube monetization statistics 2026",
+      "destaques": [
+       {
+        "ao": "dólares",
+        "x": 0,
+        "y": 588,
+        "w": 760,
+        "h": 48
+       }
+      ]
+     },
+     {
+      "ao": "Sharan",
+      "tipo": "clipe",
+      "arq": "clipes/canal-finance-with-sharan.mp4",
+      "rotulo": "Finance With Sharan · 3,74 mi de inscritos",
+      "url": "youtube.com",
+      "frames": 120
+     }
+    ],
+    "cards": [
+     {
+      "ao": "sessenta",
+      "t": "64/100",
+      "sub": "a maior nota · vidIQ",
+      "cor": "azul"
+     },
+     {
+      "ao": "quarenta",
+      "t": "47/100",
+      "sub": "concorrência · vidIQ",
+      "cor": "azul"
+     },
+     {
+      "ao": "dólares",
+      "t": "US$ 2,01",
+      "sub": "por mil views · AIR (3 canais)"
+     }
+    ],
+    "pilula": {
+     "ao": "grande",
+     "txt": "Nicho de gente grande"
+    }
+   }
+  },
+  {
+   "id": "C05",
+   "tipo": "ranking-nicho",
+   "pantera": false,
+   "broll": false,
+   "fala": "Número oito: games. Dois dólares e cinco centavos por mil visualizações, segundo a AIR. O vidIQ dá nota cinquenta e um, com procura sessenta e seis e monetização de só três em dez. Só que olha um detalhe: entre os canais que mais ganharam na amostra da AIR, tinha canal de games. Se jogar bastasse para ganhar, eu já tinha me aposentado!",
+   "dados": {
+    "n": 8,
+    "nome": "Games",
+    "bg": "pexels/jogando-video-game-1.mp4",
+    "telas": [
+     {
+      "ao": "Número",
+      "tipo": "print",
+      "arq": "air-tabela-nichos-c.png",
+      "w": 760,
+      "h": 690,
+      "z": 1.6,
+      "vx": 0,
+      "vy": 387,
+      "url": "air.io  ›  YouTube monetization statistics 2026",
+      "destaques": [
+       {
+        "ao": "Número",
+        "x": 0,
+        "y": 539,
+        "w": 760,
+        "h": 48
+       }
+      ]
+     },
+     {
+      "ao": "vidIQ",
+      "tipo": "print",
+      "arq": "vidiq-games.png",
+      "w": 1920,
+      "h": 1080,
+      "z": 2.6,
+      "vx": 960,
+      "vy": 180,
+      "url": "vidiq.com/youtube-niches/gaming",
+      "destaques": [
+       {
+        "x": 1050,
+        "y": 270,
+        "w": 195,
+        "h": 90,
+        "ao": "cinquenta"
+       },
+       {
+        "x": 1048,
+        "y": 415,
+        "w": 445,
+        "h": 34,
+        "ao": "procura"
+       },
+       {
+        "x": 1048,
+        "y": 514,
+        "w": 445,
+        "h": 34,
+        "ao": "monetização"
+       }
+      ]
+     }
+    ],
+    "cards": [
+     {
+      "ao": "dólares",
+      "t": "US$ 2,05",
+      "sub": "por mil views · AIR"
+     },
+     {
+      "ao": "cinquenta",
+      "t": "51/100",
+      "sub": "nota de viabilidade · vidIQ",
+      "cor": "azul"
+     },
+     {
+      "ao": "monetização",
+      "t": "3/10",
+      "sub": "monetização · vidIQ",
+      "cor": "azul"
+     }
+    ],
+    "pilula": {
+     "ao": "ganharam",
+     "txt": "Games entre os que mais ganharam"
+    }
+   }
+  },
+  {
+   "id": "C06",
+   "tipo": "ranking-nicho",
+   "pantera": false,
+   "broll": false,
+   "fala": "Número sete: culinária. Dois dólares e vinte e cinco por mil visualizações, segundo a AIR, com poucos canais nessa conta. Olha o calendário: no último trimestre do ano, o dinheiro por mil visualizações de culinária subiu trinta e nove por cento. O vidIQ dá nota cinquenta, procura sessenta e dois e estima de três a oito dólares por mil views.",
+   "dados": {
+    "n": 7,
+    "nome": "Culinária",
+    "bg": "pexels/cozinhando-camera-1.mp4",
+    "telas": [
+     {
+      "ao": "Número",
+      "tipo": "print",
+      "arq": "air-tabela-nichos-c.png",
+      "w": 760,
+      "h": 690,
+      "z": 1.6,
+      "vx": 0,
+      "vy": 363,
+      "url": "air.io  ›  YouTube monetization statistics 2026",
+      "destaques": [
+       {
+        "ao": "Número",
+        "x": 0,
+        "y": 490,
+        "w": 760,
+        "h": 48
+       }
+      ]
+     },
+     {
+      "ao": "vidIQ",
+      "tipo": "print",
+      "arq": "vidiq-culinaria.png",
+      "w": 1920,
+      "h": 1080,
+      "z": 2.6,
+      "vx": 960,
+      "vy": 180,
+      "url": "vidiq.com/youtube-niches/cooking",
+      "destaques": [
+       {
+        "x": 1050,
+        "y": 270,
+        "w": 195,
+        "h": 90,
+        "ao": "cinquenta"
+       },
+       {
+        "x": 1048,
+        "y": 415,
+        "w": 445,
+        "h": 34,
+        "ao": "procura"
+       }
+      ]
+     }
+    ],
+    "cards": [
+     {
+      "ao": "dólares",
+      "t": "US$ 2,25",
+      "sub": "por mil views · AIR"
+     },
+     {
+      "ao": "trinta",
+      "t": "+39%",
+      "sub": "no 4º trimestre · AIR"
+     },
+     {
+      "ao": "cinquenta",
+      "t": "50/100",
+      "sub": "nota de viabilidade · vidIQ",
+      "cor": "azul"
+     }
+    ],
+    "pilula": {
+     "ao": "calendário",
+     "txt": "Paga mais perto das festas"
+    }
+   }
+  },
+  {
+   "id": "C07",
+   "tipo": "ranking-nicho",
+   "pantera": false,
+   "broll": false,
+   "fala": "Número seis: música. Dois dólares e vinte e oito por mil visualizações, segundo a AIR. E uma curiosidade dos Shorts: em canais pequenos de música, cerca de mil e cem views de Short valem o mesmo que mil de vídeo longo, porque o YouTube paga os donos dos direitos das músicas. Música também aparece entre os nichos dos canais que mais ganharam na amostra da AIR.",
+   "dados": {
+    "n": 6,
+    "nome": "Música",
+    "bg": "pexels/musica-producao-1.mp4",
+    "telas": [
+     {
+      "ao": "Número",
+      "tipo": "print",
+      "arq": "air-tabela-nichos-c.png",
+      "w": 760,
+      "h": 690,
+      "z": 1.6,
+      "vx": 0,
+      "vy": 314,
+      "url": "air.io  ›  YouTube monetization statistics 2026",
+      "destaques": [
+       {
+        "ao": "Número",
+        "x": 0,
+        "y": 441,
+        "w": 760,
+        "h": 48
+       }
+      ]
+     }
+    ],
+    "cards": [
+     {
+      "ao": "dólares",
+      "t": "US$ 2,28",
+      "sub": "por mil views · AIR"
+     },
+     {
+      "ao": "mil#2",
+      "t": "1.100 = 1.000",
+      "sub": "views de Short = views de vídeo longo · AIR"
+     }
+    ],
+    "pilula": {
+     "ao": "direitos",
+     "txt": "Os direitos entram na conta"
+    }
+   }
+  },
+  {
+   "id": "C08",
+   "tipo": "cta",
+   "pantera": false,
+   "broll": false,
+   "fala": "Antes do número cinco, um pedido rápido: deixa o like e se inscreve no canal. Isso ajuda demais a trazer mais vídeos como esse. Vamos lá!",
+   "dados": {
+    "bg": "pexels/pessoa-comemorando-2.mp4",
+    "like": {
+     "ao": "like"
+    },
+    "sub": {
+     "ao": "inscreve"
+    },
+    "sub2": "nichos com número real"
+   }
+  },
+  {
+   "id": "C09",
+   "tipo": "ranking-nicho",
+   "pantera": false,
+   "broll": false,
+   "fala": "Número cinco: programação. Na categoria de tecnologia, a AIR mediu dois dólares e trinta e três por mil visualizações, e só trinta e quatro por cento das views mostraram anúncio. Por isso o dinheiro por view fica abaixo do que as estimativas prometem. O vidIQ dá nota cinquenta e três, procura sessenta e dois e concorrência quarenta e nove, a menor entre os três nichos de tecnologia.",
+   "dados": {
+    "n": 5,
+    "nome": "Programação",
+    "bg": "pexels/tela-analytics-2.mp4",
+    "telas": [
+     {
+      "ao": "Número",
+      "tipo": "print",
+      "arq": "air-tabela-nichos-c.png",
+      "w": 760,
+      "h": 690,
+      "z": 1.6,
+      "vx": 0,
+      "vy": 265,
+      "url": "air.io  ›  YouTube monetization statistics 2026",
+      "destaques": [
+       {
+        "ao": "Número",
+        "x": 0,
+        "y": 392,
+        "w": 760,
+        "h": 48
+       }
+      ]
+     },
+     {
+      "ao": "vidIQ",
+      "tipo": "print",
+      "arq": "vidiq-programacao.png",
+      "w": 1920,
+      "h": 1080,
+      "z": 2.6,
+      "vx": 960,
+      "vy": 180,
+      "url": "vidiq.com/youtube-niches/programming",
+      "destaques": [
+       {
+        "x": 1050,
+        "y": 270,
+        "w": 195,
+        "h": 90,
+        "ao": "cinquenta"
+       },
+       {
+        "x": 1048,
+        "y": 415,
+        "w": 445,
+        "h": 34,
+        "ao": "procura"
+       },
+       {
+        "x": 1048,
+        "y": 448,
+        "w": 445,
+        "h": 34,
+        "ao": "quarenta"
+       }
+      ]
+     }
+    ],
+    "cards": [
+     {
+      "ao": "dólares",
+      "t": "US$ 2,33",
+      "sub": "por mil views · AIR"
+     },
+     {
+      "ao": "quatro",
+      "t": "34%",
+      "sub": "das views com anúncio · AIR"
+     },
+     {
+      "ao": "cinquenta",
+      "t": "53/100",
+      "sub": "nota de viabilidade · vidIQ",
+      "cor": "azul"
+     }
+    ],
+    "pilula": {
+     "ao": "menor",
+     "txt": "Menor concorrência da tecnologia"
+    }
+   }
+  },
+  {
+   "id": "C10",
+   "tipo": "ranking-nicho",
+   "pantera": false,
+   "broll": false,
+   "fala": "Número quatro: ferramentas de IA. Mesma categoria de tecnologia, mesmos dois dólares e trinta e três. Mas olha a procura: setenta e nove de cem, segundo o vidIQ, e a busca por ai tools marca cem de cem. A nota é cinquenta e dois, porque a concorrência também é alta: cinquenta e oito. Entre os canais de exemplo do vidIQ estão o Liqui AI e o Ryan Collins, com mais de quatrocentos mil inscritos cada.",
+   "dados": {
+    "n": 4,
+    "nome": "Ferramentas de IA",
+    "bg": "pexels/estudio-microfone-1.mp4",
+    "telas": [
+     {
+      "ao": "Número",
+      "tipo": "print",
+      "arq": "vidiq-ia.png",
+      "w": 1920,
+      "h": 1080,
+      "z": 2.6,
+      "vx": 960,
+      "vy": 180,
+      "url": "vidiq.com/youtube-niches/ai-tools",
+      "destaques": [
+       {
+        "x": 1048,
+        "y": 415,
+        "w": 445,
+        "h": 34,
+        "ao": "setenta"
+       },
+       {
+        "x": 1050,
+        "y": 270,
+        "w": 195,
+        "h": 90,
+        "ao": "cinquenta"
+       },
+       {
+        "x": 1048,
+        "y": 448,
+        "w": 445,
+        "h": 34,
+        "ao": "cinquenta#2"
+       }
+      ]
+     },
+     {
+      "ao": "Liqui",
+      "tipo": "clipe",
+      "arq": "clipes/canal-liqui-ai.mp4",
+      "rotulo": "Liqui AI · 428 mil inscritos",
+      "url": "youtube.com",
+      "frames": 120
+     }
+    ],
+    "cards": [
+     {
+      "ao": "setenta",
+      "t": "79/100",
+      "sub": "procura · vidIQ",
+      "cor": "azul"
+     },
+     {
+      "ao": "cinquenta",
+      "t": "52/100",
+      "sub": "nota de viabilidade · vidIQ",
+      "cor": "azul"
+     },
+     {
+      "ao": "cinquenta#2",
+      "t": "58/100",
+      "sub": "concorrência · vidIQ",
+      "cor": "azul"
+     }
+    ],
+    "pilula": {
+     "ao": "busca",
+     "txt": "ai tools: procura 100/100"
+    }
+   }
+  },
+  {
+   "id": "C11",
+   "tipo": "ranking-nicho",
+   "pantera": false,
+   "broll": false,
+   "fala": "Número três: edição de vídeo. Mesma categoria de tecnologia, dois dólares e trinta e três por mil visualizações. Aqui está a maior procura de todos os nichos que eu medi: oitenta e cinco de cem, segundo o vidIQ, e o maior potencial de crescimento: setenta e um. A nota é cinquenta e oito, a segunda maior da lista. Entre os canais de exemplo está o Nihaal Edits, com um milhão de inscritos.",
+   "dados": {
+    "n": 3,
+    "nome": "Edição de vídeo",
+    "bg": "pexels/editando-video-1.mp4",
+    "telas": [
+     {
+      "ao": "Número",
+      "tipo": "print",
+      "arq": "vidiq-edicao.png",
+      "w": 1920,
+      "h": 1080,
+      "z": 2.6,
+      "vx": 960,
+      "vy": 180,
+      "url": "vidiq.com/youtube-niches/video-editing",
+      "destaques": [
+       {
+        "x": 1048,
+        "y": 415,
+        "w": 445,
+        "h": 34,
+        "ao": "oitenta"
+       },
+       {
+        "x": 1048,
+        "y": 481,
+        "w": 445,
+        "h": 34,
+        "ao": "setenta"
+       },
+       {
+        "x": 1050,
+        "y": 270,
+        "w": 195,
+        "h": 90,
+        "ao": "cinquenta"
+       }
+      ]
+     },
+     {
+      "ao": "Nihaal",
+      "tipo": "clipe",
+      "arq": "clipes/canal-nihaal-edits.mp4",
+      "rotulo": "Nihaal Edits · 1 mi de inscritos",
+      "url": "youtube.com",
+      "frames": 120
+     }
+    ],
+    "cards": [
+     {
+      "ao": "oitenta",
+      "t": "85/100",
+      "sub": "a maior procura · vidIQ",
+      "cor": "azul"
+     },
+     {
+      "ao": "setenta",
+      "t": "71/100",
+      "sub": "crescimento · vidIQ",
+      "cor": "azul"
+     },
+     {
+      "ao": "cinquenta",
+      "t": "58/100",
+      "sub": "a segunda maior nota · vidIQ",
+      "cor": "azul"
+     }
+    ],
+    "pilula": {
+     "ao": "maior",
+     "txt": "A maior procura da lista"
+    }
+   }
+  },
+  {
+   "id": "C12",
+   "tipo": "ranking-nicho",
+   "pantera": false,
+   "broll": false,
+   "fala": "Número dois: estilo de vida. Dois dólares e noventa e oito por mil visualizações, segundo a AIR. Olha esse detalhe: no estilo de vida, o canal pequeno, de dez mil a cem mil inscritos, ganhou mais por visualização do que o canal médio: três dólares e oitenta e dois contra dois dólares e quatro centavos.",
+   "dados": {
+    "n": 2,
+    "nome": "Estilo de vida",
+    "bg": "pexels/mesa-criador-1.jpg",
+    "telas": [
+     {
+      "ao": "Número",
+      "tipo": "print",
+      "arq": "air-tabela-nichos-c.png",
+      "w": 760,
+      "h": 690,
+      "z": 1.6,
+      "vx": 0,
+      "vy": 45,
+      "url": "air.io  ›  YouTube monetization statistics 2026",
+      "destaques": [
+       {
+        "ao": "Número",
+        "x": 0,
+        "y": 172,
+        "w": 760,
+        "h": 48
+       }
+      ]
+     }
+    ],
+    "cards": [
+     {
+      "ao": "dólares",
+      "t": "US$ 2,98",
+      "sub": "por mil views · AIR"
+     },
+     {
+      "ao": "três",
+      "t": "US$ 3,82",
+      "sub": "canal pequeno · AIR"
+     },
+     {
+      "ao": "contra",
+      "t": "US$ 2,04",
+      "sub": "canal médio · AIR"
+     }
+    ],
+    "pilula": {
+     "ao": "pequeno",
+     "txt": "Aqui o canal pequeno ganhou mais"
+    }
+   }
+  },
+  {
+   "id": "C13",
+   "tipo": "ranking-nicho",
+   "pantera": false,
+   "broll": false,
+   "fala": "E o número um: educação e ciência. Dez dólares e vinte e dois por mil visualizações, segundo a AIR. É mais de três vezes o segundo colocado desta lista, o estilo de vida, e mais de quatro vezes a mediana geral, de dois dólares e trinta. Transporte e notícias ficaram de fora, porque a AIR mediu poucos canais neles. Agora o outro lado. No vidIQ, olhando ciência, a nota é cinquenta, a mais baixa da lista junto com culinária, e a concorrência é a mais alta: cinquenta e nove. Entre os canais de exemplo está o NileBlue, com mais de três milhões de inscritos.",
+   "dados": {
+    "n": 1,
+    "nome": "Educação e ciência",
+    "bg": "pexels/pensando-ideia-1.jpg",
+    "telas": [
+     {
+      "ao": "número",
+      "tipo": "print",
+      "arq": "air-tabela-nichos-c.png",
+      "w": 760,
+      "h": 690,
+      "z": 1.6,
+      "vx": 0,
+      "vy": 0,
+      "url": "air.io  ›  YouTube monetization statistics 2026",
+      "destaques": [
+       {
+        "ao": "número",
+        "x": 0,
+        "y": 74,
+        "w": 760,
+        "h": 48
+       }
+      ]
+     },
+     {
+      "ao": "vidIQ",
+      "tipo": "print",
+      "arq": "vidiq-ciencia.png",
+      "w": 1920,
+      "h": 1080,
+      "z": 2.6,
+      "vx": 960,
+      "vy": 180,
+      "url": "vidiq.com/youtube-niches/science",
+      "destaques": [
+       {
+        "x": 1050,
+        "y": 270,
+        "w": 195,
+        "h": 90,
+        "ao": "cinquenta"
+       },
+       {
+        "x": 1048,
+        "y": 448,
+        "w": 445,
+        "h": 34,
+        "ao": "concorrência"
+       }
+      ]
+     },
+     {
+      "ao": "NileBlue",
+      "tipo": "clipe",
+      "arq": "clipes/canal-nileblue.mp4",
+      "rotulo": "NileBlue · 3,67 mi de inscritos",
+      "url": "youtube.com",
+      "frames": 120
+     }
+    ],
+    "cards": [
+     {
+      "ao": "dólares",
+      "t": "US$ 10,22",
+      "sub": "por mil views · AIR"
+     },
+     {
+      "ao": "cinquenta",
+      "t": "50/100",
+      "sub": "nota de viabilidade · vidIQ",
+      "cor": "azul"
+     },
+     {
+      "ao": "concorrência",
+      "t": "59/100",
+      "sub": "a maior concorrência · vidIQ",
+      "cor": "azul"
+     }
+    ],
+    "pilula": {
+     "ao": "três",
+     "txt": "Mais de 3x o segundo da lista"
+    }
+   }
+  },
+  {
+   "id": "C14",
+   "tipo": "cartoes",
+   "pantera": false,
+   "broll": false,
+   "fala": "Então qual escolher? Cruza as três colunas: quanto o nicho paga, quanta gente procura, e se você aguenta falar disso cem vezes. Pelo vidIQ, finanças tem a maior nota, sessenta e quatro, e a menor concorrência. Edição de vídeo tem a maior procura, oitenta e cinco. Educação e ciência paga mais, mas tem a concorrência mais alta. Quem junta nota alta e concorrência menor, pelos números de hoje, é finanças e edição de vídeo. Mas a escolha é sua, e agora você tem número.",
+   "dados": {
+    "bg": "pexels/escolhendo-caminho-1.mp4",
+    "titulo": "Cruza as 3 colunas",
+    "cols": 1,
+    "w": 1350,
+    "itens": [
+     {
+      "ao": "quanto",
+      "t": "Quanto o nicho paga",
+      "sub": "educação e ciência: US$ 10,22 (AIR)",
+      "icone": "$",
+      "cor": "ouro"
+     },
+     {
+      "ao": "quanta",
+      "t": "Quanta gente procura",
+      "sub": "edição de vídeo: 85/100 (vidIQ)",
+      "icone": "?",
+      "cor": "ciano"
+     },
+     {
+      "ao": "aguenta",
+      "t": "Se você aguenta falar disso 100 vezes",
+      "sub": "essa coluna só você preenche",
+      "icone": "✓",
+      "cor": "verde"
+     },
+     {
+      "ao": "finanças",
+      "t": "Maior nota e menor concorrência",
+      "sub": "finanças: 64/100 e 47/100 (vidIQ)",
+      "icone": "★",
+      "cor": "laranja"
+     }
+    ]
+   }
+  },
+  {
+   "id": "C15",
+   "tipo": "navegador-print",
+   "pantera": false,
+   "broll": false,
+   "fala": "Quer testar o seu nicho antes de gravar? O vidIQ tem um teste grátis: você digita o assunto e ele mostra nota, procura e concorrência. Depois, compara com a mediana de dinheiro da AIR para o tipo de canal mais perto do seu. Em poucos minutos você descobre se o nicho tem fila.",
+   "dados": {
+    "url": "vidiq.com/youtube-niches/ai-tools",
+    "selo": "Teste grátis no vidIQ",
+    "digitar": {
+     "ao": "Quer"
+    },
+    "telas": [
+     {
+      "ao": "Quer",
+      "arq": "vidiq-ia.png"
+     },
+     {
+      "ao": "mediana",
+      "arq": "air-estatisticas.png"
+     }
+    ],
+    "destaque": {
+     "ao": "teste",
+     "x": 325,
+     "y": 460,
+     "w": 173,
+     "h": 42,
+     "ate": {
+      "ao": "Depois"
+     }
+    },
+    "zoom": {
+     "z": 1,
+     "vx": 0,
+     "vy": 0
+    }
+   }
+  },
+  {
+   "id": "C16",
+   "tipo": "navegador-print",
+   "pantera": false,
+   "broll": false,
+   "fala": "Duas coisas sobre 2027. O YouTube anunciou que, a partir de primeiro de fevereiro, canais novos vão precisar de oito mil horas de exibição ou vinte milhões de views de Shorts para entrar no programa de parcerias. E canal sem rosto, feito com IA em série, repetindo o mesmo modelo, cai na política de conteúdo inautêntico do YouTube. Então escolha um nicho que você consegue fazer com a sua opinião.",
+   "dados": {
+    "url": "blog.youtube e support.google.com/youtube",
+    "selo": "Blog oficial do YouTube",
+    "digitar": {
+     "ao": "Duas"
+    },
+    "telas": [
+     {
+      "ao": "Duas",
+      "arq": "blog-ypp-8000.png"
+     },
+     {
+      "ao": "inautêntico",
+      "arq": "politica-ia-generica.png"
+     }
+    ],
+    "destaque": {
+     "ao": "oito",
+     "x": 827,
+     "y": 400,
+     "w": 573,
+     "h": 100,
+     "ate": {
+      "ao": "inautêntico"
+     }
+    },
+    "zoom": {
+     "z": 1,
+     "vx": 0,
+     "vy": 0
+    }
+   }
+  },
+  {
+   "id": "C17",
+   "tipo": "pergunta-final",
+   "pantera": false,
+   "broll": false,
+   "fala": "E aí, qual nicho você vai investir em 2027? Conta aqui nos comentários, que eu quero saber onde você vai colocar o seu ano.",
+   "dados": {
+    "bg": "pexels/dinheiro-crescendo-1.jpg",
+    "l1": "Qual nicho você",
+    "l2": "vai escolher em 2027?",
+    "nichos": [
+     {
+      "nome": "Saúde e fitness"
+     },
+     {
+      "nome": "Finanças"
+     },
+     {
+      "nome": "Games"
+     },
+     {
+      "nome": "Culinária"
+     },
+     {
+      "nome": "Música"
+     },
+     {
+      "nome": "Programação"
+     },
+     {
+      "nome": "Ferramentas de IA"
+     },
+     {
+      "nome": "Edição de vídeo"
+     },
+     {
+      "nome": "Estilo de vida"
+     },
+     {
+      "nome": "Educação e ciência"
+     }
+    ],
+    "pilula": {
+     "ao": "comentários",
+     "txt": "Conta nos comentários"
+    }
+   }
+  }
+ ]
+}
