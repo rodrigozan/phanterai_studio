@@ -1,0 +1,9 @@
+{
+  "nota": "Canais de IA com muito tutorial, para a rotina calendario-reels-phanterai achar tutoriais virais. IDs conferidos em 30/11/2026 (página do canal + título do feed). A rotina pode acrescentar canais novos, conferindo o channel_id antes de gravar. Soma-se a canais.json do vault (pauta/phanterai).",
+  "canais": [
+    {"nome": "Futurepedia", "channel_id": "UCoM9lSqWLBEmhpPW1M83E6A"},
+    {"nome": "Sabrina Ramonov", "channel_id": "UCiGWNa6QK6CiKPvv5-YPv8g"},
+    {"nome": "MattVidPro", "channel_id": "UC5Wz4fFacYuON6IKbhSa7Zw"},
+    {"nome": "TheAIGRID", "channel_id": "UCbY9xX3_jW5c2fjlZVBI4cg"}
+  ]
+}

@@ -7,7 +7,8 @@
     "Só tema de IA.",
     "O sinal de origem é só a pista do tema: não é fonte e não é para copiar.",
     "Todo número do título precisa ser conferido na fonte primária antes de narrar.",
-    "Só dois reels/shorts por dia, todos os dias: 07:00 e 12:00 de Brasília (desde 23/11/2026). Não criar entradas das 18:00."
+    "Só dois reels/shorts por dia, todos os dias: 07:00 e 12:00 de Brasília (desde 23/11/2026). Não criar entradas das 18:00.",
+    "Pelo menos 4 reels por semana ensinam a fazer algo com IA (\"tipo\": \"tutorial\"), escolhidos entre tutoriais que já viralizaram (regra do Rod, 30/11/2026). Sem \"tipo\", o reel é tratado como notícia."
   ],
   "reels": [
     {
@@ -394,6 +395,231 @@
       "promessa": "As notícias da semana em 2 minutos",
       "sinal": "formato semanal; pauta: GPT-6.2, Gemini 4 Neon, Gemini no Mac, Replit Missions, MAI",
       "referencia": "https://www.youtube.com/@mreflow/videos",
+      "status": "pendente"
+    },
+    {
+      "data": "2026-12-01",
+      "hora": "07:00",
+      "slug": "reel-2026-12-01-0700-anthropic-adia-proximo-modelo",
+      "titulo": "A Anthropic vai segurar o próximo Claude por pelo menos 6 semanas",
+      "promessa": "O que o Amodei escreveu e o que muda para quem usa o Claude hoje",
+      "sinal": "Nate Herk publicou 2 vídeos do tema em 30/11 (23 mil e 21 mil views em horas); pauta 02/12, item 1",
+      "referencia": "https://www.forbes.com.au/news/innovation/anthropic-delays-next-model-six-weeks-amodei/",
+      "tipo": "noticia",
+      "status": "pendente"
+    },
+    {
+      "data": "2026-12-01",
+      "hora": "12:00",
+      "slug": "reel-2026-12-01-1200-opencode-agente-de-codigo-gratis",
+      "titulo": "Um agente de código grátis, sem criar conta",
+      "promessa": "Instale o OpenCode e peça sua primeira tarefa",
+      "sinal": "Nate Herk 1,58x: 'I Tested 9 Ways to Use Claude Code for Free' (25/11); busca web: 'How to Use Claude Code for FREE? Install OpenCode in 5 Minutes'",
+      "referencia": "https://www.youtube.com/watch?v=YHRCFtHD5yo",
+      "tipo": "tutorial",
+      "ferramenta": "OpenCode (agente de código de código aberto)",
+      "custo": "grátis: o site diz que vem com modelos grátis que funcionam sem criar conta; os dados ficam armazenados quando se usam os modelos grátis; provedores extras podem custar",
+      "passos": [
+        "Instalar (comando de terminal, npm ou app desktop)",
+        "Abrir o OpenCode na pasta do projeto",
+        "Escolher um modelo grátis",
+        "Pedir a primeira tarefa"
+      ],
+      "fonte_primaria": [
+        "https://opencode.ai/docs/",
+        "https://opencode.ai/product",
+        "https://opencode.ai/docs/models/"
+      ],
+      "observacao": "Os gerenciadores de pacote do Windows não são suportados pela doc (usar o app desktop). Conferir o nome exato do comando para escolher modelo na versão de hoje. Não prometer equivalência com o Claude Code.",
+      "status": "pendente"
+    },
+    {
+      "data": "2026-12-02",
+      "hora": "07:00",
+      "slug": "reel-2026-12-02-0700-gemini-4-preco-dobra",
+      "titulo": "O preço do Gemini 4 dobrou em 1º de dezembro",
+      "promessa": "O que mudou no Argon e no Carbon para quem usa a API",
+      "sinal": "Pauta 30/11 e 02/12; preço oficial no ai.google.dev (saída do Argon de US$ 10 para US$ 20 por 1M de tokens a partir de 01/12)",
+      "referencia": "https://ai.google.dev/gemini-api/docs/pricing",
+      "tipo": "noticia",
+      "status": "pendente"
+    },
+    {
+      "data": "2026-12-02",
+      "hora": "12:00",
+      "slug": "reel-2026-12-02-1200-suleyman-ia-melhorando-ia",
+      "titulo": "O chefe de IA da Microsoft diz que a IA já está criando a próxima IA",
+      "promessa": "O que a auto-melhoria recursiva quer dizer, sem mistério",
+      "sinal": "Matthew Berman entrevista Mustafa Suleyman (short de 30/11); par com o item da Anthropic (o 'limite de velocidade' do Amodei é contra isso)",
+      "referencia": "https://www.youtube.com/watch?v=DWQWq-mfA7Q",
+      "tipo": "noticia",
+      "observacao": "⚠️ Confirmar a data da entrevista e a fala exata em fonte primária antes de narrar; se não confirmar, trocar de tema.",
+      "status": "pendente"
+    },
+    {
+      "data": "2026-12-03",
+      "hora": "07:00",
+      "slug": "reel-2026-12-03-0700-claude-projects-instrucoes-e-arquivos",
+      "titulo": "Ensine o Claude uma vez e pare de repetir o contexto",
+      "promessa": "Um projeto com instruções e arquivos em 4 passos",
+      "sinal": "Riley Brown 1,00x: 'Claude Projects is INSANE' (12/11); mesmo padrão 'melhor que 99%' (Greg Isenberg 10,91x; nosso reel de 23/11)",
+      "referencia": "https://www.youtube.com/watch?v=VnJiHSS5Pjk",
+      "tipo": "tutorial",
+      "ferramenta": "Claude Projects",
+      "custo": "grátis (conta grátis cria até 5 projetos)",
+      "passos": [
+        "Abrir Projects e clicar em + New Project",
+        "Dar nome e descrição",
+        "Subir arquivos no conhecimento do projeto",
+        "Definir as instruções do projeto e salvar"
+      ],
+      "fonte_primaria": [
+        "https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects",
+        "https://support.claude.com/en/articles/9517075-what-are-projects"
+      ],
+      "observacao": "O artigo descreve projetos clássicos; em Team/Enterprise há a versão nova (beta) com 'Project coordinator': desligar para criar o clássico. O contexto não é compartilhado entre chats do projeto, só o que está no conhecimento.",
+      "status": "pendente"
+    },
+    {
+      "data": "2026-12-03",
+      "hora": "12:00",
+      "slug": "reel-2026-12-03-1200-fewchat-dm-instagram-gratis",
+      "titulo": "Automação de DM do Instagram, grátis e na sua conta",
+      "promessa": "O que o FewChat faz e o que você precisa para rodar",
+      "sinal": "Pauta 02/12 (repositório de 24/11, 177 estrelas); alternativa de código aberto ao Manychat",
+      "referencia": "https://github.com/jasonc00person/fewchat",
+      "tipo": "noticia",
+      "observacao": "⚠️ Só li a descrição do repositório. Confirmar no README o que precisa (conta Cloudflare, Meta) e as regras de DM do Instagram antes de prometer.",
+      "status": "pendente"
+    },
+    {
+      "data": "2026-12-04",
+      "hora": "07:00",
+      "slug": "reel-2026-12-04-0700-claude-cria-app-sem-api-key",
+      "titulo": "Crie um app que usa o Claude, sem chave de API e sem programar",
+      "promessa": "Do pedido ao link compartilhado em 4 passos",
+      "sinal": "Nate Herk 5,12x: 'Claude Artifacts Just Got a Huge Upgrade' (25/11); Riley Brown 1,04x: 'How I Actually Use Claude Artifacts (Full Guide)' (18/11)",
+      "referencia": "https://www.youtube.com/watch?v=O_-QoxNBDX0",
+      "tipo": "tutorial",
+      "ferramenta": "Claude Artifacts (artefatos que usam o Claude)",
+      "custo": "criar é grátis em todos os planos; compartilhar por link exige plano pago (Pro, Max, Ultra, Team ou Enterprise); quem usa o app gasta o limite do próprio plano, sem custo para quem criou",
+      "passos": [
+        "Pedir o app em uma conversa do Claude",
+        "Aprovar o uso do Claude quando o app pedir",
+        "Testar e ajustar pelo chat",
+        "Compartilhar o link"
+      ],
+      "fonte_primaria": [
+        "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them",
+        "https://support.claude.com/en/articles/9547008-share-artifacts"
+      ],
+      "observacao": "Exige 'Criar e editar arquivos' ligado em Settings > Capabilities. Artefatos antigos (antes de 16/09/2026) não podem mais ser criados; falar só dos novos. Cobrir a dúvida 'meus dados ficam visíveis?' (armazenamento pessoal x compartilhado).",
+      "status": "pendente"
+    },
+    {
+      "data": "2026-12-04",
+      "hora": "12:00",
+      "slug": "reel-2026-12-04-1200-duskbot-alternativa-aberta-ao-grok-bot",
+      "titulo": "Dá para ter um assistente tipo Grok Bot com a assinatura que você já paga",
+      "promessa": "O que é o DuskBot e quando vale a pena",
+      "sinal": "Pauta 02/12 (repositório de 05/11, 708 estrelas); Greg Isenberg 10,91x com Grok Bot",
+      "referencia": "https://github.com/DuskBotAI/duskbot",
+      "tipo": "noticia",
+      "observacao": "⚠️ Só li a descrição do repositório; não instalei. Só afirmar o que o README e a licença confirmarem.",
+      "status": "pendente"
+    },
+    {
+      "data": "2026-12-05",
+      "hora": "07:00",
+      "slug": "reel-2026-12-05-0700-claude-code-skills-de-servidores-mcp",
+      "titulo": "O Claude Code agora carrega skills direto de servidores MCP",
+      "promessa": "O que mudou na versão 2.1.332 e quem deve atualizar",
+      "sinal": "Pauta de 25/11 (versão de 25/11); busca de 30/11 confirma 2.1.332 como a mais nova",
+      "referencia": "https://code.claude.com/docs/en/changelog",
+      "tipo": "noticia",
+      "observacao": "⚠️ Os detalhes (skills de servidores MCP em beta e o hook PreSkillShellCommand) vieram de um blog e de um post no X; confirmar no changelog oficial e checar se já saiu versão mais nova. Se a versão for mais nova, trocar de tema.",
+      "status": "pendente"
+    },
+    {
+      "data": "2026-12-05",
+      "hora": "12:00",
+      "slug": "reel-2026-12-05-1200-claude-slides-powerpoint",
+      "titulo": "Faça uma apresentação inteira no Claude e baixe em PowerPoint",
+      "promessa": "Do tema ao arquivo .pptx em 4 passos",
+      "sinal": "The AI Advantage 9,98x: 'Claude's New Whiteboards, Sheets & Data: What You Can Do Now' (13/11), formato 'o que dá para fazer com o recurso novo' (não é tutorial de Slides)",
+      "referencia": "https://www.youtube.com/watch?v=SDipcfxxa8s",
+      "tipo": "tutorial",
+      "ferramenta": "Claude Slides (modelo de artefato)",
+      "custo": "grátis: o modelo Slides está disponível em todos os planos (usa o limite do plano)",
+      "passos": [
+        "Abrir Artifacts e escolher Slides, ou pedir uma apresentação no chat",
+        "Descrever o tema e colar suas notas",
+        "Ajustar os slides pelo chat ou direto no slide",
+        "Exportar para PowerPoint ou PDF"
+      ],
+      "fonte_primaria": [
+        "https://academy.claude.com/tutorials/using-claude-design-for-presentations-and-slide-decks",
+        "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them"
+      ],
+      "observacao": "A tela do academy usa 'Artifacts > Make something new'; conferir os nomes dos botões na versão de hoje. Se o Claude entregar um .pptx quando se queria o deck editável (ou o contrário), o academy explica como pedir.",
+      "status": "pendente"
+    },
+    {
+      "data": "2026-12-06",
+      "hora": "07:00",
+      "slug": "reel-2026-12-06-0700-riffsheet-dissecar-um-video-com-ia",
+      "titulo": "Peça ao seu agente para dissecar um reel que viralizou",
+      "promessa": "O que o riffsheet mede em cada cena e o que fazer com isso",
+      "sinal": "Pauta 02/12 (repositório de 27/11, 10 estrelas)",
+      "referencia": "https://github.com/riffkit/riffsheet",
+      "tipo": "noticia",
+      "observacao": "⚠️ Projeto novo e pequeno; só li a descrição. Instalar e testar antes de narrar; se não funcionar como descrito, trocar de tema.",
+      "status": "pendente"
+    },
+    {
+      "data": "2026-12-06",
+      "hora": "12:00",
+      "slug": "reel-2026-12-06-1200-resumo-da-semana",
+      "titulo": "Resumo da semana no Universo da IA",
+      "promessa": "As notícias da semana em 2 minutos",
+      "sinal": "formato semanal; pauta: Anthropic adia o próximo modelo, preço do Gemini 4, Cursor vira Grok Build, tutoriais da semana",
+      "referencia": "https://www.youtube.com/@mreflow/videos",
+      "tipo": "resumo",
+      "status": "pendente"
+    },
+    {
+      "data": "2026-12-07",
+      "hora": "07:00",
+      "slug": "reel-2026-12-07-0700-cursor-vira-grok-build",
+      "titulo": "O Cursor virou Grok Build: o que muda hoje",
+      "promessa": "Modelos, preços e privacidade para quem usa o editor",
+      "sinal": "Pauta 02/12; o site cursor.com já mostra 'Cursor is now Grok Build'; manchetes de 30/11 falam em troca em 07/12",
+      "referencia": "https://cursor.com/",
+      "tipo": "noticia",
+      "observacao": "⚠️ A data de 07/12 e os detalhes (preços, privacidade, @Cursor) vieram só de manchetes; confirmar no comunicado oficial (cursor.com, x.ai/news) antes de narrar.",
+      "status": "pendente"
+    },
+    {
+      "data": "2026-12-07",
+      "hora": "12:00",
+      "slug": "reel-2026-12-07-1200-claude-design-landing-page",
+      "titulo": "Crie uma landing page no Claude antes que o claude.ai/design feche",
+      "promessa": "Do prompt ao arquivo exportado em 4 passos",
+      "sinal": "Sem tutorial viral direto de Design nos feeds; tema pela data oficial (a versão avulsa fecha em 14/12/2026) e pelo padrão 'Full Guide' de Riley Brown (1,0x a 2,1x)",
+      "referencia": "https://support.claude.com/en/articles/14604416-get-started-with-claude-design",
+      "tipo": "tutorial",
+      "ferramenta": "Claude Design (modelo de artefato)",
+      "custo": "grátis: disponível em todos os planos, usa o limite do plano",
+      "passos": [
+        "Pedir o design no chat ou escolher Output > Design",
+        "Descrever objetivo, layout, conteúdo e público",
+        "Refinar por chat, comentário ou direto na tela",
+        "Exportar (PDF, PPTX, HTML ou .zip)"
+      ],
+      "fonte_primaria": [
+        "https://support.claude.com/en/articles/14604416-get-started-with-claude-design"
+      ],
+      "observacao": "Os projetos que estão no claude.ai/design continuam lá até 14/12/2026 e a migração para o Claude está saindo aos poucos nos planos pagos. Não afirmar que a migração já está disponível para todos.",
       "status": "pendente"
     }
   ]

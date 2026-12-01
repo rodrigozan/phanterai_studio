@@ -49,6 +49,20 @@ if ok; then log "reel $ID já agendado/publicado ($FEITO); não refaço"; exit 0
 PROMPT="$(python3 -I - "$ITEM" "$FEITO" <<'PY'
 import json, sys
 r = json.loads(sys.argv[1]); feito = sys.argv[2]
+bloco = ""
+if r.get("tipo") == "tutorial":
+    bloco = (
+        "\nREEL DE TUTORIAL (regra do Rod, 30/11/2026: pelo menos 4 reels por semana ensinam a fazer algo com IA)\n"
+        f"- Ferramenta: {r.get('ferramenta', 'a definir na fonte primaria')}; custo informado no calendario: {r.get('custo', 'a conferir')}\n"
+        f"- Passos previstos: {'; '.join(r.get('passos', [])) or 'a definir'}\n"
+        f"- Fontes primarias do calendario: {', '.join(r.get('fonte_primaria', [])) or 'a achar'}\n"
+        "T1. O reel ENSINA: mostra o resultado pronto nos 5 primeiros segundos e depois os passos, no maximo 5, cada um com o que clicar ou digitar, em motion graphics da interface recriada no Remotion. Termine com o resultado de novo e a chamada para salvar o reel.\n"
+        "T2. Confira CADA passo na documentacao oficial ou no README da ferramenta, na versao de hoje. Se um passo nao existir ou funcionar diferente, corrija o roteiro; se o tutorial nao se sustentar, NAO gere narracao nem publique: grave o motivo no resultado e encerre.\n"
+        "T3. Diga se a ferramenta e gratuita, tem plano gratis ou e paga, conforme a fonte. Nada de promessa de ganho nem de 'segredo'.\n"
+        "T4. A referencia do calendario e so pista do tema: nao copie roteiro, texto, imagem nem a ordem dos passos dela. A estrutura do roteiro segue a regra de estrutura pesquisada (a de tutorial passo a passo e valida, mas nao repita a dos 5 ultimos reels).\n"
+    )
+if r.get("observacao"):
+    bloco += "\nObservacao do calendario (ressalva da planejadora; confirme antes de narrar): " + r["observacao"] + "\n"
 print(f"""Rodada agendada do calendário de reels da PhanterAI. Ninguém está acompanhando: não faça perguntas, decida e registre.
 
 Use a skill make-reels-phanterai e siga o fluxo dela do começo ao fim para criar, renderizar e agendar UM reel.
@@ -59,6 +73,7 @@ Reel de hoje
 - Título de trabalho: {r['titulo']}
 - Promessa: {r['promessa']}
 - Sinal que originou o tema: {r['sinal']} ({r['referencia']})
+{bloco}
 
 Regras desta rodada
 1. Só tema de IA. O sinal acima é só a pista do tema: não é fonte e não é para copiar roteiro, texto nem imagem de lá.
