@@ -1,0 +1,7 @@
+# Trechos conferidos em 01/12/2026 (texto das páginas oficiais; não vão para o vídeo)
+- https://opencode.ai/docs/ : "OpenCode is an open source coding agent. It's available as a terminal-based interface, desktop app, or web app." Instalar (CLI): `curl -fsSL https://opencode.ai/v2/install | bash`; `npm install -g @opencode/cli`; brew `anomalyco/tap/opencode-v2`. "Windows package managers are not supported." Desktop: baixar o app (macOS, Windows, Linux).
+- https://opencode.ai/docs/cli/ : "Run the CLI in a project to open the full-screen terminal interface: `opencode`".
+- https://opencode.ai/docs/cli/tui : "Run OpenCode from your project, type a request, and press Enter." Slash commands: `/models` lista/escolhe modelo (Ctrl+X, M também).
+- https://opencode.ai/docs/models/ : "Choose a model for the current session with `/models`". "Free means an `opencode` or `opencode-go` model with no input price."
+- https://opencode.ai/product (FAQ): "OpenCode comes with a set of free models that you can use without creating an account." "OpenCode is 100% free to use. It also comes with a set of free models. There might be additional costs if you connect any other provider." "Your data and information is only stored when you use our free models." Open source, licença MIT.
+- https://opencode.ai/docs/console/models/ : modelos grátis (ex.: DeepSeek V4.1 Flash Free, Big Pickle, Beam Free...) "free on OpenCode for a limited time"; privacidade varia por modelo (alguns retêm/usam dados na fase grátis).

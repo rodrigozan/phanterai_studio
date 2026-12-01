@@ -42,6 +42,7 @@ import { ShortAngulosCamera, CapaAngulosCamera, SANG_FPS, calculateAngulosMetada
 import { ShortClaudeAjustes, CapaClaudeAjustes, SCA_FPS, calculateClaudeAjustesMetadata } from "./short/ShortClaudeAjustes";
 import { ShortPrimeiroAgente, CapaPrimeiroAgente, SPA_FPS, calculatePrimeiroAgenteMetadata } from "./short/ShortPrimeiroAgente";
 import { ShortAnthropicAdia, CapaAnthropicAdia, SAD_FPS, calculateAnthropicAdiaMetadata } from "./short/ShortAnthropicAdia";
+import { ShortOpenCodeGratis, CapaOpenCodeGratis, SOC_FPS, calculateOpenCodeGratisMetadata } from "./short/ShortOpenCodeGratis";
 import { TesteSfx, TESTE_SFX_FRAMES } from "./TesteSfx";
 import { LongVideo, calculateLongMetadata } from "./long/LongVideo";
 import { LongCapa } from "./long/Capa";
@@ -437,6 +438,17 @@ export const ComposicoesPhanterAI = () => (
     defaultProps={{ words: [], endSec: 0 }}
     calculateMetadata={calculateAnthropicAdiaMetadata}
   />
+  <Composition
+    id="ShortOpenCodeGratis"
+    component={ShortOpenCodeGratis}
+    width={1080}
+    height={1920}
+    fps={SOC_FPS}
+    durationInFrames={1800}
+    defaultProps={{ words: [], endSec: 0 }}
+    calculateMetadata={calculateOpenCodeGratisMetadata}
+  />
+  <Composition id="CapaOpenCodeGratis" component={CapaOpenCodeGratis} width={1080} height={1920} fps={30} durationInFrames={1} />
   <Composition id="CapaAnthropicAdia" component={CapaAnthropicAdia} width={1080} height={1920} fps={30} durationInFrames={1} />
   <Composition
     id="ShortDotsChatGPT"

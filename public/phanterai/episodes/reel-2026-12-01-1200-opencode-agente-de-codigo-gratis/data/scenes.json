@@ -1,0 +1,68 @@
+{
+ "slug": "reel-2026-12-01-1200-opencode-agente-de-codigo-gratis",
+ "estrutura": {
+  "nome": "Resultado primeiro → receita enxuta com ramificação (instalar) → pegadinha honesta",
+  "por_que": "Tutorial com poucos passos, onde o espectador quer ver o resultado antes e a ressalva (modelos grátis temporários, dados guardados) é o que mais pesa; a pegadinha no fim fecha o loop aberto no gancho. A ramificação Mac/Linux x Windows existe de verdade na documentação.",
+  "referencias": [
+   "Nate Herk (25/11): 'I Tested 9 Ways to Use Claude Code for Free' (pista do tema)",
+   "YouTube: 'How to Use Claude Code for FREE? Install OpenCode in 5 Minutes' (YHRCFtHD5yo)",
+   "YouTube: 'OpenCode: Free AI Coding Agent Setup Guide 2026' (capítulo 1:50 instalação em uma linha)",
+   "YouTube: 'OpenCode Tutorial for Beginners: Setup, Agents, Skills & MCP' (capítulo OpenCode Zen: modelos grátis)",
+   "YouTube: 'OpenCode Full Tutorial: Free Models, Skills & MCPs' (instalar e rodar dentro de um projeto)",
+   "Medium: 'How to Use OpenCode for Free' (instalar → modelos grátis → chave extra)",
+   "dev.to: OpenCode + OpenRouter (instalar → configurar → modelos grátis)",
+   "Guia fastino.ai (visão geral e comparação)"
+  ],
+  "nota_referencias": "arcos lidos só pelos títulos, descrições e capítulos dos resultados de busca; não assisti aos vídeos nem copiei roteiro, texto ou imagem.",
+  "alternativas_descartadas": [
+   "Lista numerada 'passo 1, 2, 3, 4' falada (parece lote)",
+   "Mito vs. realidade ('é grátis de verdade?')",
+   "Duelo OpenCode vs. Claude Code (a documentação não permite prometer equivalência)"
+  ],
+  "ultimos_5_reels": "lista, lista, resumo da semana, lista e notícia → o que muda; nenhum com resultado primeiro + receita + pegadinha"
+ },
+ "musica": "public/phanterai/music/Code_and_Coffe.mp3 (loop, 0.17)",
+ "gancho": "Sem criar conta. Sem pagar nada!",
+ "yt_package": {
+  "titulo": "Agente de código grátis em 4 passos",
+  "capa": "SEM CONTA",
+  "nota": "100/100"
+ },
+ "cenas": [
+  {
+   "trecho": "0-6,6s",
+   "componente": "página de tarefas (resultado) → conta riscada e contador R$ 0 → terminal opencode → 4 cartões de passos → 'pegadinha no fim'",
+   "palavra_gatilho": "conta/nada/agente/quatro/pegadinha"
+  },
+  {
+   "trecho": "6,8-16,4s",
+   "componente": "terminal com curl digitado, barra de instalação, caixa Windows com botão de download e carimbo 'não suportado'",
+   "palavra_gatilho": "instala/linha/Windows/pacote"
+  },
+  {
+   "trecho": "16,4-20,9s",
+   "componente": "terminal cd + opencode, tela cheia do OpenCode com campo de pedido",
+   "palavra_gatilho": "abre/pasta/digita"
+  },
+  {
+   "trecho": "20,9-26,7s",
+   "componente": "campo /models digitado, lista de modelos com selos grátis, 'sem criar conta'",
+   "palavra_gatilho": "barra models/lista/grátis/conta"
+  },
+  {
+   "trecho": "26,7-34,6s",
+   "componente": "ideias de pedido, campo digitando, tecla Enter, checklist do agente, página-resultado",
+   "palavra_gatilho": "tarefa/cria/Enter/código"
+  },
+  {
+   "trecho": "34,6-47,5s",
+   "componente": "cartões: ampulheta tempo limitado, dados guardados + carimbo, moeda provedor extra, OpenCode ≠ Claude Code",
+   "palavra_gatilho": "pegadinha/limitado/guardados/secreto/cobrar/Claude Code"
+  },
+  {
+   "trecho": "47,5-53,2s",
+   "componente": "botão salvar, campo uma tarefa pequena, avião para o amigo, seguir",
+   "palavra_gatilho": "salva/testa/manda"
+  }
+ ]
+}
