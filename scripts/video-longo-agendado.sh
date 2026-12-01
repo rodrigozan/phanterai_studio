@@ -25,6 +25,28 @@ FEITO="$LOGDIR/$DATA.json"
 ok() { [ -e "$FEITO" ] && python3 -I -c 'import json,sys; sys.exit(0 if json.load(open(sys.argv[1])).get("status") in ("agendado","publicado") else 1)' "$FEITO" 2>/dev/null; }
 log() { echo "[$(TZ=America/Sao_Paulo date '+%F %T')] $*" | tee -a "$LOG"; }
 
+AGENDA="$STUDIO/marcas/aprendayoutube/calendario/agenda.json"
+PLANO="$(python3 -I - "$AGENDA" "$DATA" "$HORA_BRT" "longo" <<'PY' 2>/dev/null || true
+import json, sys
+try:
+    ag = json.load(open(sys.argv[1], encoding="utf-8"))
+except Exception:
+    sys.exit(0)
+for i in ag.get("itens", []):
+    if i["data"] == sys.argv[2] and i["hora"] == sys.argv[3] and i["formato"] == sys.argv[4]:
+        print("Tema planejado no calendário da semana (ponto de partida; se a pauta do dia trouxer fato mais novo sobre o MESMO assunto, use-o; se o tema não se confirmar em fonte primária, troque por outro tema do núcleo e registre o motivo)")
+        print("- Quadro: " + i["quadro"])
+        print("- Título de trabalho: " + i["titulo"])
+        print("- Promessa: " + i["promessa"])
+        print("- Fatos a conferir na fonte: " + " | ".join(i["fatos"]))
+        print("- Fontes: " + ", ".join(i["fontes"]))
+        print("- Sinal: " + i["sinal"])
+        if i.get("observacao"):
+            print("- Ressalva da planejadora: " + i["observacao"])
+        break
+PY
+)"
+
 PROMPT="Rodada agendada do vídeo longo do canal Aprenda YouTube. Ninguém está acompanhando: não faça perguntas, não espere aprovação de ninguém, decida e registre.
 
 Use a skill make-long-videos-aprenda-youtube e siga o fluxo dela do começo ao fim para criar, renderizar e agendar UM vídeo longo.
@@ -33,6 +55,7 @@ Vídeo desta rodada (criado hoje às 23h, publicado no dia seguinte)
 - Data de publicação (Brasília): $DATA
 - Publicação: $DATA às $HORA_BRT de Brasília (UTC-3) = publishAt $PUBLISH_AT (sempre private + publishAt, canal Aprenda YouTube)
 - Slug: $DATA-<tema-curto>
+$PLANO
 
 Regras desta rodada (valem acima do que a skill diz sobre pedir aprovação)
 PROJETO (27/11/2026): este canal tem projeto próprio em $STUDIO/marcas/aprendayoutube, public/aprendayoutube e out/aprendayoutube, com a identidade do banner do canal (magenta, forma amarela, play). NUNCA use código, mídia, mascote ou cores de marcas/phanterai ou public/phanterai. Todo script de episódio roda com MARCA=aprendayoutube (já exportada).

@@ -20,6 +20,28 @@ PUBLISH_AT="$(date -u -d "$DATA $HORA -03:00" +%Y-%m-%dT%H:%M:%SZ)"
 ok() { [ -e "$FEITO" ] && python3 -I -c 'import json,sys; sys.exit(0 if json.load(open(sys.argv[1])).get("status") in ("agendado","publicado") else 1)' "$FEITO" 2>/dev/null; }
 log() { echo "[$(TZ=America/Sao_Paulo date '+%F %T')] $*" | tee -a "$LOG"; }
 
+AGENDA="$STUDIO/marcas/aprendayoutube/calendario/agenda.json"
+PLANO="$(python3 -I - "$AGENDA" "$DATA" "$HORA" "short" <<'PY' 2>/dev/null || true
+import json, sys
+try:
+    ag = json.load(open(sys.argv[1], encoding="utf-8"))
+except Exception:
+    sys.exit(0)
+for i in ag.get("itens", []):
+    if i["data"] == sys.argv[2] and i["hora"] == sys.argv[3] and i["formato"] == sys.argv[4]:
+        print("Tema planejado no calendário da semana (ponto de partida; se a pauta do dia trouxer fato mais novo sobre o MESMO assunto, use-o; se o tema não se confirmar em fonte primária, troque por outro tema do núcleo e registre o motivo)")
+        print("- Quadro: " + i["quadro"])
+        print("- Título de trabalho: " + i["titulo"])
+        print("- Promessa: " + i["promessa"])
+        print("- Fatos a conferir na fonte: " + " | ".join(i["fatos"]))
+        print("- Fontes: " + ", ".join(i["fontes"]))
+        print("- Sinal: " + i["sinal"])
+        if i.get("observacao"):
+            print("- Ressalva da planejadora: " + i["observacao"])
+        break
+PY
+)"
+
 PROMPT="Rodada agendada de Short do canal Aprenda YouTube. Ninguém está acompanhando: não faça perguntas, decida e registre.
 
 Use a skill make-reels-aprendayoutube (formato vertical, voz do Rod, motion graphics, legendas curtas, gancho forte nos 5 primeiros segundos) para criar, renderizar e agendar UM Short.
@@ -27,6 +49,7 @@ Use a skill make-reels-aprendayoutube (formato vertical, voz do Rod, motion grap
 Short de hoje
 - Publicação: $DATA às $HORA de Brasília (UTC-3) = publishAt $PUBLISH_AT, private + publishAt, canal Aprenda YouTube
 - Slug: yt-short-$ID-<tema-curto>
+$PLANO
 
 Regras desta rodada
 PROJETO (27/11/2026): este canal tem projeto próprio em $STUDIO/marcas/aprendayoutube, public/aprendayoutube e out/aprendayoutube, com a identidade do banner do canal (magenta, forma amarela, play). NUNCA use código, mídia, mascote ou cores de marcas/phanterai ou public/phanterai. Todo script de episódio roda com MARCA=aprendayoutube (já exportada).
