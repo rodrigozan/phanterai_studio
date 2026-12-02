@@ -37,6 +37,8 @@ for i in ag.get("itens", []):
         print("- Fontes: " + ", ".join(i["fontes"]))
         print("- Sinal: " + i["sinal"])
         print("- Origem do tema: " + i.get("origem", ""))
+        if i.get("origem") == "tutorial":
+            print("- TUTORIAL (regra do Rod, 02/12/2026: tutoriais entram na agenda; vídeo que ENSINA A FAZER algo): o vídeo mostra o resultado pronto logo no início e depois os passos, no máximo %s, cada um com o que clicar ou digitar, em prints reais e cartões recriados. Confira CADA passo na página oficial ou no README, na versão de hoje, e execute o que for executável (skill ou script do estúdio). Se um passo não existir ou funcionar diferente, corrija o roteiro; se o tutorial não se sustentar, troque por outro tutorial do núcleo e registre o motivo. Diga se a ferramenta é grátis, tem plano grátis ou é paga. Termine com o resultado de novo e o pedido de salvar o vídeo." % ("5" if sys.argv[4] == "short" else "8"))
         if str(i.get("origem","")).startswith("documentacao"):
             print("- ATENÇÃO: este tema veio de documentação. O Rod quer tema viral e de curiosidade: reescreva como curiosidade ou troque por um outlier do yt-viral de hoje (pauta do dia), usando a página só para conferir o fato.")
         print("- Skills yt- previstas: " + ", ".join(i.get("skills", [])))

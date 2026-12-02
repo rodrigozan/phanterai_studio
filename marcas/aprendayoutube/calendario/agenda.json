@@ -156,7 +156,7 @@
       "data": "2026-12-03",
       "hora": "17:00",
       "formato": "short",
-      "quadro": "Núcleo",
+      "quadro": "Teste na Prática (tutorial)",
       "titulo": "Corte vídeo longo em Shorts de graça, no notebook",
       "promessa": "O que o clipsmith faz de graça (e o que eu ainda não testei)",
       "fatos": [
@@ -167,8 +167,8 @@
         "https://github.com/AbdulSamad94/clipsmith"
       ],
       "sinal": "pauta Aprenda YouTube de 01/12, item 10 (repositório de 37 estrelas em 30/11)",
-      "observacao": "⚠️ Não testado. Se não der para instalar e rodar na rodada, troque por outro tema do núcleo. 'Longo vira Short' já saiu em 30/11.",
-      "origem": "ferramenta",
+      "observacao": "⚠️ Não testado. Se não der para instalar e rodar na rodada, troque por outro tema do núcleo. 'Longo vira Short' já saiu em 30/11. | Regra do Rod (02/12/2026): tutorial entra na agenda. Vídeo que ensina a fazer; passos conferidos na fonte.",
+      "origem": "tutorial",
       "skills": [
         "yt-script",
         "yt-package",
@@ -213,7 +213,7 @@
       "data": "2026-12-04",
       "hora": "17:00",
       "formato": "short",
-      "quadro": "Núcleo",
+      "quadro": "Teste na Prática (tutorial)",
       "titulo": "Peça para uma IA dar nota ao seu gancho antes de publicar",
       "promessa": "O que a youtube-agent-skill promete",
       "fatos": [
@@ -223,8 +223,8 @@
         "https://github.com/utillayer/youtube-agent-skill"
       ],
       "sinal": "pauta Aprenda YouTube de 01/12, item 11",
-      "observacao": "⚠️ Não instalada nem testada. Mostrar só o que o README descreve ou o que for testado na rodada; sem nota inventada.",
-      "origem": "ferramenta",
+      "observacao": "⚠️ Não instalada nem testada. Mostrar só o que o README descreve ou o que for testado na rodada; sem nota inventada. | Regra do Rod (02/12/2026): tutorial entra na agenda. Vídeo que ensina a fazer; passos conferidos na fonte.",
+      "origem": "tutorial",
       "skills": [
         "yt-script",
         "yt-package",
@@ -240,8 +240,8 @@
       "data": "2026-12-05",
       "hora": "10:00",
       "formato": "short",
-      "quadro": "Mito vs. Realidade",
-      "titulo": "Errou no vídeo? Dá para corrigir sem apagar",
+      "quadro": "Garimpo (tutorial)",
+      "titulo": "Errou no vídeo? Corrija sem apagar, passo a passo",
       "promessa": "O jeito oficial de avisar a audiência de um erro",
       "fatos": [
         "Na descrição, escreva 'Correction:' (em inglês, mesmo em vídeo em português) e, em outra linha, o tempo e a explicação; a seção vem depois dos capítulos",
@@ -253,8 +253,8 @@
         "https://support.google.com/youtube/answer/57404?hl=pt-BR"
       ],
       "sinal": "Help Center do YouTube (verificado em 30/11)",
-      "observacao": "Conferir como o cartão aparece em português na versão de hoje. Sem número do canal.",
-      "origem": "documentacao-a-reescrever",
+      "observacao": "Conferir como o cartão aparece em português na versão de hoje. Sem número do canal. | Regra do Rod (02/12/2026): tutorial entra na agenda. Vídeo que ensina a fazer; passos conferidos na fonte.",
+      "origem": "tutorial",
       "skills": [
         "yt-script",
         "yt-package",
@@ -456,8 +456,8 @@
       "data": "2026-12-04",
       "hora": "12:16",
       "formato": "longo",
-      "quadro": "Garimpo / estrutura",
-      "titulo": "Por que série com meta prende mais que vídeo solto",
+      "quadro": "Núcleo (tutorial)",
+      "titulo": "Como montar uma série com meta no seu canal, passo a passo",
       "promessa": "O que a série do centavo faz que o vídeo solto não faz (e como montar a sua com 8 inscritos)",
       "fatos": [
         "Estrutura da série de Ryan Trahan (2022): meta clara, contador na tela o tempo todo e um episódio puxando o seguinte",
@@ -469,8 +469,8 @@
         "https://blog.youtube/intl/pt-br/news-and-events/made-on-youtube-criadores-shorts-tv-ferramentas/"
       ],
       "sinal": "Paddy Galloway 2,13x 'How Ryan Trahan's $0.01 Series Broke YouTube (Forever)'; Make Money Matt 9,67x 'How to Survive Being a Small YouTube Channel'",
-      "observacao": "⚠️ Sem número da série a não ser que seja confirmado no blog do YouTube. Fechar propondo uma série de 4 episódios para o canal, como plano e não como resultado. Não repetir a estrutura dos 5 últimos longos. Criado em 03/12 às 23:00.",
-      "origem": "viral",
+      "observacao": "⚠️ Sem número da série a não ser que seja confirmado no blog do YouTube. Fechar propondo uma série de 4 episódios para o canal, como plano e não como resultado. Não repetir a estrutura dos 5 últimos longos. Criado em 03/12 às 23:00. | Regra do Rod (02/12/2026): tutorial entra na agenda. Vídeo que ensina a fazer; passos conferidos na fonte.",
+      "origem": "tutorial",
       "skills": [
         "yt-plan",
         "yt-script",
@@ -518,5 +518,5 @@
       }
     }
   ],
-  "mistura": "documentacao ≈40% do conteúdo da semana (regra do Rod, 30/11/2026); o resto é viral, tutorial/ferramenta testada e dados do canal. As skills yt-* são obrigatórias em tudo que for vídeo."
+  "mistura": "documentacao deixou de ser tema (01/12/2026). Tutorial (vídeo que ensina a fazer) tem vaga garantida: pelo menos 40% da semana, 1 Short por dia e 1 longo por semana (regra do Rod, 02/12/2026). O resto é viral e curiosidade. As skills yt-* são obrigatórias em tudo que for vídeo."
 }

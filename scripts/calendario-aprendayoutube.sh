@@ -48,7 +48,8 @@ while d <= fim:
 grade = "\n".join(linhas)
 total = n_short + n_longo
 viral_min = max(round(0.5 * total), 3)
-tut_min = max(round(0.25 * total), 3)
+tut_min = max(round(0.4 * total), 6)
+tut_longo_min = 1 if n_longo else 0
 
 prompt = f"""Você é a Piper e vai montar a AGENDA do canal Aprenda YouTube (@aprendayoutube, YouTube e Instagram) do Rod, da Phanter AI, para {inicio.isoformat()} a {fim.isoformat()}. Português, direto. Rodada agendada: ninguém está acompanhando, não faça perguntas, decida e registre. Só planejamento: não crie roteiro, narração, imagem, vídeo e não publique nada.
 
@@ -61,7 +62,7 @@ TEMA do canal (regra do Rod, 23/11/2026): só CRESCER NO YOUTUBE e GERENCIAR CAN
 
 MISTURA OBRIGATÓRIA DA SEMANA (regra do Rod, 01/12/2026, substitui a de 30/11: "não dá para ficar postando vídeo de documentação, é chato e não traz views ou inscritos"). O tema de TODA vaga é viral ou de curiosidade; documentação (Help Center, blog, política do YouTube) só entra como fonte para conferir o fato e fazer print, NUNCA como tema. Dê a cada vaga um campo "origem":
 - viral: o tema vem de um outlier medido pelo yt-viral ou de algo que viralizou, reescrito no tom do canal, com um gancho que desperta curiosidade. Pelo menos {viral_min} de {total}.
-- tutorial: passo a passo prático que o canal executa e testa (ferramenta, script, método) e que a pessoa quer copiar. Pelo menos {tut_min}.
+- tutorial: vídeo que ENSINA A FAZER algo, com passo a passo prático que o canal executa e testa (ferramenta, script, método, recurso do Studio) e que a pessoa quer copiar. REGRA DO ROD (02/12/2026): tutoriais entram na agenda. Pelo menos {tut_min} de {total} vagas, com pelo menos 1 Short de tutorial POR DIA e pelo menos {tut_longo_min} LONGO de tutorial na semana. Título em formato "como fazer" (ex.: "Faça X em 3 passos"), promessa com o resultado, lista "passos" (máx. 5 no Short, 8 no longo) e "custo" (grátis, plano grátis ou pago, conforme a fonte). Um item de tutorial também pode ser viral (outlier "how to") e vale nas duas contas.
 - curiosidade: pergunta, comparação ou número que surpreende, com dado de duas fontes (ex.: "qual nicho paga mais em 2027", "quanto paga 1 milhão de views"). O que sobrar.
 - ferramenta e dados: repositório ou ferramenta nova, ou dado de terceiro verificável, só se render curiosidade.
 Não use "documentacao" como origem. Se um tema só se sustenta como leitura de política ou de página de ajuda, ele não entra.
