@@ -1,0 +1,29 @@
+{
+  "digitando-laptop": {
+    "id": 6325839,
+    "autor": "olia danilevich",
+    "pagina": "https://www.pexels.com/video/woman-using-laptop-6325839/",
+    "termo": "woman typing on laptop at desk",
+    "dur": 22,
+    "w": 1080,
+    "h": 1920
+  },
+  "celular-upload": {
+    "id": 6325290,
+    "autor": "Vanessa Garcia",
+    "pagina": "https://www.pexels.com/video/a-man-talking-while-being-recorded-6325290/",
+    "termo": "man using smartphone video recording",
+    "dur": 10,
+    "w": 1080,
+    "h": 1920
+  },
+  "computador-mesa": {
+    "id": 9130469,
+    "autor": "Dario Fernandez Ruz",
+    "pagina": "https://www.pexels.com/video/woman-using-laptop-at-home-9130469/",
+    "termo": "person working at computer desk home office",
+    "dur": 13,
+    "w": 1080,
+    "h": 1920
+  }
+}

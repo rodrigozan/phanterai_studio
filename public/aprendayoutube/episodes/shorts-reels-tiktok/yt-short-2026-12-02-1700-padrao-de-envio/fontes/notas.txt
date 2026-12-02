@@ -1,0 +1,7 @@
+Fonte primária (lida em 02/12/2026, hl=pt-BR e hl=en): https://support.google.com/youtube/answer/2660027
+- "Padrões de envio são configurações personalizadas pelo usuário e aplicadas a todos os envios pela Web" (privacidade, categoria, título, tags, idioma e muito mais).
+- "As configurações padrão só afetam os envios feitos pelo navegador em youtube.com/upload. Se você enviar conteúdo usando dispositivos móveis ou pelo editor de vídeos, elas não serão aplicadas."
+- Passos: 1 Faça login no YouTube Studio; 2 menu à esquerda, Configurações; 3 Padrões de envio; 4 guias Informações básicas e Configurações avançadas; 5 Salvar.
+- "Após o envio do conteúdo na página Vídeos, ainda é possível mudar as configurações dele."
+- "Se você faz parte do Programa de Parcerias do YouTube, também poderá escolher os padrões de formatos de anúncios e monetização."
+Nota: a página lista "privacidade, categoria, título, tags, idioma"; "descrição" não aparece no texto da página, por isso a fala não promete descrição.

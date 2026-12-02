@@ -1,0 +1,99 @@
+{
+ "slug": "yt-short-2026-12-02-1700-padrao-de-envio",
+ "marca": "aprendayoutube",
+ "formato": "short",
+ "duracao_s": 54.5,
+ "tema": {
+  "planejado": "Pare de digitar a mesma descrição em todo vídeo (Teste na Prática, origem documentação)",
+  "final": "5 passos pra não digitar a mesma tag em todo vídeo",
+  "motivo": "Regra do Rod de 01/12 (tema viral, não documentação): o mesmo assunto, reescrito como receita curta com pegadinha (celular e editor de vídeo ignoram o padrão). A Central de Ajuda só confere o fato. Não é 'Teste na Prática': nenhum resultado ou número do canal foi usado. A fala não promete 'descrição' porque a página lista privacidade, categoria, título, tags e idioma; o título de trabalho trazia 'descrição'."
+ },
+ "estrutura": {
+  "nome": "receita enxuta (cinco passos corridos) que termina na pegadinha do celular",
+  "por_que": "O fato é uma sequência curta de passos (Studio > Configurações > Padrões de envio > abas > Salvar) com uma ressalva que muda o resultado (só vale para envio pelo navegador). A receita entrega o que a pessoa quer copiar e a pegadinha vira o loop aberto desde o gancho. Os últimos 5 Shorts do canal foram um número só (02/12 10h), mito vs. realidade com carimbos (01/12 17h), linha do tempo com bifurcação (01/12 10h), ramificação (30/11 17h) e investigação (30/11 10h): 'receita enxuta' não saiu nos 5 últimos e não é lista.",
+  "referencias": [
+   "Central de Ajuda 'Definir configurações padrão de envio' (arco: o que são, 5 passos, só vale no navegador)",
+   "YouTube 'YouTube Upload Defaults: Auto-Fill Descriptions in 30 Seconds' (youtube.com/watch?v=jAZuHqvPx-I; arco: promete economia, mostra o ajuste, 30 s)",
+   "auto-ranked.com 'How to Set Default Description and Tags for Your YouTube Channel (2026)' (arco: quanto tempo se perde, passo a passo, erros comuns)",
+   "proudbusinessproductions.com 'How To Use Upload Defaults On YouTube' (arco: passo a passo de tela)",
+   "TubeBuddy 'Default Upload Profiles' (arco: o limite de um único padrão, perfis por tema)",
+   "Reddit r/youtubers 'Is there an upload defaults setting for shorts?' e r/PartneredYoutube 'Can these options be pre-configured every time a new video is uploaded?' (arco: dúvida de quem esbarra no limite)"
+  ],
+  "analise": "Só títulos, descrições e trechos dos resultados de busca; nenhum vídeo foi assistido. Arco comum: benefício (economiza horas) -> passo a passo -> dicas. Quase ninguém abre com o limite oficial (celular e editor ignoram o padrão); o Short mantém a receita e deixa o limite como virada, e as threads do Reddit mostram que a dúvida sobre Shorts existe.",
+  "alternativas_descartadas": [
+   "Mito vs. realidade ('o YouTube salva tudo pra você'): saiu em 01/12 17h e dá o molde de documentação",
+   "Erro e correção (digitar tudo na mão x padrão salvo): vira aula moral e perde a pegadinha como virada",
+   "Ramificação (se você sobe pelo PC faça A, se pelo celular faça B): saiu em 30/11 17h"
+  ]
+ },
+ "gancho": {
+  "texto": "Pare de digitar a mesma tag toda vez! O YouTube salva isso por você, em cinco passos! Mas tem uma pegadinha...",
+  "formula": "erro/perda (ordem direta) + promessa específica + loop aberto 'pegadinha'",
+  "hookscore": "37/100 (WEAK: pontuador calibrado para inglês; ver resultado)"
+ },
+ "piadas_memes": [
+  "Cena 5: 'Mais perdido que o Goku em reunião de pais!' (só na fala e no chip de texto, sem cena nem áudio do anime)"
+ ],
+ "midia_real": {
+  "prints": [
+   "ajuda-passos",
+   "ajuda-abas",
+   "ajuda-todos-envios",
+   "ajuda-mudar-depois",
+   "ajuda-parcerias",
+   "ajuda-so-navegador",
+   "ajuda-titulo (não usado no vídeo)"
+  ],
+  "pexels": [
+   "digitando-laptop (olia danilevich, 6325839)",
+   "celular-upload (Vanessa Garcia, 6325290)",
+   "computador-mesa (Dario Fernandez Ruz, 9130469)"
+  ],
+  "clipes_de_canal": "nenhum",
+  "limite": "YouTube Studio logado não pode ser capturado pelo servidor (sem sessão); o passo a passo aparece no print da Central de Ajuda e em cartões recriados."
+ },
+ "cenas": [
+  {
+   "n": 1,
+   "ini": 0,
+   "fim": 7.71,
+   "texto": "gancho: 'tag' gigante repetida, PARE!, SALVA + clipe Pexels, 5 passos, PEGADINHA?"
+  },
+  {
+   "n": 2,
+   "ini": 7.71,
+   "fim": 13.25,
+   "texto": "passos 1 a 3 em cartões + print dos passos da Central de Ajuda"
+  },
+  {
+   "n": 3,
+   "ini": 13.25,
+   "fim": 23.69,
+   "texto": "passo 4: abas (print), campos (título, tags, categoria, idioma, privacidade; print), passo 5: Salvar"
+  },
+  {
+   "n": 4,
+   "ini": 23.69,
+   "fim": 32.92,
+   "texto": "PRONTO!, formulário que se preenche, Errou? muda depois (print), Parcerias (print)"
+  },
+  {
+   "n": 5,
+   "ini": 32.92,
+   "fim": 45.87,
+   "texto": "PEGADINHA!, print 'só afetam os envios feitos pelo navegador', barra youtube.com/upload, celular (clipe Pexels) e editor ignoram, Goku"
+  },
+  {
+   "n": 6,
+   "ini": 45.87,
+   "fim": 48.5,
+   "texto": "sobe pelo navegador (clipe Pexels + barra de endereço)"
+  },
+  {
+   "n": 7,
+   "ini": 48.5,
+   "fim": 54.5,
+   "texto": "CTA: salva e comenta qual tag você mais repete"
+  }
+ ]
+}
