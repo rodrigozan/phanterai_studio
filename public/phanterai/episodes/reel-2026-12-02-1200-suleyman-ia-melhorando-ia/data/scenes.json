@@ -1,0 +1,70 @@
+{
+ "slug": "reel-2026-12-02-1200-suleyman-ia-melhorando-ia",
+ "estrutura": {
+  "nome": "Mito vs. realidade → o ciclo desenhado em 4 etapas → prazo de 12 meses (fecha o loop do gancho)",
+  "por_que": "O tema é um conceito que o público imagina errado (IA que se reescreve sozinha). Citar a resposta, desmontar a imagem do mito, mostrar o ciclo real em 4 etapas e fechar com o prazo prometido no gancho serve melhor ao conteúdo do que lista ou notícia seca.",
+  "referencias": [
+   "Dwarkesh Patel: 'Recursive self-improvement has started' (entrevista)",
+   "Sabine Hossenfelder: 'It's Beginning: AI Improves Itself' (notícia → explicação → implicações)",
+   "ByteMonk: 'Recursive Self-Improvement Is Already Happening?' (ainda não é RSI, mas as peças do ciclo aparecem)",
+   "Internet of Bugs: 'NOT-Recursive NOT-Self Improvement' (desmonta o mito)",
+   "Vizuara: 'Recursive Self-Improvement, Explained' (definição → ciclo)",
+   "Decoding Tomorrow (capítulos: Can AI improve itself? → ideia da explosão de inteligência → estratégia de exploração)",
+   "AI in Focus: 'Something terrifying is happening in AI' (intro → RSI → relatório METR)",
+   "The Economist: 'Why AI engineers are scared of self-building AI' (explicação → risco)",
+   "Forward Future/Matthew Berman: a própria entrevista (pergunta → resposta → o que fazer)"
+  ],
+  "nota_referencias": "arcos lidos só pelos títulos, descrições e capítulos dos resultados de busca; não assisti aos vídeos nem copiei roteiro, texto ou imagem.",
+  "alternativas_descartadas": [
+   "Notícia → o que muda para você (já usada nos reels de 01/12 e 02/12 07:00)",
+   "Pergunta e resposta / enigma sem o mito",
+   "Lista numerada (parece lote)"
+  ],
+  "ultimos_5_reels": "resultado primeiro + receita + pegadinha (01/12 12:00); notícia → o que muda (01/12 07:00); lista/notícia (02/12 07:00, sem scenes.json); anteriores a 29/11 contam como lista. Nenhum usou mito vs. realidade."
+ },
+ "musica": "public/phanterai/music/CuriousFocus.mp3 (loop, 0.17; o reel anterior usou Coding_at_Night)",
+ "gancho": "Já começou. E o chefe de IA da Microsoft tá nervoso!",
+ "gancho_nota": "hookscore.py devolveu WEAK para todas as opções em português (léxico em inglês); escolhida a de maior pontuação (36) e que segue as regras da skill: 1ª frase de 2 palavras, tensão sem tema. Tela: pílula do prazo (?? meses, no final) desde 7,9 s; promessa falada em 4,4–10 s.",
+ "yt_package": {
+  "titulo": "O chefe de IA da Microsoft está nervoso",
+  "capa": "JÁ COMEÇOU",
+  "nota": "94/100 (title.py; sem número no título)"
+ },
+ "cenas": [
+  {
+   "trecho": "0-10,1s",
+   "componente": "interruptor 'auto-melhoria da IA' desliga→liga + carimbo INICIADA + barra de atividade; medidor de nervosismo com ponteiro tremendo + alerta; três chips IA 1→2→3; anel '?' vira ↻; pílula '?? meses no final'",
+   "palavra_gatilho": "começou/chefe/Microsoft/nervoso/melhorando/mistério/prazo"
+  },
+  {
+   "trecho": "10,1-21,4s",
+   "componente": "calendário NOV 2026 contando até 30, player com ondas, cartão do entrevistado, balão de pergunta digitado, balão de resposta + carimbo",
+   "palavra_gatilho": "trinta/Suleyman/pergunta/resposta/definitivamente"
+  },
+  {
+   "trecho": "21,4-27,6s",
+   "componente": "etiqueta MITO?, janela de código se reescrevendo, véu 'escondida?', X vermelho, etiqueta REALIDADE, seta ↻ girando 'um ciclo'",
+   "palavra_gatilho": "imagina/reescrevendo/escondida/simples/ciclo"
+  },
+  {
+   "trecho": "27,6-39,3s",
+   "componente": "anel com 4 etapas (dados, experimentos, resultados, plano) acendendo, bolinha em órbita, contador de agentes 0/4→4/4 com robôs",
+   "palavra_gatilho": "cientista/gera/roda/avalia/atualiza/repete/agentes/todas as partes"
+  },
+  {
+   "trecho": "39,3-45,4s",
+   "componente": "4 slots humano→robô, barra de autonomia subindo, barra de risco subindo com tremor",
+   "palavra_gatilho": "autonomia/risco/sobe"
+  },
+  {
+   "trecho": "45,4-54,9s",
+   "componente": "medidor chega ao máximo + carimbo MUITO; relógio '?? → 12 meses' com 12 células; chips indústria e reguladores; globo e 'futuro da espécie'",
+   "palavra_gatilho": "nervoso/sim/muito/prazo/doze/indústria/reguladores/espécie"
+  },
+  {
+   "trecho": "54,9-59,2s",
+   "componente": "botões anima/assusta pulsando, campo de comentário digitando, seguir",
+   "palavra_gatilho": "anima/assusta/responde"
+  }
+ ]
+}
