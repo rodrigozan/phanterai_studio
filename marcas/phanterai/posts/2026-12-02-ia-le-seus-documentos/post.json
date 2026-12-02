@@ -1,0 +1,13 @@
+{
+  "gancho": ["Você abre o contrato.", "A leitura trava na "],
+  "ganchoDestaque": "segunda página.",
+  "instrucao": "Anexe o arquivo e mande um destes comandos:",
+  "cartoes": [
+    { "rotulo": "PRA ELA NÃO INVENTAR", "texto": ["“Responda só com base neste", "arquivo. O que faltar, avise.”"] },
+    { "rotulo": "PRA ACHAR PRAZO E VALOR", "texto": ["“Liste prazos, valores e multas", "que aparecem no documento.”"] },
+    { "rotulo": "PRA VER O QUE FALTA", "texto": ["“Liste as perguntas que eu", "deveria fazer antes de assinar.”"] }
+  ],
+  "fecho": ["O contrato que você adia", "volta em um minuto", "já "],
+  "fechoDestaque": "em tópicos.",
+  "pose": "pensando"
+}
