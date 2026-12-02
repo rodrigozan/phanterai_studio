@@ -23,6 +23,7 @@ import { ShortInscritosSumiram, CapaInscritosSumiram, ISU_FPS, calculateInscrito
 import { ShortRotuloIA, CapaRotuloIA, RIA_FPS, calculateRotuloIAMetadata } from "./short/ShortRotuloIA";
 import { ShortPausaSeguranca, CapaPausaSeguranca, PSG_FPS, calculatePausaSegurancaMetadata } from "./short/ShortPausaSeguranca";
 import { ShortSubPorSub, CapaSubPorSub, SPS_FPS, calculateSubPorSubMetadata } from "./short/ShortSubPorSub";
+import { ShortDublagem27, CapaDublagem27, DUB_FPS, calculateDublagemMetadata } from "./short/ShortDublagem27";
 
 export const ComposicoesAprendaYouTube = () => (
   <>
@@ -135,5 +136,7 @@ export const ComposicoesAprendaYouTube = () => (
   <Composition id="AYCapaPausaSeguranca" component={CapaPausaSeguranca} width={1080} height={1920} fps={30} durationInFrames={1} />
   <Composition id="AYSubPorSub" component={ShortSubPorSub} width={1080} height={1920} fps={SPS_FPS} durationInFrames={1800} defaultProps={{ words: [], endSec: 0 }} calculateMetadata={calculateSubPorSubMetadata} />
   <Composition id="AYCapaSubPorSub" component={CapaSubPorSub} width={1080} height={1920} fps={30} durationInFrames={1} />
+  <Composition id="AYDublagem27" component={ShortDublagem27} width={1080} height={1920} fps={DUB_FPS} durationInFrames={1800} defaultProps={{ words: [], endSec: 0 }} calculateMetadata={calculateDublagemMetadata} />
+  <Composition id="AYCapaDublagem27" component={CapaDublagem27} width={1080} height={1920} fps={30} durationInFrames={1} />
   </>
 );

@@ -1,0 +1,45 @@
+{
+ "slug": "yt-short-2026-12-02-1000-dublagem-27-vira-2",
+ "marca": "aprendayoutube",
+ "formato": "short",
+ "duracao_s": 56.8,
+ "estrutura": {
+  "nome": "um número só (o 27 do anúncio contra o 2 que a tabela oficial dá para quem fala português)",
+  "por_que": "O tema planejado era documentação (dublagem automática). Reescrito como curiosidade: o número de manchete (27 idiomas) esconde um número menor para quem fala português (2: inglês e espanhol), enquanto o vídeo em inglês tem 20. Um número que surpreende abre o gancho, a tabela oficial é a prova e o resto do vídeo só revela o que esse número esconde (asterisco da voz expressiva e os controles do Studio). Os últimos 5 Shorts do canal foram mito vs. realidade com carimbos (01/12 17h), linha do tempo com bifurcação (01/12 10h), ramificação (30/11 17h), investigação (30/11 10h) e lista (29/11): 'um número só' não saiu nos 5 últimos.",
+  "referencias": [
+   "YouTube Blog 'Unlocking a global audience with auto dubbing' (arco: anúncio, 27 idiomas, fala expressiva, controle do espectador, vantagens para o criador)",
+   "YouTube Blog 'YouTube auto dubbing, explained' (entrevista, arco: o que é, como aproveitar, opções do espectador, o que vem)",
+   "Central de Ajuda 'Usar a dublagem automática' (arco: qualificação, boas práticas, tabela de idiomas, ativar/desativar)",
+   "humanvoiceover.com 'YouTube Auto Dubbing: What Creators Should Do' (arco: vale a pena, limites, cobre os idiomas que o criador quer?)",
+   "cut.pro 'Auto-dubbing in 27 languages: what it fixes and what still breaks' (arco: o que o recurso faz, onde funciona, onde quebra, decisão)",
+   "sync.so 'How YouTube auto dubbing works, and its limits' (arco: como funciona, onde aparecem as dublagens, limites)",
+   "dublab.app 'YouTube Auto Dubbing Languages' (título: 'uma contagem de idiomas nunca é a história toda')",
+   "YouTube 'New YouTube features automatic dubbing, subtitles...' (Mario Massini, tutorial) e 'YOUTUBE AUTOMATIC DUBBING LAUNCHED! HOW TO ACTIVATE' (tutorial de ativar)"
+  ],
+  "analise": "Só títulos, descrições e trechos dos resultados de busca; nenhum vídeo foi assistido. Arco comum: anúncio (27 idiomas) -> como ligar -> limites. O Short troca o 'como ligar' por uma pergunta de curiosidade: por que 27 viram 2 para quem fala português? O dado vem da tabela da Central de Ajuda (inglês tem 20 destinos; português tem inglês e espanhol).",
+  "alternativas_descartadas": [
+   "Duelo A vs. B (inglês x português, critério por critério): vira lista de linhas e perde o gancho do número",
+   "Notícia -> o que muda para você: é o molde de documentação que o Rod pediu para evitar",
+   "Pergunta e resposta/enigma: já usada na investigação de 30/11 10h"
+  ]
+ },
+ "gancho": {
+  "texto": "Vinte e sete idiomas? E o seu vídeo em português só pega DOIS! Por quê? Abri a tabela oficial do YouTube...",
+  "formula": "contradição + número que surpreende, loop aberto 'Por quê?'",
+  "hookscore": "45/100 (WEAK: pontuador calibrado para inglês; melhor de 9 variações em pt-BR)"
+ },
+ "piadas_memes": ["Cena 4: 'Buffet livre pro gringo, combo de dois pra gente! Plot twist de anime!' (autoironia + referência de anime só na fala e no carimbo da marca)"],
+ "midia_real": {
+  "prints": ["blog-27", "blog-6milhoes", "blog-sem-impacto", "ajuda-tabela-topo", "ajuda-linha-ingles", "ajuda-linha-portugues", "ajuda-revisar"],
+  "pexels": ["pessoa-celular (Tim Douglas, 6565342)", "fone-ouvido (George Pak, 7815137)", "pessoas-mundo (George Pak, 7824433)"]
+ },
+ "cenas": [
+  {"n": 1, "ini": 0, "fim": 6.96, "texto": "gancho 27 -> 2 e a tabela oficial"},
+  {"n": 2, "ini": 6.96, "fim": 17.92, "texto": "blog: liberada para todos, 27 idiomas, 6 milhões por dia (print + clipe Pexels)"},
+  {"n": 3, "ini": 17.92, "fim": 24.54, "texto": "27 é a biblioteca; inglês tem 20 (print da tabela)"},
+  {"n": 4, "ini": 24.54, "fim": 32.0, "texto": "português tem 2: inglês e espanhol (print da tabela); buffet x combo; plot twist"},
+  {"n": 5, "ini": 32.0, "fim": 40.62, "texto": "asterisco da voz expressiva: inglês sim, espanhol não, nem sempre entra"},
+  {"n": 6, "ini": 40.62, "fim": 52.85, "texto": "controle: Configurações > Canal > Configurações avançadas, revisar, desligar, enviar a sua; sem prejuízo ao original (prints)"},
+  {"n": 7, "ini": 52.85, "fim": 56.8, "texto": "CTA: qual idioma você queria na lista? comenta aqui"}
+ ]
+}
