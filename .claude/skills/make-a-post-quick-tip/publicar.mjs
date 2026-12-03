@@ -4,7 +4,11 @@ import { resolve, basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
 const dir = resolve(process.argv[2] ?? '') + '/';
 if (!process.argv[2]) throw new Error('uso: publicar.mjs <pasta do post>');
+// Comprovante versionado na própria pasta do post. out/ fica só como fallback de posts antigos.
+const prova = `${dir}publicacao.json`;
 const out = fileURLToPath(new URL('../../../out/phanterai/posts/', import.meta.url)) + basename(dir);
+const provaAntiga = `${out}/publicacao.json`;
+const png = existsSync(`${out}/post.png`) ? `${out}/post.png` : `${dir}post.png`;
 const KEY_FILE = ['/root/.config/phantertools/operator.key', `${process.env.HOME}/.config/phantertools/operator.key`, '/var/lib/openbot/.config/phantertools/operator.key'].find((p) => existsSync(p));
 const KEY = (process.env.PHANTERTOOLS_KEY ?? (KEY_FILE ? readFileSync(KEY_FILE, 'utf8') : '')).trim();
 if (!KEY) throw new Error('sem chave do Phantertools: PHANTERTOOLS_KEY ou ~/.config/phantertools/operator.key');
@@ -15,11 +19,12 @@ async function api(path, init = {}) {
   if (!r.ok) throw new Error(`${path} ${r.status} ${JSON.stringify(body)}`);
   return body;
 }
-if (existsSync(`${out}/publicacao.json`)) throw new Error('já enviado: ver publicacao.json');
+if (existsSync(prova)) throw new Error('já enviado: ver publicacao.json');
+if (existsSync(provaAntiga)) throw new Error('já enviado: ver out/publicacao.json');
 const account = (await api('/instagram/accounts')).find((a) => a.username === 'phanteraicreative');
 if (account?.status !== 'connected') throw new Error('conta phanteraicreative não conectada');
 const fd = new FormData();
-fd.append('files', new Blob([readFileSync(`${out}/post.png`)], { type: 'image/png' }), `${basename(dir)}.png`);
+fd.append('files', new Blob([readFileSync(png)], { type: 'image/png' }), `${basename(dir)}.png`);
 const [media] = await api('/media', { method: 'POST', body: fd });
 for (let i = 0; ; i++) {
   const list = await api('/media?limit=50');
@@ -32,13 +37,13 @@ const post = await api('/posts', {
   method: 'POST', headers: { 'Content-Type': 'application/json' },
   body: JSON.stringify({ accountId: account.id, destination: 'instagram', type: 'post', mediaIds: [media.id], caption: readFileSync(`${dir}legenda.md`, 'utf8').trim(), publishNow: true }),
 });
-writeFileSync(`${out}/publicacao.json`, JSON.stringify({ postId: post.id, mediaId: media.id }));
+writeFileSync(prova, JSON.stringify({ postId: post.id, mediaId: media.id }));
 for (let i = 0; i < 60; i++) {
   await new Promise((r) => setTimeout(r, 5000));
   const g = await api('/posts/' + post.id);
   if (['published', 'failed', 'cancelled'].includes(g.status)) {
     const { caption, ...rest } = g;
-    writeFileSync(`${out}/publicacao.json`, JSON.stringify(rest, null, 2));
+    writeFileSync(prova, JSON.stringify(rest, null, 2));
     console.log(JSON.stringify(rest));
     process.exit(g.status === 'published' ? 0 : 1);
   }
