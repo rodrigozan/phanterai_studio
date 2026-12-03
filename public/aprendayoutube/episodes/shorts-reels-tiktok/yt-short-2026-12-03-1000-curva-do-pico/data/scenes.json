@@ -1,0 +1,93 @@
+{
+ "slug": "yt-short-2026-12-03-1000-curva-do-pico",
+ "marca": "aprendayoutube",
+ "formato": "short",
+ "duracao_s": 57.34,
+ "tema": {
+  "planejado": "+2 milhões de inscritos em 7 dias: o canal é brasileiro (Garimpo, origem viral)",
+  "final": "2 milhões de inscritos em 7 dias. E depois?",
+  "motivo": "Mesmo assunto (Gabrielmiranda_ofc no Top 50 do Tubefilter), com fato mais novo: as semanas de 22/11 (5º, 900 mil, -55%) e 29/11 (21º, 400 mil, -56%) mostram a curva depois do pico. Conferido nas três páginas do Tubefilter. Totais de inscritos divergem entre fontes (27,1M, 28,0M, 28,4M no ranking; 24,4M a 28,5M em páginas do canal), por isso só o ganho semanal é usado. Nenhuma causa do crescimento é afirmada."
+ },
+ "estrutura": {
+  "nome": "pergunta e resposta (a curva depois do pico: 2 milhões, 900 mil, 400 mil)",
+  "por_que": "O fato é uma pergunta que o título já faz (e depois do pico?) e que três números de fonte primária respondem em ordem. Abre a pergunta no gancho, responde por eliminação (não é fracasso, não é linha reta, a causa ninguém sabe) e fecha no pico do canal do Rod. Não repete as estruturas dos 5 últimos Shorts: receita enxuta (02/12 17h), um número só (02/12 10h), mito vs. realidade (01/12 17h), linha do tempo (01/12 10h), ramificação (30/11 17h). Não é lista.",
+  "referencias": [
+   "overseeros.com 'Your Next Video After Going Viral Could Be Your Most Important One' (arco: comemora o pico, a próxima publicação rende uma fração, conselho)",
+   "slushybros.com 'What Happens After a YouTube Short Goes Viral?' (arco: views disparam, inscritos sobem menos que o esperado, o vídeo seguinte desaponta)",
+   "creatorrecon.com 'YouTube Views Dropped After Posting? What's Normal' (arco: queda inicial é normal, o que checar)",
+   "becomeviral.com 'Why Did My YouTube Views Suddenly Drop?' (arco: cinco checagens em ordem)",
+   "reddit r/PartneredYoutube 'What happens after a big spike in views???' (arco: pergunta aberta, respostas com experiência própria)",
+   "quora 'Why do YouTube channels die after a growth spike?' (arco: pergunta, resposta curta e genérica)",
+   "medium (Laurent Walczak) 'What happens to a YouTube channel after a video goes viral' (arco: o fenômeno, o que aprender)",
+   "Tubefilter Charts 11/15, 11/22 e 11/29 (dados primários: a curva semana a semana)",
+   "Paddy Galloway 'How TommyInnit Gained 7 Million Subscribers In 1 Year' (sinal da pauta: fórmula 'The Question')"
+  ],
+  "analise": "Só títulos e descrições dos resultados de busca; nenhum vídeo foi assistido. Arco comum: celebra o pico, avisa que cai, dá conselho genérico sem número de um caso real. O Short usa a mesma pergunta, mas responde com três semanas de números reais de um canal real e com a ressalva de que a causa é desconhecida.",
+  "alternativas_descartadas": [
+   "Duelo A vs. B (2 milhões contra +26 do canal do Rod): comparação de janelas diferentes soa injusta e esconde a curva",
+   "Notícia -> o que muda para você: a notícia tem 17 dias e o interesse está na curva",
+   "Mini-história cronológica: ficaria parecida com a linha do tempo de 01/12 10h"
+  ]
+ },
+ "gancho": {
+  "texto": "Ganhou dois milhões em SETE dias! Um canal brasileiro. E na semana seguinte? Fica até o fim que eu mostro a curva!",
+  "formula": "número + loop aberto (The Question)",
+  "hookscore": "45/100 (WEAK: pontuador calibrado para inglês)"
+ },
+ "cenas": [
+  {
+   "id": "C1",
+   "ini": 0.0,
+   "fala": "gancho"
+  },
+  {
+   "id": "C2",
+   "ini": 7.27,
+   "fala": "quem e a semana do 1º lugar"
+  },
+  {
+   "id": "C3",
+   "ini": 16.21,
+   "fala": "900 mil e 400 mil"
+  },
+  {
+   "id": "C4",
+   "ini": 23.68,
+   "fala": "soma 3,3 milhões e ritmo nao e linha reta"
+  },
+  {
+   "id": "C5",
+   "ini": 31.96,
+   "fala": "causa desconhecida, Shorts 36 de 50"
+  },
+  {
+   "id": "C6",
+   "ini": 42.1,
+   "fala": "pico do canal do Rod"
+  },
+  {
+   "id": "C7",
+   "ini": 50.77,
+   "fala": "CTA PICO"
+  }
+ ],
+ "piadas_memes": [
+  "Cena 6: 'Passou mais rápido que o Flash!' (só na fala e num raio desenhado, sem cena nem áudio de filme)"
+ ],
+ "midia_real": {
+  "prints": [
+   "tf-1115-linha.png",
+   "tf-1115-intro.png",
+   "tf-1115-shorts36.png",
+   "tf-1122-linha.png",
+   "tf-1129-linha.png"
+  ],
+  "clipe_pagina_canal": "clipes/canal-pagina.mp4 (4 s, mudo)",
+  "pexels": [
+   "reacao-grafico (ANTONI SHKRABA production 8870288)",
+   "celular-numeros (Anna Tarazevich 8066973)",
+   "gravando-experimento (Ron Lach 8357558)"
+  ],
+  "clipes_de_video_de_canal": "nenhum"
+ }
+}
