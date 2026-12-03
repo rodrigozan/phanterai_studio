@@ -1,0 +1,13 @@
+{
+  "gancho": ["O prazo passou.", "A mensagem fica "],
+  "ganchoDestaque": "no rascunho.",
+  "instrucao": "Cole o caso e mande um destes comandos:",
+  "cartoes": [
+    { "rotulo": "PRA COBRAR SEM DESGASTE", "texto": ["“Escreva uma cobrança educada,", "com valor, prazo e tom firme.”"] },
+    { "rotulo": "PRA SOAR COMO VOCÊ", "texto": ["“Reescreva como eu falaria", "com um cliente antigo.”"] },
+    { "rotulo": "PRA TER PLANO B", "texto": ["“Liste 3 respostas se ele disser", "que não pode pagar agora.”"] }
+  ],
+  "fecho": ["A conversa difícil", "rende mais", "quando "],
+  "fechoDestaque": "você ensaia.",
+  "pose": "surpresa"
+}
