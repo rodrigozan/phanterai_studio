@@ -44,6 +44,7 @@ import { ShortPrimeiroAgente, CapaPrimeiroAgente, SPA_FPS, calculatePrimeiroAgen
 import { ShortAnthropicAdia, CapaAnthropicAdia, SAD_FPS, calculateAnthropicAdiaMetadata } from "./short/ShortAnthropicAdia";
 import { ShortOpenCodeGratis, CapaOpenCodeGratis, SOC_FPS, calculateOpenCodeGratisMetadata } from "./short/ShortOpenCodeGratis";
 import { ShortClaudeProjetos, CapaClaudeProjetos, CP_FPS, calculateClaudeProjetosMetadata } from "./short/ShortClaudeProjetos";
+import { ShortFewChat, CapaFewChat, FC_FPS, calculateFewChatMetadata } from "./short/ShortFewChat";
 import { ShortSuleyman, CapaSuleyman, SSU_FPS, calculateSuleymanMetadata } from "./short/ShortSuleyman";
 import { TesteSfx, TESTE_SFX_FRAMES } from "./TesteSfx";
 import { LongVideo, calculateLongMetadata } from "./long/LongVideo";
@@ -473,6 +474,17 @@ export const ComposicoesPhanterAI = () => (
     calculateMetadata={calculateSuleymanMetadata}
   />
   <Composition id="CapaSuleyman" component={CapaSuleyman} width={1080} height={1920} fps={30} durationInFrames={1} />
+  <Composition
+    id="ShortFewChat"
+    component={ShortFewChat}
+    width={1080}
+    height={1920}
+    fps={FC_FPS}
+    durationInFrames={1800}
+    defaultProps={{ words: [], endSec: 0 }}
+    calculateMetadata={calculateFewChatMetadata}
+  />
+  <Composition id="CapaFewChat" component={CapaFewChat} width={1080} height={1920} fps={30} durationInFrames={1} />
   <Composition id="CapaAnthropicAdia" component={CapaAnthropicAdia} width={1080} height={1920} fps={30} durationInFrames={1} />
   <Composition
     id="ShortDotsChatGPT"

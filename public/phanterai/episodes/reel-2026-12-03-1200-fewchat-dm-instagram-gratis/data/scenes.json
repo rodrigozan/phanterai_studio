@@ -1,0 +1,234 @@
+{
+ "slug": "reel-2026-12-03-1200-fewchat-dm-instagram-gratis",
+ "estrutura": {
+  "nome": "Um número só: US$ 5 e tudo o que ele revela (correção do 'grátis' da pauta)",
+  "por_que": "A pauta dizia 'grátis', mas o README do FewChat diz o contrário: software grátis, uso real exige Cloudflare Workers Paid a US$ 5/mês (e o autor corrige o próprio vídeo). Um número só (US$ 5) vira o fio do reel: o gancho o revela, a lista de requisitos mostra que o resto é grátis, a comparação com o Manychat mostra o que ele compra (preço fixo, não por contato) e a regra das 24 h fecha a pegadinha. Serve melhor que lista (nada é item paralelo) e que mito x realidade (usado em 02/12 12:00).",
+  "referencias": [
+   "Instagram Comment-to-DM Automation for $0 (Open Source) (youtube.com/watch?v=GINvMA2FKzk)",
+   "How To Do Instagram DM Automation WITHOUT MANYCHAT (pA_qp7kq0-0)",
+   "Free Manychat Alternative Instagram DM Automation with SuperProfile (hOpQIoLrKok)",
+   "How to Set Up Instagram DM Automation (Comment Word & Send a DM) (76SW7A_bOcM)",
+   "best free Instagram automation tool Free Auto DM Tool (GyM8rbqWyPQ)",
+   "Manychat Tutorial 2026 (Kcq44QBUGTo)",
+   "Auto DM Instagram Comments WITHOUT ManyChat (Free Forever) (2bUSuX5CtPI)",
+   "How To Create An Instagram Chatbot With ManyChat (qupOB0N5KOw)"
+  ],
+  "obs_referencias": "Lidas só por título/descrição de busca; não assisti aos vídeos. O padrão deles é tutorial de configuração com promessa de 'grátis/$0'; o reel foge disso porque a fonte desmente o 'grátis'.",
+  "alternativas_descartadas": [
+   "Mito vs. realidade ('é grátis?'): usado em 02/12 12:00",
+   "Receita enxuta em passos: usado em 01/12 12:00 e 03/12 07:00 (erro e correção)",
+   "Lista de requisitos como estrutura: os itens não são paralelos e viraria lote"
+  ],
+  "ultimos_5_reels": [
+   "03/12 07:00 erro e correção",
+   "02/12 12:00 mito vs. realidade",
+   "02/12 07:00 (sem scenes.json; Gemini 4, notícia)",
+   "01/12 12:00 resultado primeiro + receita enxuta",
+   "01/12 07:00 notícia → o que muda"
+  ]
+ },
+ "gancho": {
+  "texto": "Esse grátis custa cinco dólares por mês! É DM automática no Instagram, sem pagar por contato. Já já eu mostro o que precisa.",
+  "formula": "contradição + número (primeira frase com 6 palavras; nome do produto só na frase seguinte, depois de o número já ter prendido)",
+  "opcoes_hookscore": {
+   "Grátis? Não é bem assim!": 30,
+   "Esse grátis custa cinco dólares por mês!": 34,
+   "Cinco dólares por mês. Só isso!": 33,
+   "Chamam isso de grátis. Mentira!": 30
+  },
+  "gancho_nota": "Todas WEAK porque o léxico do hookscore é em inglês; escolhida a de maior nota (34)."
+ },
+ "titulo_final": "US$ 5 por mês: DM automática no Instagram com o FewChat",
+ "yt_package": {
+  "title_py": "100/100 com a capa 'grátis? nada'",
+  "capa_texto": "grátis? nada. / US$ 5/mês"
+ },
+ "musica": "public/phanterai/music/Code_and_Coffe.mp3 (diferente do reel das 07:00, Coding_at_Night; loop, volume 0.17)",
+ "obs_visual": "Tudo interface recriada em motion no Remotion: etiqueta de preço pendurada (GRÁTIS riscado vira US$ 5/mês), DM chegando, chips de contato com US$ 0, checklist, interruptor Workers Paid com contador, terminal com npm run setup e relógio de 45 min, cartões de preço Manychat x Cloudflare com contadores, anel das 24 h. Sem prints, sem Pexels, nada gerado por IA, sem crédito na tela. Exemplos fictícios (guia/link). Panterinha em 3 reações (surpresa, apontando, comemorando).",
+ "cenas": [
+  {
+   "fala": "0-8,7 s (gancho)",
+   "componente": "etiqueta de preço + janela de DM + cartões ???",
+   "acoes": [
+    [
+     "0 s",
+     "'grátis?' gigante + etiqueta GRÁTIS balançando"
+    ],
+    [
+     "0,9 s (custa)",
+     "risco vermelho sobre GRÁTIS"
+    ],
+    [
+     "1,3 s (cinco)",
+     "'US$ 5' gigante + etiqueta vira US$ 5/mês + som de moeda"
+    ],
+    [
+     "2,6 s (mês)",
+     "carimbo 'por mês!'"
+    ],
+    [
+     "3,5 s (DM)",
+     "janela de DM: QUERO → resposta automática"
+    ],
+    [
+     "5,4 s (sem pagar por contato)",
+     "6 chips de contato com US$ 0"
+    ],
+    [
+     "7,0 s (já já eu mostro)",
+     "3 cartões ??? bloqueados + riser"
+    ]
+   ]
+  },
+  {
+   "fala": "8,7-15 s",
+   "componente": "comentário → DM",
+   "acoes": [
+    [
+     "comenta uma palavra",
+     "QUERO digitado"
+    ],
+    [
+     "em um segundo",
+     "timer 0,0→1,0 s"
+    ],
+    [
+     "recebe a sua DM",
+     "DM digitada + cartão do link + 'entregue'"
+    ]
+   ]
+  },
+  {
+   "fala": "15-23,5 s",
+   "componente": "diagrama + interruptor + preço",
+   "acoes": [
+    [
+     "código aberto",
+     "cartão FewChat MIT"
+    ],
+    [
+     "conta da Cloudflare",
+     "cartão Cloudflare"
+    ],
+    [
+     "testar é de graça",
+     "US$ 0 ✓"
+    ],
+    [
+     "uso de verdade pede o plano pago",
+     "interruptor Workers Paid liga"
+    ],
+    [
+     "cinco dólares por mês",
+     "contador US$ 5 /mês"
+    ]
+   ]
+  },
+  {
+   "fala": "23,5-31,7 s",
+   "componente": "checklist",
+   "acoes": [
+    [
+     "Instagram profissional",
+     "✓ grátis"
+    ],
+    [
+     "Facebook",
+     "✓ grátis"
+    ],
+    [
+     "página ligada",
+     "✓ grátis"
+    ],
+    [
+     "Node 22",
+     "✓ grátis"
+    ],
+    [
+     "fim",
+     "carimbo 'nada disso paga'"
+    ]
+   ]
+  },
+  {
+   "fala": "31,7-36,5 s",
+   "componente": "relógio + terminal",
+   "acoes": [
+    [
+     "quarenta e cinco minutos",
+     "anel e contador 0→45 min"
+    ],
+    [
+     "um comando",
+     "npm run setup digitado + 3 ✓"
+    ]
+   ]
+  },
+  {
+   "fala": "36,5-49 s",
+   "componente": "cartões de preço",
+   "acoes": [
+    [
+     "Manychat grátis até 25",
+     "contador 0→25 contatos"
+    ],
+    [
+     "pago US$ 14/mês no anual",
+     "contador 0→14"
+    ],
+    [
+     "250 contatos ativos",
+     "contador 0→250"
+    ],
+    [
+     "Cloudflare não cobra por contato",
+     "cartão US$ 5/mês + carimbo US$ 0 por contato"
+    ]
+   ]
+  },
+  {
+   "fala": "49-55,9 s",
+   "componente": "anel 24 h + barra",
+   "acoes": [
+    [
+     "DM automática",
+     "anel DM"
+    ],
+    [
+     "vinte e quatro horas",
+     "anel vira 24h e esvazia"
+    ],
+    [
+     "última mensagem ou comentário",
+     "cartão + barra 'até 24 h: DM sai / depois ✋'"
+    ]
+   ]
+  },
+  {
+   "fala": "55,9-58,8 s (CTA)",
+   "componente": "botão enviar + 3 contatos",
+   "acoes": [
+    [
+     "manda esse reel",
+     "botão enviar reel → enviado!"
+    ],
+    [
+     "pra quem ainda paga por contato",
+     "3 cartões de destinatário"
+    ],
+    [
+     "fim",
+     "Seguir @phanteraicreative"
+    ]
+   ]
+  }
+ ],
+ "fatos_conferidos": [
+  "README jasonc00person/fewchat (03/12/2026): comment-to-DM em cerca de 1 s; MIT; roda na conta Cloudflare do usuário",
+  "Instalar/testar é grátis; uso real exige Workers Paid, US$ 5/mês; o autor admite ter dito 'grátis' por engano",
+  "Requisitos: Instagram profissional, conta do Facebook, página ligada, Node.js 22+, Cloudflare",
+  "~45 min; npm run setup; DM automática só até 24 h depois da última mensagem, comentário ou toque",
+  "manychat.com/pricing: Free 25 contatos ativos; Essential US$ 14/mês no anual (US$ 17 mensal) 250 contatos ativos",
+  "Repositório: 205 estrelas em 03/12 (a pauta dizia 177; número não usado no vídeo)"
+ ]
+}
