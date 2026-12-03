@@ -43,6 +43,7 @@ import { ShortClaudeAjustes, CapaClaudeAjustes, SCA_FPS, calculateClaudeAjustesM
 import { ShortPrimeiroAgente, CapaPrimeiroAgente, SPA_FPS, calculatePrimeiroAgenteMetadata } from "./short/ShortPrimeiroAgente";
 import { ShortAnthropicAdia, CapaAnthropicAdia, SAD_FPS, calculateAnthropicAdiaMetadata } from "./short/ShortAnthropicAdia";
 import { ShortOpenCodeGratis, CapaOpenCodeGratis, SOC_FPS, calculateOpenCodeGratisMetadata } from "./short/ShortOpenCodeGratis";
+import { ShortGeminiPreco, CapaGeminiPreco, SGP_FPS, calculateGeminiPrecoMetadata } from "./short/ShortGeminiPreco";
 import { ShortClaudeProjetos, CapaClaudeProjetos, CP_FPS, calculateClaudeProjetosMetadata } from "./short/ShortClaudeProjetos";
 import { ShortFewChat, CapaFewChat, FC_FPS, calculateFewChatMetadata } from "./short/ShortFewChat";
 import { ShortSuleyman, CapaSuleyman, SSU_FPS, calculateSuleymanMetadata } from "./short/ShortSuleyman";
@@ -452,6 +453,17 @@ export const ComposicoesPhanterAI = () => (
     calculateMetadata={calculateOpenCodeGratisMetadata}
   />
   <Composition id="CapaOpenCodeGratis" component={CapaOpenCodeGratis} width={1080} height={1920} fps={30} durationInFrames={1} />
+  <Composition
+    id="ShortGeminiPreco"
+    component={ShortGeminiPreco}
+    width={1080}
+    height={1920}
+    fps={SGP_FPS}
+    durationInFrames={1800}
+    defaultProps={{ words: [], endSec: 0 }}
+    calculateMetadata={calculateGeminiPrecoMetadata}
+  />
+  <Composition id="CapaGeminiPreco" component={CapaGeminiPreco} width={1080} height={1920} fps={30} durationInFrames={1} />
   <Composition
     id="ShortClaudeProjetos"
     component={ShortClaudeProjetos}

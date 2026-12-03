@@ -22,13 +22,13 @@ const ROOT = path.resolve(__dirname, "..");
 const MARCA = process.env.MARCA || "phanterai";
 const FPS = 30;
 const LEAD = 0.5; // respiro antes da primeira palavra (s)
-const GAP = 0.35; // mesmo respiro que long-voz.js cola entre cenas (s)
 const TAIL = 3.0; // sobra no fim, depois da última palavra (s)
 
 const slug = process.argv[2];
 if (!slug) { console.error("uso: node scripts/long-timeline.js <slug> [--nova-musica]"); process.exit(2); }
 const dir = path.join(ROOT, "public", MARCA, "episodes", "long-videos", slug);
 const roteiro = JSON.parse(fs.readFileSync(path.join(dir, "roteiro.json"), "utf8"));
+const GAP = roteiro.gap ?? 0.35; // respiro entre cenas (s): igual ao de long-voz.js; 0 quando a narração pronta já traz as pausas (roteiro.gap)
 
 const norm = (t) => t.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
 
@@ -152,6 +152,18 @@ if (brollCfg) {
       cortes.push({ id: `K${String(cortes.length + 1).padStart(3, "0")}`, cena: c.id, tipo: n.tipo, src: n.src, from: n.from, startFrame: ini, endFrame: ini + Math.round(Math.min(n.dur, CORTE_MAX) * FPS) });
     });
   });
+  // Cortes manuais (broll.json "manuais": [{ cena, ao: "palavra", tipo: "video"|"foto", src, dur, from }]): a mídia entra
+  // na palavra falada quando combina com o assunto (ex.: "centavo" -> dinheiro). Não depende de a cena ser "humano".
+  for (const m of brollCfg.manuais ?? []) {
+    const c = cenas.find((x) => x.id === m.cena);
+    if (!c) throw new Error(`corte manual: cena ${m.cena} não existe`);
+    const [alvo, n = "1"] = m.ao.split("#");
+    let achou = 0, w = null;
+    for (const x of c.words) if (norm(x.w) === norm(alvo) && ++achou === Number(n)) { w = x; break; }
+    if (!w) throw new Error(`corte manual: palavra "${m.ao}" não aparece na cena ${m.cena}`);
+    const ini = Math.round((c.startFrame / FPS + w.s - 0.1) * FPS);
+    cortes.push({ id: `K${String(cortes.length + 1).padStart(3, "0")}`, cena: c.id, tipo: m.tipo ?? "video", src: m.src, from: m.from ?? 1, startFrame: ini, endFrame: ini + Math.round(Math.min(m.dur ?? 1.8, CORTE_MAX) * FPS), manual: true });
+  }
   cortes.sort((a, b) => a.startFrame - b.startFrame);
   // validação: nenhum corte > 2 s; mídia entre 20 e 30%; maior trecho só de motion
   const total0 = cenas[cenas.length - 1].endFrame;
@@ -163,7 +175,7 @@ if (brollCfg) {
   // sem meta de % nem aviso de trecho sem mídia: b-roll só onde a fala é sobre pessoas (regra 5 da skill)
   const repetidos = cortes.filter((c, i) => c.tipo !== "print" && cortes.findIndex((x) => x.src === c.src) !== i);
   if (repetidos.length) throw new Error(`clipe repetido: ${[...new Set(repetidos.map((c) => c.src))].join(", ")}`);
-  const emTecnica = cortes.filter((c) => c.tipo !== "print" && roteiro.cenas.find((x) => x.id === c.cena).broll !== "humano");
+  const emTecnica = cortes.filter((c) => c.tipo !== "print" && !c.manual && roteiro.cenas.find((x) => x.id === c.cena).broll !== "humano");
   if (emTecnica.length) throw new Error(`b-roll de pessoas em cena não marcada "humano": ${emTecnica.map((c) => c.cena).join(", ")}`);
 } else {
   console.warn("ATENÇÃO: sem broll.json: vídeo só com motion (o Rod reprova). Crie broll.json e rode long-broll.js.");

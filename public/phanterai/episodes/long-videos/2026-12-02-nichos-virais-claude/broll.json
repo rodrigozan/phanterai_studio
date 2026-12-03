@@ -1,0 +1,62 @@
+{
+ "gap": 3.3,
+ "gatilhos": {},
+ "manuais": [
+  {
+   "cena": "C01",
+   "ao": "centavo",
+   "tipo": "video",
+   "src": "pexels/dinheiro.mp4",
+   "dur": 1.8,
+   "from": 2
+  },
+  {
+   "cena": "C05",
+   "ao": "bilhões",
+   "tipo": "video",
+   "src": "pexels/celular.mp4",
+   "dur": 1.8,
+   "from": 2
+  },
+  {
+   "cena": "C09",
+   "ao": "finanças",
+   "tipo": "video",
+   "src": "pexels/financas.mp4",
+   "dur": 1.7,
+   "from": 2
+  },
+  {
+   "cena": "C09",
+   "ao": "história",
+   "tipo": "video",
+   "src": "pexels/historia.mp4",
+   "dur": 1.7,
+   "from": 2
+  },
+  {
+   "cena": "C12",
+   "ao": "notícia",
+   "tipo": "video",
+   "src": "pexels/noticia.mp4",
+   "dur": 1.8,
+   "from": 2
+  },
+  {
+   "cena": "C12",
+   "ao": "documentos",
+   "tipo": "video",
+   "src": "pexels/cartas.mp4",
+   "dur": 1.6,
+   "from": 3
+  },
+  {
+   "cena": "C13",
+   "ao": "recebe",
+   "tipo": "video",
+   "src": "pexels/pagamento.mp4",
+   "dur": 1.8,
+   "from": 2
+  }
+ ]
+}

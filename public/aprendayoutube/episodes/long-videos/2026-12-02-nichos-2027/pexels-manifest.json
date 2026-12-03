@@ -1,0 +1,246 @@
+{
+  "videos": [
+    {
+      "nome": "criador-frustrado-1",
+      "id": 6290481,
+      "termo": "frustrated youtuber looking at laptop",
+      "duracao": 13,
+      "largura": 1280,
+      "autor": "Gustavo Fring",
+      "pagina": "https://www.pexels.com/video/frustrated-man-with-laptop-6290481/"
+    },
+    {
+      "nome": "criador-frustrado-2",
+      "id": 6290482,
+      "termo": "frustrated youtuber looking at laptop",
+      "duracao": 9,
+      "largura": 1280,
+      "autor": "Gustavo Fring",
+      "pagina": "https://www.pexels.com/video/man-wearing-headset-shouting-6290482/"
+    },
+    {
+      "nome": "escolhendo-caminho-1",
+      "id": 16739537,
+      "termo": "person choosing between two paths decision",
+      "duracao": 12,
+      "largura": 1280,
+      "autor": "Max Medyk",
+      "pagina": "https://www.pexels.com/video/man-walking-16739537/"
+    },
+    {
+      "nome": "escolhendo-caminho-2",
+      "id": 6980604,
+      "termo": "person choosing between two paths decision",
+      "duracao": 13,
+      "largura": 1366,
+      "autor": "Monstera Production",
+      "pagina": "https://www.pexels.com/video/woman-model-choosing-between-two-facemasks-6980604/"
+    },
+    {
+      "nome": "contando-dinheiro-1",
+      "id": 6285696,
+      "termo": "counting money laptop desk",
+      "duracao": 10,
+      "largura": 1280,
+      "autor": "Gustavo Fring",
+      "pagina": "https://www.pexels.com/video/an-elderly-man-sitting-on-the-chair-in-front-of-a-laptop-while-counting-money-6285696/"
+    },
+    {
+      "nome": "contando-dinheiro-2",
+      "id": 7692791,
+      "termo": "counting money laptop desk",
+      "duracao": 28,
+      "largura": 1280,
+      "autor": "Yan Krukau",
+      "pagina": "https://www.pexels.com/video/woman-counting-money-7692791/"
+    },
+    {
+      "nome": "pessoa-comemorando-1",
+      "id": 5125950,
+      "termo": "excited young man laptop celebrating success",
+      "duracao": 13,
+      "largura": 1366,
+      "autor": "james",
+      "pagina": "https://www.pexels.com/video/man-using-a-laptop-5125950/"
+    },
+    {
+      "nome": "pessoa-comemorando-2",
+      "id": 5125949,
+      "termo": "excited young man laptop celebrating success",
+      "duracao": 13,
+      "largura": 1366,
+      "autor": "james",
+      "pagina": "https://www.pexels.com/video/a-man-celebrating-while-using-his-laptop-5125949/"
+    },
+    {
+      "nome": "estudio-microfone-1",
+      "id": 27153538,
+      "termo": "youtuber recording podcast microphone studio",
+      "duracao": 20,
+      "largura": 1280,
+      "autor": "Nino Souza",
+      "pagina": "https://www.pexels.com/video/a-woman-wearing-headphones-and-a-microphone-27153538/"
+    },
+    {
+      "nome": "estudio-microfone-2",
+      "id": 6952827,
+      "termo": "youtuber recording podcast microphone studio",
+      "duracao": 23,
+      "largura": 1366,
+      "autor": "kaboompics",
+      "pagina": "https://www.pexels.com/video/a-woman-setting-up-a-microphone-6952827/"
+    },
+    {
+      "nome": "editando-video-1",
+      "id": 7699548,
+      "termo": "video editor timeline monitor night",
+      "duracao": 15,
+      "largura": 1280,
+      "autor": "Gilmer Diaz Estela",
+      "pagina": "https://www.pexels.com/video/computer-video-editing-7699548/"
+    },
+    {
+      "nome": "editando-video-2",
+      "id": 32150707,
+      "termo": "video editor timeline monitor night",
+      "duracao": 9,
+      "largura": 1280,
+      "autor": "Usman AbdulrasheedGambo",
+      "pagina": "https://www.pexels.com/video/professional-video-editing-setup-overview-32150707/"
+    },
+    {
+      "nome": "cozinhando-camera-1",
+      "id": 39498794,
+      "termo": "filming cooking food camera tripod",
+      "duracao": 14,
+      "largura": 1280,
+      "autor": "Oğuzhan Kara",
+      "pagina": "https://www.pexels.com/video/professional-chef-filming-pineapple-in-kitchen-39498794/"
+    },
+    {
+      "nome": "cozinhando-camera-2",
+      "id": 12691786,
+      "termo": "filming cooking food camera tripod",
+      "duracao": 17,
+      "largura": 1280,
+      "autor": "Anna Shvets",
+      "pagina": "https://www.pexels.com/video/food-vloggers-recording-a-video-while-cooking-12691786/"
+    },
+    {
+      "nome": "jogando-video-game-1",
+      "id": 7849770,
+      "termo": "gamer streaming headset setup",
+      "duracao": 18,
+      "largura": 1366,
+      "autor": "Ron Lach",
+      "pagina": "https://www.pexels.com/video/people-playing-computer-games-7849770/"
+    },
+    {
+      "nome": "jogando-video-game-2",
+      "id": 7914838,
+      "termo": "gamer streaming headset setup",
+      "duracao": 7,
+      "largura": 1280,
+      "autor": "RDNE Stock project",
+      "pagina": "https://www.pexels.com/video/a-gamer-striking-a-pose-7914838/"
+    },
+    {
+      "nome": "treino-fitness-1",
+      "id": 7690285,
+      "termo": "home workout filming smartphone",
+      "duracao": 13,
+      "largura": 1280,
+      "autor": "Polina Tankilevitch",
+      "pagina": "https://www.pexels.com/video/woman-recording-herself-doing-yoga-7690285/"
+    },
+    {
+      "nome": "treino-fitness-2",
+      "id": 4106311,
+      "termo": "home workout filming smartphone",
+      "duracao": 15,
+      "largura": 1280,
+      "autor": "Cliff  Booth",
+      "pagina": "https://www.pexels.com/video/a-woman-taking-video-of-a-woman-doing-yoga-4106311/"
+    },
+    {
+      "nome": "tela-analytics-1",
+      "id": 38698439,
+      "termo": "analytics dashboard growth chart screen",
+      "duracao": 28,
+      "largura": 1280,
+      "autor": "Rafael Minguet Delgado",
+      "pagina": "https://www.pexels.com/video/stock-market-data-analytics-on-digital-screen-38698439/"
+    },
+    {
+      "nome": "tela-analytics-2",
+      "id": 36328573,
+      "termo": "analytics dashboard growth chart screen",
+      "duracao": 11,
+      "largura": 1280,
+      "autor": "Jakub Zerdzicki",
+      "pagina": "https://www.pexels.com/video/tablet-displaying-financial-data-analytics-36328573/"
+    },
+    {
+      "nome": "musica-producao-1",
+      "id": 8197910,
+      "termo": "music producer studio headphones",
+      "duracao": 11,
+      "largura": 1280,
+      "autor": "RDNE Stock project",
+      "pagina": "https://www.pexels.com/video/a-sound-engineer-using-an-audio-mixer-8197910/"
+    },
+    {
+      "nome": "musica-producao-2",
+      "id": 8197915,
+      "termo": "music producer studio headphones",
+      "duracao": 10,
+      "largura": 1280,
+      "autor": "RDNE Stock project",
+      "pagina": "https://www.pexels.com/video/a-sound-engineer-using-an-audio-mixer-8197915/"
+    }
+  ],
+  "fotos": [
+    {
+      "nome": "mesa-criador-1",
+      "id": 33899243,
+      "termo": "content creator desk setup",
+      "autor": "Jakub Zerdzicki",
+      "pagina": "https://www.pexels.com/photo/vintage-contax-camera-in-modern-studio-setup-33899243/"
+    },
+    {
+      "nome": "mesa-criador-2",
+      "id": 4506938,
+      "termo": "content creator desk setup",
+      "autor": "Chelsey Horne",
+      "pagina": "https://www.pexels.com/photo/computer-set-up-on-a-workspace-4506938/"
+    },
+    {
+      "nome": "pensando-ideia-1",
+      "id": 12585798,
+      "termo": "thinking person idea notebook",
+      "autor": "BOOM 💥 Photography",
+      "pagina": "https://www.pexels.com/photo/photograph-of-a-woman-with-a-pink-pen-12585798/"
+    },
+    {
+      "nome": "pensando-ideia-2",
+      "id": 29553289,
+      "termo": "thinking person idea notebook",
+      "autor": "Julio Lopez",
+      "pagina": "https://www.pexels.com/photo/person-writing-in-notebook-with-pen-in-sunlight-29553289/"
+    },
+    {
+      "nome": "dinheiro-crescendo-1",
+      "id": 11391951,
+      "termo": "growth coins stack plant",
+      "autor": "Towfiqu barbhuiya",
+      "pagina": "https://www.pexels.com/photo/green-plant-between-a-pile-of-silver-coins-11391951/"
+    },
+    {
+      "nome": "dinheiro-crescendo-2",
+      "id": 8370747,
+      "termo": "growth coins stack plant",
+      "autor": "RDNE Stock project",
+      "pagina": "https://www.pexels.com/photo/close-up-shot-of-stock-of-coins-8370747/"
+    }
+  ]
+}

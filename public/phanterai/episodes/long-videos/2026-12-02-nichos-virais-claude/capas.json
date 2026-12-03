@@ -1,0 +1,40 @@
+[
+ {
+  "formato": "livre",
+  "referencia": "Pesquisa 02/12 (capa-pesquisa): os outliers do tema usam número real grande + contraste ('ACHEI O NICHO 690 MIL', 'SÓ OS VIRAIS'). Aproveitado: um número só, gigante, e uma frase curta. Arte nossa: ampulheta da pantera já aprovada + 4.000H riscado vs 8.000H.",
+  "dados": {}
+ },
+ {
+  "formato": "cartaz",
+  "referencia": "Cartaz de tese curta (estilo 'SÓ OS VIRAIS'), tese direta sem número.",
+  "dados": {
+   "linhas": [
+    "PARE DE CHUTAR",
+    "NICHO"
+   ],
+   "pose": "pensando"
+  }
+ },
+ {
+  "formato": "grade",
+  "referencia": "Lista de 3 itens reais do vídeo (os 3 filtros), fundo claro para destoar das outras duas.",
+  "dados": {
+   "titulo": "3 FILTROS",
+   "itens": [
+    {
+     "icone": "1",
+     "rotulo": "Anunciante"
+    },
+    {
+     "icone": "2",
+     "rotulo": "Original"
+    },
+    {
+     "icone": "3",
+     "rotulo": "Soma horas"
+    }
+   ],
+   "rodape": "ANTES DE ESCOLHER NICHO"
+  }
+ }
+]

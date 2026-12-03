@@ -1,0 +1,67 @@
+{
+  "videos": [
+    {
+      "nome": "dinheiro",
+      "id": 6326929,
+      "termo": "counting money cash coins",
+      "duracao": 21,
+      "largura": 1366,
+      "autor": "kaboompics",
+      "pagina": "https://www.pexels.com/video/person-couting-money-6326929/"
+    },
+    {
+      "nome": "financas",
+      "id": 5466771,
+      "termo": "personal finance budget calculator money",
+      "duracao": 15,
+      "largura": 1280,
+      "autor": "olia danilevich",
+      "pagina": "https://www.pexels.com/video/a-person-using-a-calculator-5466771/"
+    },
+    {
+      "nome": "historia",
+      "id": 11765182,
+      "termo": "old history books library",
+      "duracao": 14,
+      "largura": 1280,
+      "autor": "Attila Pergel",
+      "pagina": "https://www.pexels.com/video/close-up-view-of-antique-books-11765182/"
+    },
+    {
+      "nome": "noticia",
+      "id": 3433789,
+      "termo": "news broadcast television studio",
+      "duracao": 20,
+      "largura": 1280,
+      "autor": "Ahmet Akpolat",
+      "pagina": "https://www.pexels.com/video/men-working-in-the-control-room-of-a-broadcasting-network-company-3433789/"
+    },
+    {
+      "nome": "pagamento",
+      "id": 7710780,
+      "termo": "hand receiving cash payment dollar bills",
+      "duracao": 16,
+      "largura": 1366,
+      "autor": "kaboompics",
+      "pagina": "https://www.pexels.com/video/a-person-counting-money-7710780/"
+    },
+    {
+      "nome": "cartas",
+      "id": 6980366,
+      "termo": "old letters handwriting archive vintage",
+      "duracao": 30,
+      "largura": 1280,
+      "autor": "KoolShooters",
+      "pagina": "https://www.pexels.com/video/reading-a-letter-using-a-magnifying-glass-6980366/"
+    },
+    {
+      "nome": "celular",
+      "id": 6279142,
+      "termo": "person scrolling smartphone dark room",
+      "duracao": 14,
+      "largura": 1280,
+      "autor": "Artem Podrez",
+      "pagina": "https://www.pexels.com/video/hands-using-smartphone-close-up-6279142/"
+    }
+  ]
+}

@@ -1,0 +1,976 @@
+{
+ "slug": "2026-12-02-nichos-virais-claude",
+ "titulo": "Como usar o Claude para achar nichos virais no YouTube",
+ "gap": 0,
+ "cauda": 2.5,
+ "cenas": [
+  {
+   "id": "C01",
+   "tipo": "sequencia",
+   "broll": false,
+   "fala": "Em primeiro de fevereiro de 2027, o YouTube dobra a régua para canais novos ganharem com anúncios: de quatro mil para oito mil horas assistidas. Quem escolher o nicho no chute vai levar o dobro do tempo para ver o primeiro centavo. Hoje eu te mostro como usar o Claude para escolher com dados, não com palpite.",
+   "dados": {
+    "partes": [
+     {
+      "tipo": "imagem-ia",
+      "pantera": false,
+      "dados": {
+       "img": "ia/ai-01-pantera-olhos.png",
+       "labels": [
+        {
+         "ao": "fevereiro",
+         "txt": "01/02/2027"
+        }
+       ],
+       "mov": "in"
+      }
+     },
+     {
+      "tipo": "imagem-ia",
+      "pantera": false,
+      "inicio": {
+       "ao": "quatro"
+      },
+      "dados": {
+       "img": "ia/ai-02-ampulheta.png",
+       "labels": [
+        {
+         "ao": "oito",
+         "txt": "8.000 HORAS",
+         "sub": "a nova régua a partir de 01/02/2027"
+        }
+       ],
+       "mov": "esq"
+      }
+     },
+     {
+      "tipo": "imagem-ia",
+      "pantera": false,
+      "inicio": {
+       "ao": "Hoje"
+      },
+      "dados": {
+       "img": "ia/ai-05-cacada.png",
+       "labels": [
+        {
+         "ao": "dados,",
+         "txt": "DADO, NÃO PALPITE"
+        }
+       ],
+       "mov": "dir"
+      }
+     }
+    ]
+   },
+   "pantera": false
+  },
+  {
+   "id": "C02",
+   "tipo": "titulo-grande",
+   "broll": false,
+   "fala": "E no final eu te entrego os prompts e um script pronto para usar.",
+   "dados": {
+    "kick": "TUTORIAL",
+    "l1": "NICHOS VIRAIS",
+    "l2": "COM O CLAUDE",
+    "sub": {
+     "ao": "prompts",
+     "txt": "prompts + script no final"
+    }
+   },
+   "pose": "apontando"
+  },
+  {
+   "id": "C03",
+   "tipo": "versus",
+   "broll": false,
+   "fala": "Primeiro, as regras do jogo. Hoje, um canal novo precisa de mil inscritos e quatro mil horas assistidas em doze meses, ou dez milhões de visualizações em Shorts em noventa dias. A partir de primeiro de fevereiro, quem entrar no programa vai precisar de oito mil horas em um ano, ou vinte milhões de views em Shorts. Quem já é parceiro mantém o lugar.",
+   "dados": {
+    "titulo": "A RÉGUA DOBRA",
+    "esq": {
+     "ao": "Hoje",
+     "h": "HOJE",
+     "n": "4.000 H",
+     "l1": "em 12 meses",
+     "l2": "ou 10 mi views de Shorts"
+    },
+    "dir": {
+     "ao": "primeiro#2",
+     "h": "A PARTIR DE 01/02/2027",
+     "n": "8.000 H",
+     "l1": "em 365 dias",
+     "l2": "ou 20 mi views de Shorts"
+    },
+    "x2": {
+     "ao": "oito",
+     "txt": "2×"
+    },
+    "nota": {
+     "ao": "quem#2",
+     "txt": "Vale para quem entra no Programa de Parcerias. Quem já é parceiro mantém o lugar."
+    }
+   },
+   "pose": "surpresa"
+  },
+  {
+   "id": "C04",
+   "tipo": "sequencia",
+   "broll": false,
+   "fala": "E existe um segundo filtro. O YouTube deixou claro que conteúdo produzido em massa, repetitivo ou feito por template não monetiza. Ele chama isso de conteúdo inautêntico. Então não basta achar um nicho que viraliza. Você precisa de um nicho onde dá para entregar algo original, em todo vídeo.",
+   "dados": {
+    "partes": [
+     {
+      "tipo": "imagem-ia",
+      "pantera": false,
+      "dados": {
+       "img": "ia/ai-10-autentico.png",
+       "labels": [
+        {
+         "ao": "conteúdo",
+         "txt": "INAUTÊNTICO",
+         "sub": "em massa · repetitivo · template"
+        }
+       ],
+       "mov": "in"
+      }
+     },
+     {
+      "tipo": "cartoes",
+      "inicio": {
+       "ao": "Ele"
+      },
+      "pose": "pensando",
+      "dados": {
+       "titulo": "SEGUNDO FILTRO",
+       "cols": 1,
+       "w": 1300,
+       "itens": [
+        {
+         "ao": "inautêntico",
+         "t": "Conteúdo inautêntico",
+         "sub": "em massa, repetitivo, template",
+         "icone": "✕",
+         "cor": "vermelho"
+        },
+        {
+         "ao": "original",
+         "t": "Original em todo vídeo",
+         "sub": "o que dá para monetizar",
+         "icone": "✓",
+         "cor": "verde"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "C05",
+   "tipo": "imagem-ia",
+   "broll": false,
+   "fala": "O erro mais comum é escolher nicho pelo tamanho. Esse assunto tem bilhões de views, então deve ser bom. Não é. View total mostra o tamanho do território. Não mostra se ainda tem espaço para você.",
+   "dados": {
+    "img": "ia/ai-03-territorio.png",
+    "labels": [
+     {
+      "ao": "erro",
+      "txt": "ERRO COMUM",
+      "sub": "escolher o nicho pelo tamanho"
+     },
+     {
+      "ao": "View",
+      "txt": "TAMANHO NÃO É ESPAÇO"
+     }
+    ],
+    "mov": "out"
+   },
+   "pantera": false
+  },
+  {
+   "id": "C06",
+   "tipo": "sequencia",
+   "broll": false,
+   "fala": "O sinal certo tem nome: outlier. É o vídeo que faz muito mais views do que o normal do próprio canal. Quando um canal pequeno solta um vídeo dezenas de vezes acima da média dele, o recado é claro: o público quer esse assunto, e o algoritmo está entregando para quem ainda é pequeno. E um outlier sozinho é sorte. Vários no mesmo nicho é padrão.",
+   "dados": {
+    "partes": [
+     {
+      "tipo": "imagem-ia",
+      "pantera": false,
+      "dados": {
+       "img": "ia/ai-04-outlier.png",
+       "labels": [
+        {
+         "ao": "outlier.",
+         "txt": "O OUTLIER",
+         "sub": "o vídeo que foge da curva"
+        }
+       ],
+       "mov": "in"
+      }
+     },
+     {
+      "tipo": "formula",
+      "inicio": {
+       "ao": "Quando"
+      },
+      "pose": "apontando",
+      "dados": {
+       "topo": "REGRA PRÁTICA",
+       "formula": {
+        "ao": "Quando",
+        "txt": "VIEWS ÷ MÉDIA DO CANAL"
+       },
+       "linhas": [
+        {
+         "ao": "sozinho",
+         "txt": "1 outlier = sorte",
+         "cor": "ouro"
+        },
+        {
+         "ao": "Vários",
+         "txt": "vários no mesmo nicho = padrão",
+         "cor": "violeta"
+        }
+       ],
+       "rodape": {
+        "ao": "algoritmo",
+        "txt": "Atalho comum: views ÷ inscritos"
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "C07",
+   "tipo": "sequencia",
+   "broll": false,
+   "fala": "Agora, a caçada. Eu abri o Claude e escrevi como qualquer criador escreveria: quero criar um canal do zero, em português, e monetizar rápido. Pesquisa na web e acha nichos com sinal de viralização: canais pequenos com vídeos que têm muito mais views do que inscritos. E pedi três coisas: dez nichos, os termos que as pessoas buscam, e a fonte de cada dado.",
+   "dados": {
+    "partes": [
+     {
+      "tipo": "imagem-ia",
+      "pantera": false,
+      "dados": {
+       "img": "ia/ai-06-mesa.png",
+       "labels": [
+        {
+         "ao": "caçada.",
+         "txt": "A CAÇADA"
+        }
+       ],
+       "mov": "dir"
+      }
+     },
+     {
+      "tipo": "captura",
+      "pantera": false,
+      "inicio": {
+       "ao": "quero"
+      },
+      "dados": {
+       "selo": "Tela real do Claude",
+       "telas": [
+        {
+         "em": 0,
+         "arq": "cap-01-prompt.png",
+         "crop": [
+          600,
+          150,
+          940
+         ],
+         "para": [
+          610,
+          180,
+          900
+         ]
+        }
+       ],
+       "callouts": [
+        {
+         "ao": "zero,",
+         "big": "DO ZERO",
+         "sub": "canal novo, em português",
+         "cor": "ouro"
+        },
+        {
+         "ao": "pequenos",
+         "big": "CANAIS\nPEQUENOS",
+         "sub": "com muito mais views\nque inscritos",
+         "cor": "violeta"
+        },
+        {
+         "ao": "dez",
+         "big": "10\nNICHOS",
+         "sub": "pedido 1 de 3",
+         "cor": "verde"
+        },
+        {
+         "ao": "termos",
+         "big": "TERMOS\nDE BUSCA",
+         "sub": "o que as pessoas buscam",
+         "cor": "ciano"
+        },
+        {
+         "ao": "fonte",
+         "big": "FONTE",
+         "sub": "de cada dado",
+         "cor": "ouro"
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "pantera": false
+  },
+  {
+   "id": "C08",
+   "tipo": "captura",
+   "broll": false,
+   "fala": "Repara no que ele fez. Além da busca na web, ele usou o conector do vidIQ, que eu tenho ligado no Claude, no plano gratuito. Conector é uma ponte que deixa o Claude ler dados de outra ferramenta. Com ele, o Claude puxou outliers reais: vídeos em português dos últimos três meses, de canais com até dez mil inscritos.",
+   "dados": {
+    "selo": "Tela real do Claude",
+    "telas": [
+     {
+      "em": 0,
+      "arq": "cap-02-pesquisando.png",
+      "crop": [
+       330,
+       367,
+       980
+      ]
+     },
+     {
+      "ao": "Com",
+      "arq": "cap-03-tabela-financas.png",
+      "crop": [
+       340,
+       170,
+       960
+      ]
+     }
+    ],
+    "callouts": [
+     {
+      "ao": "vidIQ,",
+      "big": "vidIQ",
+      "raw": true,
+      "sub": "conector ligado\nno Claude",
+      "cor": "violeta"
+     },
+     {
+      "ao": "gratuito.",
+      "big": "PLANO\nGRÁTIS",
+      "sub": "do vidIQ",
+      "cor": "verde"
+     },
+     {
+      "ao": "ponte",
+      "big": "CONECTOR",
+      "sub": "ponte para o Claude ler\ndados de outra ferramenta",
+      "cor": "ciano"
+     },
+     {
+      "ao": "outliers",
+      "big": "OUTLIERS\nREAIS",
+      "sub": "vídeos em português,\núltimos 3 meses",
+      "cor": "ouro"
+     },
+     {
+      "ao": "dez",
+      "big": "ATÉ\n10 MIL",
+      "sub": "inscritos por canal",
+      "cor": "violeta"
+     }
+    ]
+   },
+   "pantera": false
+  },
+  {
+   "id": "C09",
+   "tipo": "captura",
+   "broll": false,
+   "fala": "E olha o que voltou. Em finanças pessoais, um canal com sete mil e trezentos inscritos tem um vídeo com um milhão e setecentas mil views, mais de quatro mil vezes a média do canal. Em história do Brasil, um canal com sete mil inscritos passou de duzentas mil views, num vídeo de trinta e dois minutos. São dez nichos assim, cada um com os termos de busca, o perfil de anunciante e o maior risco.",
+   "dados": {
+    "selo": "Tela real do Claude",
+    "telas": [
+     {
+      "em": 0,
+      "arq": "cap-03-tabela-financas.png",
+      "crop": [
+       340,
+       365,
+       960
+      ]
+     },
+     {
+      "ao": "Em#2",
+      "arq": "cap-05-tabela-historia.png",
+      "crop": [
+       340,
+       230,
+       960
+      ]
+     },
+     {
+      "ao": "São",
+      "arq": "cap-04-tabela-ia.png",
+      "crop": [
+       340,
+       250,
+       960
+      ]
+     }
+    ],
+    "callouts": [
+     {
+      "ao": "finanças",
+      "big": "FINANÇAS\nPESSOAIS",
+      "sub": "canal com 7,3 mil inscritos",
+      "cor": "violeta"
+     },
+     {
+      "ao": "milhão",
+      "big": "1,7 MI\nVIEWS",
+      "sub": "num vídeo só",
+      "cor": "ouro"
+     },
+     {
+      "ao": "quatro",
+      "big": "4.000×+",
+      "sub": "a média do canal",
+      "cor": "verde"
+     },
+     {
+      "ao": "história",
+      "big": "HISTÓRIA\nDO BRASIL",
+      "sub": "canal com 7 mil inscritos",
+      "cor": "violeta"
+     },
+     {
+      "ao": "duzentas",
+      "big": "200 MIL\nVIEWS",
+      "sub": "num vídeo de 32 minutos",
+      "cor": "ouro"
+     },
+     {
+      "ao": "São",
+      "big": "10\nNICHOS",
+      "sub": "termos, anunciante\ne maior risco",
+      "cor": "ciano"
+     }
+    ]
+   },
+   "pantera": false
+  },
+  {
+   "id": "C10",
+   "tipo": "captura",
+   "broll": false,
+   "fala": "E a parte que mais importa: ele avisou onde o dado é fraco. Disse que a tabela de valor por mil views do Brasil que achou não tem fonte confiável, e que só serve para ordenar: finanças acima de tecnologia, acima de educação, acima de saúde. Avisou que os créditos grátis do vidIQ acabaram no meio. E marcou que nove dos oitenta e seis outliers tinham rótulo de IA, justamente a fórmula que o YouTube está mirando.",
+   "dados": {
+    "selo": "Tela real do Claude",
+    "telas": [
+     {
+      "em": 0,
+      "arq": "cap-06-antes-de-escolher.png",
+      "crop": [
+       340,
+       365,
+       960
+      ],
+      "para": [
+       340,
+       425,
+       960
+      ]
+     },
+     {
+      "ao": "Avisou",
+      "arq": "cap-06-antes-de-escolher.png",
+      "crop": [
+       340,
+       330,
+       960
+      ],
+      "para": [
+       340,
+       350,
+       960
+      ]
+     }
+    ],
+    "callouts": [
+     {
+      "ao": "tabela",
+      "big": "CPM DO\nBRASIL",
+      "sub": "sem fonte confiável",
+      "cor": "vermelho"
+     },
+     {
+      "ao": "finanças",
+      "big": "SÓ PARA\nORDENAR",
+      "sub": "finanças > tecnologia\n> educação > saúde",
+      "cor": "ouro"
+     },
+     {
+      "ao": "créditos",
+      "big": "CRÉDITOS",
+      "sub": "do vidIQ acabaram\nno meio",
+      "cor": "violeta"
+     },
+     {
+      "ao": "nove",
+      "big": "9 DE 86",
+      "sub": "outliers com\nrótulo de IA",
+      "cor": "vermelho"
+     }
+    ]
+   },
+   "pantera": false
+  },
+  {
+   "id": "C11",
+   "tipo": "captura",
+   "broll": false,
+   "fala": "Aí eu fiz a segunda pergunta. Fiquei entre finanças pessoais e explicadores de história do Brasil. Pedi para ele analisar os títulos dos outliers: que promessa fazem, que formato se repete, a duração, e que pergunta do público ficou mal respondida. E pedi um placar dos dois nichos, com dez títulos originais para o primeiro mês.",
+   "dados": {
+    "selo": "Tela real do Claude",
+    "telas": [
+     {
+      "em": 0,
+      "arq": "cap-07-prompt2.png",
+      "crop": [
+       340,
+       450,
+       960
+      ],
+      "para": [
+       340,
+       470,
+       960
+      ]
+     }
+    ],
+    "callouts": [
+     {
+      "ao": "finanças",
+      "big": "FINANÇAS",
+      "sub": "pessoais",
+      "cor": "violeta"
+     },
+     {
+      "ao": "história",
+      "big": "HISTÓRIA",
+      "sub": "do Brasil",
+      "cor": "ouro"
+     },
+     {
+      "ao": "promessa",
+      "big": "PROMESSA",
+      "sub": "que o título faz",
+      "cor": "verde"
+     },
+     {
+      "ao": "formato",
+      "big": "FORMATO",
+      "sub": "que se repete",
+      "cor": "ciano"
+     },
+     {
+      "ao": "duração,",
+      "big": "DURAÇÃO",
+      "sub": "média dos vídeos",
+      "cor": "violeta"
+     },
+     {
+      "ao": "pergunta#2",
+      "big": "PERGUNTA",
+      "sub": "mal respondida",
+      "cor": "vermelho"
+     },
+     {
+      "ao": "placar",
+      "big": "PLACAR",
+      "sub": "+ 10 títulos para\no 1º mês",
+      "cor": "ouro"
+     }
+    ]
+   },
+   "pantera": false
+  },
+  {
+   "id": "C12",
+   "tipo": "captura",
+   "broll": false,
+   "fala": "E aqui o Claude foi além. Os créditos do vidIQ acabaram, então ele abriu o YouTube no meu Chrome, buscou os dois nichos e leu os comentários mais curtidos. Em finanças, os picos vêm de notícia e política, que um canal novo não consegue repetir. Em história, a mediana dos vídeos foi de trinta e quatro minutos, contra treze em finanças. Com a régua de oito mil horas, isso pesa: supondo quarenta por cento de retenção, história precisaria de uns trinta e cinco mil views para bater a meta, e finanças, de uns noventa mil. O placar deu quinze a catorze, empate técnico. A escolha dele foi história do Brasil, fugindo do genérico e usando o que os comentários pedem: relatos reais com documentos. E ainda entregou dez títulos, conferidos no YouTube para não copiar ninguém.",
+   "dados": {
+    "selo": "Tela real do Claude",
+    "telas": [
+     {
+      "em": 0,
+      "arq": "cap-08-claude-no-chrome.png",
+      "crop": [
+       340,
+       170,
+       960
+      ]
+     },
+     {
+      "ao": "Em",
+      "arq": "cap-09-padroes.png",
+      "crop": [
+       340,
+       290,
+       960
+      ]
+     },
+     {
+      "ao": "Com",
+      "arq": "cap-10-placar.png",
+      "crop": [
+       340,
+       365,
+       960
+      ]
+     },
+     {
+      "ao": "escolha",
+      "arq": "cap-11-escolha-titulos.png",
+      "crop": [
+       340,
+       365,
+       960
+      ]
+     },
+     {
+      "ao": "ainda",
+      "arq": "cap-12-titulos.png",
+      "crop": [
+       340,
+       200,
+       960
+      ]
+     }
+    ],
+    "callouts": [
+     {
+      "ao": "créditos",
+      "big": "SEM\nCRÉDITOS",
+      "sub": "o vidIQ acabou",
+      "cor": "vermelho"
+     },
+     {
+      "ao": "Chrome,",
+      "big": "CLAUDE\nNO CHROME",
+      "sub": "abre o YouTube\nno meu navegador",
+      "cor": "violeta"
+     },
+     {
+      "ao": "comentários",
+      "big": "COMENTÁRIOS",
+      "sub": "os mais curtidos",
+      "cor": "ciano"
+     },
+     {
+      "ao": "finanças",
+      "big": "FINANÇAS",
+      "sub": "picos vêm de notícia\ne política",
+      "cor": "ouro"
+     },
+     {
+      "ao": "história",
+      "big": "HISTÓRIA",
+      "sub": "vídeos mais longos",
+      "cor": "violeta"
+     },
+     {
+      "ao": "trinta",
+      "big": "34 MIN",
+      "sub": "mediana dos vídeos\nde história",
+      "cor": "verde"
+     },
+     {
+      "ao": "treze",
+      "big": "13 MIN",
+      "sub": "mediana em finanças",
+      "cor": "ouro"
+     },
+     {
+      "ao": "quarenta",
+      "big": "40%",
+      "sub": "de retenção\n(suposição)",
+      "cor": "ciano"
+     },
+     {
+      "ao": "trinta#2",
+      "big": "35 MIL\nVIEWS",
+      "sub": "história bate\nas 8.000 h",
+      "cor": "verde"
+     },
+     {
+      "ao": "noventa",
+      "big": "90 MIL\nVIEWS",
+      "sub": "finanças bate\nas 8.000 h",
+      "cor": "ouro"
+     },
+     {
+      "ao": "quinze",
+      "big": "15 × 14",
+      "sub": "empate técnico",
+      "cor": "violeta"
+     },
+     {
+      "ao": "escolha",
+      "big": "HISTÓRIA\nDO BRASIL",
+      "sub": "a escolha dele",
+      "cor": "verde"
+     },
+     {
+      "ao": "relatos",
+      "big": "RELATOS\nREAIS",
+      "sub": "com documentos",
+      "cor": "ouro"
+     },
+     {
+      "ao": "dez",
+      "big": "10\nTÍTULOS",
+      "sub": "conferidos no YouTube",
+      "cor": "violeta"
+     }
+    ]
+   },
+   "pantera": false
+  },
+  {
+   "id": "C13",
+   "tipo": "sequencia",
+   "broll": false,
+   "fala": "Antes de bater o martelo, passa todo nicho por três filtros. Um: quem anuncia. Quanto você recebe por mil views depende de quem quer anunciar para aquele público. Dois: autenticidade. Se o nicho só funciona com vídeo de template e voz sintética lendo lista, risca. Três: horas. Com a régua de oito mil horas, vídeo longo chega lá mais rápido do que vídeo de um minuto.",
+   "dados": {
+    "partes": [
+     {
+      "tipo": "imagem-ia",
+      "pantera": false,
+      "dados": {
+       "img": "ia/ai-09-filtro.png",
+       "labels": [
+        {
+         "ao": "três",
+         "txt": "TRÊS FILTROS"
+        }
+       ],
+       "mov": "in"
+      }
+     },
+     {
+      "tipo": "cartoes",
+      "inicio": {
+       "ao": "Um"
+      },
+      "pose": "pensando",
+      "dados": {
+       "titulo": "ANTES DE ESCOLHER",
+       "cols": 1,
+       "w": 1300,
+       "numerar": true,
+       "itens": [
+        {
+         "ao": "anuncia",
+         "t": "Quem anuncia?",
+         "sub": "define quanto você recebe por mil views",
+         "cor": "ouro"
+        },
+        {
+         "ao": "Dois",
+         "t": "Dá para ser original?",
+         "sub": "sem template nem voz sintética",
+         "cor": "violeta"
+        },
+        {
+         "ao": "três#2",
+         "t": "Soma horas rápido?",
+         "sub": "vídeo longo chega lá antes",
+         "cor": "verde"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "C14",
+   "tipo": "sequencia",
+   "broll": false,
+   "fala": "Não usa vidIQ? Tem um caminho grátis. No Claude Code, que é o Claude trabalhando direto no seu computador, você cola o prompt que eu deixei na descrição. Ele roda um script que consulta a API oficial do YouTube, a porta de dados públicos da plataforma, e calcula os outliers de cada nicho. A chave é gratuita, e a cota padrão dá umas noventa buscas por dia.",
+   "dados": {
+    "partes": [
+     {
+      "tipo": "imagem-ia",
+      "pantera": false,
+      "dados": {
+       "img": "ia/ai-07-chave.png",
+       "labels": [
+        {
+         "ao": "caminho",
+         "txt": "CAMINHO GRÁTIS",
+         "sub": "Claude Code + API do YouTube"
+        }
+       ],
+       "mov": "esq"
+      }
+     },
+     {
+      "tipo": "passos",
+      "inicio": {
+       "ao": "Ele"
+      },
+      "pose": "feliz",
+      "dados": {
+       "titulo": "COMO FUNCIONA",
+       "etapas": [
+        {
+         "ao": "script",
+         "t": "Script",
+         "sub": "roda no\nClaude Code"
+        },
+        {
+         "ao": "API",
+         "t": "API oficial",
+         "sub": "dados públicos\ndo YouTube"
+        },
+        {
+         "ao": "calcula",
+         "t": "Outliers",
+         "sub": "de cada nicho"
+        }
+       ],
+       "rodape": {
+        "ao": "chave",
+        "txt": "Chave grátis · ≈ 90 buscas por dia"
+       }
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "C15",
+   "tipo": "passos",
+   "broll": false,
+   "fala": "No fim, o método é sempre o mesmo. Caça os outliers. Lê o padrão. Filtra por anunciante e originalidade. Escolhe um nicho, publica dez vídeos, mede, e roda a análise de novo todo mês. Porque nicho muda.",
+   "dados": {
+    "titulo": "O MÉTODO",
+    "etapas": [
+     {
+      "ao": "Caça",
+      "t": "Caçar\noutliers",
+      "sub": "views ÷ média"
+     },
+     {
+      "ao": "Lê",
+      "t": "Ler o\npadrão",
+      "sub": "o que se repete"
+     },
+     {
+      "ao": "Filtra",
+      "t": "Filtrar",
+      "sub": "anunciante e\noriginalidade"
+     },
+     {
+      "ao": "Escolhe",
+      "t": "Publicar\n10 vídeos",
+      "sub": "um nicho só"
+     },
+     {
+      "ao": "mede,",
+      "t": "Medir e\nrepetir",
+      "sub": "todo mês"
+     }
+    ],
+    "rodape": {
+     "ao": "roda",
+     "txt": "Rode a análise de novo todo mês."
+    }
+   },
+   "pose": "comemorando"
+  },
+  {
+   "id": "C16",
+   "tipo": "imagem-ia",
+   "broll": false,
+   "fala": "A pantera não corre atrás de toda presa que vê. Ela observa, mede a distância e só então se move. Com o Claude, você faz o mesmo com o YouTube: para de chutar e começa a caçar.",
+   "dados": {
+    "img": "ia/ai-11-avanco.png",
+    "labels": [
+     {
+      "ao": "para",
+      "txt": "PARE DE CHUTAR"
+     },
+     {
+      "ao": "começa",
+      "txt": "COMECE A CAÇAR"
+     }
+    ],
+    "mov": "dir"
+   },
+   "pantera": false
+  },
+  {
+   "id": "C17",
+   "tipo": "sequencia",
+   "broll": false,
+   "fala": "Comenta nicho aqui embaixo com o nicho que ficou no topo da sua lista. Os prompts e o script estão no link da descrição. Se inscreve para não perder os próximos. Isso é futuro. Isso é agora.",
+   "dados": {
+    "partes": [
+     {
+      "tipo": "cta-comenta",
+      "pose": "apontando",
+      "dados": {
+       "l1": {
+        "ao": "Comenta",
+        "txt": "COMENTA"
+       },
+       "palavra": {
+        "ao": "nicho",
+        "txt": "NICHO"
+       },
+       "sub": {
+        "ao": "prompts",
+        "txt": "prompts + script no link da descrição"
+       },
+       "selo": {
+        "ao": "inscreve",
+        "txt": "SE INSCREVE"
+       }
+      }
+     },
+     {
+      "tipo": "imagem-ia",
+      "pantera": false,
+      "inicio": {
+       "ao": "Isso"
+      },
+      "dados": {
+       "img": "ia/ai-01-pantera-olhos.png",
+       "labels": [
+        {
+         "ao": "Isso",
+         "txt": "ISSO É FUTURO."
+        },
+        {
+         "ao": "Isso#2",
+         "txt": "ISSO É AGORA."
+        }
+       ],
+       "mov": "out"
+      }
+     }
+    ]
+   }
+  }
+ ]
+}
