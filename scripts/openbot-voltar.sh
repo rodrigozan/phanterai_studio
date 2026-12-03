@@ -15,7 +15,4 @@ traz() { # origem destino
 for m in aprendayoutube phanterai; do
   traz "$O/obsidian/brainiac/pauta/$m" "/root/obsidian/brainiac/pauta/$m"
 done
-for d in aprendayoutube/agendador-longos aprendayoutube/agendador-yt-shorts aprendayoutube/agendador-pauta \
-         phanterai/agendador phanterai/agendador-longos-phanteraicreative phanterai/agendador-pauta phanterai/tiktok; do
-  traz "$S/out/$d" "/root/phanterai_studio/out/$d"
-done
+# out/ agora vive no proprio clone compartilhado, nao ha mais o que espelhar para o root

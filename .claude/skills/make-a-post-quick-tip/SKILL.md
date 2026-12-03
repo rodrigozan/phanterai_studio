@@ -31,7 +31,7 @@ Legenda: 1 ou 2 frases e até 5 hashtags.
 
 ## Passos
 
-Rodar tudo a partir de `/root/phanterai_studio`.
+Rodar tudo a partir de `/var/lib/openbot/OpenBot/Shared/repos/phanterai_studio`.
 
 1. Criar `marcas/phanterai/posts/<AAAA-MM-DD>-<slug>/` com `post.json` (copiar `exemplo.json`) e `legenda.md`.
 2. Renderizar (venv uma vez só: `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt`, nesta pasta):

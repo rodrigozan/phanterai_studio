@@ -91,6 +91,7 @@ SKILLS yt- (regra do Rod, 30/11/2026): tudo que for de vídeo passa pelas skills
 PY
 )"
 
+PROMPT="${PROMPT//\/root\/phanterai_studio/$STUDIO}"
 PROMPT="${PROMPT//\/root\//$HOME/}"
 if [ "$DRY" = "--prompt" ]; then printf '=== PROMPT ===\n%s\n' "$PROMPT"; exit 0; fi
 if [ "$DRY" = "--dry-run" ]; then
@@ -111,7 +112,7 @@ for T in $(seq 1 $MAX); do
 
 ATENÇÃO: esta é a tentativa $T de $MAX. A anterior falhou (ver $LOG e $FEITO.tentativa$((T-1))). Reaproveite o que já existe na pasta do reel, corrija a causa da falha e termine. Se este reel já estiver agendado no Instagram ou no YouTube PhanterAI Creative, não suba outro (e se só um dos dois existir, suba apenas o que falta): só grave o resultado. Se o tema não se confirmar em fonte primária, escolha outro tema de IA do calendário para este horário."; fi
   set +e
-  timeout 40m /root/phanterai_studio/scripts/claude-roteado.sh claude-dev "$P" >>"$LOG" 2>&1
+  timeout 40m "$STUDIO/scripts/claude-roteado.sh" claude-dev "$P" >>"$LOG" 2>&1
   RC=$?
   set -e
   log "claude terminou com código $RC (tentativa $T)"

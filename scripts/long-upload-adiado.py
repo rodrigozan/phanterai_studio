@@ -24,7 +24,7 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-STUDIO = Path("/root/phanterai_studio")
+STUDIO = Path(__file__).resolve().parent.parent
 MARCA = os.environ.get("MARCA", "aprendayoutube")  # o canal deste script é o Aprenda YouTube
 CANAL = "UCYHsuiYTaYCV_bfuyvW86Kw"
 API = "http://127.0.0.1:3930/api"

@@ -4,7 +4,7 @@ Canal de YouTube no formato **"A HISTÓRIA INTEIRA de X em N minutos"**: 10–14
 bonecos palito. Primeiro vídeo: **Egito Antigo** (`videos/egito/`).
 
 ## Regras que valem em toda sessão
-1. **Chaves**: só por variável de ambiente. Fonte única: `/root/phanterai_studio/.env`
+1. **Chaves**: só por variável de ambiente. Fonte única: `/var/lib/openbot/OpenBot/Shared/repos/phanterai_studio/.env`
    (`ELEVENLABS_API_KEY`, `ELEVENLABS_STORY_NARRATOR_VOICE_ID`, `GOOGLE_AI_STUDIO`). `scripts/common.py` carrega
    só esses prefixos. NUNCA imprimir, logar nem commitar as chaves; não copiar o .env para cá.
 2. **Aprovação ao fim de CADA etapa.** Parar e pedir o OK do Rod antes de seguir. Nada de API paga

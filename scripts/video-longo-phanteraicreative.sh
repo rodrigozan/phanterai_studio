@@ -52,6 +52,7 @@ CAPAS (regra do Rod, 27/11/2026): siga $STUDIO/docs/capas.md à risca: pesquise 
 10. Depois de agendar, confira na API e faça commit + push do código novo por nome de arquivo (nunca mídia nem renders).
 11. Ao terminar, grave $FEITO com: slug, titulo_final, fontes (urls), horario_agendado, id e link do YouTube, blog_url, blog_status, description_linked (ou blog_pendente com o motivo), e \"status\" (\"agendado\", \"publicado\" ou \"nao_publicado\" com o motivo). Grave esse arquivo mesmo em caso de falha."
 
+PROMPT="${PROMPT//\/root\/phanterai_studio/$STUDIO}"
 PROMPT="${PROMPT//\/root\//$HOME/}"
 if [ "$DRY" = "--dry-run" ]; then
   echo "== $DATA =="; echo "$PROMPT"; exit 0
@@ -74,7 +75,7 @@ for T in $(seq 1 $MAX); do
 
 ATENÇÃO: esta é a tentativa $T de $MAX. A anterior falhou (ver $LOG e $FEITO.tentativa$((T-1))). Reaproveite o que já existe na pasta do episódio (roteiro, voz, prints), corrija a causa da falha e termine o processo. Se o vídeo deste dia já estiver agendado no YouTube, não suba outro: só grave o resultado."; fi
   set +e
-  timeout 2h /root/phanterai_studio/scripts/claude-roteado.sh claude-dev "$P" >>"$LOG" 2>&1
+  timeout 2h "$STUDIO/scripts/claude-roteado.sh" claude-dev "$P" >>"$LOG" 2>&1
   RC=$?
   set -e
   log "claude terminou com código $RC (tentativa $T)"

@@ -61,6 +61,7 @@ Se não houver novidade em um tema, não invente. Não cite o nome 'ACTI'.
 
 Salve em $SAIDA. Salve collected.json e a saída do swipe.py na mesma pasta como $DATA_USO-yt-viral.json. Salve a lista de canais revisada em $VAULT/canais.json. Atualize o índice 'Já usados' do CLAUDE.md da pasta com os itens e repositórios novos. No chat, responda só com o caminho e os 3 melhores itens."
 
+PROMPT="${PROMPT//\/root\/phanterai_studio/$STUDIO}"
 PROMPT="${PROMPT//\/root\//$HOME/}"
 if [ "${1:-}" = "--dry-run" ]; then echo "== $DATA_USO -> $SAIDA =="; echo "$PROMPT"; exit 0; fi
 if pronta; then log "pauta de $DATA_USO já existe ($SAIDA); não refaço"; exit 0; fi
@@ -71,7 +72,7 @@ for T in $(seq 1 $MAX); do
   P="$PROMPT"; [ "$T" -gt 1 ] && P="$PROMPT
 
 ATENÇÃO: tentativa $T de $MAX. A anterior não gravou a pauta (ver $LOG). Reaproveite o que já foi coletado e termine."
-  set +e; cd /root/phanterai_studio; timeout 40m /root/phanterai_studio/scripts/claude-roteado.sh claude-dev "$P" antigravity >>"$LOG" 2>&1; RC=$?; set -e
+  set +e; cd "$STUDIO"; timeout 40m "$STUDIO/scripts/claude-roteado.sh" claude-dev "$P" antigravity >>"$LOG" 2>&1; RC=$?; set -e
   log "claude terminou com código $RC (tentativa $T)"
   if pronta; then log "pauta $DATA_USO ok ($(wc -c <"$SAIDA") bytes)"; exit 0; fi
 done

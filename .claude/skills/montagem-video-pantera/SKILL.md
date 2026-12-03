@@ -12,7 +12,7 @@ Pipeline fixo. Siga as etapas na ordem e não pule nenhuma.
 ## Estrutura do projeto
 
 ```
-/root/phanterai_studio/          (uma pasta por marca; esta skill é da marca phanterai)
+/var/lib/openbot/OpenBot/Shared/repos/phanterai_studio/          (uma pasta por marca; esta skill é da marca phanterai)
   src/Root.jsx                   junta as marcas (não registre composição aqui)
   marcas/phanterai/src/
     composicoes.jsx  registro das <Composition> da marca

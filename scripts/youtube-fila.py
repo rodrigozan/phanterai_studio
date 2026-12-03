@@ -31,7 +31,8 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
-FILA = Path("/root/phanterai_studio/out/afamiliaquadrada/fila-youtube")
+STUDIO = Path(__file__).resolve().parent.parent
+FILA = STUDIO / "out/afamiliaquadrada/fila-youtube"
 API = "http://127.0.0.1:3930/api"
 KEY_FILE = Path("/root/.config/phantertools/operator.key")
 YT_UPLOAD = "/root/phantertools/phantertools_api/tools/yt-upload.mjs"
@@ -83,8 +84,8 @@ def validar(job):
     video, pk_file = pasta / "video.mp4", pasta / "packaging.json"
     if not video.is_file():
         problemas.append(f"vídeo não existe: {video}")
-    if not str(video).startswith("/root/phanterai_studio/out/"):
-        problemas.append("o vídeo precisa estar em /root/phanterai_studio/out")
+    if not str(video).startswith(str(STUDIO / "out") + "/"):
+        problemas.append(f"o vídeo precisa estar em {STUDIO}/out")
     pk = json.loads(pk_file.read_text()) if pk_file.is_file() else {}
     for campo in ("title_chosen", "description", "tags"):
         if not pk.get(campo):

@@ -1,7 +1,7 @@
 // Publica o post agora no @phanteraicreative pela API do Phantertools (chave de operador, nunca impressa).
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 const dir = new URL('.', import.meta.url).pathname;
-const out = '/root/phanterai_studio/out/phanterai/post-comentarios/2026-11-29-v2';
+const out = new URL('../../../../out/phanterai/post-comentarios/2026-11-29-v2', import.meta.url).pathname;
 const KEY = readFileSync('/root/.config/phantertools/operator.key', 'utf8').trim();
 const BASE = 'http://127.0.0.1:3930/api';
 async function api(path, init = {}) {

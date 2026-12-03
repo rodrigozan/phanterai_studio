@@ -7,7 +7,7 @@ description: Cria, renderiza, valida e agenda um Reels vertical do Anime Power B
 
 Um executor só faz tudo, na ordem abaixo. Origem: fluxo `anime-power-biblia` do phanterclaw (não alterar o phanterclaw; dele só se roda o Shotcraft).
 
-## Onde ficam as coisas (studio: `/root/phanterai_studio`)
+## Onde ficam as coisas (studio: `/var/lib/openbot/OpenBot/Shared/repos/phanterai_studio`)
 
 - Marca: `marcas/anime-power-biblia/` (`marca.json`, `PROMPTS.md`, `scripts/`).
 - Rodada: `out/anime-power-biblia/rotina/<AAAA-MM-DD-HHMM>/` (tudo do vídeo fica aqui).
@@ -56,7 +56,7 @@ Estilo e fichas: copiar **exatamente** de `marcas/anime-power-biblia/PROMPTS.md`
 ```
 
 ```bash
-cd /root/phanterai_studio
+cd /var/lib/openbot/OpenBot/Shared/repos/phanterai_studio
 R=out/anime-power-biblia/rotina/<AAAA-MM-DD-HHMM>
 node marcas/anime-power-biblia/scripts/gen-scenes.mjs $R/cenas.json --out $R --dry-run
 node marcas/anime-power-biblia/scripts/gen-scenes.mjs $R/cenas.json --out $R
@@ -73,7 +73,7 @@ Trilha: `public/anime-power-biblia/music/Daniel.mp3` (Suno é pago: só se o Rod
 `storyboard.json` (caminhos absolutos):
 
 ```json
-{ "out": "<rodada>/corte.mp4", "music": "/root/phanterai_studio/public/anime-power-biblia/music/Daniel.mp3",
+{ "out": "<rodada>/corte.mp4", "music": "/var/lib/openbot/OpenBot/Shared/repos/phanterai_studio/public/anime-power-biblia/music/Daniel.mp3",
   "scenes": [{ "image": "<rodada>/cena-01.png", "dur": 3.4, "effect": "zoom-in", "text": "linha 1\nlinha 2", "fx": ["flash"], "transition": "fade" }] }
 ```
 
@@ -88,8 +88,8 @@ node marcas/anime-power-biblia/scripts/render.mjs $R/storyboard.json
 Ler `/root/phanterclaw/skills/videos-shotcraft/SKILL.md`. Não sobrescreve `final.mp4` nem manifesto existentes.
 
 ```bash
-node /root/phanterclaw/scripts/shotcraft/finish.mjs --dir /root/phanterai_studio/$R --base corte.mp4 --look anime --storyboard storyboard.json --kicker "<TÍTULO CURTO>" --sub "<REFERÊNCIA>"
-node /root/phanterclaw/scripts/shotcraft/check.mjs /root/phanterai_studio/$R
+node /root/phanterclaw/scripts/shotcraft/finish.mjs --dir /var/lib/openbot/OpenBot/Shared/repos/phanterai_studio/$R --base corte.mp4 --look anime --storyboard storyboard.json --kicker "<TÍTULO CURTO>" --sub "<REFERÊNCIA>"
+node /root/phanterclaw/scripts/shotcraft/check.mjs /var/lib/openbot/OpenBot/Shared/repos/phanterai_studio/$R
 ```
 
 Falhou: não publicar e não contornar.

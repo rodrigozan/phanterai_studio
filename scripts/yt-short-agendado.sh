@@ -74,6 +74,7 @@ IDENTIDADE (obrigatória, definida pelo Rod em 23/11/2026): leia $STUDIO/marcas/
 7b. INSTAGRAM @aprendayoutube (mesmo vídeo do YouTube, não renderize outro). Autentique na API do phantertools (http://127.0.0.1:3930/api) com Authorization: Bearer <conteúdo de /root/.config/phantertools/operator.key> e liste GET /instagram/accounts. Use SOMENTE a conta com username \"aprendayoutube\" e status \"connected\". Se ela não existir ou não estiver conectada, NÃO use nenhuma outra conta: pule o Instagram, grave instagram_status \"nao_publicado\" com o motivo (\"conta @aprendayoutube nao conectada\") e siga; o YouTube não depende disso. Se existir: POST /media (vídeo), espere conversionStatus pronto, POST /media (capa JPEG), POST /posts com type reel, status scheduled, scheduledAt = $PUBLISH_AT, a mesma legenda do YouTube com as 5 hashtags no fim, seoTitle, seoKeywords e coverMediaId (fluxo da skill make-reels-phanterai, passo Publicar). Antes de criar, confira em GET /posts que este slug ainda não foi agendado nessa conta (não repita). Se faltar menos de 5 minutos para o horário, agende 6 minutos depois do momento atual, e o YouTube no mesmo instante.
 8. Grave $FEITO com: slug, titulo_final, fontes, horario_agendado, id e link do YouTube, instagram_status (\"agendado\", \"publicado\" ou \"nao_publicado\" com o motivo), instagram_post_id e \"status\" (\"agendado\", \"publicado\" ou \"nao_publicado\" com o motivo; o status geral depende só do YouTube), mesmo em caso de falha."
 
+PROMPT="${PROMPT//\/root\/phanterai_studio/$STUDIO}"
 PROMPT="${PROMPT//\/root\//$HOME/}"
 if [ "$DRY" = "--dry-run" ]; then echo "== $ID =="; echo "$PROMPT"; exit 0; fi
 if ok; then log "short $ID já agendado/publicado; não refaço"; exit 0; fi
@@ -87,7 +88,7 @@ for T in $(seq 1 $MAX); do
   [ "$T" -gt 1 ] && P="$PROMPT
 
 ATENÇÃO: tentativa $T de $MAX. A anterior falhou (ver $LOG e $FEITO.tentativa$((T-1))). Reaproveite o que existe, corrija a causa e termine. Se já estiver agendado no YouTube, não suba outro: só grave o resultado."
-  set +e; timeout 40m /root/phanterai_studio/scripts/claude-roteado.sh claude "$P" >>"$LOG" 2>&1; RC=$?; set -e
+  set +e; timeout 40m "$STUDIO/scripts/claude-roteado.sh" claude "$P" >>"$LOG" 2>&1; RC=$?; set -e
   log "claude terminou com código $RC (tentativa $T)"
   [ -e "$FEITO" ] || printf '{"slug": "%s", "status": "nao_publicado", "motivo": "o Claude encerrou (codigo %s) sem gravar resultado; ver %s"}\n' "$ID" "$RC" "$LOG" >"$FEITO"
   if ok; then log "short $ID ok"; exit 0; fi

@@ -7,7 +7,7 @@ import fcntl, json, os, sys, time, urllib.request, urllib.error
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
-STUDIO = "/root/phanterai_studio"; MARCA = os.environ.get("MARCA", "phanterai")
+STUDIO = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); MARCA = os.environ.get("MARCA", "phanterai")
 DEST = os.environ.get("WA_DEST", "5512988358895")
 agora = datetime.now(ZoneInfo("America/Sao_Paulo"))
 DATA = os.environ.get("DATA", agora.strftime("%F"))
