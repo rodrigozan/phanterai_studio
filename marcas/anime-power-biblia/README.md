@@ -18,5 +18,4 @@ O que já está aqui:
 
 Estilo e fichas: `PROMPTS.md`. Rodadas em `out/anime-power-biblia/rotina/<AAAA-MM-DD-HHMM>/`.
 
-Ainda falta trazer do phanterclaw: o script de agendamento (Instagram e YouTube) e a skill com o passo a passo
-(pesquisa, roteiro, SEO, validação). Até lá, esses passos seguem em `agents/workflows/anime-power-biblia/` do phanterclaw.
+Passo a passo completo (pesquisa até agendamento): skill `.claude/skills/make-reels-anime-power-biblia/SKILL.md`. O Shotcraft ainda roda de `/root/phanterclaw/scripts/shotcraft/`.
