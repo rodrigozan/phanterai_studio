@@ -1,0 +1,99 @@
+{
+ "slug": "reel-2026-12-03-0700-claude-projects-instrucoes-e-arquivos",
+ "estrutura": {
+  "nome": "Erro e correção → os 4 passos como correção → a pegadinha do contexto entre chats",
+  "por_que": "O tema é um tutorial, mas o que prende é o erro comum: escrever o contexto em nome/descrição, campos que o Claude NÃO vê (fonte oficial). Abrir pelo erro (gancho), dar os 4 passos como a correção e fechar com a pegadinha (um chat não passa o que falou ao outro) serve melhor ao conteúdo do que a receita corrida do reel de 01/12 12:00.",
+  "referencias": [
+   "Getting started with projects in Claude.ai (youtube.com/watch?v=GJ5jTgcbRHA)",
+   "How to Use Claude Projects (Full Tutorial) (w7_yWjYyxjE)",
+   "FULL Claude Projects Guide For Beginners in 2026! (fOnKo_Hole8)",
+   "How to ACTUALLY Use Claude Projects (Do This) (lAUvDCQEFMk)",
+   "How to Create Claude Projects in Under 5 Minutes! (vzaTs6_vkh8)",
+   "How To Use Claude Projects (Alo5S0-t5v4)",
+   "Riley Brown: Claude Projects is INSANE (pista do calendário, VnJiHSS5Pjk)"
+  ],
+  "nota_referencias": "Arcos lidos só pelos títulos e descrições dos resultados da busca; não assisti aos vídeos nem copiei roteiro, texto, imagem ou ordem de passos. A maioria abre com 'o que são projetos' e percorre menus (demonstração longa).",
+  "alternativas_descartadas": [
+   "Receita enxuta com resultado primeiro (já usada em 01/12 12:00)",
+   "Antes/depois: chat sem projeto vs com projeto (parecido com demonstração única)",
+   "Lista numerada (parece lote)"
+  ],
+  "ultimos_5_reels": "mito vs. realidade (02/12 12:00); lista/notícia (02/12 07:00, sem scenes.json); resultado primeiro + receita + pegadinha (01/12 12:00); notícia → o que muda (01/12 07:00); anteriores a 29/11 contam como lista. Nenhum usou erro e correção."
+ },
+ "musica": "public/phanterai/music/Coding_at_Night.mp3 (loop, 0.17; o reel anterior usou CuriousFocus)",
+ "gancho": "Dois campos que o Claude nunca lê! (7 palavras) + promessa: em quatro passos ele lembra do contexto em todo chat, de graça; loop: 'já já eu mostro quais campos são' (fecha em ~16,8 s)",
+ "gancho_nota": "hookscore.py devolveu WEAK nas 3 opções em português (léxico em inglês): 33, 35 e 34. Escolhida a de 35 (contradição/segredo) por seguir as regras da skill. Tela: 0 s '2 campos' gigante + formulário com 👀, 1,0 s 'Claude', 1,68 s 'nunca lê!' + 🙈 + som de erro, 2,7 s resultado (chat já respondendo no tom da loja).",
+ "yt_package": {
+  "titulo": "Ensine o Claude uma vez: Projects em 4 passos",
+  "capa": "nunca lê / 2 campos que o Claude ignora",
+  "nota": "98/100 (title.py; aviso só de corte no feed mobile, assunto sobrevive)"
+ },
+ "tutorial": {
+  "ferramenta": "Claude Projects",
+  "custo": "grátis (conta grátis cria até 5 projetos)",
+  "passos": [
+   "Projects → + New Project",
+   "Nome e descrição (o Claude não vê)",
+   "+ → subir arquivos no conhecimento",
+   "Set project instructions → Save instructions"
+  ],
+  "ressalva": "Project coordinator: desligar para criar o projeto clássico (Team/Enterprise com a nova versão beta); dito na narração e mostrado como toggle"
+ },
+ "cenas": [
+  {
+   "trecho": "0-2,7s",
+   "componente": "formulário New project (Nome, Descrição) com feixe de varredura, 👀 piscando, depois 🙈 e carimbo 'Claude não lê'",
+   "palavra_gatilho": "Dois campos / Claude / nunca lê",
+   "inicio": 0
+  },
+  {
+   "trecho": "2,7-9,5s",
+   "componente": "chat do projeto respondendo no tom da loja (digitado) + chips arquivos/instruções + etiqueta R$ 0; volta ao formulário com 'quais?'",
+   "palavra_gatilho": "quatro passos / contexto / chat / de graça / quais",
+   "inicio": 2.7
+  },
+  {
+   "trecho": "9,5-13,2s",
+   "componente": "navegador com menu Projects, cursor clica Projects e '+ New Project'",
+   "palavra_gatilho": "Passo um / Projects / New Project",
+   "inicio": 9.5
+  },
+  {
+   "trecho": "13,2-22,4s",
+   "componente": "modal com digitação de nome e descrição, carimbo 'Claude NÃO vê', toggle Project coordinator ligado→desligado + 'clássico ✓'; panterinha apontando",
+   "palavra_gatilho": "nome / descrição / campos / nenhum / desligue",
+   "inicio": 13.2
+  },
+  {
+   "trecho": "22,4-30,9s",
+   "componente": "painel Project knowledge: etiquetas 'onde ele lê', clique no +, 3 arquivos entram com barra e ✓, contador 3 arquivos",
+   "palavra_gatilho": "contexto / mais / Briefing / tabela de preços / guia de estilo",
+   "inicio": 22.4
+  },
+  {
+   "trecho": "30,9-36,5s",
+   "componente": "botão Set project instructions, editor digitando as instruções, clique em Save instructions, carimbo SALVO",
+   "palavra_gatilho": "Set project instructions / escreva / salve",
+   "inicio": 30.9
+  },
+  {
+   "trecho": "36,5-40,5s",
+   "componente": "chat novo já responde no tom da loja; chips arquivos lidos/instruções seguidas/sem colar nada; panterinha comemorando",
+   "palavra_gatilho": "Pronto / chat novo / sabendo",
+   "inicio": 36.5
+  },
+  {
+   "trecho": "40,5-46,6s",
+   "componente": "dois chats com barreira 🧱 'não passa'; arquivos e instruções acendem e o chat 2 passa de 'Não sei' para 'R$ 50 ✓'",
+   "palavra_gatilho": "aviso / chat / outro / arquivos / instruções",
+   "inicio": 40.5
+  },
+  {
+   "trecho": "46,6-52,6s",
+   "componente": "etiqueta R$ 0 conta grátis, grade de 5 pastas acendendo 0/5→5/5, botão salvar reel vira 'salvo!', pílula Seguir",
+   "palavra_gatilho": "grátis / cinco / Salva / agora",
+   "inicio": 46.6
+  }
+ ],
+ "obs_visual": "Tudo interface recriada em motion no Remotion (exemplo fictício Loja da Lia): sem prints, sem Pexels, nada gerado por IA, sem crédito na tela. Panterinha em 3 reações (surpresa, apontando, comemorando)."
+}

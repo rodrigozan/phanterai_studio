@@ -43,6 +43,7 @@ import { ShortClaudeAjustes, CapaClaudeAjustes, SCA_FPS, calculateClaudeAjustesM
 import { ShortPrimeiroAgente, CapaPrimeiroAgente, SPA_FPS, calculatePrimeiroAgenteMetadata } from "./short/ShortPrimeiroAgente";
 import { ShortAnthropicAdia, CapaAnthropicAdia, SAD_FPS, calculateAnthropicAdiaMetadata } from "./short/ShortAnthropicAdia";
 import { ShortOpenCodeGratis, CapaOpenCodeGratis, SOC_FPS, calculateOpenCodeGratisMetadata } from "./short/ShortOpenCodeGratis";
+import { ShortClaudeProjetos, CapaClaudeProjetos, CP_FPS, calculateClaudeProjetosMetadata } from "./short/ShortClaudeProjetos";
 import { ShortSuleyman, CapaSuleyman, SSU_FPS, calculateSuleymanMetadata } from "./short/ShortSuleyman";
 import { TesteSfx, TESTE_SFX_FRAMES } from "./TesteSfx";
 import { LongVideo, calculateLongMetadata } from "./long/LongVideo";
@@ -450,6 +451,17 @@ export const ComposicoesPhanterAI = () => (
     calculateMetadata={calculateOpenCodeGratisMetadata}
   />
   <Composition id="CapaOpenCodeGratis" component={CapaOpenCodeGratis} width={1080} height={1920} fps={30} durationInFrames={1} />
+  <Composition
+    id="ShortClaudeProjetos"
+    component={ShortClaudeProjetos}
+    width={1080}
+    height={1920}
+    fps={CP_FPS}
+    durationInFrames={1800}
+    defaultProps={{ words: [], endSec: 0 }}
+    calculateMetadata={calculateClaudeProjetosMetadata}
+  />
+  <Composition id="CapaClaudeProjetos" component={CapaClaudeProjetos} width={1080} height={1920} fps={30} durationInFrames={1} />
   <Composition
     id="ShortSuleyman"
     component={ShortSuleyman}
