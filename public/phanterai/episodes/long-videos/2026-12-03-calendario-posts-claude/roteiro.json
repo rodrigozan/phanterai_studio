@@ -1,0 +1,467 @@
+{
+ "slug": "2026-12-03-calendario-posts-claude",
+ "titulo": "Um mês de posts do Instagram prontos com um pedido (Claude grátis)",
+ "fontes": [
+  "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude",
+  "https://support.claude.com/en/articles/9517075-what-are-projects"
+ ],
+ "cenas": [
+  {
+   "id": "C01",
+   "tipo": "gancho-video",
+   "broll": false,
+   "pose": "surpresa",
+   "fala": "Trinta posts pro Instagram, cada um com ideia, legenda e hashtags, saíram de um único pedido em português. Eu não escrevi uma legenda, não abri nenhum programa, e não paguei nada. Já vem numa planilha, pronta pra copiar e postar. E no final, você vê como fazer o Claude escrever do seu jeito.",
+   "dados": {
+    "bg": "render/calendario-16x9.png",
+    "esc": 0.2,
+    "l1": "30 posts prontos",
+    "l2": "com um pedido",
+    "pilulas": [
+     {
+      "ao": "português",
+      "txt": "Um pedido em português",
+      "cor": "verde"
+     },
+     {
+      "ao": "nada",
+      "txt": "Funciona no plano grátis",
+      "cor": "ouro"
+     },
+     {
+      "ao": "legenda",
+      "txt": "Ideia + legenda + hashtags",
+      "cor": "violeta"
+     },
+     {
+      "ao": "jeito",
+      "txt": "Com o seu jeito de falar",
+      "cor": "escuro"
+     }
+    ]
+   }
+  },
+  {
+   "id": "C02",
+   "tipo": "cartoes",
+   "broll": false,
+   "pose": "pensando",
+   "fala": "Se você tem um negócio, você conhece essa cena. Abre o Instagram, olha pra tela em branco e pensa: o que eu posto hoje? Aí passa uma semana sem postar nada, ou sai uma foto solta, sem legenda. Hoje o Claude resolve isso pra você, com o mês inteiro de uma vez.",
+   "dados": {
+    "bg": "pexels/semideia-1.mp4",
+    "titulo": "Postar todo dia pesa",
+    "cols": 1,
+    "w": 1150,
+    "itens": [
+     {
+      "ao": "branco",
+      "t": "Tela em branco",
+      "sub": "o que eu posto hoje?",
+      "icone": "?",
+      "cor": "ciano"
+     },
+     {
+      "ao": "semana",
+      "t": "Uma semana sem postar",
+      "sub": "o perfil fica parado",
+      "icone": "✕",
+      "cor": "vermelho"
+     },
+     {
+      "ao": "solta",
+      "t": "Foto solta, sem legenda",
+      "sub": "ninguém entende a oferta",
+      "icone": "✕",
+      "cor": "vermelho"
+     }
+    ],
+    "pilula": {
+     "ao": "mês",
+     "txt": "O Claude faz o mês inteiro",
+     "cor": "verde"
+    }
+   }
+  },
+  {
+   "id": "C03",
+   "tipo": "navegador-print",
+   "pantera": false,
+   "broll": false,
+   "fala": "E isso é oficial. Na central de ajuda da Anthropic, a empresa que faz o Claude, está escrito que ele cria planilhas do Excel, documentos do Word, apresentações e arquivos em PDF. E vale pra todos os planos, inclusive o gratuito, no navegador, no aplicativo do computador e no celular.",
+   "dados": {
+    "url": "support.claude.com/create-and-edit-files",
+    "selo": "Central de ajuda do Claude (oficial)",
+    "digitar": {
+     "ao": "E"
+    },
+    "telas": [
+     {
+      "ao": "E",
+      "arq": "ajuda-arquivos.png"
+     }
+    ],
+    "destaque": {
+     "ao": "todos",
+     "x": 406,
+     "y": 322,
+     "w": 808,
+     "h": 62
+    },
+    "zoom": {
+     "z": 1.6,
+     "vx": 300,
+     "vy": 160
+    }
+   }
+  },
+  {
+   "id": "C04",
+   "tipo": "cta",
+   "broll": false,
+   "pose": "feliz",
+   "fala": "Antes de começar: se você quer usar a inteligência artificial pra criar conteúdo sem perder tempo, deixa o like e se inscreve no canal. Toda semana tem um passo a passo novo aqui.",
+   "dados": {
+    "bg": "pexels/loja-1.mp4",
+    "sub2": "IA pro seu negócio, sem complicação",
+    "like": {
+     "ao": "like"
+    },
+    "sub": {
+     "ao": "inscreve"
+    },
+    "canal": "PhanterAI Creative"
+   }
+  },
+  {
+   "id": "C05",
+   "tipo": "fluxo",
+   "pantera": false,
+   "broll": false,
+   "fala": "O plano são três passos. Primeiro: ensinar o Claude sobre o seu negócio, uma vez só. Segundo: pedir o calendário do mês numa planilha. Terceiro: pegar um dos posts e pedir o roteiro de um vídeo curto.",
+   "dados": {
+    "titulo": "O plano em 3 passos",
+    "etapas": [
+     {
+      "ao": "Primeiro",
+      "t": "Ensinar o Claude",
+      "sub": "sobre o seu negócio"
+     },
+     {
+      "ao": "Segundo",
+      "t": "Pedir o calendário",
+      "sub": "do mês, numa planilha"
+     },
+     {
+      "ao": "Terceiro",
+      "t": "Pedir o roteiro",
+      "sub": "de um vídeo curto"
+     }
+    ]
+   }
+  },
+  {
+   "id": "C06",
+   "tipo": "cartoes",
+   "broll": false,
+   "pose": "apontando",
+   "fala": "Passo um. No Claude, abra a área de Projetos e crie um projeto com o nome do seu negócio. Nas instruções, escreva três coisas: quem é o negócio, quem é o cliente, e como você fala. É isso que faz os posts saírem com a sua cara. Projetos funcionam no plano gratuito, com até cinco projetos.",
+   "dados": {
+    "titulo": "Instruções do projeto",
+    "cols": 1,
+    "w": 1150,
+    "numerar": true,
+    "itens": [
+     {
+      "ao": "negócio#2",
+      "t": "Quem é o negócio",
+      "sub": "Studio Lia Nails, salão de manicure",
+      "cor": "violeta"
+     },
+     {
+      "ao": "cliente",
+      "t": "Quem é o cliente",
+      "sub": "mulheres de 20 a 45 anos do bairro",
+      "cor": "ciano"
+     },
+     {
+      "ao": "fala",
+      "t": "Como você fala",
+      "sub": "simpática, direta, sem exagero",
+      "cor": "ouro"
+     }
+    ],
+    "pilula": {
+     "ao": "gratuito",
+     "txt": "Projetos no plano grátis (até 5)",
+     "cor": "verde"
+    }
+   },
+   "pantera": false
+  },
+  {
+   "id": "C07",
+   "tipo": "desktop-pedido",
+   "pantera": false,
+   "broll": false,
+   "pose": "apontando",
+   "fala": "Passo dois: o pedido. Dentro do projeto, abra uma conversa nova e escreva tudo de uma vez: uma planilha do Excel, com um post por dia em janeiro. Em cada linha, quero o dia, o formato, a ideia, a legenda pronta e cinco hashtags. E peça pra misturar dicas, bastidores, antes e depois, e perguntas pros seguidores.",
+   "dados": {
+    "pedido": "Crie uma planilha do Excel com um post de Instagram por dia em janeiro para o Studio Lia Nails. Em cada linha: dia, formato, ideia, legenda pronta e 5 hashtags. Misture dicas, bastidores, antes e depois e perguntas.",
+    "a": {
+     "ao": "escreva"
+    },
+    "acoes": [
+     {
+      "ao": "hashtags",
+      "txt": "Criando o arquivo calendario-janeiro.xlsx"
+     }
+    ],
+    "fim": {
+     "ao": "seguidores",
+     "txt": "Pronto! Seu calendário de janeiro está pronto para baixar."
+    },
+    "thumb": "render/calendario-thumb.png"
+   }
+  },
+  {
+   "id": "C08",
+   "tipo": "navegador-print",
+   "pantera": false,
+   "broll": false,
+   "fala": "E olha o que volta. Uma planilha de verdade, com os trinta dias de janeiro. Cada linha tem o dia da semana, se é Reels, carrossel, foto ou stories, a ideia do post, a legenda já escrita e as hashtags. Tem dica de cuidado com as unhas, bastidor do salão, antes e depois, e pergunta pra quem te segue.",
+   "dados": {
+    "url": "calendario-janeiro.xlsx",
+    "selo": "A planilha que o Claude entregou",
+    "digitar": {
+     "ao": "E"
+    },
+    "telas": [
+     {
+      "ao": "E",
+      "arq": "calendario.png"
+     }
+    ],
+    "destaque": {
+     "ao": "legenda",
+     "x": 770,
+     "y": 238,
+     "w": 560,
+     "h": 126
+    },
+    "zoom": {
+     "z": 1.15,
+     "vx": 60,
+     "vy": 120
+    }
+   }
+  },
+  {
+   "id": "C09",
+   "tipo": "cartoes",
+   "broll": false,
+   "pose": "apontando",
+   "fala": "Agora, a dica de ouro: leia tudo antes de postar. O Claude escreve rápido, mas quem conhece o seu negócio é você. Confira preço, endereço, horário e promoção. E se não gostou de uma legenda, é só pedir: deixa essa mais animada.",
+   "dados": {
+    "titulo": "Antes de postar",
+    "cols": 1,
+    "w": 1150,
+    "check": true,
+    "itens": [
+     {
+      "ao": "preço",
+      "t": "Confira preço e promoção",
+      "sub": "o negócio é seu"
+     },
+     {
+      "ao": "endereço",
+      "t": "Endereço e horário",
+      "sub": "tudo certo para o cliente"
+     },
+     {
+      "ao": "animada",
+      "t": "Não gostou? É só pedir",
+      "sub": "\"deixa essa mais animada\""
+     }
+    ]
+   },
+   "pantera": false
+  },
+  {
+   "id": "C10",
+   "tipo": "desktop-pedido",
+   "pantera": false,
+   "broll": false,
+   "pose": "feliz",
+   "fala": "Passo três. Escolha um dos posts, por exemplo o do dia cinco, e peça: transforme em roteiro de Reels de vinte segundos, com o que falar e o que mostrar em cada cena.",
+   "dados": {
+    "pedido": "Transforme o post do dia 5 em um roteiro de Reels de 20 segundos, com o que falar e o que mostrar em cada cena.",
+    "a": {
+     "ao": "peça"
+    },
+    "fim": {
+     "ao": "cena",
+     "txt": "Cena 1 (0 a 5 s): mostre a unha lascada e fale: \"Sua esmaltação não dura? Pode ser um destes 3 erros.\" Cena 2 (5 a 15 s): mostre os 3 erros, um por vez. Cena 3 (15 a 20 s): \"Quer unhas que duram? Chama no WhatsApp.\""
+    }
+   }
+  },
+  {
+   "id": "C15",
+   "tipo": "cartoes",
+   "broll": false,
+   "pose": "apontando",
+   "fala": "Uma dica pra ficar ainda melhor: conte o objetivo do mês, por exemplo, encher a agenda de fevereiro. Avise as datas especiais do seu negócio, como um feriado ou uma promoção. E peça mais de uma versão da legenda, pra você escolher a que mais combina com você.",
+   "dados": {
+    "titulo": "Peça melhor, receba melhor",
+    "cols": 1,
+    "w": 1150,
+    "numerar": true,
+    "itens": [
+     {
+      "ao": "objetivo",
+      "t": "Diga o objetivo do mês",
+      "sub": "ex.: encher a agenda de fevereiro",
+      "cor": "violeta"
+     },
+     {
+      "ao": "datas",
+      "t": "Avise as datas especiais",
+      "sub": "feriado ou promoção",
+      "cor": "ciano"
+     },
+     {
+      "ao": "versão",
+      "t": "Peça mais de uma versão",
+      "sub": "da legenda, para escolher",
+      "cor": "ouro"
+     }
+    ]
+   }
+  },
+  {
+   "id": "C11",
+   "tipo": "cartoes",
+   "broll": false,
+   "pose": "feliz",
+   "fala": "E não para nos posts. Com o mesmo jeito de pedir, você cria a biografia do perfil, respostas prontas pras perguntas dos clientes, ideias de promoção e o texto de um anúncio. Você pede em português, e o Claude escreve.",
+   "dados": {
+    "bg": "pexels/manicure-1.mp4",
+    "titulo": "Do mesmo jeito, você cria",
+    "cols": 2,
+    "w": 760,
+    "itens": [
+     {
+      "ao": "biografia",
+      "t": "Biografia do perfil",
+      "sub": "curta e clara",
+      "cor": "ouro"
+     },
+     {
+      "ao": "respostas",
+      "t": "Respostas prontas",
+      "sub": "para o WhatsApp",
+      "cor": "ciano"
+     },
+     {
+      "ao": "promoção",
+      "t": "Ideias de promoção",
+      "sub": "para a semana",
+      "cor": "verde"
+     },
+     {
+      "ao": "anúncio",
+      "t": "Texto de anúncio",
+      "sub": "do seu serviço",
+      "cor": "violeta"
+     }
+    ]
+   }
+  },
+  {
+   "id": "C12",
+   "tipo": "cartoes",
+   "broll": false,
+   "pose": "pensando",
+   "fala": "Dois cuidados rápidos. Criar arquivos gasta mais do seu limite de uso do que uma conversa normal, então peça o mês todo de uma vez, bem explicado. E nunca poste sem ler: nome, preço, horário e promoção são com você.",
+   "dados": {
+    "titulo": "Dois cuidados",
+    "cols": 1,
+    "w": 1150,
+    "numerar": true,
+    "itens": [
+     {
+      "ao": "limite",
+      "t": "Gasta mais do seu limite",
+      "sub": "peça o mês todo de uma vez",
+      "cor": "ouro"
+     },
+     {
+      "ao": "ler",
+      "t": "Leia antes de postar",
+      "sub": "nome, preço, horário e promoção",
+      "cor": "ciano"
+     }
+    ]
+   },
+   "pantera": false
+  },
+  {
+   "id": "C13",
+   "tipo": "cartoes",
+   "broll": false,
+   "pose": "comemorando",
+   "fala": "Resumindo: crie um projeto com o jeito do seu negócio, peça o calendário do mês numa planilha, leia e ajuste, e transforme os melhores posts em vídeo curto. O link da página oficial está na descrição.",
+   "dados": {
+    "titulo": "Resumo",
+    "cols": 2,
+    "w": 760,
+    "check": true,
+    "itens": [
+     {
+      "ao": "projeto",
+      "t": "Crie um projeto",
+      "sub": "com o jeito do seu negócio"
+     },
+     {
+      "ao": "calendário",
+      "t": "Peça o calendário",
+      "sub": "do mês, numa planilha"
+     },
+     {
+      "ao": "leia",
+      "t": "Leia e ajuste",
+      "sub": "o negócio é seu"
+     },
+     {
+      "ao": "vídeo",
+      "t": "Vire vídeo curto",
+      "sub": "os melhores posts"
+     }
+    ],
+    "pilula": {
+     "ao": "descrição",
+     "txt": "Link oficial na descrição",
+     "cor": "ouro"
+    }
+   },
+   "pantera": false
+  },
+  {
+   "id": "C14",
+   "tipo": "cta-proximo",
+   "broll": false,
+   "pose": "apontando",
+   "fala": "E se você quer mais jeitos de colocar a inteligência artificial pra trabalhar no seu negócio, o próximo vídeo está aqui do lado. Clica nele agora!",
+   "dados": {
+    "bg": "pexels/comemora-1.mp4",
+    "titulo": "Próximo passo",
+    "seta": {
+     "ao": "próximo"
+    },
+    "clique": {
+     "ao": "Clica"
+    }
+   }
+  }
+ ],
+ "cauda": 6.0
+}

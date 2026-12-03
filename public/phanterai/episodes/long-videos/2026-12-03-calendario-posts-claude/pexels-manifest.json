@@ -1,0 +1,142 @@
+{
+  "videos": [
+    {
+      "nome": "semideia-1",
+      "id": 10238038,
+      "termo": "woman staring at phone thinking what to post on social media at desk",
+      "duracao": 17,
+      "largura": 1280,
+      "autor": "Josh Tavernier | iCapture Media Digital Marketing Agency",
+      "pagina": "https://www.pexels.com/video/woman-scrolling-social-media-10238038/"
+    },
+    {
+      "nome": "semideia-2",
+      "id": 8546880,
+      "termo": "woman staring at phone thinking what to post on social media at desk",
+      "duracao": 12,
+      "largura": 1366,
+      "autor": "kaboompics",
+      "pagina": "https://www.pexels.com/video/a-person-using-a-mobile-phone-on-a-table-8546880/"
+    },
+    {
+      "nome": "noite-1",
+      "id": 6517597,
+      "termo": "woman working late at night on laptop at kitchen table",
+      "duracao": 10,
+      "largura": 1280,
+      "autor": "RDNE Stock project",
+      "pagina": "https://www.pexels.com/video/woman-using-laptop-and-taking-notes-6517597/"
+    },
+    {
+      "nome": "noite-2",
+      "id": 7983120,
+      "termo": "woman working late at night on laptop at kitchen table",
+      "duracao": 27,
+      "largura": 1366,
+      "autor": "Ron Lach",
+      "pagina": "https://www.pexels.com/video/woman-working-on-laptop-computer-at-home-7983120/"
+    },
+    {
+      "nome": "manicure-1",
+      "id": 4783398,
+      "termo": "manicurist painting nails in beauty salon",
+      "duracao": 11,
+      "largura": 1280,
+      "autor": "Artem Podrez",
+      "pagina": "https://www.pexels.com/video/person-getting-her-nails-done-4783398/"
+    },
+    {
+      "nome": "manicure-2",
+      "id": 4783391,
+      "termo": "manicurist painting nails in beauty salon",
+      "duracao": 14,
+      "largura": 1280,
+      "autor": "Artem Podrez",
+      "pagina": "https://www.pexels.com/video/woman-getting-red-nail-polish-4783391/"
+    },
+    {
+      "nome": "salao-1",
+      "id": 7820189,
+      "termo": "small business owner smiling in her beauty salon",
+      "duracao": 15,
+      "largura": 1280,
+      "autor": "Mikhail Nilov",
+      "pagina": "https://www.pexels.com/video/a-hair-stylist-posing-for-the-camera-7820189/"
+    },
+    {
+      "nome": "salao-2",
+      "id": 7820148,
+      "termo": "small business owner smiling in her beauty salon",
+      "duracao": 15,
+      "largura": 1280,
+      "autor": "Mikhail Nilov",
+      "pagina": "https://www.pexels.com/video/hairdresser-holding-a-scissors-7820148/"
+    },
+    {
+      "nome": "comemora-1",
+      "id": 6628024,
+      "termo": "happy woman celebrating in front of laptop",
+      "duracao": 11,
+      "largura": 1366,
+      "autor": "KoolShooters",
+      "pagina": "https://www.pexels.com/video/happy-woman-using-laptop-6628024/"
+    },
+    {
+      "nome": "comemora-2",
+      "id": 5974449,
+      "termo": "happy woman celebrating in front of laptop",
+      "duracao": 19,
+      "largura": 1366,
+      "autor": "KATRIN  BOLOVTSOVA",
+      "pagina": "https://www.pexels.com/video/a-mother-carrying-her-child-when-a-woman-arrived-giving-gift-and-greeting-her-5974449/"
+    },
+    {
+      "nome": "loja-1",
+      "id": 6683746,
+      "termo": "small shop owner smiling behind counter",
+      "duracao": 10,
+      "largura": 1280,
+      "autor": "Kampus Production",
+      "pagina": "https://www.pexels.com/video/female-barista-posing-looking-at-camera-6683746/"
+    },
+    {
+      "nome": "loja-2",
+      "id": 8441631,
+      "termo": "small shop owner smiling behind counter",
+      "duracao": 58,
+      "largura": 1366,
+      "autor": "Ron Lach",
+      "pagina": "https://www.pexels.com/video/a-young-woman-placing-chairs-on-top-of-a-table-8441631/"
+    }
+  ],
+  "fotos": [
+    {
+      "nome": "unhas-1",
+      "id": 7066298,
+      "termo": "nail polish bottles colorful manicure table",
+      "autor": "locrifa",
+      "pagina": "https://www.pexels.com/photo/a-person-holding-bottles-of-nail-polish-7066298/"
+    },
+    {
+      "nome": "unhas-2",
+      "id": 3997356,
+      "termo": "nail polish bottles colorful manicure table",
+      "autor": "cottonbro studio",
+      "pagina": "https://www.pexels.com/photo/white-and-red-plastic-clothes-hanger-3997356/"
+    },
+    {
+      "nome": "celular-1",
+      "id": 7415021,
+      "termo": "woman holding smartphone taking photo of her work",
+      "autor": "MART  PRODUCTION",
+      "pagina": "https://www.pexels.com/photo/back-view-of-woman-taking-a-picture-7415021/"
+    },
+    {
+      "nome": "celular-2",
+      "id": 7256770,
+      "termo": "woman holding smartphone taking photo of her work",
+      "autor": "Thirdman",
+      "pagina": "https://www.pexels.com/photo/man-taking-photo-of-a-woman-wearing-white-apron-using-smartphone-7256770/"
+    }
+  ]
+}

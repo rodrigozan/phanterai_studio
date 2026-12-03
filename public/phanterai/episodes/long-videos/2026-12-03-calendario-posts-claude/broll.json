@@ -1,0 +1,62 @@
+{
+ "qtd": 2,
+ "gap": 3.0,
+ "videos": {
+  "semideia": "woman staring at phone thinking what to post on social media at desk",
+  "noite": "woman working late at night on laptop at kitchen table",
+  "manicure": "manicurist painting nails in beauty salon",
+  "salao": "small business owner smiling in her beauty salon",
+  "comemora": "happy woman celebrating in front of laptop",
+  "loja": "small shop owner smiling behind counter"
+ },
+ "fotos": {
+  "unhas": "nail polish bottles colorful manicure table",
+  "celular": "woman holding smartphone taking photo of her work"
+ },
+ "prints": {},
+ "gatilhos": {},
+ "manuais": [
+  {
+   "cena": "C02",
+   "ao": "Instagram",
+   "tipo": "foto",
+   "src": "pexels/celular-1.jpg",
+   "dur": 1.7
+  },
+  {
+   "cena": "C02",
+   "ao": "pensa",
+   "tipo": "video",
+   "src": "pexels/noite-1.mp4",
+   "dur": 1.8
+  },
+  {
+   "cena": "C04",
+   "ao": "conteúdo",
+   "tipo": "foto",
+   "src": "pexels/celular-2.jpg",
+   "dur": 1.7
+  },
+  {
+   "cena": "C11",
+   "ao": "biografia",
+   "tipo": "foto",
+   "src": "pexels/unhas-1.jpg",
+   "dur": 1.7
+  },
+  {
+   "cena": "C11",
+   "ao": "promoção",
+   "tipo": "video",
+   "src": "pexels/salao-2.mp4",
+   "dur": 1.8
+  },
+  {
+   "cena": "C14",
+   "ao": "jeitos",
+   "tipo": "video",
+   "src": "pexels/loja-2.mp4",
+   "dur": 1.8
+  }
+ ]
+}

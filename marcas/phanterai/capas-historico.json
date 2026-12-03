@@ -16,5 +16,23 @@
    "notificacao",
    "velho-novo"
   ]
+ },
+ {
+  "slug": "2026-12-02-nichos-virais-claude",
+  "canal": "creative",
+  "formatos": [
+   "livre",
+   "cartaz",
+   "grade"
+  ]
+ },
+ {
+  "slug": "2026-12-03-calendario-posts-claude",
+  "canal": "creative",
+  "formatos": [
+   "livre",
+   "resultado",
+   "versus"
+  ]
  }
 ]

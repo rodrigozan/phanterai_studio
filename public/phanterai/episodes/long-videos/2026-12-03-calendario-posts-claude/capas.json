@@ -1,0 +1,20 @@
+[
+ {
+  "formato": "livre",
+  "referencia": "Pesquisa 03/12 (capa-pesquisa, tema Claude + Instagram): os outliers do nicho usam o ícone do Claude + um resultado concreto na tela ('Claude runs my Instagram', 'Fim dos apps pagos') e uma palavra forte. Poucos vídeos PT-BR do tema, o que deixa espaço. Aproveitado: resultado concreto grande + contraste riscado. Arte nossa: calendário de parede com os 30 dias cheios (cores = formatos da planilha real) e 'o que posto hoje?' riscado.",
+  "dados": {}
+ },
+ {
+  "formato": "resultado",
+  "referencia": "Print real da planilha do vídeo como resultado bonito sozinho (estilo 'Claude Dashboards' / telas de resultado dos outliers), título curto em cima.",
+  "dados": { "img": "prints/calendario.png", "titulo": "30 POSTS", "selo": "PLANO GRÁTIS", "zoom": 1.02 }
+ },
+ {
+  "formato": "versus",
+  "referencia": "Contraste de dois estados (estilo 'antes x depois' dos outliers), com o único número real do vídeo: 30 posts.",
+  "dados": {
+   "esquerda": { "topo": "SEM CLAUDE", "numero": "?", "base": "O QUE POSTAR" },
+   "direita": { "topo": "COM 1 PEDIDO", "numero": "30", "base": "POSTS PRONTOS" }
+  }
+ }
+]

@@ -1,0 +1,7246 @@
+{
+ "slug": "2026-12-03-calendario-posts-claude",
+ "fps": 30,
+ "lead": 0.5,
+ "musica": "Code_and_Coffe.mp3",
+ "musicaVolume": 0.17,
+ "totalFrames": 7386,
+ "scenes": [
+  {
+   "id": "C01",
+   "tipo": "gancho-video",
+   "pose": "surpresa",
+   "fala": "Trinta posts pro Instagram, cada um com ideia, legenda e hashtags, saíram de um único pedido em português. Eu não escrevi uma legenda, não abri nenhum programa, e não paguei nada. Já vem numa planilha, pronta pra copiar e postar. E no final, você vê como fazer o Claude escrever do seu jeito.",
+   "dados": {
+    "bg": "render/calendario-16x9.png",
+    "esc": 0.2,
+    "l1": "30 posts prontos",
+    "l2": "com um pedido",
+    "pilulas": [
+     {
+      "ao": "português",
+      "txt": "Um pedido em português",
+      "cor": "verde",
+      "em": 180
+     },
+     {
+      "ao": "nada",
+      "txt": "Funciona no plano grátis",
+      "cor": "ouro",
+      "em": 326
+     },
+     {
+      "ao": "legenda",
+      "txt": "Ideia + legenda + hashtags",
+      "cor": "violeta",
+      "em": 89
+     },
+     {
+      "ao": "jeito",
+      "txt": "Com o seu jeito de falar",
+      "cor": "escuro",
+      "em": 535
+     }
+    ]
+   },
+   "words": [
+    {
+     "w": "Trinta",
+     "s": 0,
+     "e": 0.32
+    },
+    {
+     "w": "posts",
+     "s": 0.4,
+     "e": 0.8
+    },
+    {
+     "w": "pro",
+     "s": 0.88,
+     "e": 0.96
+    },
+    {
+     "w": "Instagram,",
+     "s": 1.24,
+     "e": 1.68
+    },
+    {
+     "w": "cada",
+     "s": 1.72,
+     "e": 1.92
+    },
+    {
+     "w": "um",
+     "s": 2,
+     "e": 2.08
+    },
+    {
+     "w": "com",
+     "s": 2.16,
+     "e": 2.24
+    },
+    {
+     "w": "ideia,",
+     "s": 2.32,
+     "e": 2.88
+    },
+    {
+     "w": "legenda",
+     "s": 2.96,
+     "e": 3.52
+    },
+    {
+     "w": "e",
+     "s": 3.56,
+     "e": 3.6
+    },
+    {
+     "w": "hashtags,",
+     "s": 3.96,
+     "e": 4.48
+    },
+    {
+     "w": "saíram",
+     "s": 4.56,
+     "e": 4.88
+    },
+    {
+     "w": "de",
+     "s": 4.96,
+     "e": 5
+    },
+    {
+     "w": "um",
+     "s": 5.04,
+     "e": 5.12
+    },
+    {
+     "w": "único",
+     "s": 5.2,
+     "e": 5.44
+    },
+    {
+     "w": "pedido",
+     "s": 5.52,
+     "e": 5.84
+    },
+    {
+     "w": "em",
+     "s": 5.88,
+     "e": 5.92
+    },
+    {
+     "w": "português.",
+     "s": 6,
+     "e": 6.64
+    },
+    {
+     "w": "Eu",
+     "s": 7.04,
+     "e": 7.12
+    },
+    {
+     "w": "não",
+     "s": 7.147,
+     "e": 7.2
+    },
+    {
+     "w": "escrevi",
+     "s": 7.28,
+     "e": 7.68
+    },
+    {
+     "w": "uma",
+     "s": 7.76,
+     "e": 7.92
+    },
+    {
+     "w": "legenda,",
+     "s": 8,
+     "e": 8.72
+    },
+    {
+     "w": "não",
+     "s": 8.76,
+     "e": 8.88
+    },
+    {
+     "w": "abri",
+     "s": 8.96,
+     "e": 9.12
+    },
+    {
+     "w": "nenhum",
+     "s": 9.2,
+     "e": 9.52
+    },
+    {
+     "w": "programa,",
+     "s": 9.6,
+     "e": 10.24
+    },
+    {
+     "w": "e",
+     "s": 10.28,
+     "e": 10.32
+    },
+    {
+     "w": "não",
+     "s": 10.36,
+     "e": 10.44
+    },
+    {
+     "w": "paguei",
+     "s": 10.48,
+     "e": 10.8
+    },
+    {
+     "w": "nada.",
+     "s": 10.88,
+     "e": 11.36
+    },
+    {
+     "w": "Já",
+     "s": 11.68,
+     "e": 11.8
+    },
+    {
+     "w": "vem",
+     "s": 11.84,
+     "e": 11.92
+    },
+    {
+     "w": "numa",
+     "s": 12,
+     "e": 12.16
+    },
+    {
+     "w": "planilha,",
+     "s": 12.28,
+     "e": 12.8
+    },
+    {
+     "w": "pronta",
+     "s": 12.88,
+     "e": 13.12
+    },
+    {
+     "w": "pra",
+     "s": 13.2,
+     "e": 13.28
+    },
+    {
+     "w": "copiar",
+     "s": 13.4,
+     "e": 13.68
+    },
+    {
+     "w": "e",
+     "s": 13.72,
+     "e": 13.76
+    },
+    {
+     "w": "postar.",
+     "s": 13.84,
+     "e": 14.32
+    },
+    {
+     "w": "E",
+     "s": 14.72,
+     "e": 14.76
+    },
+    {
+     "w": "no",
+     "s": 14.8,
+     "e": 14.88
+    },
+    {
+     "w": "final,",
+     "s": 15.04,
+     "e": 15.44
+    },
+    {
+     "w": "você",
+     "s": 15.52,
+     "e": 15.68
+    },
+    {
+     "w": "vê",
+     "s": 15.8,
+     "e": 15.92
+    },
+    {
+     "w": "como",
+     "s": 16.04,
+     "e": 16.16
+    },
+    {
+     "w": "fazer",
+     "s": 16.24,
+     "e": 16.48
+    },
+    {
+     "w": "o",
+     "s": 16.52,
+     "e": 16.56
+    },
+    {
+     "w": "Claude",
+     "s": 16.64,
+     "e": 16.96
+    },
+    {
+     "w": "escrever",
+     "s": 17,
+     "e": 17.36
+    },
+    {
+     "w": "do",
+     "s": 17.44,
+     "e": 17.52
+    },
+    {
+     "w": "seu",
+     "s": 17.6,
+     "e": 17.76
+    },
+    {
+     "w": "jeito.",
+     "s": 17.84,
+     "e": 18.48
+    }
+   ],
+   "startFrame": 15,
+   "endFrame": 578
+  },
+  {
+   "id": "C02",
+   "tipo": "cartoes",
+   "pose": "pensando",
+   "fala": "Se você tem um negócio, você conhece essa cena. Abre o Instagram, olha pra tela em branco e pensa: o que eu posto hoje? Aí passa uma semana sem postar nada, ou sai uma foto solta, sem legenda. Hoje o Claude resolve isso pra você, com o mês inteiro de uma vez.",
+   "dados": {
+    "bg": "pexels/semideia-1.mp4",
+    "titulo": "Postar todo dia pesa",
+    "cols": 1,
+    "w": 1150,
+    "itens": [
+     {
+      "ao": "branco",
+      "t": "Tela em branco",
+      "sub": "o que eu posto hoje?",
+      "icone": "?",
+      "cor": "ciano",
+      "em": 151
+     },
+     {
+      "ao": "semana",
+      "t": "Uma semana sem postar",
+      "sub": "o perfil fica parado",
+      "icone": "✕",
+      "cor": "vermelho",
+      "em": 264
+     },
+     {
+      "ao": "solta",
+      "t": "Foto solta, sem legenda",
+      "sub": "ninguém entende a oferta",
+      "icone": "✕",
+      "cor": "vermelho",
+      "em": 343
+     }
+    ],
+    "pilula": {
+     "ao": "mês",
+     "txt": "O Claude faz o mês inteiro",
+     "cor": "verde",
+     "em": 472
+    },
+    "bgDur": 17
+   },
+   "words": [
+    {
+     "w": "Se",
+     "s": 0,
+     "e": 0.16
+    },
+    {
+     "w": "você",
+     "s": 0.24,
+     "e": 0.4
+    },
+    {
+     "w": "tem",
+     "s": 0.48,
+     "e": 0.56
+    },
+    {
+     "w": "um",
+     "s": 0.6,
+     "e": 0.64
+    },
+    {
+     "w": "negócio,",
+     "s": 0.8,
+     "e": 1.44
+    },
+    {
+     "w": "você",
+     "s": 1.48,
+     "e": 1.68
+    },
+    {
+     "w": "conhece",
+     "s": 1.76,
+     "e": 2.16
+    },
+    {
+     "w": "essa",
+     "s": 2.24,
+     "e": 2.32
+    },
+    {
+     "w": "cena.",
+     "s": 2.4,
+     "e": 3.2
+    },
+    {
+     "w": "Abre",
+     "s": 3.28,
+     "e": 3.44
+    },
+    {
+     "w": "o",
+     "s": 3.58,
+     "e": 3.72
+    },
+    {
+     "w": "Instagram,",
+     "s": 3.86,
+     "e": 4.24
+    },
+    {
+     "w": "olha",
+     "s": 4.32,
+     "e": 4.48
+    },
+    {
+     "w": "pra",
+     "s": 4.56,
+     "e": 4.64
+    },
+    {
+     "w": "tela",
+     "s": 4.72,
+     "e": 4.88
+    },
+    {
+     "w": "em",
+     "s": 4.92,
+     "e": 4.96
+    },
+    {
+     "w": "branco",
+     "s": 5.04,
+     "e": 5.36
+    },
+    {
+     "w": "e",
+     "s": 5.44,
+     "e": 5.52
+    },
+    {
+     "w": "pensa:",
+     "s": 5.653,
+     "e": 6.32
+    },
+    {
+     "w": "o",
+     "s": 6.4,
+     "e": 6.48
+    },
+    {
+     "w": "que",
+     "s": 6.52,
+     "e": 6.56
+    },
+    {
+     "w": "eu",
+     "s": 6.68,
+     "e": 6.8
+    },
+    {
+     "w": "posto",
+     "s": 6.96,
+     "e": 7.2
+    },
+    {
+     "w": "hoje?",
+     "s": 7.28,
+     "e": 8
+    },
+    {
+     "w": "Aí",
+     "s": 8.08,
+     "e": 8.24
+    },
+    {
+     "w": "passa",
+     "s": 8.32,
+     "e": 8.48
+    },
+    {
+     "w": "uma",
+     "s": 8.6,
+     "e": 8.72
+    },
+    {
+     "w": "semana",
+     "s": 8.8,
+     "e": 9.2
+    },
+    {
+     "w": "sem",
+     "s": 9.28,
+     "e": 9.36
+    },
+    {
+     "w": "postar",
+     "s": 9.48,
+     "e": 9.76
+    },
+    {
+     "w": "nada,",
+     "s": 9.8,
+     "e": 10.32
+    },
+    {
+     "w": "ou",
+     "s": 10.44,
+     "e": 10.56
+    },
+    {
+     "w": "sai",
+     "s": 10.64,
+     "e": 10.72
+    },
+    {
+     "w": "uma",
+     "s": 10.8,
+     "e": 10.96
+    },
+    {
+     "w": "foto",
+     "s": 11.12,
+     "e": 11.28
+    },
+    {
+     "w": "solta,",
+     "s": 11.44,
+     "e": 11.84
+    },
+    {
+     "w": "sem",
+     "s": 11.92,
+     "e": 12
+    },
+    {
+     "w": "legenda.",
+     "s": 12.08,
+     "e": 13.04
+    },
+    {
+     "w": "Hoje",
+     "s": 13.12,
+     "e": 13.44
+    },
+    {
+     "w": "o",
+     "s": 13.52,
+     "e": 13.6
+    },
+    {
+     "w": "Claude",
+     "s": 13.68,
+     "e": 14
+    },
+    {
+     "w": "resolve",
+     "s": 14.24,
+     "e": 14.48
+    },
+    {
+     "w": "isso",
+     "s": 14.56,
+     "e": 14.72
+    },
+    {
+     "w": "pra",
+     "s": 14.8,
+     "e": 14.88
+    },
+    {
+     "w": "você,",
+     "s": 14.92,
+     "e": 15.44
+    },
+    {
+     "w": "com",
+     "s": 15.48,
+     "e": 15.52
+    },
+    {
+     "w": "o",
+     "s": 15.6,
+     "e": 15.68
+    },
+    {
+     "w": "mês",
+     "s": 15.72,
+     "e": 16
+    },
+    {
+     "w": "inteiro",
+     "s": 16.2,
+     "e": 16.56
+    },
+    {
+     "w": "de",
+     "s": 16.6,
+     "e": 16.64
+    },
+    {
+     "w": "uma",
+     "s": 16.72,
+     "e": 16.8
+    },
+    {
+     "w": "vez.",
+     "s": 16.88,
+     "e": 17.44
+    }
+   ],
+   "startFrame": 578,
+   "endFrame": 1109
+  },
+  {
+   "id": "C03",
+   "tipo": "navegador-print",
+   "pantera": false,
+   "fala": "E isso é oficial. Na central de ajuda da Anthropic, a empresa que faz o Claude, está escrito que ele cria planilhas do Excel, documentos do Word, apresentações e arquivos em PDF. E vale pra todos os planos, inclusive o gratuito, no navegador, no aplicativo do computador e no celular.",
+   "dados": {
+    "url": "support.claude.com/create-and-edit-files",
+    "selo": "Central de ajuda do Claude (oficial)",
+    "digitar": {
+     "ao": "E",
+     "em": 0
+    },
+    "telas": [
+     {
+      "ao": "E",
+      "arq": "ajuda-arquivos.png",
+      "em": 0
+     }
+    ],
+    "destaque": {
+     "ao": "todos",
+     "x": 406,
+     "y": 322,
+     "w": 808,
+     "h": 62,
+     "em": 370
+    },
+    "zoom": {
+     "z": 1.6,
+     "vx": 300,
+     "vy": 160
+    }
+   },
+   "words": [
+    {
+     "w": "E",
+     "s": 0,
+     "e": 0.16
+    },
+    {
+     "w": "isso",
+     "s": 0.28,
+     "e": 0.48
+    },
+    {
+     "w": "é",
+     "s": 0.56,
+     "e": 0.6
+    },
+    {
+     "w": "oficial.",
+     "s": 0.64,
+     "e": 1.52
+    },
+    {
+     "w": "Na",
+     "s": 1.68,
+     "e": 1.76
+    },
+    {
+     "w": "central",
+     "s": 1.84,
+     "e": 2.16
+    },
+    {
+     "w": "de",
+     "s": 2.2,
+     "e": 2.24
+    },
+    {
+     "w": "ajuda",
+     "s": 2.32,
+     "e": 2.56
+    },
+    {
+     "w": "da",
+     "s": 2.64,
+     "e": 2.72
+    },
+    {
+     "w": "Anthropic,",
+     "s": 2.8,
+     "e": 3.44
+    },
+    {
+     "w": "a",
+     "s": 3.48,
+     "e": 3.52
+    },
+    {
+     "w": "empresa",
+     "s": 3.72,
+     "e": 3.92
+    },
+    {
+     "w": "que",
+     "s": 4,
+     "e": 4.08
+    },
+    {
+     "w": "faz",
+     "s": 4.16,
+     "e": 4.4
+    },
+    {
+     "w": "o",
+     "s": 4.44,
+     "e": 4.48
+    },
+    {
+     "w": "Claude,",
+     "s": 4.56,
+     "e": 5.2
+    },
+    {
+     "w": "está",
+     "s": 5.28,
+     "e": 5.44
+    },
+    {
+     "w": "escrito",
+     "s": 5.52,
+     "e": 5.84
+    },
+    {
+     "w": "que",
+     "s": 5.88,
+     "e": 5.92
+    },
+    {
+     "w": "ele",
+     "s": 6.04,
+     "e": 6.16
+    },
+    {
+     "w": "cria",
+     "s": 6.24,
+     "e": 6.4
+    },
+    {
+     "w": "planilhas",
+     "s": 6.52,
+     "e": 6.88
+    },
+    {
+     "w": "do",
+     "s": 6.92,
+     "e": 6.96
+    },
+    {
+     "w": "Excel,",
+     "s": 7.2,
+     "e": 7.6
+    },
+    {
+     "w": "documentos",
+     "s": 7.84,
+     "e": 8.24
+    },
+    {
+     "w": "do",
+     "s": 8.28,
+     "e": 8.32
+    },
+    {
+     "w": "Word,",
+     "s": 8.4,
+     "e": 8.88
+    },
+    {
+     "w": "apresentações",
+     "s": 8.96,
+     "e": 9.84
+    },
+    {
+     "w": "e",
+     "s": 9.92,
+     "e": 9.96
+    },
+    {
+     "w": "arquivos",
+     "s": 10,
+     "e": 10.4
+    },
+    {
+     "w": "em",
+     "s": 10.48,
+     "e": 10.56
+    },
+    {
+     "w": "PDF.",
+     "s": 10.64,
+     "e": 11.28
+    },
+    {
+     "w": "E",
+     "s": 11.68,
+     "e": 11.76
+    },
+    {
+     "w": "vale",
+     "s": 11.88,
+     "e": 12
+    },
+    {
+     "w": "pra",
+     "s": 12.08,
+     "e": 12.16
+    },
+    {
+     "w": "todos",
+     "s": 12.32,
+     "e": 12.56
+    },
+    {
+     "w": "os",
+     "s": 12.64,
+     "e": 12.72
+    },
+    {
+     "w": "planos,",
+     "s": 12.8,
+     "e": 13.28
+    },
+    {
+     "w": "inclusive",
+     "s": 13.52,
+     "e": 13.76
+    },
+    {
+     "w": "o",
+     "s": 13.787,
+     "e": 13.813
+    },
+    {
+     "w": "gratuito,",
+     "s": 13.84,
+     "e": 14.64
+    },
+    {
+     "w": "no",
+     "s": 14.68,
+     "e": 14.72
+    },
+    {
+     "w": "navegador,",
+     "s": 14.76,
+     "e": 15.6
+    },
+    {
+     "w": "no",
+     "s": 15.64,
+     "e": 15.68
+    },
+    {
+     "w": "aplicativo",
+     "s": 15.76,
+     "e": 16.24
+    },
+    {
+     "w": "do",
+     "s": 16.32,
+     "e": 16.36
+    },
+    {
+     "w": "computador",
+     "s": 16.4,
+     "e": 16.96
+    },
+    {
+     "w": "e",
+     "s": 17.12,
+     "e": 17.2
+    },
+    {
+     "w": "no",
+     "s": 17.24,
+     "e": 17.28
+    },
+    {
+     "w": "celular.",
+     "s": 17.36,
+     "e": 18.08
+    }
+   ],
+   "startFrame": 1109,
+   "endFrame": 1659
+  },
+  {
+   "id": "C04",
+   "tipo": "cta",
+   "pose": "feliz",
+   "fala": "Antes de começar: se você quer usar a inteligência artificial pra criar conteúdo sem perder tempo, deixa o like e se inscreve no canal. Toda semana tem um passo a passo novo aqui.",
+   "dados": {
+    "bg": "pexels/loja-1.mp4",
+    "sub2": "IA pro seu negócio, sem complicação",
+    "like": {
+     "ao": "like",
+     "em": 194
+    },
+    "sub": {
+     "ao": "inscreve",
+     "em": 210
+    },
+    "canal": "PhanterAI Creative",
+    "bgDur": 10
+   },
+   "words": [
+    {
+     "w": "Antes",
+     "s": 0,
+     "e": 0.32
+    },
+    {
+     "w": "de",
+     "s": 0.36,
+     "e": 0.4
+    },
+    {
+     "w": "começar:",
+     "s": 0.48,
+     "e": 1.36
+    },
+    {
+     "w": "se",
+     "s": 1.4,
+     "e": 1.44
+    },
+    {
+     "w": "você",
+     "s": 1.52,
+     "e": 1.76
+    },
+    {
+     "w": "quer",
+     "s": 1.84,
+     "e": 1.92
+    },
+    {
+     "w": "usar",
+     "s": 2,
+     "e": 2.24
+    },
+    {
+     "w": "a",
+     "s": 2.267,
+     "e": 2.293
+    },
+    {
+     "w": "inteligência",
+     "s": 2.32,
+     "e": 2.8
+    },
+    {
+     "w": "artificial",
+     "s": 2.88,
+     "e": 3.52
+    },
+    {
+     "w": "pra",
+     "s": 3.6,
+     "e": 3.68
+    },
+    {
+     "w": "criar",
+     "s": 3.76,
+     "e": 3.92
+    },
+    {
+     "w": "conteúdo",
+     "s": 4.08,
+     "e": 4.56
+    },
+    {
+     "w": "sem",
+     "s": 4.64,
+     "e": 4.88
+    },
+    {
+     "w": "perder",
+     "s": 4.96,
+     "e": 5.12
+    },
+    {
+     "w": "tempo,",
+     "s": 5.28,
+     "e": 5.92
+    },
+    {
+     "w": "deixa",
+     "s": 6,
+     "e": 6.16
+    },
+    {
+     "w": "o",
+     "s": 6.24,
+     "e": 6.32
+    },
+    {
+     "w": "like",
+     "s": 6.48,
+     "e": 6.64
+    },
+    {
+     "w": "e",
+     "s": 6.72,
+     "e": 6.8
+    },
+    {
+     "w": "se",
+     "s": 6.84,
+     "e": 6.88
+    },
+    {
+     "w": "inscreve",
+     "s": 7,
+     "e": 7.36
+    },
+    {
+     "w": "no",
+     "s": 7.4,
+     "e": 7.44
+    },
+    {
+     "w": "canal.",
+     "s": 7.52,
+     "e": 8.24
+    },
+    {
+     "w": "Toda",
+     "s": 8.28,
+     "e": 8.4
+    },
+    {
+     "w": "semana",
+     "s": 8.56,
+     "e": 8.88
+    },
+    {
+     "w": "tem",
+     "s": 8.96,
+     "e": 9.04
+    },
+    {
+     "w": "um",
+     "s": 9.12,
+     "e": 9.2
+    },
+    {
+     "w": "passo",
+     "s": 9.28,
+     "e": 9.4
+    },
+    {
+     "w": "a",
+     "s": 9.44,
+     "e": 9.52
+    },
+    {
+     "w": "passo",
+     "s": 9.6,
+     "e": 9.76
+    },
+    {
+     "w": "novo",
+     "s": 9.84,
+     "e": 10.08
+    },
+    {
+     "w": "aqui.",
+     "s": 10.12,
+     "e": 10.64
+    }
+   ],
+   "startFrame": 1659,
+   "endFrame": 1987
+  },
+  {
+   "id": "C05",
+   "tipo": "fluxo",
+   "pantera": false,
+   "fala": "O plano são três passos. Primeiro: ensinar o Claude sobre o seu negócio, uma vez só. Segundo: pedir o calendário do mês numa planilha. Terceiro: pegar um dos posts e pedir o roteiro de um vídeo curto.",
+   "dados": {
+    "titulo": "O plano em 3 passos",
+    "etapas": [
+     {
+      "ao": "Primeiro",
+      "t": "Ensinar o Claude",
+      "sub": "sobre o seu negócio",
+      "em": 65
+     },
+     {
+      "ao": "Segundo",
+      "t": "Pedir o calendário",
+      "sub": "do mês, numa planilha",
+      "em": 190
+     },
+     {
+      "ao": "Terceiro",
+      "t": "Pedir o roteiro",
+      "sub": "de um vídeo curto",
+      "em": 289
+     }
+    ]
+   },
+   "words": [
+    {
+     "w": "O",
+     "s": 0,
+     "e": 0.16
+    },
+    {
+     "w": "plano",
+     "s": 0.24,
+     "e": 0.48
+    },
+    {
+     "w": "são",
+     "s": 0.56,
+     "e": 0.8
+    },
+    {
+     "w": "três",
+     "s": 0.88,
+     "e": 1.12
+    },
+    {
+     "w": "passos.",
+     "s": 1.2,
+     "e": 2
+    },
+    {
+     "w": "Primeiro:",
+     "s": 2.16,
+     "e": 2.8
+    },
+    {
+     "w": "ensinar",
+     "s": 2.92,
+     "e": 3.2
+    },
+    {
+     "w": "o",
+     "s": 3.28,
+     "e": 3.36
+    },
+    {
+     "w": "Claude",
+     "s": 3.44,
+     "e": 3.76
+    },
+    {
+     "w": "sobre",
+     "s": 3.8,
+     "e": 4
+    },
+    {
+     "w": "o",
+     "s": 4.027,
+     "e": 4.053
+    },
+    {
+     "w": "seu",
+     "s": 4.08,
+     "e": 4.24
+    },
+    {
+     "w": "negócio,",
+     "s": 4.36,
+     "e": 4.96
+    },
+    {
+     "w": "uma",
+     "s": 5.04,
+     "e": 5.2
+    },
+    {
+     "w": "vez",
+     "s": 5.28,
+     "e": 5.52
+    },
+    {
+     "w": "só.",
+     "s": 5.56,
+     "e": 6.24
+    },
+    {
+     "w": "Segundo:",
+     "s": 6.32,
+     "e": 7.04
+    },
+    {
+     "w": "pedir",
+     "s": 7.16,
+     "e": 7.36
+    },
+    {
+     "w": "o",
+     "s": 7.4,
+     "e": 7.44
+    },
+    {
+     "w": "calendário",
+     "s": 7.52,
+     "e": 7.92
+    },
+    {
+     "w": "do",
+     "s": 7.96,
+     "e": 8
+    },
+    {
+     "w": "mês",
+     "s": 8.08,
+     "e": 8.32
+    },
+    {
+     "w": "numa",
+     "s": 8.4,
+     "e": 8.56
+    },
+    {
+     "w": "planilha.",
+     "s": 8.64,
+     "e": 9.52
+    },
+    {
+     "w": "Terceiro:",
+     "s": 9.64,
+     "e": 10.4
+    },
+    {
+     "w": "pegar",
+     "s": 10.48,
+     "e": 10.72
+    },
+    {
+     "w": "um",
+     "s": 10.8,
+     "e": 10.88
+    },
+    {
+     "w": "dos",
+     "s": 10.96,
+     "e": 11.04
+    },
+    {
+     "w": "posts",
+     "s": 11.12,
+     "e": 11.6
+    },
+    {
+     "w": "e",
+     "s": 11.68,
+     "e": 11.76
+    },
+    {
+     "w": "pedir",
+     "s": 11.84,
+     "e": 12
+    },
+    {
+     "w": "o",
+     "s": 12.08,
+     "e": 12.187
+    },
+    {
+     "w": "roteiro",
+     "s": 12.293,
+     "e": 12.56
+    },
+    {
+     "w": "de",
+     "s": 12.6,
+     "e": 12.64
+    },
+    {
+     "w": "um",
+     "s": 12.68,
+     "e": 12.72
+    },
+    {
+     "w": "vídeo",
+     "s": 12.8,
+     "e": 13.04
+    },
+    {
+     "w": "curto.",
+     "s": 13.2,
+     "e": 13.76
+    }
+   ],
+   "startFrame": 1987,
+   "endFrame": 2408
+  },
+  {
+   "id": "C06",
+   "tipo": "cartoes",
+   "pose": "apontando",
+   "pantera": false,
+   "fala": "Passo um. No Claude, abra a área de Projetos e crie um projeto com o nome do seu negócio. Nas instruções, escreva três coisas: quem é o negócio, quem é o cliente, e como você fala. É isso que faz os posts saírem com a sua cara. Projetos funcionam no plano gratuito, com até cinco projetos.",
+   "dados": {
+    "titulo": "Instruções do projeto",
+    "cols": 1,
+    "w": 1150,
+    "numerar": true,
+    "itens": [
+     {
+      "ao": "negócio#2",
+      "t": "Quem é o negócio",
+      "sub": "Studio Lia Nails, salão de manicure",
+      "cor": "violeta",
+      "em": 292
+     },
+     {
+      "ao": "cliente",
+      "t": "Quem é o cliente",
+      "sub": "mulheres de 20 a 45 anos do bairro",
+      "cor": "ciano",
+      "em": 329
+     },
+     {
+      "ao": "fala",
+      "t": "Como você fala",
+      "sub": "simpática, direta, sem exagero",
+      "cor": "ouro",
+      "em": 374
+     }
+    ],
+    "pilula": {
+     "ao": "gratuito",
+     "txt": "Projetos no plano grátis (até 5)",
+     "cor": "verde",
+     "em": 540
+    }
+   },
+   "words": [
+    {
+     "w": "Passo",
+     "s": 0,
+     "e": 0.32
+    },
+    {
+     "w": "um.",
+     "s": 0.4,
+     "e": 0.64
+    },
+    {
+     "w": "No",
+     "s": 0.72,
+     "e": 1.2
+    },
+    {
+     "w": "Claude,",
+     "s": 1.28,
+     "e": 2
+    },
+    {
+     "w": "abra",
+     "s": 2.16,
+     "e": 2.32
+    },
+    {
+     "w": "a",
+     "s": 2.36,
+     "e": 2.4
+    },
+    {
+     "w": "área",
+     "s": 2.44,
+     "e": 2.64
+    },
+    {
+     "w": "de",
+     "s": 2.68,
+     "e": 2.72
+    },
+    {
+     "w": "Projetos",
+     "s": 2.8,
+     "e": 3.44
+    },
+    {
+     "w": "e",
+     "s": 3.52,
+     "e": 3.6
+    },
+    {
+     "w": "crie",
+     "s": 3.76,
+     "e": 4
+    },
+    {
+     "w": "um",
+     "s": 4.04,
+     "e": 4.08
+    },
+    {
+     "w": "projeto",
+     "s": 4.16,
+     "e": 4.64
+    },
+    {
+     "w": "com",
+     "s": 4.72,
+     "e": 4.8
+    },
+    {
+     "w": "o",
+     "s": 4.84,
+     "e": 4.88
+    },
+    {
+     "w": "nome",
+     "s": 4.96,
+     "e": 5.12
+    },
+    {
+     "w": "do",
+     "s": 5.2,
+     "e": 5.28
+    },
+    {
+     "w": "seu",
+     "s": 5.32,
+     "e": 5.44
+    },
+    {
+     "w": "negócio.",
+     "s": 5.52,
+     "e": 6.08
+    },
+    {
+     "w": "Nas",
+     "s": 6.56,
+     "e": 6.72
+    },
+    {
+     "w": "instruções,",
+     "s": 6.84,
+     "e": 7.52
+    },
+    {
+     "w": "escreva",
+     "s": 7.6,
+     "e": 8
+    },
+    {
+     "w": "três",
+     "s": 8.08,
+     "e": 8.32
+    },
+    {
+     "w": "coisas:",
+     "s": 8.4,
+     "e": 9.28
+    },
+    {
+     "w": "quem",
+     "s": 9.32,
+     "e": 9.44
+    },
+    {
+     "w": "é",
+     "s": 9.52,
+     "e": 9.547
+    },
+    {
+     "w": "o",
+     "s": 9.573,
+     "e": 9.6
+    },
+    {
+     "w": "negócio,",
+     "s": 9.72,
+     "e": 10.48
+    },
+    {
+     "w": "quem",
+     "s": 10.56,
+     "e": 10.72
+    },
+    {
+     "w": "é",
+     "s": 10.76,
+     "e": 10.8
+    },
+    {
+     "w": "o",
+     "s": 10.84,
+     "e": 10.88
+    },
+    {
+     "w": "cliente,",
+     "s": 10.96,
+     "e": 11.6
+    },
+    {
+     "w": "e",
+     "s": 11.64,
+     "e": 11.68
+    },
+    {
+     "w": "como",
+     "s": 11.84,
+     "e": 12.08
+    },
+    {
+     "w": "você",
+     "s": 12.16,
+     "e": 12.4
+    },
+    {
+     "w": "fala.",
+     "s": 12.48,
+     "e": 12.88
+    },
+    {
+     "w": "É",
+     "s": 13.36,
+     "e": 13.44
+    },
+    {
+     "w": "isso",
+     "s": 13.52,
+     "e": 13.76
+    },
+    {
+     "w": "que",
+     "s": 13.84,
+     "e": 13.92
+    },
+    {
+     "w": "faz",
+     "s": 13.96,
+     "e": 14.08
+    },
+    {
+     "w": "os",
+     "s": 14.16,
+     "e": 14.24
+    },
+    {
+     "w": "posts",
+     "s": 14.32,
+     "e": 14.72
+    },
+    {
+     "w": "saírem",
+     "s": 14.8,
+     "e": 15.12
+    },
+    {
+     "w": "com",
+     "s": 15.16,
+     "e": 15.2
+    },
+    {
+     "w": "a",
+     "s": 15.24,
+     "e": 15.28
+    },
+    {
+     "w": "sua",
+     "s": 15.36,
+     "e": 15.6
+    },
+    {
+     "w": "cara.",
+     "s": 15.68,
+     "e": 16.08
+    },
+    {
+     "w": "Projetos",
+     "s": 16.56,
+     "e": 17.04
+    },
+    {
+     "w": "funcionam",
+     "s": 17.12,
+     "e": 17.6
+    },
+    {
+     "w": "no",
+     "s": 17.64,
+     "e": 17.68
+    },
+    {
+     "w": "plano",
+     "s": 17.76,
+     "e": 17.92
+    },
+    {
+     "w": "gratuito,",
+     "s": 18,
+     "e": 18.72
+    },
+    {
+     "w": "com",
+     "s": 18.8,
+     "e": 18.88
+    },
+    {
+     "w": "até",
+     "s": 18.96,
+     "e": 19.12
+    },
+    {
+     "w": "cinco",
+     "s": 19.28,
+     "e": 19.52
+    },
+    {
+     "w": "projetos.",
+     "s": 19.6,
+     "e": 20.48
+    }
+   ],
+   "startFrame": 2408,
+   "endFrame": 3030
+  },
+  {
+   "id": "C07",
+   "tipo": "desktop-pedido",
+   "pose": "apontando",
+   "pantera": false,
+   "fala": "Passo dois: o pedido. Dentro do projeto, abra uma conversa nova e escreva tudo de uma vez: uma planilha do Excel, com um post por dia em janeiro. Em cada linha, quero o dia, o formato, a ideia, a legenda pronta e cinco hashtags. E peça pra misturar dicas, bastidores, antes e depois, e perguntas pros seguidores.",
+   "dados": {
+    "pedido": "Crie uma planilha do Excel com um post de Instagram por dia em janeiro para o Studio Lia Nails. Em cada linha: dia, formato, ideia, legenda pronta e 5 hashtags. Misture dicas, bastidores, antes e depois e perguntas.",
+    "a": {
+     "ao": "escreva",
+     "em": 154
+    },
+    "acoes": [
+     {
+      "ao": "hashtags",
+      "txt": "Criando o arquivo calendario-janeiro.xlsx",
+      "em": 456
+     }
+    ],
+    "fim": {
+     "ao": "seguidores",
+     "txt": "Pronto! Seu calendário de janeiro está pronto para baixar.",
+     "em": 620
+    },
+    "thumb": "render/calendario-thumb.png"
+   },
+   "words": [
+    {
+     "w": "Passo",
+     "s": 0,
+     "e": 0.32
+    },
+    {
+     "w": "dois:",
+     "s": 0.4,
+     "e": 1.12
+    },
+    {
+     "w": "o",
+     "s": 1.16,
+     "e": 1.2
+    },
+    {
+     "w": "pedido.",
+     "s": 1.28,
+     "e": 1.84
+    },
+    {
+     "w": "Dentro",
+     "s": 2.4,
+     "e": 2.64
+    },
+    {
+     "w": "do",
+     "s": 2.72,
+     "e": 2.8
+    },
+    {
+     "w": "projeto,",
+     "s": 2.92,
+     "e": 3.6
+    },
+    {
+     "w": "abra",
+     "s": 3.72,
+     "e": 3.84
+    },
+    {
+     "w": "uma",
+     "s": 3.92,
+     "e": 4
+    },
+    {
+     "w": "conversa",
+     "s": 4.08,
+     "e": 4.4
+    },
+    {
+     "w": "nova",
+     "s": 4.56,
+     "e": 4.88
+    },
+    {
+     "w": "e",
+     "s": 4.96,
+     "e": 5.04
+    },
+    {
+     "w": "escreva",
+     "s": 5.12,
+     "e": 5.44
+    },
+    {
+     "w": "tudo",
+     "s": 5.68,
+     "e": 5.84
+    },
+    {
+     "w": "de",
+     "s": 5.92,
+     "e": 5.96
+    },
+    {
+     "w": "uma",
+     "s": 6,
+     "e": 6.08
+    },
+    {
+     "w": "vez:",
+     "s": 6.16,
+     "e": 6.88
+    },
+    {
+     "w": "uma",
+     "s": 6.96,
+     "e": 7.04
+    },
+    {
+     "w": "planilha",
+     "s": 7.16,
+     "e": 7.44
+    },
+    {
+     "w": "do",
+     "s": 7.467,
+     "e": 7.493
+    },
+    {
+     "w": "Excel,",
+     "s": 7.52,
+     "e": 8.16
+    },
+    {
+     "w": "com",
+     "s": 8.24,
+     "e": 8.32
+    },
+    {
+     "w": "um",
+     "s": 8.36,
+     "e": 8.4
+    },
+    {
+     "w": "post",
+     "s": 8.56,
+     "e": 8.8
+    },
+    {
+     "w": "por",
+     "s": 8.88,
+     "e": 9.04
+    },
+    {
+     "w": "dia",
+     "s": 9.12,
+     "e": 9.2
+    },
+    {
+     "w": "em",
+     "s": 9.28,
+     "e": 9.36
+    },
+    {
+     "w": "janeiro.",
+     "s": 9.4,
+     "e": 9.84
+    },
+    {
+     "w": "Em",
+     "s": 10.16,
+     "e": 10.24
+    },
+    {
+     "w": "cada",
+     "s": 10.32,
+     "e": 10.48
+    },
+    {
+     "w": "linha,",
+     "s": 10.64,
+     "e": 11.04
+    },
+    {
+     "w": "quero",
+     "s": 11.08,
+     "e": 11.28
+    },
+    {
+     "w": "o",
+     "s": 11.333,
+     "e": 11.387
+    },
+    {
+     "w": "dia,",
+     "s": 11.44,
+     "e": 11.92
+    },
+    {
+     "w": "o",
+     "s": 11.96,
+     "e": 12
+    },
+    {
+     "w": "formato,",
+     "s": 12.08,
+     "e": 12.8
+    },
+    {
+     "w": "a",
+     "s": 12.84,
+     "e": 12.88
+    },
+    {
+     "w": "ideia,",
+     "s": 12.96,
+     "e": 13.6
+    },
+    {
+     "w": "a",
+     "s": 13.64,
+     "e": 13.68
+    },
+    {
+     "w": "legenda",
+     "s": 13.76,
+     "e": 14.08
+    },
+    {
+     "w": "pronta",
+     "s": 14.16,
+     "e": 14.56
+    },
+    {
+     "w": "e",
+     "s": 14.64,
+     "e": 14.72
+    },
+    {
+     "w": "cinco",
+     "s": 14.88,
+     "e": 15.12
+    },
+    {
+     "w": "hashtags.",
+     "s": 15.2,
+     "e": 15.84
+    },
+    {
+     "w": "E",
+     "s": 16.24,
+     "e": 16.28
+    },
+    {
+     "w": "peça",
+     "s": 16.32,
+     "e": 16.56
+    },
+    {
+     "w": "pra",
+     "s": 16.64,
+     "e": 16.72
+    },
+    {
+     "w": "misturar",
+     "s": 16.8,
+     "e": 17.12
+    },
+    {
+     "w": "dicas,",
+     "s": 17.2,
+     "e": 17.76
+    },
+    {
+     "w": "bastidores,",
+     "s": 17.88,
+     "e": 18.72
+    },
+    {
+     "w": "antes",
+     "s": 18.88,
+     "e": 19.04
+    },
+    {
+     "w": "e",
+     "s": 19.08,
+     "e": 19.12
+    },
+    {
+     "w": "depois,",
+     "s": 19.24,
+     "e": 19.76
+    },
+    {
+     "w": "e",
+     "s": 19.813,
+     "e": 19.867
+    },
+    {
+     "w": "perguntas",
+     "s": 19.92,
+     "e": 20.4
+    },
+    {
+     "w": "pros",
+     "s": 20.48,
+     "e": 20.613
+    },
+    {
+     "w": "seguidores.",
+     "s": 20.667,
+     "e": 21.52
+    }
+   ],
+   "startFrame": 3030,
+   "endFrame": 3684
+  },
+  {
+   "id": "C08",
+   "tipo": "navegador-print",
+   "pantera": false,
+   "fala": "E olha o que volta. Uma planilha de verdade, com os trinta dias de janeiro. Cada linha tem o dia da semana, se é Reels, carrossel, foto ou stories, a ideia do post, a legenda já escrita e as hashtags. Tem dica de cuidado com as unhas, bastidor do salão, antes e depois, e pergunta pra quem te segue.",
+   "dados": {
+    "url": "calendario-janeiro.xlsx",
+    "selo": "A planilha que o Claude entregou",
+    "digitar": {
+     "ao": "E",
+     "em": 0
+    },
+    "telas": [
+     {
+      "ao": "E",
+      "arq": "calendario.png",
+      "em": 0
+     }
+    ],
+    "destaque": {
+     "ao": "legenda",
+     "x": 770,
+     "y": 238,
+     "w": 560,
+     "h": 126,
+     "em": 346
+    },
+    "zoom": {
+     "z": 1.15,
+     "vx": 60,
+     "vy": 120
+    }
+   },
+   "words": [
+    {
+     "w": "E",
+     "s": 0,
+     "e": 0.16
+    },
+    {
+     "w": "olha",
+     "s": 0.24,
+     "e": 0.347
+    },
+    {
+     "w": "o",
+     "s": 0.373,
+     "e": 0.4
+    },
+    {
+     "w": "que",
+     "s": 0.44,
+     "e": 0.48
+    },
+    {
+     "w": "volta.",
+     "s": 0.56,
+     "e": 1.04
+    },
+    {
+     "w": "Uma",
+     "s": 1.36,
+     "e": 1.52
+    },
+    {
+     "w": "planilha",
+     "s": 1.6,
+     "e": 1.92
+    },
+    {
+     "w": "de",
+     "s": 2,
+     "e": 2.08
+    },
+    {
+     "w": "verdade,",
+     "s": 2.16,
+     "e": 3.04
+    },
+    {
+     "w": "com",
+     "s": 3.12,
+     "e": 3.2
+    },
+    {
+     "w": "os",
+     "s": 3.32,
+     "e": 3.44
+    },
+    {
+     "w": "trinta",
+     "s": 3.52,
+     "e": 3.76
+    },
+    {
+     "w": "dias",
+     "s": 3.84,
+     "e": 4.08
+    },
+    {
+     "w": "de",
+     "s": 4.12,
+     "e": 4.16
+    },
+    {
+     "w": "janeiro.",
+     "s": 4.24,
+     "e": 4.72
+    },
+    {
+     "w": "Cada",
+     "s": 5.12,
+     "e": 5.36
+    },
+    {
+     "w": "linha",
+     "s": 5.48,
+     "e": 5.6
+    },
+    {
+     "w": "tem",
+     "s": 5.68,
+     "e": 5.76
+    },
+    {
+     "w": "o",
+     "s": 5.8,
+     "e": 5.84
+    },
+    {
+     "w": "dia",
+     "s": 5.92,
+     "e": 6
+    },
+    {
+     "w": "da",
+     "s": 6.08,
+     "e": 6.16
+    },
+    {
+     "w": "semana,",
+     "s": 6.24,
+     "e": 6.88
+    },
+    {
+     "w": "se",
+     "s": 6.96,
+     "e": 7.04
+    },
+    {
+     "w": "é",
+     "s": 7.12,
+     "e": 7.2
+    },
+    {
+     "w": "Reels,",
+     "s": 7.28,
+     "e": 7.72
+    },
+    {
+     "w": "carrossel,",
+     "s": 7.76,
+     "e": 8.56
+    },
+    {
+     "w": "foto",
+     "s": 8.64,
+     "e": 9.04
+    },
+    {
+     "w": "ou",
+     "s": 9.12,
+     "e": 9.2
+    },
+    {
+     "w": "stories,",
+     "s": 9.28,
+     "e": 10.16
+    },
+    {
+     "w": "a",
+     "s": 10.2,
+     "e": 10.24
+    },
+    {
+     "w": "ideia",
+     "s": 10.32,
+     "e": 10.64
+    },
+    {
+     "w": "do",
+     "s": 10.72,
+     "e": 10.8
+    },
+    {
+     "w": "post,",
+     "s": 11,
+     "e": 11.36
+    },
+    {
+     "w": "a",
+     "s": 11.4,
+     "e": 11.44
+    },
+    {
+     "w": "legenda",
+     "s": 11.52,
+     "e": 11.92
+    },
+    {
+     "w": "já",
+     "s": 12,
+     "e": 12.12
+    },
+    {
+     "w": "escrita",
+     "s": 12.16,
+     "e": 12.72
+    },
+    {
+     "w": "e",
+     "s": 12.8,
+     "e": 12.88
+    },
+    {
+     "w": "as",
+     "s": 12.96,
+     "e": 13.04
+    },
+    {
+     "w": "hashtags.",
+     "s": 13.36,
+     "e": 13.76
+    },
+    {
+     "w": "Tem",
+     "s": 14.16,
+     "e": 14.32
+    },
+    {
+     "w": "dica",
+     "s": 14.36,
+     "e": 14.56
+    },
+    {
+     "w": "de",
+     "s": 14.6,
+     "e": 14.64
+    },
+    {
+     "w": "cuidado",
+     "s": 14.72,
+     "e": 15.04
+    },
+    {
+     "w": "com",
+     "s": 15.08,
+     "e": 15.12
+    },
+    {
+     "w": "as",
+     "s": 15.24,
+     "e": 15.36
+    },
+    {
+     "w": "unhas,",
+     "s": 15.48,
+     "e": 15.92
+    },
+    {
+     "w": "bastidor",
+     "s": 16.04,
+     "e": 16.4
+    },
+    {
+     "w": "do",
+     "s": 16.44,
+     "e": 16.48
+    },
+    {
+     "w": "salão,",
+     "s": 16.56,
+     "e": 17.2
+    },
+    {
+     "w": "antes",
+     "s": 17.36,
+     "e": 17.52
+    },
+    {
+     "w": "e",
+     "s": 17.6,
+     "e": 17.64
+    },
+    {
+     "w": "depois,",
+     "s": 17.68,
+     "e": 18.24
+    },
+    {
+     "w": "e",
+     "s": 18.32,
+     "e": 18.4
+    },
+    {
+     "w": "pergunta",
+     "s": 18.48,
+     "e": 18.88
+    },
+    {
+     "w": "pra",
+     "s": 18.96,
+     "e": 19.04
+    },
+    {
+     "w": "quem",
+     "s": 19.08,
+     "e": 19.2
+    },
+    {
+     "w": "te",
+     "s": 19.28,
+     "e": 19.36
+    },
+    {
+     "w": "segue.",
+     "s": 19.52,
+     "e": 19.92
+    }
+   ],
+   "startFrame": 3684,
+   "endFrame": 4289
+  },
+  {
+   "id": "C09",
+   "tipo": "cartoes",
+   "pose": "apontando",
+   "pantera": false,
+   "fala": "Agora, a dica de ouro: leia tudo antes de postar. O Claude escreve rápido, mas quem conhece o seu negócio é você. Confira preço, endereço, horário e promoção. E se não gostou de uma legenda, é só pedir: deixa essa mais animada.",
+   "dados": {
+    "titulo": "Antes de postar",
+    "cols": 1,
+    "w": 1150,
+    "check": true,
+    "itens": [
+     {
+      "ao": "preço",
+      "t": "Confira preço e promoção",
+      "sub": "o negócio é seu",
+      "em": 283
+     },
+     {
+      "ao": "endereço",
+      "t": "Endereço e horário",
+      "sub": "tudo certo para o cliente",
+      "em": 300
+     },
+     {
+      "ao": "animada",
+      "t": "Não gostou? É só pedir",
+      "sub": "\"deixa essa mais animada\"",
+      "em": 475
+     }
+    ]
+   },
+   "words": [
+    {
+     "w": "Agora,",
+     "s": 0,
+     "e": 0.64
+    },
+    {
+     "w": "a",
+     "s": 0.72,
+     "e": 0.8
+    },
+    {
+     "w": "dica",
+     "s": 0.96,
+     "e": 1.28
+    },
+    {
+     "w": "de",
+     "s": 1.36,
+     "e": 1.44
+    },
+    {
+     "w": "ouro:",
+     "s": 1.52,
+     "e": 2.24
+    },
+    {
+     "w": "leia",
+     "s": 2.32,
+     "e": 2.72
+    },
+    {
+     "w": "tudo",
+     "s": 2.96,
+     "e": 3.36
+    },
+    {
+     "w": "antes",
+     "s": 3.52,
+     "e": 3.68
+    },
+    {
+     "w": "de",
+     "s": 3.72,
+     "e": 3.76
+    },
+    {
+     "w": "postar.",
+     "s": 3.84,
+     "e": 4.56
+    },
+    {
+     "w": "O",
+     "s": 4.8,
+     "e": 4.88
+    },
+    {
+     "w": "Claude",
+     "s": 4.96,
+     "e": 5.2
+    },
+    {
+     "w": "escreve",
+     "s": 5.24,
+     "e": 5.6
+    },
+    {
+     "w": "rápido,",
+     "s": 5.72,
+     "e": 6.24
+    },
+    {
+     "w": "mas",
+     "s": 6.36,
+     "e": 6.48
+    },
+    {
+     "w": "quem",
+     "s": 6.56,
+     "e": 6.72
+    },
+    {
+     "w": "conhece",
+     "s": 6.8,
+     "e": 7.12
+    },
+    {
+     "w": "o",
+     "s": 7.16,
+     "e": 7.2
+    },
+    {
+     "w": "seu",
+     "s": 7.24,
+     "e": 7.36
+    },
+    {
+     "w": "negócio",
+     "s": 7.48,
+     "e": 7.92
+    },
+    {
+     "w": "é",
+     "s": 7.96,
+     "e": 8
+    },
+    {
+     "w": "você.",
+     "s": 8.04,
+     "e": 8.72
+    },
+    {
+     "w": "Confira",
+     "s": 8.96,
+     "e": 9.36
+    },
+    {
+     "w": "preço,",
+     "s": 9.44,
+     "e": 9.96
+    },
+    {
+     "w": "endereço,",
+     "s": 10,
+     "e": 10.8
+    },
+    {
+     "w": "horário",
+     "s": 10.88,
+     "e": 11.36
+    },
+    {
+     "w": "e",
+     "s": 11.44,
+     "e": 11.52
+    },
+    {
+     "w": "promoção.",
+     "s": 11.6,
+     "e": 12.36
+    },
+    {
+     "w": "E",
+     "s": 12.56,
+     "e": 12.6
+    },
+    {
+     "w": "se",
+     "s": 12.64,
+     "e": 12.72
+    },
+    {
+     "w": "não",
+     "s": 12.76,
+     "e": 12.84
+    },
+    {
+     "w": "gostou",
+     "s": 12.88,
+     "e": 13.12
+    },
+    {
+     "w": "de",
+     "s": 13.2,
+     "e": 13.253
+    },
+    {
+     "w": "uma",
+     "s": 13.307,
+     "e": 13.36
+    },
+    {
+     "w": "legenda,",
+     "s": 13.44,
+     "e": 14
+    },
+    {
+     "w": "é",
+     "s": 14.04,
+     "e": 14.08
+    },
+    {
+     "w": "só",
+     "s": 14.12,
+     "e": 14.24
+    },
+    {
+     "w": "pedir:",
+     "s": 14.36,
+     "e": 15.04
+    },
+    {
+     "w": "deixa",
+     "s": 15.08,
+     "e": 15.28
+    },
+    {
+     "w": "essa",
+     "s": 15.36,
+     "e": 15.6
+    },
+    {
+     "w": "mais",
+     "s": 15.64,
+     "e": 15.76
+    },
+    {
+     "w": "animada.",
+     "s": 15.84,
+     "e": 16.56
+    }
+   ],
+   "startFrame": 4289,
+   "endFrame": 4794
+  },
+  {
+   "id": "C10",
+   "tipo": "desktop-pedido",
+   "pose": "feliz",
+   "pantera": false,
+   "fala": "Passo três. Escolha um dos posts, por exemplo o do dia cinco, e peça: transforme em roteiro de Reels de vinte segundos, com o que falar e o que mostrar em cada cena.",
+   "dados": {
+    "pedido": "Transforme o post do dia 5 em um roteiro de Reels de 20 segundos, com o que falar e o que mostrar em cada cena.",
+    "a": {
+     "ao": "peça",
+     "em": 149
+    },
+    "fim": {
+     "ao": "cena",
+     "txt": "Cena 1 (0 a 5 s): mostre a unha lascada e fale: \"Sua esmaltação não dura? Pode ser um destes 3 erros.\" Cena 2 (5 a 15 s): mostre os 3 erros, um por vez. Cena 3 (15 a 20 s): \"Quer unhas que duram? Chama no WhatsApp.\"",
+     "em": 343
+    }
+   },
+   "words": [
+    {
+     "w": "Passo",
+     "s": 0,
+     "e": 0.32
+    },
+    {
+     "w": "três.",
+     "s": 0.4,
+     "e": 1.08
+    },
+    {
+     "w": "Escolha",
+     "s": 1.28,
+     "e": 1.76
+    },
+    {
+     "w": "um",
+     "s": 1.8,
+     "e": 1.84
+    },
+    {
+     "w": "dos",
+     "s": 1.92,
+     "e": 2.08
+    },
+    {
+     "w": "posts,",
+     "s": 2.16,
+     "e": 2.88
+    },
+    {
+     "w": "por",
+     "s": 2.96,
+     "e": 3.04
+    },
+    {
+     "w": "exemplo",
+     "s": 3.12,
+     "e": 3.52
+    },
+    {
+     "w": "o",
+     "s": 3.68,
+     "e": 3.76
+    },
+    {
+     "w": "do",
+     "s": 3.8,
+     "e": 3.84
+    },
+    {
+     "w": "dia",
+     "s": 3.92,
+     "e": 4.08
+    },
+    {
+     "w": "cinco,",
+     "s": 4.24,
+     "e": 4.8
+    },
+    {
+     "w": "e",
+     "s": 4.84,
+     "e": 4.88
+    },
+    {
+     "w": "peça:",
+     "s": 4.96,
+     "e": 5.44
+    },
+    {
+     "w": "transforme",
+     "s": 5.92,
+     "e": 6.48
+    },
+    {
+     "w": "em",
+     "s": 6.52,
+     "e": 6.56
+    },
+    {
+     "w": "roteiro",
+     "s": 6.72,
+     "e": 7.04
+    },
+    {
+     "w": "de",
+     "s": 7.08,
+     "e": 7.12
+    },
+    {
+     "w": "Reels",
+     "s": 7.2,
+     "e": 7.6
+    },
+    {
+     "w": "de",
+     "s": 7.64,
+     "e": 7.68
+    },
+    {
+     "w": "vinte",
+     "s": 7.84,
+     "e": 8
+    },
+    {
+     "w": "segundos,",
+     "s": 8.16,
+     "e": 8.84
+    },
+    {
+     "w": "com",
+     "s": 8.96,
+     "e": 9.04
+    },
+    {
+     "w": "o",
+     "s": 9.12,
+     "e": 9.16
+    },
+    {
+     "w": "que",
+     "s": 9.2,
+     "e": 9.28
+    },
+    {
+     "w": "falar",
+     "s": 9.36,
+     "e": 9.84
+    },
+    {
+     "w": "e",
+     "s": 9.92,
+     "e": 10
+    },
+    {
+     "w": "o",
+     "s": 10.04,
+     "e": 10.08
+    },
+    {
+     "w": "que",
+     "s": 10.16,
+     "e": 10.24
+    },
+    {
+     "w": "mostrar",
+     "s": 10.32,
+     "e": 10.8
+    },
+    {
+     "w": "em",
+     "s": 10.88,
+     "e": 11.04
+    },
+    {
+     "w": "cada",
+     "s": 11.12,
+     "e": 11.28
+    },
+    {
+     "w": "cena.",
+     "s": 11.44,
+     "e": 12
+    }
+   ],
+   "startFrame": 4794,
+   "endFrame": 5162
+  },
+  {
+   "id": "C15",
+   "tipo": "cartoes",
+   "pose": "apontando",
+   "fala": "Uma dica pra ficar ainda melhor: conte o objetivo do mês, por exemplo, encher a agenda de fevereiro. Avise as datas especiais do seu negócio, como um feriado ou uma promoção. E peça mais de uma versão da legenda, pra você escolher a que mais combina com você.",
+   "dados": {
+    "titulo": "Peça melhor, receba melhor",
+    "cols": 1,
+    "w": 1150,
+    "numerar": true,
+    "itens": [
+     {
+      "ao": "objetivo",
+      "t": "Diga o objetivo do mês",
+      "sub": "ex.: encher a agenda de fevereiro",
+      "cor": "violeta",
+      "em": 90
+     },
+     {
+      "ao": "datas",
+      "t": "Avise as datas especiais",
+      "sub": "feriado ou promoção",
+      "cor": "ciano",
+      "em": 230
+     },
+     {
+      "ao": "versão",
+      "t": "Peça mais de uma versão",
+      "sub": "da legenda, para escolher",
+      "cor": "ouro",
+      "em": 388
+     }
+    ]
+   },
+   "words": [
+    {
+     "w": "Uma",
+     "s": 0,
+     "e": 0.16
+    },
+    {
+     "w": "dica",
+     "s": 0.24,
+     "e": 0.48
+    },
+    {
+     "w": "pra",
+     "s": 0.52,
+     "e": 0.56
+    },
+    {
+     "w": "ficar",
+     "s": 0.64,
+     "e": 1.04
+    },
+    {
+     "w": "ainda",
+     "s": 1.24,
+     "e": 1.52
+    },
+    {
+     "w": "melhor:",
+     "s": 1.6,
+     "e": 2.4
+    },
+    {
+     "w": "conte",
+     "s": 2.48,
+     "e": 2.72
+    },
+    {
+     "w": "o",
+     "s": 2.76,
+     "e": 2.8
+    },
+    {
+     "w": "objetivo",
+     "s": 3,
+     "e": 3.36
+    },
+    {
+     "w": "do",
+     "s": 3.4,
+     "e": 3.44
+    },
+    {
+     "w": "mês,",
+     "s": 3.52,
+     "e": 4
+    },
+    {
+     "w": "por",
+     "s": 4.08,
+     "e": 4.16
+    },
+    {
+     "w": "exemplo,",
+     "s": 4.24,
+     "e": 4.88
+    },
+    {
+     "w": "encher",
+     "s": 5,
+     "e": 5.36
+    },
+    {
+     "w": "a",
+     "s": 5.4,
+     "e": 5.44
+    },
+    {
+     "w": "agenda",
+     "s": 5.64,
+     "e": 5.84
+    },
+    {
+     "w": "de",
+     "s": 5.88,
+     "e": 5.92
+    },
+    {
+     "w": "fevereiro.",
+     "s": 6,
+     "e": 7.04
+    },
+    {
+     "w": "Avise",
+     "s": 7.12,
+     "e": 7.36
+    },
+    {
+     "w": "as",
+     "s": 7.44,
+     "e": 7.52
+    },
+    {
+     "w": "datas",
+     "s": 7.68,
+     "e": 7.84
+    },
+    {
+     "w": "especiais",
+     "s": 7.92,
+     "e": 8.48
+    },
+    {
+     "w": "do",
+     "s": 8.52,
+     "e": 8.56
+    },
+    {
+     "w": "seu",
+     "s": 8.6,
+     "e": 8.72
+    },
+    {
+     "w": "negócio,",
+     "s": 8.88,
+     "e": 9.36
+    },
+    {
+     "w": "como",
+     "s": 9.48,
+     "e": 9.6
+    },
+    {
+     "w": "um",
+     "s": 9.68,
+     "e": 9.76
+    },
+    {
+     "w": "feriado",
+     "s": 9.84,
+     "e": 10.48
+    },
+    {
+     "w": "ou",
+     "s": 10.56,
+     "e": 10.64
+    },
+    {
+     "w": "uma",
+     "s": 10.72,
+     "e": 10.8
+    },
+    {
+     "w": "promoção.",
+     "s": 10.96,
+     "e": 11.84
+    },
+    {
+     "w": "E",
+     "s": 11.92,
+     "e": 12
+    },
+    {
+     "w": "peça",
+     "s": 12.04,
+     "e": 12.32
+    },
+    {
+     "w": "mais",
+     "s": 12.4,
+     "e": 12.56
+    },
+    {
+     "w": "de",
+     "s": 12.64,
+     "e": 12.68
+    },
+    {
+     "w": "uma",
+     "s": 12.72,
+     "e": 12.8
+    },
+    {
+     "w": "versão",
+     "s": 12.92,
+     "e": 13.12
+    },
+    {
+     "w": "da",
+     "s": 13.2,
+     "e": 13.28
+    },
+    {
+     "w": "legenda,",
+     "s": 13.4,
+     "e": 13.92
+    },
+    {
+     "w": "pra",
+     "s": 13.96,
+     "e": 14
+    },
+    {
+     "w": "você",
+     "s": 14.08,
+     "e": 14.24
+    },
+    {
+     "w": "escolher",
+     "s": 14.32,
+     "e": 14.64
+    },
+    {
+     "w": "a",
+     "s": 14.68,
+     "e": 14.72
+    },
+    {
+     "w": "que",
+     "s": 14.84,
+     "e": 14.96
+    },
+    {
+     "w": "mais",
+     "s": 15,
+     "e": 15.2
+    },
+    {
+     "w": "combina",
+     "s": 15.32,
+     "e": 15.6
+    },
+    {
+     "w": "com",
+     "s": 15.64,
+     "e": 15.68
+    },
+    {
+     "w": "você.",
+     "s": 15.76,
+     "e": 16.32
+    }
+   ],
+   "startFrame": 5162,
+   "endFrame": 5660
+  },
+  {
+   "id": "C11",
+   "tipo": "cartoes",
+   "pose": "feliz",
+   "fala": "E não para nos posts. Com o mesmo jeito de pedir, você cria a biografia do perfil, respostas prontas pras perguntas dos clientes, ideias de promoção e o texto de um anúncio. Você pede em português, e o Claude escreve.",
+   "dados": {
+    "bg": "pexels/manicure-1.mp4",
+    "titulo": "Do mesmo jeito, você cria",
+    "cols": 2,
+    "w": 760,
+    "itens": [
+     {
+      "ao": "biografia",
+      "t": "Biografia do perfil",
+      "sub": "curta e clara",
+      "cor": "ouro",
+      "em": 116
+     },
+     {
+      "ao": "respostas",
+      "t": "Respostas prontas",
+      "sub": "para o WhatsApp",
+      "cor": "ciano",
+      "em": 156
+     },
+     {
+      "ao": "promoção",
+      "t": "Ideias de promoção",
+      "sub": "para a semana",
+      "cor": "verde",
+      "em": 259
+     },
+     {
+      "ao": "anúncio",
+      "t": "Texto de anúncio",
+      "sub": "do seu serviço",
+      "cor": "violeta",
+      "em": 305
+     }
+    ],
+    "bgDur": 11
+   },
+   "words": [
+    {
+     "w": "E",
+     "s": 0,
+     "e": 0.16
+    },
+    {
+     "w": "não",
+     "s": 0.213,
+     "e": 0.32
+    },
+    {
+     "w": "para",
+     "s": 0.4,
+     "e": 0.64
+    },
+    {
+     "w": "nos",
+     "s": 0.76,
+     "e": 0.88
+    },
+    {
+     "w": "posts.",
+     "s": 1.16,
+     "e": 1.6
+    },
+    {
+     "w": "Com",
+     "s": 1.76,
+     "e": 1.84
+    },
+    {
+     "w": "o",
+     "s": 1.88,
+     "e": 1.92
+    },
+    {
+     "w": "mesmo",
+     "s": 2,
+     "e": 2.32
+    },
+    {
+     "w": "jeito",
+     "s": 2.36,
+     "e": 2.56
+    },
+    {
+     "w": "de",
+     "s": 2.64,
+     "e": 2.72
+    },
+    {
+     "w": "pedir,",
+     "s": 2.84,
+     "e": 3.28
+    },
+    {
+     "w": "você",
+     "s": 3.32,
+     "e": 3.6
+    },
+    {
+     "w": "cria",
+     "s": 3.68,
+     "e": 3.787
+    },
+    {
+     "w": "a",
+     "s": 3.813,
+     "e": 3.84
+    },
+    {
+     "w": "biografia",
+     "s": 3.88,
+     "e": 4.4
+    },
+    {
+     "w": "do",
+     "s": 4.44,
+     "e": 4.48
+    },
+    {
+     "w": "perfil,",
+     "s": 4.76,
+     "e": 5.12
+    },
+    {
+     "w": "respostas",
+     "s": 5.2,
+     "e": 5.84
+    },
+    {
+     "w": "prontas",
+     "s": 5.92,
+     "e": 6.32
+    },
+    {
+     "w": "pras",
+     "s": 6.4,
+     "e": 6.48
+    },
+    {
+     "w": "perguntas",
+     "s": 6.56,
+     "e": 6.96
+    },
+    {
+     "w": "dos",
+     "s": 7.04,
+     "e": 7.12
+    },
+    {
+     "w": "clientes,",
+     "s": 7.2,
+     "e": 8
+    },
+    {
+     "w": "ideias",
+     "s": 8.08,
+     "e": 8.48
+    },
+    {
+     "w": "de",
+     "s": 8.52,
+     "e": 8.56
+    },
+    {
+     "w": "promoção",
+     "s": 8.64,
+     "e": 9.2
+    },
+    {
+     "w": "e",
+     "s": 9.36,
+     "e": 9.44
+    },
+    {
+     "w": "o",
+     "s": 9.493,
+     "e": 9.547
+    },
+    {
+     "w": "texto",
+     "s": 9.6,
+     "e": 9.92
+    },
+    {
+     "w": "de",
+     "s": 9.96,
+     "e": 10
+    },
+    {
+     "w": "um",
+     "s": 10.04,
+     "e": 10.08
+    },
+    {
+     "w": "anúncio.",
+     "s": 10.16,
+     "e": 10.96
+    },
+    {
+     "w": "Você",
+     "s": 11.08,
+     "e": 11.2
+    },
+    {
+     "w": "pede",
+     "s": 11.28,
+     "e": 11.44
+    },
+    {
+     "w": "em",
+     "s": 11.48,
+     "e": 11.52
+    },
+    {
+     "w": "português,",
+     "s": 11.64,
+     "e": 12.32
+    },
+    {
+     "w": "e",
+     "s": 12.36,
+     "e": 12.4
+    },
+    {
+     "w": "o",
+     "s": 12.44,
+     "e": 12.48
+    },
+    {
+     "w": "Claude",
+     "s": 12.56,
+     "e": 12.88
+    },
+    {
+     "w": "escreve.",
+     "s": 12.96,
+     "e": 13.68
+    }
+   ],
+   "startFrame": 5660,
+   "endFrame": 6079
+  },
+  {
+   "id": "C12",
+   "tipo": "cartoes",
+   "pose": "pensando",
+   "pantera": false,
+   "fala": "Dois cuidados rápidos. Criar arquivos gasta mais do seu limite de uso do que uma conversa normal, então peça o mês todo de uma vez, bem explicado. E nunca poste sem ler: nome, preço, horário e promoção são com você.",
+   "dados": {
+    "titulo": "Dois cuidados",
+    "cols": 1,
+    "w": 1150,
+    "numerar": true,
+    "itens": [
+     {
+      "ao": "limite",
+      "t": "Gasta mais do seu limite",
+      "sub": "peça o mês todo de uma vez",
+      "cor": "ouro",
+      "em": 113
+     },
+     {
+      "ao": "ler",
+      "t": "Leia antes de postar",
+      "sub": "nome, preço, horário e promoção",
+      "cor": "ciano",
+      "em": 342
+     }
+    ]
+   },
+   "words": [
+    {
+     "w": "Dois",
+     "s": 0,
+     "e": 0.24
+    },
+    {
+     "w": "cuidados",
+     "s": 0.32,
+     "e": 0.72
+    },
+    {
+     "w": "rápidos.",
+     "s": 0.8,
+     "e": 1.56
+    },
+    {
+     "w": "Criar",
+     "s": 1.76,
+     "e": 2
+    },
+    {
+     "w": "arquivos",
+     "s": 2.08,
+     "e": 2.64
+    },
+    {
+     "w": "gasta",
+     "s": 2.72,
+     "e": 3.04
+    },
+    {
+     "w": "mais",
+     "s": 3.12,
+     "e": 3.36
+    },
+    {
+     "w": "do",
+     "s": 3.44,
+     "e": 3.52
+    },
+    {
+     "w": "seu",
+     "s": 3.56,
+     "e": 3.68
+    },
+    {
+     "w": "limite",
+     "s": 3.76,
+     "e": 4
+    },
+    {
+     "w": "de",
+     "s": 4.08,
+     "e": 4.16
+    },
+    {
+     "w": "uso",
+     "s": 4.24,
+     "e": 4.48
+    },
+    {
+     "w": "do",
+     "s": 4.52,
+     "e": 4.56
+    },
+    {
+     "w": "que",
+     "s": 4.64,
+     "e": 4.68
+    },
+    {
+     "w": "uma",
+     "s": 4.72,
+     "e": 4.8
+    },
+    {
+     "w": "conversa",
+     "s": 4.88,
+     "e": 5.28
+    },
+    {
+     "w": "normal,",
+     "s": 5.36,
+     "e": 6.08
+    },
+    {
+     "w": "então",
+     "s": 6.2,
+     "e": 6.48
+    },
+    {
+     "w": "peça",
+     "s": 6.72,
+     "e": 6.96
+    },
+    {
+     "w": "o",
+     "s": 7.04,
+     "e": 7.12
+    },
+    {
+     "w": "mês",
+     "s": 7.16,
+     "e": 7.44
+    },
+    {
+     "w": "todo",
+     "s": 7.52,
+     "e": 7.76
+    },
+    {
+     "w": "de",
+     "s": 7.8,
+     "e": 7.84
+    },
+    {
+     "w": "uma",
+     "s": 7.92,
+     "e": 8
+    },
+    {
+     "w": "vez,",
+     "s": 8.08,
+     "e": 8.64
+    },
+    {
+     "w": "bem",
+     "s": 8.68,
+     "e": 8.8
+    },
+    {
+     "w": "explicado.",
+     "s": 8.88,
+     "e": 9.52
+    },
+    {
+     "w": "E",
+     "s": 10,
+     "e": 10.08
+    },
+    {
+     "w": "nunca",
+     "s": 10.24,
+     "e": 10.56
+    },
+    {
+     "w": "poste",
+     "s": 10.72,
+     "e": 11.04
+    },
+    {
+     "w": "sem",
+     "s": 11.12,
+     "e": 11.28
+    },
+    {
+     "w": "ler:",
+     "s": 11.4,
+     "e": 11.92
+    },
+    {
+     "w": "nome,",
+     "s": 12.12,
+     "e": 12.56
+    },
+    {
+     "w": "preço,",
+     "s": 12.64,
+     "e": 13.2
+    },
+    {
+     "w": "horário",
+     "s": 13.28,
+     "e": 13.68
+    },
+    {
+     "w": "e",
+     "s": 13.76,
+     "e": 13.84
+    },
+    {
+     "w": "promoção",
+     "s": 13.92,
+     "e": 14.48
+    },
+    {
+     "w": "são",
+     "s": 14.72,
+     "e": 14.88
+    },
+    {
+     "w": "com",
+     "s": 14.96,
+     "e": 15.04
+    },
+    {
+     "w": "você.",
+     "s": 15.08,
+     "e": 15.68
+    }
+   ],
+   "startFrame": 6079,
+   "endFrame": 6557
+  },
+  {
+   "id": "C13",
+   "tipo": "cartoes",
+   "pose": "comemorando",
+   "pantera": false,
+   "fala": "Resumindo: crie um projeto com o jeito do seu negócio, peça o calendário do mês numa planilha, leia e ajuste, e transforme os melhores posts em vídeo curto. O link da página oficial está na descrição.",
+   "dados": {
+    "titulo": "Resumo",
+    "cols": 2,
+    "w": 760,
+    "check": true,
+    "itens": [
+     {
+      "ao": "projeto",
+      "t": "Crie um projeto",
+      "sub": "com o jeito do seu negócio",
+      "em": 47
+     },
+     {
+      "ao": "calendário",
+      "t": "Peça o calendário",
+      "sub": "do mês, numa planilha",
+      "em": 131
+     },
+     {
+      "ao": "leia",
+      "t": "Leia e ajuste",
+      "sub": "o negócio é seu",
+      "em": 187
+     },
+     {
+      "ao": "vídeo",
+      "t": "Vire vídeo curto",
+      "sub": "os melhores posts",
+      "em": 290
+     }
+    ],
+    "pilula": {
+     "ao": "descrição",
+     "txt": "Link oficial na descrição",
+     "cor": "ouro",
+     "em": 372
+    }
+   },
+   "words": [
+    {
+     "w": "Resumindo:",
+     "s": 0,
+     "e": 0.72
+    },
+    {
+     "w": "crie",
+     "s": 1.12,
+     "e": 1.32
+    },
+    {
+     "w": "um",
+     "s": 1.36,
+     "e": 1.44
+    },
+    {
+     "w": "projeto",
+     "s": 1.56,
+     "e": 2
+    },
+    {
+     "w": "com",
+     "s": 2.08,
+     "e": 2.16
+    },
+    {
+     "w": "o",
+     "s": 2.2,
+     "e": 2.24
+    },
+    {
+     "w": "jeito",
+     "s": 2.32,
+     "e": 2.64
+    },
+    {
+     "w": "do",
+     "s": 2.68,
+     "e": 2.72
+    },
+    {
+     "w": "seu",
+     "s": 2.88,
+     "e": 3.04
+    },
+    {
+     "w": "negócio,",
+     "s": 3.16,
+     "e": 3.92
+    },
+    {
+     "w": "peça",
+     "s": 4,
+     "e": 4.24
+    },
+    {
+     "w": "o",
+     "s": 4.28,
+     "e": 4.32
+    },
+    {
+     "w": "calendário",
+     "s": 4.36,
+     "e": 4.72
+    },
+    {
+     "w": "do",
+     "s": 4.8,
+     "e": 4.84
+    },
+    {
+     "w": "mês",
+     "s": 4.88,
+     "e": 5.12
+    },
+    {
+     "w": "numa",
+     "s": 5.16,
+     "e": 5.28
+    },
+    {
+     "w": "planilha,",
+     "s": 5.36,
+     "e": 6.16
+    },
+    {
+     "w": "leia",
+     "s": 6.24,
+     "e": 6.64
+    },
+    {
+     "w": "e",
+     "s": 6.72,
+     "e": 6.8
+    },
+    {
+     "w": "ajuste,",
+     "s": 6.92,
+     "e": 7.68
+    },
+    {
+     "w": "e",
+     "s": 7.72,
+     "e": 7.76
+    },
+    {
+     "w": "transforme",
+     "s": 7.84,
+     "e": 8.347
+    },
+    {
+     "w": "os",
+     "s": 8.373,
+     "e": 8.4
+    },
+    {
+     "w": "melhores",
+     "s": 8.48,
+     "e": 8.96
+    },
+    {
+     "w": "posts",
+     "s": 9.04,
+     "e": 9.44
+    },
+    {
+     "w": "em",
+     "s": 9.52,
+     "e": 9.6
+    },
+    {
+     "w": "vídeo",
+     "s": 9.68,
+     "e": 9.84
+    },
+    {
+     "w": "curto.",
+     "s": 9.92,
+     "e": 10.72
+    },
+    {
+     "w": "O",
+     "s": 10.76,
+     "e": 10.8
+    },
+    {
+     "w": "link",
+     "s": 10.92,
+     "e": 11.04
+    },
+    {
+     "w": "da",
+     "s": 11.12,
+     "e": 11.2
+    },
+    {
+     "w": "página",
+     "s": 11.28,
+     "e": 11.44
+    },
+    {
+     "w": "oficial",
+     "s": 11.52,
+     "e": 12
+    },
+    {
+     "w": "está",
+     "s": 12.08,
+     "e": 12.24
+    },
+    {
+     "w": "na",
+     "s": 12.28,
+     "e": 12.32
+    },
+    {
+     "w": "descrição.",
+     "s": 12.4,
+     "e": 13.12
+    }
+   ],
+   "startFrame": 6557,
+   "endFrame": 6959
+  },
+  {
+   "id": "C14",
+   "tipo": "cta-proximo",
+   "pose": "apontando",
+   "fala": "E se você quer mais jeitos de colocar a inteligência artificial pra trabalhar no seu negócio, o próximo vídeo está aqui do lado. Clica nele agora!",
+   "dados": {
+    "bg": "pexels/comemora-1.mp4",
+    "titulo": "Próximo passo",
+    "seta": {
+     "ao": "próximo",
+     "em": 156
+    },
+    "clique": {
+     "ao": "Clica",
+     "em": 215
+    },
+    "bgDur": 11
+   },
+   "words": [
+    {
+     "w": "E",
+     "s": 0,
+     "e": 0.08
+    },
+    {
+     "w": "se",
+     "s": 0.12,
+     "e": 0.16
+    },
+    {
+     "w": "você",
+     "s": 0.24,
+     "e": 0.48
+    },
+    {
+     "w": "quer",
+     "s": 0.6,
+     "e": 0.72
+    },
+    {
+     "w": "mais",
+     "s": 0.8,
+     "e": 1.04
+    },
+    {
+     "w": "jeitos",
+     "s": 1.12,
+     "e": 1.44
+    },
+    {
+     "w": "de",
+     "s": 1.48,
+     "e": 1.52
+    },
+    {
+     "w": "colocar",
+     "s": 1.6,
+     "e": 1.92
+    },
+    {
+     "w": "a",
+     "s": 1.947,
+     "e": 1.973
+    },
+    {
+     "w": "inteligência",
+     "s": 2,
+     "e": 2.56
+    },
+    {
+     "w": "artificial",
+     "s": 2.64,
+     "e": 3.2
+    },
+    {
+     "w": "pra",
+     "s": 3.28,
+     "e": 3.36
+    },
+    {
+     "w": "trabalhar",
+     "s": 3.4,
+     "e": 3.84
+    },
+    {
+     "w": "no",
+     "s": 3.92,
+     "e": 4
+    },
+    {
+     "w": "seu",
+     "s": 4.04,
+     "e": 4.16
+    },
+    {
+     "w": "negócio,",
+     "s": 4.28,
+     "e": 4.96
+    },
+    {
+     "w": "o",
+     "s": 5.04,
+     "e": 5.12
+    },
+    {
+     "w": "próximo",
+     "s": 5.2,
+     "e": 5.6
+    },
+    {
+     "w": "vídeo",
+     "s": 5.68,
+     "e": 5.92
+    },
+    {
+     "w": "está",
+     "s": 6,
+     "e": 6.16
+    },
+    {
+     "w": "aqui",
+     "s": 6.24,
+     "e": 6.4
+    },
+    {
+     "w": "do",
+     "s": 6.44,
+     "e": 6.48
+    },
+    {
+     "w": "lado.",
+     "s": 6.56,
+     "e": 7.12
+    },
+    {
+     "w": "Clica",
+     "s": 7.16,
+     "e": 7.36
+    },
+    {
+     "w": "nele",
+     "s": 7.44,
+     "e": 7.56
+    },
+    {
+     "w": "agora!",
+     "s": 7.6,
+     "e": 8.32
+    }
+   ],
+   "startFrame": 6959,
+   "endFrame": 7386
+  }
+ ],
+ "cortes": [
+  {
+   "id": "K001",
+   "cena": "C02",
+   "tipo": "foto",
+   "src": "pexels/celular-1.jpg",
+   "from": 1,
+   "startFrame": 691,
+   "endFrame": 742,
+   "manual": true
+  },
+  {
+   "id": "K002",
+   "cena": "C02",
+   "tipo": "video",
+   "src": "pexels/noite-1.mp4",
+   "from": 1,
+   "startFrame": 745,
+   "endFrame": 799,
+   "manual": true
+  },
+  {
+   "id": "K003",
+   "cena": "C04",
+   "tipo": "foto",
+   "src": "pexels/celular-2.jpg",
+   "from": 1,
+   "startFrame": 1778,
+   "endFrame": 1829,
+   "manual": true
+  },
+  {
+   "id": "K004",
+   "cena": "C11",
+   "tipo": "foto",
+   "src": "pexels/unhas-1.jpg",
+   "from": 1,
+   "startFrame": 5773,
+   "endFrame": 5824,
+   "manual": true
+  },
+  {
+   "id": "K005",
+   "cena": "C11",
+   "tipo": "video",
+   "src": "pexels/salao-2.mp4",
+   "from": 1,
+   "startFrame": 5916,
+   "endFrame": 5970,
+   "manual": true
+  },
+  {
+   "id": "K006",
+   "cena": "C14",
+   "tipo": "video",
+   "src": "pexels/loja-2.mp4",
+   "from": 1,
+   "startFrame": 6990,
+   "endFrame": 7044,
+   "manual": true
+  }
+ ],
+ "words": [
+  {
+   "w": "Trinta",
+   "start": 0.5,
+   "end": 0.82
+  },
+  {
+   "w": "posts",
+   "start": 0.9,
+   "end": 1.3
+  },
+  {
+   "w": "pro",
+   "start": 1.38,
+   "end": 1.46
+  },
+  {
+   "w": "Instagram,",
+   "start": 1.74,
+   "end": 2.18
+  },
+  {
+   "w": "cada",
+   "start": 2.22,
+   "end": 2.42
+  },
+  {
+   "w": "um",
+   "start": 2.5,
+   "end": 2.58
+  },
+  {
+   "w": "com",
+   "start": 2.66,
+   "end": 2.74
+  },
+  {
+   "w": "ideia,",
+   "start": 2.82,
+   "end": 3.38
+  },
+  {
+   "w": "legenda",
+   "start": 3.46,
+   "end": 4.02
+  },
+  {
+   "w": "e",
+   "start": 4.06,
+   "end": 4.1
+  },
+  {
+   "w": "hashtags,",
+   "start": 4.46,
+   "end": 4.98
+  },
+  {
+   "w": "saíram",
+   "start": 5.06,
+   "end": 5.38
+  },
+  {
+   "w": "de",
+   "start": 5.46,
+   "end": 5.5
+  },
+  {
+   "w": "um",
+   "start": 5.54,
+   "end": 5.62
+  },
+  {
+   "w": "único",
+   "start": 5.7,
+   "end": 5.94
+  },
+  {
+   "w": "pedido",
+   "start": 6.02,
+   "end": 6.34
+  },
+  {
+   "w": "em",
+   "start": 6.38,
+   "end": 6.42
+  },
+  {
+   "w": "português.",
+   "start": 6.5,
+   "end": 7.14
+  },
+  {
+   "w": "Eu",
+   "start": 7.54,
+   "end": 7.62
+  },
+  {
+   "w": "não",
+   "start": 7.647,
+   "end": 7.7
+  },
+  {
+   "w": "escrevi",
+   "start": 7.78,
+   "end": 8.18
+  },
+  {
+   "w": "uma",
+   "start": 8.26,
+   "end": 8.42
+  },
+  {
+   "w": "legenda,",
+   "start": 8.5,
+   "end": 9.22
+  },
+  {
+   "w": "não",
+   "start": 9.26,
+   "end": 9.38
+  },
+  {
+   "w": "abri",
+   "start": 9.46,
+   "end": 9.62
+  },
+  {
+   "w": "nenhum",
+   "start": 9.7,
+   "end": 10.02
+  },
+  {
+   "w": "programa,",
+   "start": 10.1,
+   "end": 10.74
+  },
+  {
+   "w": "e",
+   "start": 10.78,
+   "end": 10.82
+  },
+  {
+   "w": "não",
+   "start": 10.86,
+   "end": 10.94
+  },
+  {
+   "w": "paguei",
+   "start": 10.98,
+   "end": 11.3
+  },
+  {
+   "w": "nada.",
+   "start": 11.38,
+   "end": 11.86
+  },
+  {
+   "w": "Já",
+   "start": 12.18,
+   "end": 12.3
+  },
+  {
+   "w": "vem",
+   "start": 12.34,
+   "end": 12.42
+  },
+  {
+   "w": "numa",
+   "start": 12.5,
+   "end": 12.66
+  },
+  {
+   "w": "planilha,",
+   "start": 12.78,
+   "end": 13.3
+  },
+  {
+   "w": "pronta",
+   "start": 13.38,
+   "end": 13.62
+  },
+  {
+   "w": "pra",
+   "start": 13.7,
+   "end": 13.78
+  },
+  {
+   "w": "copiar",
+   "start": 13.9,
+   "end": 14.18
+  },
+  {
+   "w": "e",
+   "start": 14.22,
+   "end": 14.26
+  },
+  {
+   "w": "postar.",
+   "start": 14.34,
+   "end": 14.82
+  },
+  {
+   "w": "E",
+   "start": 15.22,
+   "end": 15.26
+  },
+  {
+   "w": "no",
+   "start": 15.3,
+   "end": 15.38
+  },
+  {
+   "w": "final,",
+   "start": 15.54,
+   "end": 15.94
+  },
+  {
+   "w": "você",
+   "start": 16.02,
+   "end": 16.18
+  },
+  {
+   "w": "vê",
+   "start": 16.3,
+   "end": 16.42
+  },
+  {
+   "w": "como",
+   "start": 16.54,
+   "end": 16.66
+  },
+  {
+   "w": "fazer",
+   "start": 16.74,
+   "end": 16.98
+  },
+  {
+   "w": "o",
+   "start": 17.02,
+   "end": 17.06
+  },
+  {
+   "w": "Claude",
+   "start": 17.14,
+   "end": 17.46
+  },
+  {
+   "w": "escrever",
+   "start": 17.5,
+   "end": 17.86
+  },
+  {
+   "w": "do",
+   "start": 17.94,
+   "end": 18.02
+  },
+  {
+   "w": "seu",
+   "start": 18.1,
+   "end": 18.26
+  },
+  {
+   "w": "jeito.",
+   "start": 18.34,
+   "end": 18.98
+  },
+  {
+   "w": "Se",
+   "start": 19.25,
+   "end": 19.41
+  },
+  {
+   "w": "você",
+   "start": 19.49,
+   "end": 19.65
+  },
+  {
+   "w": "tem",
+   "start": 19.73,
+   "end": 19.81
+  },
+  {
+   "w": "um",
+   "start": 19.85,
+   "end": 19.89
+  },
+  {
+   "w": "negócio,",
+   "start": 20.05,
+   "end": 20.69
+  },
+  {
+   "w": "você",
+   "start": 20.73,
+   "end": 20.93
+  },
+  {
+   "w": "conhece",
+   "start": 21.01,
+   "end": 21.41
+  },
+  {
+   "w": "essa",
+   "start": 21.49,
+   "end": 21.57
+  },
+  {
+   "w": "cena.",
+   "start": 21.65,
+   "end": 22.45
+  },
+  {
+   "w": "Abre",
+   "start": 22.53,
+   "end": 22.69
+  },
+  {
+   "w": "o",
+   "start": 22.83,
+   "end": 22.97
+  },
+  {
+   "w": "Instagram,",
+   "start": 23.11,
+   "end": 23.49
+  },
+  {
+   "w": "olha",
+   "start": 23.57,
+   "end": 23.73
+  },
+  {
+   "w": "pra",
+   "start": 23.81,
+   "end": 23.89
+  },
+  {
+   "w": "tela",
+   "start": 23.97,
+   "end": 24.13
+  },
+  {
+   "w": "em",
+   "start": 24.17,
+   "end": 24.21
+  },
+  {
+   "w": "branco",
+   "start": 24.29,
+   "end": 24.61
+  },
+  {
+   "w": "e",
+   "start": 24.69,
+   "end": 24.77
+  },
+  {
+   "w": "pensa:",
+   "start": 24.903,
+   "end": 25.57
+  },
+  {
+   "w": "o",
+   "start": 25.65,
+   "end": 25.73
+  },
+  {
+   "w": "que",
+   "start": 25.77,
+   "end": 25.81
+  },
+  {
+   "w": "eu",
+   "start": 25.93,
+   "end": 26.05
+  },
+  {
+   "w": "posto",
+   "start": 26.21,
+   "end": 26.45
+  },
+  {
+   "w": "hoje?",
+   "start": 26.53,
+   "end": 27.25
+  },
+  {
+   "w": "Aí",
+   "start": 27.33,
+   "end": 27.49
+  },
+  {
+   "w": "passa",
+   "start": 27.57,
+   "end": 27.73
+  },
+  {
+   "w": "uma",
+   "start": 27.85,
+   "end": 27.97
+  },
+  {
+   "w": "semana",
+   "start": 28.05,
+   "end": 28.45
+  },
+  {
+   "w": "sem",
+   "start": 28.53,
+   "end": 28.61
+  },
+  {
+   "w": "postar",
+   "start": 28.73,
+   "end": 29.01
+  },
+  {
+   "w": "nada,",
+   "start": 29.05,
+   "end": 29.57
+  },
+  {
+   "w": "ou",
+   "start": 29.69,
+   "end": 29.81
+  },
+  {
+   "w": "sai",
+   "start": 29.89,
+   "end": 29.97
+  },
+  {
+   "w": "uma",
+   "start": 30.05,
+   "end": 30.21
+  },
+  {
+   "w": "foto",
+   "start": 30.37,
+   "end": 30.53
+  },
+  {
+   "w": "solta,",
+   "start": 30.69,
+   "end": 31.09
+  },
+  {
+   "w": "sem",
+   "start": 31.17,
+   "end": 31.25
+  },
+  {
+   "w": "legenda.",
+   "start": 31.33,
+   "end": 32.29
+  },
+  {
+   "w": "Hoje",
+   "start": 32.37,
+   "end": 32.69
+  },
+  {
+   "w": "o",
+   "start": 32.77,
+   "end": 32.85
+  },
+  {
+   "w": "Claude",
+   "start": 32.93,
+   "end": 33.25
+  },
+  {
+   "w": "resolve",
+   "start": 33.49,
+   "end": 33.73
+  },
+  {
+   "w": "isso",
+   "start": 33.81,
+   "end": 33.97
+  },
+  {
+   "w": "pra",
+   "start": 34.05,
+   "end": 34.13
+  },
+  {
+   "w": "você,",
+   "start": 34.17,
+   "end": 34.69
+  },
+  {
+   "w": "com",
+   "start": 34.73,
+   "end": 34.77
+  },
+  {
+   "w": "o",
+   "start": 34.85,
+   "end": 34.93
+  },
+  {
+   "w": "mês",
+   "start": 34.97,
+   "end": 35.25
+  },
+  {
+   "w": "inteiro",
+   "start": 35.45,
+   "end": 35.81
+  },
+  {
+   "w": "de",
+   "start": 35.85,
+   "end": 35.89
+  },
+  {
+   "w": "uma",
+   "start": 35.97,
+   "end": 36.05
+  },
+  {
+   "w": "vez.",
+   "start": 36.13,
+   "end": 36.69
+  },
+  {
+   "w": "E",
+   "start": 36.96,
+   "end": 37.12
+  },
+  {
+   "w": "isso",
+   "start": 37.24,
+   "end": 37.44
+  },
+  {
+   "w": "é",
+   "start": 37.52,
+   "end": 37.56
+  },
+  {
+   "w": "oficial.",
+   "start": 37.6,
+   "end": 38.48
+  },
+  {
+   "w": "Na",
+   "start": 38.64,
+   "end": 38.72
+  },
+  {
+   "w": "central",
+   "start": 38.8,
+   "end": 39.12
+  },
+  {
+   "w": "de",
+   "start": 39.16,
+   "end": 39.2
+  },
+  {
+   "w": "ajuda",
+   "start": 39.28,
+   "end": 39.52
+  },
+  {
+   "w": "da",
+   "start": 39.6,
+   "end": 39.68
+  },
+  {
+   "w": "Anthropic,",
+   "start": 39.76,
+   "end": 40.4
+  },
+  {
+   "w": "a",
+   "start": 40.44,
+   "end": 40.48
+  },
+  {
+   "w": "empresa",
+   "start": 40.68,
+   "end": 40.88
+  },
+  {
+   "w": "que",
+   "start": 40.96,
+   "end": 41.04
+  },
+  {
+   "w": "faz",
+   "start": 41.12,
+   "end": 41.36
+  },
+  {
+   "w": "o",
+   "start": 41.4,
+   "end": 41.44
+  },
+  {
+   "w": "Claude,",
+   "start": 41.52,
+   "end": 42.16
+  },
+  {
+   "w": "está",
+   "start": 42.24,
+   "end": 42.4
+  },
+  {
+   "w": "escrito",
+   "start": 42.48,
+   "end": 42.8
+  },
+  {
+   "w": "que",
+   "start": 42.84,
+   "end": 42.88
+  },
+  {
+   "w": "ele",
+   "start": 43,
+   "end": 43.12
+  },
+  {
+   "w": "cria",
+   "start": 43.2,
+   "end": 43.36
+  },
+  {
+   "w": "planilhas",
+   "start": 43.48,
+   "end": 43.84
+  },
+  {
+   "w": "do",
+   "start": 43.88,
+   "end": 43.92
+  },
+  {
+   "w": "Excel,",
+   "start": 44.16,
+   "end": 44.56
+  },
+  {
+   "w": "documentos",
+   "start": 44.8,
+   "end": 45.2
+  },
+  {
+   "w": "do",
+   "start": 45.24,
+   "end": 45.28
+  },
+  {
+   "w": "Word,",
+   "start": 45.36,
+   "end": 45.84
+  },
+  {
+   "w": "apresentações",
+   "start": 45.92,
+   "end": 46.8
+  },
+  {
+   "w": "e",
+   "start": 46.88,
+   "end": 46.92
+  },
+  {
+   "w": "arquivos",
+   "start": 46.96,
+   "end": 47.36
+  },
+  {
+   "w": "em",
+   "start": 47.44,
+   "end": 47.52
+  },
+  {
+   "w": "PDF.",
+   "start": 47.6,
+   "end": 48.24
+  },
+  {
+   "w": "E",
+   "start": 48.64,
+   "end": 48.72
+  },
+  {
+   "w": "vale",
+   "start": 48.84,
+   "end": 48.96
+  },
+  {
+   "w": "pra",
+   "start": 49.04,
+   "end": 49.12
+  },
+  {
+   "w": "todos",
+   "start": 49.28,
+   "end": 49.52
+  },
+  {
+   "w": "os",
+   "start": 49.6,
+   "end": 49.68
+  },
+  {
+   "w": "planos,",
+   "start": 49.76,
+   "end": 50.24
+  },
+  {
+   "w": "inclusive",
+   "start": 50.48,
+   "end": 50.72
+  },
+  {
+   "w": "o",
+   "start": 50.747,
+   "end": 50.773
+  },
+  {
+   "w": "gratuito,",
+   "start": 50.8,
+   "end": 51.6
+  },
+  {
+   "w": "no",
+   "start": 51.64,
+   "end": 51.68
+  },
+  {
+   "w": "navegador,",
+   "start": 51.72,
+   "end": 52.56
+  },
+  {
+   "w": "no",
+   "start": 52.6,
+   "end": 52.64
+  },
+  {
+   "w": "aplicativo",
+   "start": 52.72,
+   "end": 53.2
+  },
+  {
+   "w": "do",
+   "start": 53.28,
+   "end": 53.32
+  },
+  {
+   "w": "computador",
+   "start": 53.36,
+   "end": 53.92
+  },
+  {
+   "w": "e",
+   "start": 54.08,
+   "end": 54.16
+  },
+  {
+   "w": "no",
+   "start": 54.2,
+   "end": 54.24
+  },
+  {
+   "w": "celular.",
+   "start": 54.32,
+   "end": 55.04
+  },
+  {
+   "w": "Antes",
+   "start": 55.31,
+   "end": 55.63
+  },
+  {
+   "w": "de",
+   "start": 55.67,
+   "end": 55.71
+  },
+  {
+   "w": "começar:",
+   "start": 55.79,
+   "end": 56.67
+  },
+  {
+   "w": "se",
+   "start": 56.71,
+   "end": 56.75
+  },
+  {
+   "w": "você",
+   "start": 56.83,
+   "end": 57.07
+  },
+  {
+   "w": "quer",
+   "start": 57.15,
+   "end": 57.23
+  },
+  {
+   "w": "usar",
+   "start": 57.31,
+   "end": 57.55
+  },
+  {
+   "w": "a",
+   "start": 57.577,
+   "end": 57.603
+  },
+  {
+   "w": "inteligência",
+   "start": 57.63,
+   "end": 58.11
+  },
+  {
+   "w": "artificial",
+   "start": 58.19,
+   "end": 58.83
+  },
+  {
+   "w": "pra",
+   "start": 58.91,
+   "end": 58.99
+  },
+  {
+   "w": "criar",
+   "start": 59.07,
+   "end": 59.23
+  },
+  {
+   "w": "conteúdo",
+   "start": 59.39,
+   "end": 59.87
+  },
+  {
+   "w": "sem",
+   "start": 59.95,
+   "end": 60.19
+  },
+  {
+   "w": "perder",
+   "start": 60.27,
+   "end": 60.43
+  },
+  {
+   "w": "tempo,",
+   "start": 60.59,
+   "end": 61.23
+  },
+  {
+   "w": "deixa",
+   "start": 61.31,
+   "end": 61.47
+  },
+  {
+   "w": "o",
+   "start": 61.55,
+   "end": 61.63
+  },
+  {
+   "w": "like",
+   "start": 61.79,
+   "end": 61.95
+  },
+  {
+   "w": "e",
+   "start": 62.03,
+   "end": 62.11
+  },
+  {
+   "w": "se",
+   "start": 62.15,
+   "end": 62.19
+  },
+  {
+   "w": "inscreve",
+   "start": 62.31,
+   "end": 62.67
+  },
+  {
+   "w": "no",
+   "start": 62.71,
+   "end": 62.75
+  },
+  {
+   "w": "canal.",
+   "start": 62.83,
+   "end": 63.55
+  },
+  {
+   "w": "Toda",
+   "start": 63.59,
+   "end": 63.71
+  },
+  {
+   "w": "semana",
+   "start": 63.87,
+   "end": 64.19
+  },
+  {
+   "w": "tem",
+   "start": 64.27,
+   "end": 64.35
+  },
+  {
+   "w": "um",
+   "start": 64.43,
+   "end": 64.51
+  },
+  {
+   "w": "passo",
+   "start": 64.59,
+   "end": 64.71
+  },
+  {
+   "w": "a",
+   "start": 64.75,
+   "end": 64.83
+  },
+  {
+   "w": "passo",
+   "start": 64.91,
+   "end": 65.07
+  },
+  {
+   "w": "novo",
+   "start": 65.15,
+   "end": 65.39
+  },
+  {
+   "w": "aqui.",
+   "start": 65.43,
+   "end": 65.95
+  },
+  {
+   "w": "O",
+   "start": 66.22,
+   "end": 66.38
+  },
+  {
+   "w": "plano",
+   "start": 66.46,
+   "end": 66.7
+  },
+  {
+   "w": "são",
+   "start": 66.78,
+   "end": 67.02
+  },
+  {
+   "w": "três",
+   "start": 67.1,
+   "end": 67.34
+  },
+  {
+   "w": "passos.",
+   "start": 67.42,
+   "end": 68.22
+  },
+  {
+   "w": "Primeiro:",
+   "start": 68.38,
+   "end": 69.02
+  },
+  {
+   "w": "ensinar",
+   "start": 69.14,
+   "end": 69.42
+  },
+  {
+   "w": "o",
+   "start": 69.5,
+   "end": 69.58
+  },
+  {
+   "w": "Claude",
+   "start": 69.66,
+   "end": 69.98
+  },
+  {
+   "w": "sobre",
+   "start": 70.02,
+   "end": 70.22
+  },
+  {
+   "w": "o",
+   "start": 70.247,
+   "end": 70.273
+  },
+  {
+   "w": "seu",
+   "start": 70.3,
+   "end": 70.46
+  },
+  {
+   "w": "negócio,",
+   "start": 70.58,
+   "end": 71.18
+  },
+  {
+   "w": "uma",
+   "start": 71.26,
+   "end": 71.42
+  },
+  {
+   "w": "vez",
+   "start": 71.5,
+   "end": 71.74
+  },
+  {
+   "w": "só.",
+   "start": 71.78,
+   "end": 72.46
+  },
+  {
+   "w": "Segundo:",
+   "start": 72.54,
+   "end": 73.26
+  },
+  {
+   "w": "pedir",
+   "start": 73.38,
+   "end": 73.58
+  },
+  {
+   "w": "o",
+   "start": 73.62,
+   "end": 73.66
+  },
+  {
+   "w": "calendário",
+   "start": 73.74,
+   "end": 74.14
+  },
+  {
+   "w": "do",
+   "start": 74.18,
+   "end": 74.22
+  },
+  {
+   "w": "mês",
+   "start": 74.3,
+   "end": 74.54
+  },
+  {
+   "w": "numa",
+   "start": 74.62,
+   "end": 74.78
+  },
+  {
+   "w": "planilha.",
+   "start": 74.86,
+   "end": 75.74
+  },
+  {
+   "w": "Terceiro:",
+   "start": 75.86,
+   "end": 76.62
+  },
+  {
+   "w": "pegar",
+   "start": 76.7,
+   "end": 76.94
+  },
+  {
+   "w": "um",
+   "start": 77.02,
+   "end": 77.1
+  },
+  {
+   "w": "dos",
+   "start": 77.18,
+   "end": 77.26
+  },
+  {
+   "w": "posts",
+   "start": 77.34,
+   "end": 77.82
+  },
+  {
+   "w": "e",
+   "start": 77.9,
+   "end": 77.98
+  },
+  {
+   "w": "pedir",
+   "start": 78.06,
+   "end": 78.22
+  },
+  {
+   "w": "o",
+   "start": 78.3,
+   "end": 78.407
+  },
+  {
+   "w": "roteiro",
+   "start": 78.513,
+   "end": 78.78
+  },
+  {
+   "w": "de",
+   "start": 78.82,
+   "end": 78.86
+  },
+  {
+   "w": "um",
+   "start": 78.9,
+   "end": 78.94
+  },
+  {
+   "w": "vídeo",
+   "start": 79.02,
+   "end": 79.26
+  },
+  {
+   "w": "curto.",
+   "start": 79.42,
+   "end": 79.98
+  },
+  {
+   "w": "Passo",
+   "start": 80.25,
+   "end": 80.57
+  },
+  {
+   "w": "um.",
+   "start": 80.65,
+   "end": 80.89
+  },
+  {
+   "w": "No",
+   "start": 80.97,
+   "end": 81.45
+  },
+  {
+   "w": "Claude,",
+   "start": 81.53,
+   "end": 82.25
+  },
+  {
+   "w": "abra",
+   "start": 82.41,
+   "end": 82.57
+  },
+  {
+   "w": "a",
+   "start": 82.61,
+   "end": 82.65
+  },
+  {
+   "w": "área",
+   "start": 82.69,
+   "end": 82.89
+  },
+  {
+   "w": "de",
+   "start": 82.93,
+   "end": 82.97
+  },
+  {
+   "w": "Projetos",
+   "start": 83.05,
+   "end": 83.69
+  },
+  {
+   "w": "e",
+   "start": 83.77,
+   "end": 83.85
+  },
+  {
+   "w": "crie",
+   "start": 84.01,
+   "end": 84.25
+  },
+  {
+   "w": "um",
+   "start": 84.29,
+   "end": 84.33
+  },
+  {
+   "w": "projeto",
+   "start": 84.41,
+   "end": 84.89
+  },
+  {
+   "w": "com",
+   "start": 84.97,
+   "end": 85.05
+  },
+  {
+   "w": "o",
+   "start": 85.09,
+   "end": 85.13
+  },
+  {
+   "w": "nome",
+   "start": 85.21,
+   "end": 85.37
+  },
+  {
+   "w": "do",
+   "start": 85.45,
+   "end": 85.53
+  },
+  {
+   "w": "seu",
+   "start": 85.57,
+   "end": 85.69
+  },
+  {
+   "w": "negócio.",
+   "start": 85.77,
+   "end": 86.33
+  },
+  {
+   "w": "Nas",
+   "start": 86.81,
+   "end": 86.97
+  },
+  {
+   "w": "instruções,",
+   "start": 87.09,
+   "end": 87.77
+  },
+  {
+   "w": "escreva",
+   "start": 87.85,
+   "end": 88.25
+  },
+  {
+   "w": "três",
+   "start": 88.33,
+   "end": 88.57
+  },
+  {
+   "w": "coisas:",
+   "start": 88.65,
+   "end": 89.53
+  },
+  {
+   "w": "quem",
+   "start": 89.57,
+   "end": 89.69
+  },
+  {
+   "w": "é",
+   "start": 89.77,
+   "end": 89.797
+  },
+  {
+   "w": "o",
+   "start": 89.823,
+   "end": 89.85
+  },
+  {
+   "w": "negócio,",
+   "start": 89.97,
+   "end": 90.73
+  },
+  {
+   "w": "quem",
+   "start": 90.81,
+   "end": 90.97
+  },
+  {
+   "w": "é",
+   "start": 91.01,
+   "end": 91.05
+  },
+  {
+   "w": "o",
+   "start": 91.09,
+   "end": 91.13
+  },
+  {
+   "w": "cliente,",
+   "start": 91.21,
+   "end": 91.85
+  },
+  {
+   "w": "e",
+   "start": 91.89,
+   "end": 91.93
+  },
+  {
+   "w": "como",
+   "start": 92.09,
+   "end": 92.33
+  },
+  {
+   "w": "você",
+   "start": 92.41,
+   "end": 92.65
+  },
+  {
+   "w": "fala.",
+   "start": 92.73,
+   "end": 93.13
+  },
+  {
+   "w": "É",
+   "start": 93.61,
+   "end": 93.69
+  },
+  {
+   "w": "isso",
+   "start": 93.77,
+   "end": 94.01
+  },
+  {
+   "w": "que",
+   "start": 94.09,
+   "end": 94.17
+  },
+  {
+   "w": "faz",
+   "start": 94.21,
+   "end": 94.33
+  },
+  {
+   "w": "os",
+   "start": 94.41,
+   "end": 94.49
+  },
+  {
+   "w": "posts",
+   "start": 94.57,
+   "end": 94.97
+  },
+  {
+   "w": "saírem",
+   "start": 95.05,
+   "end": 95.37
+  },
+  {
+   "w": "com",
+   "start": 95.41,
+   "end": 95.45
+  },
+  {
+   "w": "a",
+   "start": 95.49,
+   "end": 95.53
+  },
+  {
+   "w": "sua",
+   "start": 95.61,
+   "end": 95.85
+  },
+  {
+   "w": "cara.",
+   "start": 95.93,
+   "end": 96.33
+  },
+  {
+   "w": "Projetos",
+   "start": 96.81,
+   "end": 97.29
+  },
+  {
+   "w": "funcionam",
+   "start": 97.37,
+   "end": 97.85
+  },
+  {
+   "w": "no",
+   "start": 97.89,
+   "end": 97.93
+  },
+  {
+   "w": "plano",
+   "start": 98.01,
+   "end": 98.17
+  },
+  {
+   "w": "gratuito,",
+   "start": 98.25,
+   "end": 98.97
+  },
+  {
+   "w": "com",
+   "start": 99.05,
+   "end": 99.13
+  },
+  {
+   "w": "até",
+   "start": 99.21,
+   "end": 99.37
+  },
+  {
+   "w": "cinco",
+   "start": 99.53,
+   "end": 99.77
+  },
+  {
+   "w": "projetos.",
+   "start": 99.85,
+   "end": 100.73
+  },
+  {
+   "w": "Passo",
+   "start": 101,
+   "end": 101.32
+  },
+  {
+   "w": "dois:",
+   "start": 101.4,
+   "end": 102.12
+  },
+  {
+   "w": "o",
+   "start": 102.16,
+   "end": 102.2
+  },
+  {
+   "w": "pedido.",
+   "start": 102.28,
+   "end": 102.84
+  },
+  {
+   "w": "Dentro",
+   "start": 103.4,
+   "end": 103.64
+  },
+  {
+   "w": "do",
+   "start": 103.72,
+   "end": 103.8
+  },
+  {
+   "w": "projeto,",
+   "start": 103.92,
+   "end": 104.6
+  },
+  {
+   "w": "abra",
+   "start": 104.72,
+   "end": 104.84
+  },
+  {
+   "w": "uma",
+   "start": 104.92,
+   "end": 105
+  },
+  {
+   "w": "conversa",
+   "start": 105.08,
+   "end": 105.4
+  },
+  {
+   "w": "nova",
+   "start": 105.56,
+   "end": 105.88
+  },
+  {
+   "w": "e",
+   "start": 105.96,
+   "end": 106.04
+  },
+  {
+   "w": "escreva",
+   "start": 106.12,
+   "end": 106.44
+  },
+  {
+   "w": "tudo",
+   "start": 106.68,
+   "end": 106.84
+  },
+  {
+   "w": "de",
+   "start": 106.92,
+   "end": 106.96
+  },
+  {
+   "w": "uma",
+   "start": 107,
+   "end": 107.08
+  },
+  {
+   "w": "vez:",
+   "start": 107.16,
+   "end": 107.88
+  },
+  {
+   "w": "uma",
+   "start": 107.96,
+   "end": 108.04
+  },
+  {
+   "w": "planilha",
+   "start": 108.16,
+   "end": 108.44
+  },
+  {
+   "w": "do",
+   "start": 108.467,
+   "end": 108.493
+  },
+  {
+   "w": "Excel,",
+   "start": 108.52,
+   "end": 109.16
+  },
+  {
+   "w": "com",
+   "start": 109.24,
+   "end": 109.32
+  },
+  {
+   "w": "um",
+   "start": 109.36,
+   "end": 109.4
+  },
+  {
+   "w": "post",
+   "start": 109.56,
+   "end": 109.8
+  },
+  {
+   "w": "por",
+   "start": 109.88,
+   "end": 110.04
+  },
+  {
+   "w": "dia",
+   "start": 110.12,
+   "end": 110.2
+  },
+  {
+   "w": "em",
+   "start": 110.28,
+   "end": 110.36
+  },
+  {
+   "w": "janeiro.",
+   "start": 110.4,
+   "end": 110.84
+  },
+  {
+   "w": "Em",
+   "start": 111.16,
+   "end": 111.24
+  },
+  {
+   "w": "cada",
+   "start": 111.32,
+   "end": 111.48
+  },
+  {
+   "w": "linha,",
+   "start": 111.64,
+   "end": 112.04
+  },
+  {
+   "w": "quero",
+   "start": 112.08,
+   "end": 112.28
+  },
+  {
+   "w": "o",
+   "start": 112.333,
+   "end": 112.387
+  },
+  {
+   "w": "dia,",
+   "start": 112.44,
+   "end": 112.92
+  },
+  {
+   "w": "o",
+   "start": 112.96,
+   "end": 113
+  },
+  {
+   "w": "formato,",
+   "start": 113.08,
+   "end": 113.8
+  },
+  {
+   "w": "a",
+   "start": 113.84,
+   "end": 113.88
+  },
+  {
+   "w": "ideia,",
+   "start": 113.96,
+   "end": 114.6
+  },
+  {
+   "w": "a",
+   "start": 114.64,
+   "end": 114.68
+  },
+  {
+   "w": "legenda",
+   "start": 114.76,
+   "end": 115.08
+  },
+  {
+   "w": "pronta",
+   "start": 115.16,
+   "end": 115.56
+  },
+  {
+   "w": "e",
+   "start": 115.64,
+   "end": 115.72
+  },
+  {
+   "w": "cinco",
+   "start": 115.88,
+   "end": 116.12
+  },
+  {
+   "w": "hashtags.",
+   "start": 116.2,
+   "end": 116.84
+  },
+  {
+   "w": "E",
+   "start": 117.24,
+   "end": 117.28
+  },
+  {
+   "w": "peça",
+   "start": 117.32,
+   "end": 117.56
+  },
+  {
+   "w": "pra",
+   "start": 117.64,
+   "end": 117.72
+  },
+  {
+   "w": "misturar",
+   "start": 117.8,
+   "end": 118.12
+  },
+  {
+   "w": "dicas,",
+   "start": 118.2,
+   "end": 118.76
+  },
+  {
+   "w": "bastidores,",
+   "start": 118.88,
+   "end": 119.72
+  },
+  {
+   "w": "antes",
+   "start": 119.88,
+   "end": 120.04
+  },
+  {
+   "w": "e",
+   "start": 120.08,
+   "end": 120.12
+  },
+  {
+   "w": "depois,",
+   "start": 120.24,
+   "end": 120.76
+  },
+  {
+   "w": "e",
+   "start": 120.813,
+   "end": 120.867
+  },
+  {
+   "w": "perguntas",
+   "start": 120.92,
+   "end": 121.4
+  },
+  {
+   "w": "pros",
+   "start": 121.48,
+   "end": 121.613
+  },
+  {
+   "w": "seguidores.",
+   "start": 121.667,
+   "end": 122.52
+  },
+  {
+   "w": "E",
+   "start": 122.79,
+   "end": 122.95
+  },
+  {
+   "w": "olha",
+   "start": 123.03,
+   "end": 123.137
+  },
+  {
+   "w": "o",
+   "start": 123.163,
+   "end": 123.19
+  },
+  {
+   "w": "que",
+   "start": 123.23,
+   "end": 123.27
+  },
+  {
+   "w": "volta.",
+   "start": 123.35,
+   "end": 123.83
+  },
+  {
+   "w": "Uma",
+   "start": 124.15,
+   "end": 124.31
+  },
+  {
+   "w": "planilha",
+   "start": 124.39,
+   "end": 124.71
+  },
+  {
+   "w": "de",
+   "start": 124.79,
+   "end": 124.87
+  },
+  {
+   "w": "verdade,",
+   "start": 124.95,
+   "end": 125.83
+  },
+  {
+   "w": "com",
+   "start": 125.91,
+   "end": 125.99
+  },
+  {
+   "w": "os",
+   "start": 126.11,
+   "end": 126.23
+  },
+  {
+   "w": "trinta",
+   "start": 126.31,
+   "end": 126.55
+  },
+  {
+   "w": "dias",
+   "start": 126.63,
+   "end": 126.87
+  },
+  {
+   "w": "de",
+   "start": 126.91,
+   "end": 126.95
+  },
+  {
+   "w": "janeiro.",
+   "start": 127.03,
+   "end": 127.51
+  },
+  {
+   "w": "Cada",
+   "start": 127.91,
+   "end": 128.15
+  },
+  {
+   "w": "linha",
+   "start": 128.27,
+   "end": 128.39
+  },
+  {
+   "w": "tem",
+   "start": 128.47,
+   "end": 128.55
+  },
+  {
+   "w": "o",
+   "start": 128.59,
+   "end": 128.63
+  },
+  {
+   "w": "dia",
+   "start": 128.71,
+   "end": 128.79
+  },
+  {
+   "w": "da",
+   "start": 128.87,
+   "end": 128.95
+  },
+  {
+   "w": "semana,",
+   "start": 129.03,
+   "end": 129.67
+  },
+  {
+   "w": "se",
+   "start": 129.75,
+   "end": 129.83
+  },
+  {
+   "w": "é",
+   "start": 129.91,
+   "end": 129.99
+  },
+  {
+   "w": "Reels,",
+   "start": 130.07,
+   "end": 130.51
+  },
+  {
+   "w": "carrossel,",
+   "start": 130.55,
+   "end": 131.35
+  },
+  {
+   "w": "foto",
+   "start": 131.43,
+   "end": 131.83
+  },
+  {
+   "w": "ou",
+   "start": 131.91,
+   "end": 131.99
+  },
+  {
+   "w": "stories,",
+   "start": 132.07,
+   "end": 132.95
+  },
+  {
+   "w": "a",
+   "start": 132.99,
+   "end": 133.03
+  },
+  {
+   "w": "ideia",
+   "start": 133.11,
+   "end": 133.43
+  },
+  {
+   "w": "do",
+   "start": 133.51,
+   "end": 133.59
+  },
+  {
+   "w": "post,",
+   "start": 133.79,
+   "end": 134.15
+  },
+  {
+   "w": "a",
+   "start": 134.19,
+   "end": 134.23
+  },
+  {
+   "w": "legenda",
+   "start": 134.31,
+   "end": 134.71
+  },
+  {
+   "w": "já",
+   "start": 134.79,
+   "end": 134.91
+  },
+  {
+   "w": "escrita",
+   "start": 134.95,
+   "end": 135.51
+  },
+  {
+   "w": "e",
+   "start": 135.59,
+   "end": 135.67
+  },
+  {
+   "w": "as",
+   "start": 135.75,
+   "end": 135.83
+  },
+  {
+   "w": "hashtags.",
+   "start": 136.15,
+   "end": 136.55
+  },
+  {
+   "w": "Tem",
+   "start": 136.95,
+   "end": 137.11
+  },
+  {
+   "w": "dica",
+   "start": 137.15,
+   "end": 137.35
+  },
+  {
+   "w": "de",
+   "start": 137.39,
+   "end": 137.43
+  },
+  {
+   "w": "cuidado",
+   "start": 137.51,
+   "end": 137.83
+  },
+  {
+   "w": "com",
+   "start": 137.87,
+   "end": 137.91
+  },
+  {
+   "w": "as",
+   "start": 138.03,
+   "end": 138.15
+  },
+  {
+   "w": "unhas,",
+   "start": 138.27,
+   "end": 138.71
+  },
+  {
+   "w": "bastidor",
+   "start": 138.83,
+   "end": 139.19
+  },
+  {
+   "w": "do",
+   "start": 139.23,
+   "end": 139.27
+  },
+  {
+   "w": "salão,",
+   "start": 139.35,
+   "end": 139.99
+  },
+  {
+   "w": "antes",
+   "start": 140.15,
+   "end": 140.31
+  },
+  {
+   "w": "e",
+   "start": 140.39,
+   "end": 140.43
+  },
+  {
+   "w": "depois,",
+   "start": 140.47,
+   "end": 141.03
+  },
+  {
+   "w": "e",
+   "start": 141.11,
+   "end": 141.19
+  },
+  {
+   "w": "pergunta",
+   "start": 141.27,
+   "end": 141.67
+  },
+  {
+   "w": "pra",
+   "start": 141.75,
+   "end": 141.83
+  },
+  {
+   "w": "quem",
+   "start": 141.87,
+   "end": 141.99
+  },
+  {
+   "w": "te",
+   "start": 142.07,
+   "end": 142.15
+  },
+  {
+   "w": "segue.",
+   "start": 142.31,
+   "end": 142.71
+  },
+  {
+   "w": "Agora,",
+   "start": 142.98,
+   "end": 143.62
+  },
+  {
+   "w": "a",
+   "start": 143.7,
+   "end": 143.78
+  },
+  {
+   "w": "dica",
+   "start": 143.94,
+   "end": 144.26
+  },
+  {
+   "w": "de",
+   "start": 144.34,
+   "end": 144.42
+  },
+  {
+   "w": "ouro:",
+   "start": 144.5,
+   "end": 145.22
+  },
+  {
+   "w": "leia",
+   "start": 145.3,
+   "end": 145.7
+  },
+  {
+   "w": "tudo",
+   "start": 145.94,
+   "end": 146.34
+  },
+  {
+   "w": "antes",
+   "start": 146.5,
+   "end": 146.66
+  },
+  {
+   "w": "de",
+   "start": 146.7,
+   "end": 146.74
+  },
+  {
+   "w": "postar.",
+   "start": 146.82,
+   "end": 147.54
+  },
+  {
+   "w": "O",
+   "start": 147.78,
+   "end": 147.86
+  },
+  {
+   "w": "Claude",
+   "start": 147.94,
+   "end": 148.18
+  },
+  {
+   "w": "escreve",
+   "start": 148.22,
+   "end": 148.58
+  },
+  {
+   "w": "rápido,",
+   "start": 148.7,
+   "end": 149.22
+  },
+  {
+   "w": "mas",
+   "start": 149.34,
+   "end": 149.46
+  },
+  {
+   "w": "quem",
+   "start": 149.54,
+   "end": 149.7
+  },
+  {
+   "w": "conhece",
+   "start": 149.78,
+   "end": 150.1
+  },
+  {
+   "w": "o",
+   "start": 150.14,
+   "end": 150.18
+  },
+  {
+   "w": "seu",
+   "start": 150.22,
+   "end": 150.34
+  },
+  {
+   "w": "negócio",
+   "start": 150.46,
+   "end": 150.9
+  },
+  {
+   "w": "é",
+   "start": 150.94,
+   "end": 150.98
+  },
+  {
+   "w": "você.",
+   "start": 151.02,
+   "end": 151.7
+  },
+  {
+   "w": "Confira",
+   "start": 151.94,
+   "end": 152.34
+  },
+  {
+   "w": "preço,",
+   "start": 152.42,
+   "end": 152.94
+  },
+  {
+   "w": "endereço,",
+   "start": 152.98,
+   "end": 153.78
+  },
+  {
+   "w": "horário",
+   "start": 153.86,
+   "end": 154.34
+  },
+  {
+   "w": "e",
+   "start": 154.42,
+   "end": 154.5
+  },
+  {
+   "w": "promoção.",
+   "start": 154.58,
+   "end": 155.34
+  },
+  {
+   "w": "E",
+   "start": 155.54,
+   "end": 155.58
+  },
+  {
+   "w": "se",
+   "start": 155.62,
+   "end": 155.7
+  },
+  {
+   "w": "não",
+   "start": 155.74,
+   "end": 155.82
+  },
+  {
+   "w": "gostou",
+   "start": 155.86,
+   "end": 156.1
+  },
+  {
+   "w": "de",
+   "start": 156.18,
+   "end": 156.233
+  },
+  {
+   "w": "uma",
+   "start": 156.287,
+   "end": 156.34
+  },
+  {
+   "w": "legenda,",
+   "start": 156.42,
+   "end": 156.98
+  },
+  {
+   "w": "é",
+   "start": 157.02,
+   "end": 157.06
+  },
+  {
+   "w": "só",
+   "start": 157.1,
+   "end": 157.22
+  },
+  {
+   "w": "pedir:",
+   "start": 157.34,
+   "end": 158.02
+  },
+  {
+   "w": "deixa",
+   "start": 158.06,
+   "end": 158.26
+  },
+  {
+   "w": "essa",
+   "start": 158.34,
+   "end": 158.58
+  },
+  {
+   "w": "mais",
+   "start": 158.62,
+   "end": 158.74
+  },
+  {
+   "w": "animada.",
+   "start": 158.82,
+   "end": 159.54
+  },
+  {
+   "w": "Passo",
+   "start": 159.81,
+   "end": 160.13
+  },
+  {
+   "w": "três.",
+   "start": 160.21,
+   "end": 160.89
+  },
+  {
+   "w": "Escolha",
+   "start": 161.09,
+   "end": 161.57
+  },
+  {
+   "w": "um",
+   "start": 161.61,
+   "end": 161.65
+  },
+  {
+   "w": "dos",
+   "start": 161.73,
+   "end": 161.89
+  },
+  {
+   "w": "posts,",
+   "start": 161.97,
+   "end": 162.69
+  },
+  {
+   "w": "por",
+   "start": 162.77,
+   "end": 162.85
+  },
+  {
+   "w": "exemplo",
+   "start": 162.93,
+   "end": 163.33
+  },
+  {
+   "w": "o",
+   "start": 163.49,
+   "end": 163.57
+  },
+  {
+   "w": "do",
+   "start": 163.61,
+   "end": 163.65
+  },
+  {
+   "w": "dia",
+   "start": 163.73,
+   "end": 163.89
+  },
+  {
+   "w": "cinco,",
+   "start": 164.05,
+   "end": 164.61
+  },
+  {
+   "w": "e",
+   "start": 164.65,
+   "end": 164.69
+  },
+  {
+   "w": "peça:",
+   "start": 164.77,
+   "end": 165.25
+  },
+  {
+   "w": "transforme",
+   "start": 165.73,
+   "end": 166.29
+  },
+  {
+   "w": "em",
+   "start": 166.33,
+   "end": 166.37
+  },
+  {
+   "w": "roteiro",
+   "start": 166.53,
+   "end": 166.85
+  },
+  {
+   "w": "de",
+   "start": 166.89,
+   "end": 166.93
+  },
+  {
+   "w": "Reels",
+   "start": 167.01,
+   "end": 167.41
+  },
+  {
+   "w": "de",
+   "start": 167.45,
+   "end": 167.49
+  },
+  {
+   "w": "vinte",
+   "start": 167.65,
+   "end": 167.81
+  },
+  {
+   "w": "segundos,",
+   "start": 167.97,
+   "end": 168.65
+  },
+  {
+   "w": "com",
+   "start": 168.77,
+   "end": 168.85
+  },
+  {
+   "w": "o",
+   "start": 168.93,
+   "end": 168.97
+  },
+  {
+   "w": "que",
+   "start": 169.01,
+   "end": 169.09
+  },
+  {
+   "w": "falar",
+   "start": 169.17,
+   "end": 169.65
+  },
+  {
+   "w": "e",
+   "start": 169.73,
+   "end": 169.81
+  },
+  {
+   "w": "o",
+   "start": 169.85,
+   "end": 169.89
+  },
+  {
+   "w": "que",
+   "start": 169.97,
+   "end": 170.05
+  },
+  {
+   "w": "mostrar",
+   "start": 170.13,
+   "end": 170.61
+  },
+  {
+   "w": "em",
+   "start": 170.69,
+   "end": 170.85
+  },
+  {
+   "w": "cada",
+   "start": 170.93,
+   "end": 171.09
+  },
+  {
+   "w": "cena.",
+   "start": 171.25,
+   "end": 171.81
+  },
+  {
+   "w": "Uma",
+   "start": 172.08,
+   "end": 172.24
+  },
+  {
+   "w": "dica",
+   "start": 172.32,
+   "end": 172.56
+  },
+  {
+   "w": "pra",
+   "start": 172.6,
+   "end": 172.64
+  },
+  {
+   "w": "ficar",
+   "start": 172.72,
+   "end": 173.12
+  },
+  {
+   "w": "ainda",
+   "start": 173.32,
+   "end": 173.6
+  },
+  {
+   "w": "melhor:",
+   "start": 173.68,
+   "end": 174.48
+  },
+  {
+   "w": "conte",
+   "start": 174.56,
+   "end": 174.8
+  },
+  {
+   "w": "o",
+   "start": 174.84,
+   "end": 174.88
+  },
+  {
+   "w": "objetivo",
+   "start": 175.08,
+   "end": 175.44
+  },
+  {
+   "w": "do",
+   "start": 175.48,
+   "end": 175.52
+  },
+  {
+   "w": "mês,",
+   "start": 175.6,
+   "end": 176.08
+  },
+  {
+   "w": "por",
+   "start": 176.16,
+   "end": 176.24
+  },
+  {
+   "w": "exemplo,",
+   "start": 176.32,
+   "end": 176.96
+  },
+  {
+   "w": "encher",
+   "start": 177.08,
+   "end": 177.44
+  },
+  {
+   "w": "a",
+   "start": 177.48,
+   "end": 177.52
+  },
+  {
+   "w": "agenda",
+   "start": 177.72,
+   "end": 177.92
+  },
+  {
+   "w": "de",
+   "start": 177.96,
+   "end": 178
+  },
+  {
+   "w": "fevereiro.",
+   "start": 178.08,
+   "end": 179.12
+  },
+  {
+   "w": "Avise",
+   "start": 179.2,
+   "end": 179.44
+  },
+  {
+   "w": "as",
+   "start": 179.52,
+   "end": 179.6
+  },
+  {
+   "w": "datas",
+   "start": 179.76,
+   "end": 179.92
+  },
+  {
+   "w": "especiais",
+   "start": 180,
+   "end": 180.56
+  },
+  {
+   "w": "do",
+   "start": 180.6,
+   "end": 180.64
+  },
+  {
+   "w": "seu",
+   "start": 180.68,
+   "end": 180.8
+  },
+  {
+   "w": "negócio,",
+   "start": 180.96,
+   "end": 181.44
+  },
+  {
+   "w": "como",
+   "start": 181.56,
+   "end": 181.68
+  },
+  {
+   "w": "um",
+   "start": 181.76,
+   "end": 181.84
+  },
+  {
+   "w": "feriado",
+   "start": 181.92,
+   "end": 182.56
+  },
+  {
+   "w": "ou",
+   "start": 182.64,
+   "end": 182.72
+  },
+  {
+   "w": "uma",
+   "start": 182.8,
+   "end": 182.88
+  },
+  {
+   "w": "promoção.",
+   "start": 183.04,
+   "end": 183.92
+  },
+  {
+   "w": "E",
+   "start": 184,
+   "end": 184.08
+  },
+  {
+   "w": "peça",
+   "start": 184.12,
+   "end": 184.4
+  },
+  {
+   "w": "mais",
+   "start": 184.48,
+   "end": 184.64
+  },
+  {
+   "w": "de",
+   "start": 184.72,
+   "end": 184.76
+  },
+  {
+   "w": "uma",
+   "start": 184.8,
+   "end": 184.88
+  },
+  {
+   "w": "versão",
+   "start": 185,
+   "end": 185.2
+  },
+  {
+   "w": "da",
+   "start": 185.28,
+   "end": 185.36
+  },
+  {
+   "w": "legenda,",
+   "start": 185.48,
+   "end": 186
+  },
+  {
+   "w": "pra",
+   "start": 186.04,
+   "end": 186.08
+  },
+  {
+   "w": "você",
+   "start": 186.16,
+   "end": 186.32
+  },
+  {
+   "w": "escolher",
+   "start": 186.4,
+   "end": 186.72
+  },
+  {
+   "w": "a",
+   "start": 186.76,
+   "end": 186.8
+  },
+  {
+   "w": "que",
+   "start": 186.92,
+   "end": 187.04
+  },
+  {
+   "w": "mais",
+   "start": 187.08,
+   "end": 187.28
+  },
+  {
+   "w": "combina",
+   "start": 187.4,
+   "end": 187.68
+  },
+  {
+   "w": "com",
+   "start": 187.72,
+   "end": 187.76
+  },
+  {
+   "w": "você.",
+   "start": 187.84,
+   "end": 188.4
+  },
+  {
+   "w": "E",
+   "start": 188.67,
+   "end": 188.83
+  },
+  {
+   "w": "não",
+   "start": 188.883,
+   "end": 188.99
+  },
+  {
+   "w": "para",
+   "start": 189.07,
+   "end": 189.31
+  },
+  {
+   "w": "nos",
+   "start": 189.43,
+   "end": 189.55
+  },
+  {
+   "w": "posts.",
+   "start": 189.83,
+   "end": 190.27
+  },
+  {
+   "w": "Com",
+   "start": 190.43,
+   "end": 190.51
+  },
+  {
+   "w": "o",
+   "start": 190.55,
+   "end": 190.59
+  },
+  {
+   "w": "mesmo",
+   "start": 190.67,
+   "end": 190.99
+  },
+  {
+   "w": "jeito",
+   "start": 191.03,
+   "end": 191.23
+  },
+  {
+   "w": "de",
+   "start": 191.31,
+   "end": 191.39
+  },
+  {
+   "w": "pedir,",
+   "start": 191.51,
+   "end": 191.95
+  },
+  {
+   "w": "você",
+   "start": 191.99,
+   "end": 192.27
+  },
+  {
+   "w": "cria",
+   "start": 192.35,
+   "end": 192.457
+  },
+  {
+   "w": "a",
+   "start": 192.483,
+   "end": 192.51
+  },
+  {
+   "w": "biografia",
+   "start": 192.55,
+   "end": 193.07
+  },
+  {
+   "w": "do",
+   "start": 193.11,
+   "end": 193.15
+  },
+  {
+   "w": "perfil,",
+   "start": 193.43,
+   "end": 193.79
+  },
+  {
+   "w": "respostas",
+   "start": 193.87,
+   "end": 194.51
+  },
+  {
+   "w": "prontas",
+   "start": 194.59,
+   "end": 194.99
+  },
+  {
+   "w": "pras",
+   "start": 195.07,
+   "end": 195.15
+  },
+  {
+   "w": "perguntas",
+   "start": 195.23,
+   "end": 195.63
+  },
+  {
+   "w": "dos",
+   "start": 195.71,
+   "end": 195.79
+  },
+  {
+   "w": "clientes,",
+   "start": 195.87,
+   "end": 196.67
+  },
+  {
+   "w": "ideias",
+   "start": 196.75,
+   "end": 197.15
+  },
+  {
+   "w": "de",
+   "start": 197.19,
+   "end": 197.23
+  },
+  {
+   "w": "promoção",
+   "start": 197.31,
+   "end": 197.87
+  },
+  {
+   "w": "e",
+   "start": 198.03,
+   "end": 198.11
+  },
+  {
+   "w": "o",
+   "start": 198.163,
+   "end": 198.217
+  },
+  {
+   "w": "texto",
+   "start": 198.27,
+   "end": 198.59
+  },
+  {
+   "w": "de",
+   "start": 198.63,
+   "end": 198.67
+  },
+  {
+   "w": "um",
+   "start": 198.71,
+   "end": 198.75
+  },
+  {
+   "w": "anúncio.",
+   "start": 198.83,
+   "end": 199.63
+  },
+  {
+   "w": "Você",
+   "start": 199.75,
+   "end": 199.87
+  },
+  {
+   "w": "pede",
+   "start": 199.95,
+   "end": 200.11
+  },
+  {
+   "w": "em",
+   "start": 200.15,
+   "end": 200.19
+  },
+  {
+   "w": "português,",
+   "start": 200.31,
+   "end": 200.99
+  },
+  {
+   "w": "e",
+   "start": 201.03,
+   "end": 201.07
+  },
+  {
+   "w": "o",
+   "start": 201.11,
+   "end": 201.15
+  },
+  {
+   "w": "Claude",
+   "start": 201.23,
+   "end": 201.55
+  },
+  {
+   "w": "escreve.",
+   "start": 201.63,
+   "end": 202.35
+  },
+  {
+   "w": "Dois",
+   "start": 202.62,
+   "end": 202.86
+  },
+  {
+   "w": "cuidados",
+   "start": 202.94,
+   "end": 203.34
+  },
+  {
+   "w": "rápidos.",
+   "start": 203.42,
+   "end": 204.18
+  },
+  {
+   "w": "Criar",
+   "start": 204.38,
+   "end": 204.62
+  },
+  {
+   "w": "arquivos",
+   "start": 204.7,
+   "end": 205.26
+  },
+  {
+   "w": "gasta",
+   "start": 205.34,
+   "end": 205.66
+  },
+  {
+   "w": "mais",
+   "start": 205.74,
+   "end": 205.98
+  },
+  {
+   "w": "do",
+   "start": 206.06,
+   "end": 206.14
+  },
+  {
+   "w": "seu",
+   "start": 206.18,
+   "end": 206.3
+  },
+  {
+   "w": "limite",
+   "start": 206.38,
+   "end": 206.62
+  },
+  {
+   "w": "de",
+   "start": 206.7,
+   "end": 206.78
+  },
+  {
+   "w": "uso",
+   "start": 206.86,
+   "end": 207.1
+  },
+  {
+   "w": "do",
+   "start": 207.14,
+   "end": 207.18
+  },
+  {
+   "w": "que",
+   "start": 207.26,
+   "end": 207.3
+  },
+  {
+   "w": "uma",
+   "start": 207.34,
+   "end": 207.42
+  },
+  {
+   "w": "conversa",
+   "start": 207.5,
+   "end": 207.9
+  },
+  {
+   "w": "normal,",
+   "start": 207.98,
+   "end": 208.7
+  },
+  {
+   "w": "então",
+   "start": 208.82,
+   "end": 209.1
+  },
+  {
+   "w": "peça",
+   "start": 209.34,
+   "end": 209.58
+  },
+  {
+   "w": "o",
+   "start": 209.66,
+   "end": 209.74
+  },
+  {
+   "w": "mês",
+   "start": 209.78,
+   "end": 210.06
+  },
+  {
+   "w": "todo",
+   "start": 210.14,
+   "end": 210.38
+  },
+  {
+   "w": "de",
+   "start": 210.42,
+   "end": 210.46
+  },
+  {
+   "w": "uma",
+   "start": 210.54,
+   "end": 210.62
+  },
+  {
+   "w": "vez,",
+   "start": 210.7,
+   "end": 211.26
+  },
+  {
+   "w": "bem",
+   "start": 211.3,
+   "end": 211.42
+  },
+  {
+   "w": "explicado.",
+   "start": 211.5,
+   "end": 212.14
+  },
+  {
+   "w": "E",
+   "start": 212.62,
+   "end": 212.7
+  },
+  {
+   "w": "nunca",
+   "start": 212.86,
+   "end": 213.18
+  },
+  {
+   "w": "poste",
+   "start": 213.34,
+   "end": 213.66
+  },
+  {
+   "w": "sem",
+   "start": 213.74,
+   "end": 213.9
+  },
+  {
+   "w": "ler:",
+   "start": 214.02,
+   "end": 214.54
+  },
+  {
+   "w": "nome,",
+   "start": 214.74,
+   "end": 215.18
+  },
+  {
+   "w": "preço,",
+   "start": 215.26,
+   "end": 215.82
+  },
+  {
+   "w": "horário",
+   "start": 215.9,
+   "end": 216.3
+  },
+  {
+   "w": "e",
+   "start": 216.38,
+   "end": 216.46
+  },
+  {
+   "w": "promoção",
+   "start": 216.54,
+   "end": 217.1
+  },
+  {
+   "w": "são",
+   "start": 217.34,
+   "end": 217.5
+  },
+  {
+   "w": "com",
+   "start": 217.58,
+   "end": 217.66
+  },
+  {
+   "w": "você.",
+   "start": 217.7,
+   "end": 218.3
+  },
+  {
+   "w": "Resumindo:",
+   "start": 218.57,
+   "end": 219.29
+  },
+  {
+   "w": "crie",
+   "start": 219.69,
+   "end": 219.89
+  },
+  {
+   "w": "um",
+   "start": 219.93,
+   "end": 220.01
+  },
+  {
+   "w": "projeto",
+   "start": 220.13,
+   "end": 220.57
+  },
+  {
+   "w": "com",
+   "start": 220.65,
+   "end": 220.73
+  },
+  {
+   "w": "o",
+   "start": 220.77,
+   "end": 220.81
+  },
+  {
+   "w": "jeito",
+   "start": 220.89,
+   "end": 221.21
+  },
+  {
+   "w": "do",
+   "start": 221.25,
+   "end": 221.29
+  },
+  {
+   "w": "seu",
+   "start": 221.45,
+   "end": 221.61
+  },
+  {
+   "w": "negócio,",
+   "start": 221.73,
+   "end": 222.49
+  },
+  {
+   "w": "peça",
+   "start": 222.57,
+   "end": 222.81
+  },
+  {
+   "w": "o",
+   "start": 222.85,
+   "end": 222.89
+  },
+  {
+   "w": "calendário",
+   "start": 222.93,
+   "end": 223.29
+  },
+  {
+   "w": "do",
+   "start": 223.37,
+   "end": 223.41
+  },
+  {
+   "w": "mês",
+   "start": 223.45,
+   "end": 223.69
+  },
+  {
+   "w": "numa",
+   "start": 223.73,
+   "end": 223.85
+  },
+  {
+   "w": "planilha,",
+   "start": 223.93,
+   "end": 224.73
+  },
+  {
+   "w": "leia",
+   "start": 224.81,
+   "end": 225.21
+  },
+  {
+   "w": "e",
+   "start": 225.29,
+   "end": 225.37
+  },
+  {
+   "w": "ajuste,",
+   "start": 225.49,
+   "end": 226.25
+  },
+  {
+   "w": "e",
+   "start": 226.29,
+   "end": 226.33
+  },
+  {
+   "w": "transforme",
+   "start": 226.41,
+   "end": 226.917
+  },
+  {
+   "w": "os",
+   "start": 226.943,
+   "end": 226.97
+  },
+  {
+   "w": "melhores",
+   "start": 227.05,
+   "end": 227.53
+  },
+  {
+   "w": "posts",
+   "start": 227.61,
+   "end": 228.01
+  },
+  {
+   "w": "em",
+   "start": 228.09,
+   "end": 228.17
+  },
+  {
+   "w": "vídeo",
+   "start": 228.25,
+   "end": 228.41
+  },
+  {
+   "w": "curto.",
+   "start": 228.49,
+   "end": 229.29
+  },
+  {
+   "w": "O",
+   "start": 229.33,
+   "end": 229.37
+  },
+  {
+   "w": "link",
+   "start": 229.49,
+   "end": 229.61
+  },
+  {
+   "w": "da",
+   "start": 229.69,
+   "end": 229.77
+  },
+  {
+   "w": "página",
+   "start": 229.85,
+   "end": 230.01
+  },
+  {
+   "w": "oficial",
+   "start": 230.09,
+   "end": 230.57
+  },
+  {
+   "w": "está",
+   "start": 230.65,
+   "end": 230.81
+  },
+  {
+   "w": "na",
+   "start": 230.85,
+   "end": 230.89
+  },
+  {
+   "w": "descrição.",
+   "start": 230.97,
+   "end": 231.69
+  },
+  {
+   "w": "E",
+   "start": 231.96,
+   "end": 232.04
+  },
+  {
+   "w": "se",
+   "start": 232.08,
+   "end": 232.12
+  },
+  {
+   "w": "você",
+   "start": 232.2,
+   "end": 232.44
+  },
+  {
+   "w": "quer",
+   "start": 232.56,
+   "end": 232.68
+  },
+  {
+   "w": "mais",
+   "start": 232.76,
+   "end": 233
+  },
+  {
+   "w": "jeitos",
+   "start": 233.08,
+   "end": 233.4
+  },
+  {
+   "w": "de",
+   "start": 233.44,
+   "end": 233.48
+  },
+  {
+   "w": "colocar",
+   "start": 233.56,
+   "end": 233.88
+  },
+  {
+   "w": "a",
+   "start": 233.907,
+   "end": 233.933
+  },
+  {
+   "w": "inteligência",
+   "start": 233.96,
+   "end": 234.52
+  },
+  {
+   "w": "artificial",
+   "start": 234.6,
+   "end": 235.16
+  },
+  {
+   "w": "pra",
+   "start": 235.24,
+   "end": 235.32
+  },
+  {
+   "w": "trabalhar",
+   "start": 235.36,
+   "end": 235.8
+  },
+  {
+   "w": "no",
+   "start": 235.88,
+   "end": 235.96
+  },
+  {
+   "w": "seu",
+   "start": 236,
+   "end": 236.12
+  },
+  {
+   "w": "negócio,",
+   "start": 236.24,
+   "end": 236.92
+  },
+  {
+   "w": "o",
+   "start": 237,
+   "end": 237.08
+  },
+  {
+   "w": "próximo",
+   "start": 237.16,
+   "end": 237.56
+  },
+  {
+   "w": "vídeo",
+   "start": 237.64,
+   "end": 237.88
+  },
+  {
+   "w": "está",
+   "start": 237.96,
+   "end": 238.12
+  },
+  {
+   "w": "aqui",
+   "start": 238.2,
+   "end": 238.36
+  },
+  {
+   "w": "do",
+   "start": 238.4,
+   "end": 238.44
+  },
+  {
+   "w": "lado.",
+   "start": 238.52,
+   "end": 239.08
+  },
+  {
+   "w": "Clica",
+   "start": 239.12,
+   "end": 239.32
+  },
+  {
+   "w": "nele",
+   "start": 239.4,
+   "end": 239.52
+  },
+  {
+   "w": "agora!",
+   "start": 239.56,
+   "end": 240.28
+  }
+ ]
+}
