@@ -1,0 +1,1 @@
+README clipsmith lido em 03/12/2026 (commit 42bfee0). Teste: job 198530736c, arquivo nichos-2027.mp4 (391 s), clip_count 2, 508 s no total, 4 núcleos, sem GPU. Título do clipe 2: 'média geral' (a fala diz mediana).

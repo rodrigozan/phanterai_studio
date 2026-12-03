@@ -1,0 +1,81 @@
+{
+ "slug": "yt-short-2026-12-03-1700-clipsmith-de-graca",
+ "marca": "aprendayoutube",
+ "formato": "short",
+ "duracao_s": 59.1,
+ "tema": {
+  "planejado": "Corte vídeo longo em Shorts de graça, no notebook (Teste na Prática, tutorial)",
+  "final": "1 vídeo longo vira 2 Shorts de graça",
+  "motivo": "README do clipsmith conferido em 03/12/2026 (MIT, offline, sem chave de API, sem GPU, passos, 10 min para 12 min em 4 núcleos). Passos executados de verdade nesta rodada com arquivo local e qwen3.5:4b."
+ },
+ "estrutura": {
+  "nome": "demonstração única, resultado primeiro (os dois clipes reais, depois o caminho e o teste com número medido)",
+  "por_que": "É um tutorial: mostra o resultado pronto no começo, ensina 5 passos e volta ao resultado com a ressalva do erro do título. Não repete as estruturas dos 5 últimos Shorts: pergunta e resposta (03/12 10h), receita enxuta (02/12 17h), um número só (02/12 10h), mito vs. realidade (01/12 17h), linha do tempo (01/12 10h). Não é lista.",
+  "referencias": [
+   "Free OpusClip Alternative: Automatic AI Video Clipping (AutoClip) [youtube, título/descrição]",
+   "miscoshorts-ai (GitHub, README: fluxograma URL, Whisper, LLM, clipes)",
+   "scalr.sg 'Opus Clip on GitHub' (3 passos)",
+   "enjoy.dev 'OpusClip alternatives in 2026: 8 ways' (lista)",
+   "openshorts.app 'How to make YouTube Shorts from a long video' (3 passos)",
+   "opus.pro '8 Best Free AI Tools' (ranking)",
+   "README do próprio clipsmith"
+  ],
+  "analise": "Só títulos, descrições e textos de busca; nenhum vídeo foi assistido. Arcos comuns: lista de ferramentas ou 3 passos sem teste. Este Short mostra o teste real e o erro do modelo.",
+  "alternativas_descartadas": [
+   "Duelo Clipsmith vs OpusClip: o README é parte interessada e não testei o OpusClip",
+   "Problema, virada, resultado: o resultado é o próprio tutorial, não há dor a narrar",
+   "Mito vs. realidade: já usado em 01/12"
+  ]
+ },
+ "gancho": "Quinze dólares por mês pra cortar Shorts? Este é de graça! (preço contra zero, com resultado à vista)",
+ "piadas_memes": [
+  "Cena 9: 'Hora de morphar!' (só na fala e em texto animado)"
+ ],
+ "midia_real": {
+  "prints": "GitHub README (topo, tempo) e interface local do Clipsmith (formulário, resultado)",
+  "quadros_dos_clipes_gerados": 2,
+  "pexels": [
+   "Sarah Chai 7279150",
+   "RingTheBell.com Task Manager 27155332"
+  ],
+  "clipes_de_video_de_canal": "nenhum"
+ },
+ "cenas": [
+  {
+   "id": "C1",
+   "ini": 0
+  },
+  {
+   "id": "C2",
+   "ini": 8.77
+  },
+  {
+   "id": "C3",
+   "ini": 15.19
+  },
+  {
+   "id": "C4",
+   "ini": 19.27
+  },
+  {
+   "id": "C5",
+   "ini": 22.39
+  },
+  {
+   "id": "C6",
+   "ini": 27.96
+  },
+  {
+   "id": "C7",
+   "ini": 34.27
+  },
+  {
+   "id": "C8",
+   "ini": 43.42
+  },
+  {
+   "id": "C9",
+   "ini": 52.27
+  }
+ ]
+}
