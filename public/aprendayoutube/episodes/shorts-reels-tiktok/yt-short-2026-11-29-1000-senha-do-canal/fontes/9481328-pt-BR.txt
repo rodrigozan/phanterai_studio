@@ -1,0 +1,294 @@
+article-content-container">
+  Se você tiver uma conta de marca, mude para as permissões do canal para adicionar ou remover o acesso ao seu canal do YouTube. Saiba como migrar para as permissões do canal.
+As permissões do canal permitem conceder a outras pessoas acesso aos dados, ferramentas e recursos do seu canal no YouTube e YouTube Studio. As pessoas podem receber cinco níveis diferentes de permissão para gerenciar o canal sem precisar ter acesso à sua Conta do Google. Conceder permissões a alguém:
+  É mais seguro do que compartilhar sua senha ou outros dados sensíveis de login.
+  Permite que você especifique o nível de acesso para ter mais controle sobre quem pode acessar ou atualizar seu canal.
+Permissões do canal no YouTube Studio: convide pessoas para gerenciar seu canal
+Inscreva-se no Canal YouTube Criadores para saber as últimas notícias, atualizações e dicas.
+  Observação: se você conceder acesso a um adolescente (de 13 a 17 anos ou a idade correspondente no seu país ou região), o responsável pela supervisão terá acesso a um painel com informações públicas sobre seu canal.
+Tipos de funções de permissões do canal
+      Função
+       | 
+      Com suporte
+       | 
+      Sem suporte
+       | 
+      Proprietário
+       | 
+      Pode fazer tudo em todas as plataformas, incluindo:
+        Excluir o canal
+        Administrar transmissões e o chat ao vivo
+        Gerenciar permissões
+        Pode vincular contas do Google Ads
+       | 
+        Não pode transferir a propriedade a outros usuários
+       | 
+      Administrador
+       | 
+        Pode ver todos os dados do canal
+        Pode gerenciar permissões (no YouTube Studio)
+        Pode editar os detalhes do canal
+        Pode gerenciar transmissões ao vivo
+        Pode criar, enviar, publicar e excluir conteúdo (incluindo rascunhos)
+        Pode moderar o chat ou enviar mensagens nele usando a Sala de controle ao vivo
+        Pode criar postagens
+        Pode comentar
+        Pode vincular contas do Google Ads
+        Pode acessar e realizar ações na guia "Detecção de conteúdo"
+        Pode receber notificações por e-mail sobre problemas com direitos autorais
+       | 
+        Não pode excluir o canal
+       | 
+      Editor
+       | 
+        Pode ver todos os dados do canal
+        Pode editar tudo
+        Pode enviar e publicar conteúdo
+        Pode publicar efeitos criados no Criador de Efeitos
+        Pode gerenciar transmissões ao vivo
+        Pode excluir rascunhos
+        Pode moderar o chat ou enviar mensagens nele usando a Sala de controle ao vivo
+        Pode criar postagens
+        Pode comentar
+        Pode vincular contas do Google Ads
+        Pode acessar e realizar ações na guia "Detecção de conteúdo"
+       | 
+        Não pode excluir o canal nem o conteúdo publicado
+        Não pode gerenciar as permissões
+        Não pode assinar contratos
+        Não pode excluir transmissões programadas, ao vivo ou encerradas
+        Não pode redefinir ou excluir as chaves das transmissões
+       | 
+      Editor (limitado)
+       | 
+        Mesmas permissões que a função "Editor"
+       | 
+        Mesmas limitações que a função "Editor"
+        Não pode acessar os dados de receita, incluindo a receita do chat e a guia "Atividade do espectador"
+       | 
+      Editor de legendas | 
+        Pode adicionar, editar, publicar e excluir legendas em vídeos qualificados
+       | 
+        Mesmas limitações que a função "Editor"
+        Não pode editar nada, somente legendas de vídeo
+        Não pode acessar os dados de receita, incluindo a receita do chat e a guia "Atividade do espectador"
+        Não pode enviar e publicar conteúdo, somente legendas de vídeo
+        Não pode gerenciar transmissões ao vivo
+        Não pode excluir rascunhos
+        Não pode moderar o chat ou enviar mensagens nele usando a Sala de controle ao vivo
+        Não pode gerenciar transmissões ao vivo
+        Não pode excluir transmissões programadas, ao vivo ou encerradas
+        Não pode moderar o chat ou enviar mensagens nele usando a Sala de controle ao vivo
+        Não tem acesso a todos os dados do canal
+       | 
+      Leitor
+       | 
+        Pode ver, mas não editar, todos os detalhes do canal
+        Pode criar e editar grupos do YouTube Analytics
+        Pode ver dados de monetização, incluindo a receita do chat e a guia "Atividade do espectador"
+        Pode ver/monitorar as transmissões criadas, seja antes ou depois do início do evento
+        Pode ver todas as configurações da transmissão, exceto a chave
+       | 
+        Não pode gerenciar transmissões ao vivo
+        Não pode excluir transmissões programadas, ao vivo ou encerradas
+        Não pode moderar o chat ou enviar mensagens nele usando a Sala de controle ao vivo
+       | 
+      Leitor (limitado)
+       | 
+        Mesmas permissões que a função "Leitor"
+       | 
+        Mesmas limitações que a função "Leitor"
+        Não pode acessar os dados de receita, incluindo a receita do chat e a guia "Atividade do espectador"
+       | 
+Ações permitidas
+      Observações: algumas ações podem não estar disponíveis se você atuar como delegado.
+          Categoria | 
+          Nível de acesso / ações públicas | 
+          YT Studio em um computador | 
+          App YT Studio | 
+          YouTube | 
+          Controle de permissões granular | 
+          Função: Administrador | 
+           | 
+           | 
+           | 
+          Função: Editor | 
+           | 
+           | 
+           | 
+          Função: Editor (limitado) | 
+           | 
+           | 
+           | 
+          Função: Leitor | 
+           | 
+           | 
+          — | 
+          Função: Leitor (limitado) | 
+           | 
+           | 
+          — | 
+          Função: Leitor | 
+           | 
+          — | 
+          — | 
+          Gerenciamento de vídeos | 
+          Enviar vídeos / Shorts | 
+           | 
+          — | 
+           | 
+          Criar Shorts | 
+          — | 
+          — | 
+           | 
+          Entender o desempenho dos vídeos no YouTube Analytics ou no Analytics para artistas | 
+           | 
+           | 
+           | 
+          Gerenciar vídeos (metadados, monetização e visibilidade) | 
+           | 
+           | 
+           | 
+          Criar uma playlist | 
+           | 
+           | 
+           | 
+          Adicionar um vídeo a uma playlist pública existente | 
+           | 
+           | 
+           | 
+          Gerenciar playlists | 
+          — | 
+          — | 
+           | 
+          Transmitir ao vivo em nome do canal | 
+           | 
+          — | 
+          — | 
+          Legendas e compartilhamento de vídeos privados | 
+           | 
+          — | 
+          — | 
+          Gerenciamento do canal | 
+          Personalizar / gerenciar a página inicial do canal | 
+           | 
+           | 
+           | 
+          Envolvimento da comunidade | 
+          Criar uma postagem | 
+          — | 
+          — | 
+           | 
+          Gerenciar postagens na Comunidade, mas sem poder excluir postagens | 
+           | 
+          — | 
+           | 
+          Excluir postagens na Comunidade | 
+          [Apenas para o gerente] | 
+          — | 
+          [Apenas para o gerente] | 
+          Responder aos comentários em nome do canal usando o YouTube Studio | 
+           | 
+           | 
+          — | 
+          Comentar e interagir com comentários em nome do canal em vídeos de outros canais | 
+          — | 
+          — | 
+           | 
+          Usar o chat ao vivo como canal | 
+           | 
+          — | 
+           | 
+          Específico para artistas | 
+          Recursos do canal oficial do artista (por exemplo, shows) | 
+           | 
+          — | 
+          — | 
+          Usar a guia "Lançamentos" | 
+          [Proprietários, Administradores, Editores e Editores (limitado)] | 
+          — | 
+          — | 
+Atividade pública x privada no YouTube
+Quando você atua como delegado de um canal diretamente no YouTube, há uma distinção entre ações públicas e privadas.
+  Ações públicas: os delegados podem realizar essas ações para o proprietário do canal, e a ação será atribuída a ele.
+      As ações públicas estão listadas na tabela abaixo.
+  Ações privadas: os delegados realizam essas ações na conta pessoal deles, na qual estão logados.
+      As ações privadas incluem pesquisar, assistir vídeos e fazer compras.
+Há indicadores visuais para ajudar os usuários delegados a entender como a ação é atribuída.
+Conceder acesso ao canal usando permissões
+Se você tiver uma conta de marca, primeiro migre para as permissões do canal.
+  Faça login no YouTube Studio.
+  No lado esquerdo, clique em Configurações .
+  Clique em Permissões  CONVIDAR.
+  No campo "E-mail", insira o endereço de e-mail da pessoa que você quer convidar.
+  No menu suspenso "Acesso", selecione o papel que você quer atribuir a essa pessoa.
+  Clique em CONCLUÍDO.​​​​
+  Observação: o convite expira 30 dias depois de ser enviado.
+Remover o acesso ao seu canal
+  Faça login no YouTube Studio.
+  No lado esquerdo, clique em Configurações .
+  Clique em Permissões.
+  Encontre a pessoa que você quer remover  em "Papel" e clique na seta para baixo .
+  Selecione uma nova função ou clique em Remover acesso.
+    Observação: as permissões do canal ainda não estão disponíveis em algumas partes do YouTube. Embora o proprietário tenha acesso a esses recursos, os usuários convidados não podem acessar:
+      YouTube Music
+      App YouTube Kids
+      APIs do YouTube
+Ações privadas no YouTube
+Confira abaixo as ações que são consideradas privadas e associadas a uma conta pessoal de um delegado:
+Gerenciamento de vídeos
+  Fazer download dos vídeos de outro canal em um dispositivo móvel com o YouTube Premium.
+  Fazer o download dos seus próprios vídeos em um dispositivo móvel.
+Engajamento da comunidade
+  Marcar uma postagem com "Gostei", "Não gostei" ou votar nela.
+Curadoria/consumo
+  Pesquisar conteúdo ou acessar o histórico de pesquisa.
+  Assistir a um vídeo ou acessar o histórico de exibição.
+  Bloquear usuários no canal.
+  Visualizar assinaturas.
+  Compras (por exemplo: filmes e programas, Premium).
+  Histórico de compras.
+Encontrar detalhes do proprietário do canal
+Se você gerencia um canal, é possível encontrar o nome e o e-mail do proprietário. Você pode precisar dessa informação, por exemplo, para pedir que ele verifique o canal usando um número de telefone para ter acesso a determinados recursos.
+  Observação: os nomes e e-mails das pessoas que têm acesso a um canal só aparecem para os administradores e proprietários.
+  Faça login no YouTube Studio em um computador.
+  Clique em Configurações  Permissões.
+  Você vai encontrar uma lista de pessoas que têm acesso ao canal.
+   Esta página pode ter conteúdo que foi traduzido com tecnologia de IA. As traduções de IA podem conter erros.
+              Isso foi útil?
+Como podemos melhorá-lo?
+SimNão
+Enviar
+        Computador Celular e tablet AndroidiPhone e iPad   Mais  
+                  Precisa de mais ajuda?
+ Siga as próximas etapas:
+    Postar na Comunidade de Ajuda   Receba respostas dos membros da comunidade 
+ true
+     Gerenciar configurações da conta
+1 de 12
+Gerenciar configurações do canal
+2 de 12
+Ocultar ou restaurar seu canal do YouTube
+3 de 12
+Excluir seu canal do YouTube
+4 de 12
+Reativar um canal oculto
+5 de 12
+Visão geral sobre URL personalizado
+6 de 12
+Entenda os URLs do seu canal do YouTube
+7 de 12
+Adicionar ou remover acesso ao seu canal do YouTube com as permissões do canal
+8 de 12
+Selos de autenticidade nos canais
+9 de 12
+Saiba mais sobre os identificadores do YouTube
+10 de 12
+Mudar, conferir ou ocultar seu identificador
+11 de 12
+Adicionar ou editar pronomes no canal
+12 de 12
+Gerenciar as configurações de moderação do canal
+             ©2026 Google     Política de Privacidade  
+   Termos de Serviço do YouTube  
+      Idioma   Afrikaans‎azərbaycan‎bosanski‎català‎dansk‎Deutsch‎eesti‎English‎English (United Kingdom)‎español‎español (Latinoamérica)‎euskara‎Filipino‎français‎français (Canada)‎Gaeilge‎g

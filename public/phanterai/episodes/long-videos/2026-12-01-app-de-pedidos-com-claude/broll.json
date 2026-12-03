@@ -1,0 +1,17 @@
+{
+ "qtd": 2,
+ "gap": 3.0,
+ "videos": {
+  "whatsapp": "woman receiving orders on smartphone in small restaurant",
+  "caderno": "writing orders in notebook at restaurant counter",
+  "marmita": "cook packing food into takeaway containers",
+  "entrega": "delivery man handing food bag to customer",
+  "loja": "small shop owner smiling behind counter",
+  "salao": "hair salon owner with client",
+  "estoque": "shop owner checking stock on shelves",
+  "comemora": "happy woman celebrating in front of laptop"
+ },
+ "fotos": {},
+ "prints": {},
+ "gatilhos": {}
+}

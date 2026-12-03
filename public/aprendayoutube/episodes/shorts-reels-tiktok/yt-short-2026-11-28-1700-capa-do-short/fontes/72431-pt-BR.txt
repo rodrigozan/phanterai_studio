@@ -1,0 +1,249 @@
+
+As miniaturas personalizadas de vídeos e miniaturas de Shorts dão ao seu público uma prévia do conteúdo. Escolha entre as opções sugeridas geradas automaticamente ou envie uma miniatura se a sua 
+conta estiver verificada
+. Confira se ela segue as 
+diretrizes da comunidade
+.
+Adicionar uma miniatura personalizada ao vídeo
+Faça login no 
+YouTube Studio
+.
+No menu à esquerda, selecione 
+Conteúdo 
+.
+Acesse o vídeo que você quer editar 
+ e clique em 
+.
+Em "Miniatura", clique em 
+Fazer upload de arquivo
+ para criar uma miniatura do vídeo personalizada com uma imagem do seu dispositivo ou selecione 
+Receber sugestões
+ para gerar uma miniatura.
+Clique em 
+SALVAR
+.
+Adicionar uma miniatura personalizada ao Short
+Faça login no
+ YouTube Studio
+.
+No menu à esquerda, selecione 
+Conteúdo 
+Shorts
+ na parte de cima.
+Acesse o Short que você quer editar 
+ e clique em 
+.
+Em "Miniatura", clique em 
+Fazer upload de arquivo 
+para criar uma miniatura personalizada com uma imagem do seu dispositivo.
+Para arquivos enviados, a proporção recomendada é de 9:16.
+Clique em 
+SALVAR
+.
+Observação
+: pode levar algum tempo para que as mudanças nas miniaturas apareçam no YouTube.
+Saiba como adicionar uma miniatura personalizada
+Se quiser, assista a seguir um tutorial do Canal YouTube Criadores sobre como adicionar uma miniatura personalizada ao vídeo na plataforma.
+Como adicionar miniaturas personalizadas aos seus vídeos do YouTube
+✨COMO✨ ENVIAR uma miniatura personalizada do Shorts
+Inscreva-se no 
+Canal YouTube Criadores
+ para saber as últimas notícias, atualizações e dicas.
+Confira as dicas dos criadores de conteúdo sobre 
+miniaturas de vídeos
+.
+Gerar miniaturas usando o Pergunte ao Studio
+Use o Pergunte ao Studio para receber sugestões de miniaturas personalizadas para seus vídeos. O Pergunte ao Studio analisa a transcrição e os temas do seu vídeo para sugerir miniaturas personalizadas.
+Para gerar uma miniatura, faça o seguinte:
+Abra o recurso Pergunte ao Studio no seu fluxo de trabalho de publicação.
+Insira um comando como "Crie uma miniatura".
+Na caixa de chat, clique em Adicionar
+ para selecionar seu vídeo e receber sugestões ou enviar imagens de referência.
+Use comandos complementares para fazer mudanças.
+Por exemplo, você pode pedir ao Pergunte ao Studio para aumentar o texto da miniatura.
+Revise as sugestões geradas.
+Práticas recomendadas para miniaturas personalizadas
+Tamanho e resolução da imagem
+A imagem da sua miniatura personalizada deve ser a maior possível. Ela será usada como uma prévia no player incorporado. Recomendamos que suas miniaturas personalizadas:
+Ter uma resolução de 3840 x 2160 pixels para vídeos e 2160 x 3840 para Shorts, com uma largura mínima de 640 pixels para vídeos e uma altura mínima de 640 pixels para Shorts.
+sejam enviadas em formatos de imagem, como JPG ou PNG;
+fiquem abaixo dos limites de MB; Os limites dependem do dispositivo que você está usando para enviar a miniatura:
+Dispositivos móveis
+: 50 MB para miniaturas de vídeo ou 10 MB para podcasts.
+Computador
+: 50 MB para miniaturas de vídeos, Shorts e podcasts.
+Para vídeos, envie uma miniatura com proporção de 16:9.
+Para Shorts, envie uma miniatura com proporção de 9:16.
+tenham proporção de 1:1 para playlists de podcast, em vez de 16:9.
+Observação
+: as miniaturas personalizadas com proporção de 16:9 em vídeos verticais serão substituídas por uma versão de 4:5 gerada automaticamente nas páginas "Início", "Explorar" e "Inscrições". Sua miniatura personalizada ainda vai aparecer no feed de conteúdo relacionado, no histórico de exibição e nas plataformas que não são para dispositivos móveis.
+Políticas de miniaturas
+Todas as imagens de miniaturas personalizadas precisam seguir as 
+diretrizes da comunidade
+. Suas miniaturas poderão ser rejeitadas e provocar uma advertência na sua conta caso contenham o seguinte:
+Nudez ou conteúdo que tenha conotação sexual
+Discurso de ódio
+Violência
+Conteúdo prejudicial ou perigoso
+Violações recorrentes das diretrizes podem levar à remoção dos seus privilégios de miniaturas personalizadas por 30 dias ou até mesmo ao encerramento da sua conta. 
+Saiba mais sobre as advertências relacionadas às diretrizes da comunidade
+.
+Se uma advertência for emitida, você vai receber um e-mail e um alerta será mostrado nas 
+configurações do canal
+ na próxima vez que fizer login no YouTube. Você vai poder 
+contestar a advertência
+, se acreditar que as miniaturas não violam as Diretrizes da Comunidade do YouTube. Se a contestação for aprovada, e você ainda não tiver substituído a miniatura, a imagem poderá ser restaurada.
+Limite de miniaturas personalizadas
+Há um limite de quantas miniaturas personalizadas você pode enviar por dia. Se você receber uma mensagem de erro dizendo "O limite diário de envio de miniaturas personalizadas foi alcançado", tente novamente depois de 24 horas.
+As restrições variam de acordo com a região/país ou o histórico do canal. As advertências por direitos autorais afetam a qualificação do histórico do canal. Já as advertências relacionadas às diretrizes da comunidade afetam a quantidade de miniaturas personalizadas que você pode enviar.
+Por que as miniaturas personalizadas do meu canal estão desativadas?
+O YouTube poderá desativar as miniaturas personalizadas em alguns resultados de pesquisa caso elas sejam consideradas impróprias para os espectadores.
+Todas as imagens de miniaturas personalizadas precisam seguir as 
+diretrizes da comunidade
+.
+Esta página pode ter conteúdo que foi traduzido com tecnologia de IA. As traduções de IA podem conter erros.
+Isso foi útil?
+Como podemos melhorá-lo?
+Sim
+Não
+Enviar
+Computador
+Celular e tablet Android
+iPhone e iPad
+Mais
+Precisa de mais ajuda?
+Siga as próximas etapas:
+ Postar na Comunidade de Ajuda 
+Receba respostas dos membros da comunidade
+true
+Editar vídeos e as configurações deles
+1 de 8
+Adicionar miniaturas personalizadas no YouTube
+2 de 8
+Avaliar títulos e miniaturas com o teste A/B
+3 de 8
+Adicionar telas finais aos vídeos
+4 de 8
+Adicionar cards de informação aos vídeos
+5 de 8
+Cortar os vídeos
+6 de 8
+Desfocar os vídeos
+7 de 8
+Adicionar uma faixa de áudio ao vídeo
+8 de 8
+Saiba mais sobre o Pergunte ao Studio no YouTube Studio
+ ©2026 Google 
+Política de Privacidade
+Termos de Serviço do YouTube
+ Idioma 
+Afrikaans‎
+azərbaycan‎
+bosanski‎
+català‎
+dansk‎
+Deutsch‎
+eesti‎
+English‎
+English (United Kingdom)‎
+español‎
+español (Latinoamérica)‎
+euskara‎
+Filipino‎
+français‎
+français (Canada)‎
+Gaeilge‎
+galego‎
+hrvatski‎
+Indonesia‎
+isiZulu‎
+italiano‎
+Kiswahili‎
+latviešu‎
+lietuvių‎
+magyar‎
+Malti‎
+Melayu‎
+Nederlands‎
+norsk‎
+o‘zbek‎
+polski‎
+português‎
+română‎
+shqip‎
+slovenčina‎
+slovenščina‎
+suomi‎
+svenska‎
+Tiếng Việt‎
+Türkçe‎
+íslenska‎
+čeština‎
+Ελληνικά‎
+беларуская‎
+български‎
+кыргызча‎
+македонски‎
+монгол‎
+русский‎
+српски‎
+українська‎
+қазақ тілі‎
+հայերեն‎
+‏
+עברית
+‏
+اردو
+‏
+العربية
+‏
+فارسی
+नेपाली‎
+मराठी‎
+हिन्दी‎
+অসমীয়া‎
+বাংলা‎
+ਪੰਜਾਬੀ‎
+ગુજરાતી‎
+ଓଡ଼ିଆ‎
+தமிழ்‎
+తెలుగు‎
+ಕನ್ನಡ‎
+മലയാളം‎
+සිංහල‎
+ไทย‎
+ລາວ‎
+မြန်မာ‎
+ქართული‎
+አማርኛ‎
+ខ្មែរ‎
+中文（简体）‎
+中文（繁體）‎
+中文（香港）‎
+日本語‎
+한국어‎
+português (Brasil)‎
+Ativar o modo escuro
+Enviar feedback sobre…
+Informações e conteúdo de ajuda desta página
+Experiência geral da Central de Ajuda
+Pesquisa
+Limpar pesquisa
+Fechar pesquisa
+Google Apps
+Menu principal
+3422994714645176532
+true
+Pesquisar na Central de Ajuda
+false
+true
+true
+true
+true
+true
+59
+false
+false
+false
+false
+false

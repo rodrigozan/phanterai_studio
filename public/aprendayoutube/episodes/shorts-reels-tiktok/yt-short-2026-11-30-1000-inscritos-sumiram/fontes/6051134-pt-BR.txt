@@ -1,0 +1,58 @@
+ class="article page" sc-render-smart-button="false" itemscope=""> Conferir a contagem de inscritos do YouTube
+A contagem de inscritos indica quantas pessoas se inscreveram para seguir seu canal do YouTube. No YouTube Analytics, você pode ver essa informação em tempo real e conferir o aumento dos números ao longo do tempo. Quando você alcançar um marco, receberá um e-mail e uma animação de parabéns vai aparecer no YouTube Studio.
+Ver a contagem de inscritos
+  Faça login no YouTube Studio.
+  No menu à esquerda, selecione Analytics .
+  Na guia Visão geral, encontre o card "Tempo real".
+  Clique em VER CONTAGEM DE INSCRITOS AO VIVO para conferir os números ao longo do tempo.
+Noções básicas sobre a contagem de inscritos do YouTube
+Seu público pode ver uma versão arredondada da sua contagem de inscritos. O arredondamento é feito conforme o número de inscritos do seu canal.
+      Se você tem
+      Sua contagem de inscritos é atualizada a cada:
+      Menos de 1.000 inscritos
+      1 novo inscrito
+      1.000 a 9.999 inscritos
+      10 novos inscritos
+      10.000 a 99.999 inscritos
+      100 novos inscritos
+      100.000 a 999.999 inscritos
+      1.000 novos inscritos
+      1.000.000 a 9.999.999 de inscritos
+      10.000 novos inscritos
+      10.000.000 a 99.999.999 de inscritos
+      100.000 novos inscritos
+      100.000.000 a 999.999.999 de inscritos
+      1.000.000 de novos inscritos
+Para entender como a contagem aparece, consulte a tabela abaixo.
+      Por exemplo, se você tiver
+      Sua contagem de inscritos é:
+      E sua próxima contagem será:
+      123 inscritos
+      123
+      124
+      1.234 inscritos
+      1,23 mil
+      1,24 mil
+      12.345 inscritos
+      12,3 mil
+      12,4 mil
+      123.456 inscritos
+      123 mil
+      124 mil
+      1.234.567 de inscritos
+      1,23 milhões
+      1,24 milhões
+      12.345.678 de inscritos
+      12,3 milhões
+      12,4 milhões
+      123.456.789 de inscritos
+      123 milhões
+      124 milhões
+Remoção de contas encerradas e inscritos spam
+    Contas encerradas: contas encerradas pelo criador de conteúdo ou pelo YouTube devido a uma violação de política.
+    Inscritos spam: conquistados por meios artificiais, como a compra de inscritos usando um serviço terceirizado.
+Verificamos regularmente a legitimidade das contas e ações no seu canal do YouTube. Também podemos fazer correções nas métricas do site no YouTube Analytics para consertar questões de consistência nas diversas fontes. Esses processos garantem que nossas métricas do site não incluam spam, abuso e contas encerradas, tudo para manter o YouTube justo para todos os usuários.
+É importante que os números de inscritos sejam precisos para garantir que você está formando seu público de maneira orgânica. Contas encerradas e inscritos spam não são considerados no seu número total de inscritos. Também não aparecerão na sua lista de inscritos e não impactam as visualizações ou o tempo de exibição.
+  Saiba mais sobre por que a contagem de inscritos pode mudar.
+   Esta página pode ter conteúdo que foi traduzido com tecnologia de IA. As traduções de IA podem conter erros.                Isso foi útil?
+Como podemos melhorá-lo?SimNãoEnviar           Computador Celular e tablet AndroidiPhone e iPad   Mais                      

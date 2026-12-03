@@ -1,0 +1,597 @@
+{
+ "slug": "2026-12-01-app-de-pedidos-com-claude",
+ "titulo": "App de pedidos do seu negócio com um pedido em português (Claude)",
+ "fontes": [
+  "https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app",
+  "https://claude.com/resources/articles/install-as-app",
+  "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them",
+  "https://claude.com/download"
+ ],
+ "cenas": [
+  {
+   "id": "C01",
+   "tipo": "gancho-video",
+   "broll": false,
+   "pose": "surpresa",
+   "fala": "Esse aplicativo aqui anota os pedidos do dia, soma o caixa sozinho, e te avisa na tela dez minutos antes de cada entrega. Eu não programei nada: ele saiu de um pedido em português. E agora ele abre no meu computador como qualquer outro programa, com ícone e janela própria. E funciona até no plano grátis do Claude.",
+   "dados": {
+    "bg": "render/app-16x9.png",
+    "esc": 0.25,
+    "l1": "Seu app de pedidos",
+    "l2": "com um pedido só",
+    "pilulas": [
+     {
+      "ao": "caixa",
+      "txt": "Soma o caixa do dia",
+      "cor": "verde"
+     },
+     {
+      "ao": "português",
+      "txt": "Um pedido em português",
+      "cor": "ouro"
+     },
+     {
+      "ao": "ícone",
+      "txt": "Ícone e janela própria",
+      "cor": "violeta"
+     },
+     {
+      "ao": "grátis",
+      "txt": "Funciona no plano grátis",
+      "cor": "escuro"
+     }
+    ]
+   }
+  },
+  {
+   "id": "C02",
+   "tipo": "cartoes",
+   "broll": "humano",
+   "pose": "pensando",
+   "fala": "Se você tem um pequeno negócio, você sabe como é. Os pedidos chegam pelo WhatsApp, você anota num caderninho, e no meio da correria, um pedido fica pra trás. E no fim do dia, ainda tem que somar tudo na calculadora. Hoje você vai ver como trocar isso por um aplicativo seu, feito sob medida.",
+   "dados": {
+    "titulo": "A correria de todo dia",
+    "cols": 1,
+    "w": 1150,
+    "itens": [
+     {
+      "ao": "WhatsApp",
+      "t": "Pedidos chegam no WhatsApp",
+      "sub": "um atrás do outro",
+      "icone": "?",
+      "cor": "ciano"
+     },
+     {
+      "ao": "caderninho",
+      "t": "Anotados no caderninho",
+      "sub": "na pressa",
+      "icone": "✕",
+      "cor": "vermelho"
+     },
+     {
+      "ao": "trás",
+      "t": "Um pedido fica pra trás",
+      "sub": "e o cliente reclama",
+      "icone": "✕",
+      "cor": "vermelho"
+     }
+    ],
+    "pilula": {
+     "ao": "aplicativo",
+     "txt": "Hoje: um app feito sob medida",
+     "cor": "verde"
+    }
+   }
+  },
+  {
+   "id": "C03",
+   "tipo": "navegador-print",
+   "pantera": false,
+   "broll": false,
+   "fala": "E isso é oficial. A Anthropic, a empresa que faz o Claude, lançou um recurso novo: transformar o que o Claude cria em aplicativo de computador. Na central de ajuda está escrito: está chegando em versão de teste para todos os planos, inclusive o gratuito, no Claude para Windows e para Mac.",
+   "dados": {
+    "url": "support.claude.com/install-an-artifact-as-an-app",
+    "selo": "Central de ajuda do Claude (oficial)",
+    "digitar": {
+     "ao": "E"
+    },
+    "telas": [
+     {
+      "ao": "E",
+      "arq": "ajuda-app.png"
+     }
+    ],
+    "destaque": {
+     "ao": "gratuito",
+     "x": 400,
+     "y": 412,
+     "w": 830,
+     "h": 82
+    },
+    "zoom": {
+     "z": 1.5,
+     "vx": 300,
+     "vy": 220
+    }
+   }
+  },
+  {
+   "id": "C04",
+   "tipo": "cta",
+   "broll": "humano",
+   "pose": "feliz",
+   "fala": "Antes de começar: se você quer usar a inteligência artificial pra organizar o seu negócio, deixa o like e se inscreve no canal. Toda semana tem um passo a passo novo aqui.",
+   "dados": {
+    "sub2": "IA pro seu negócio, sem complicação",
+    "like": {
+     "ao": "like"
+    },
+    "sub": {
+     "ao": "inscreve"
+    },
+    "canal": "PhanterAI Creative",
+    "bg": "pexels/estoque-1.mp4"
+   }
+  },
+  {
+   "id": "C05",
+   "tipo": "fluxo",
+   "pantera": false,
+   "broll": false,
+   "fala": "O plano é simples, são três passos. Primeiro: pedir o aplicativo ao Claude. Segundo: testar ali mesmo, na conversa. Terceiro: instalar no computador, com dois cliques.",
+   "dados": {
+    "titulo": "O plano em 3 passos",
+    "etapas": [
+     {
+      "ao": "Primeiro",
+      "t": "Pedir o app",
+      "sub": "em português, do seu jeito"
+     },
+     {
+      "ao": "Segundo",
+      "t": "Testar",
+      "sub": "ali mesmo, na conversa"
+     },
+     {
+      "ao": "Terceiro",
+      "t": "Instalar",
+      "sub": "no Windows ou no Mac"
+     }
+    ]
+   }
+  },
+  {
+   "id": "C06",
+   "tipo": "navegador-print",
+   "pantera": false,
+   "broll": false,
+   "fala": "Antes do passo um, você precisa do Claude no computador. Entre em claude ponto com, barra download, e baixe a versão para Windows ou para Mac. Se você já tem, atualize: no Mac, pelo menu Claude, e no Windows, pelo menu Ajuda, na opção de procurar atualizações.",
+   "dados": {
+    "url": "claude.com/download",
+    "selo": "Baixe ou atualize o Claude no computador",
+    "digitar": {
+     "ao": "Entre"
+    },
+    "telas": [
+     {
+      "ao": "Entre",
+      "arq": "download.png"
+     }
+    ],
+    "cliques": [
+     {
+      "ao": "baixe",
+      "x": 608,
+      "y": 400,
+      "chip": "Claude Setup.exe"
+     }
+    ]
+   }
+  },
+  {
+   "id": "C07",
+   "tipo": "desktop-pedido",
+   "pantera": false,
+   "broll": false,
+   "pose": "apontando",
+   "fala": "Passo um: o pedido. Abra uma conversa nova e descreva o seu negócio, do seu jeito. O meu exemplo é uma marmitaria. Eu disse o que quero anotar, passei o cardápio com os preços, e pedi três coisas: a lista por horário, o caixa do dia, e um aviso dez minutos antes de cada entrega.",
+   "dados": {
+    "pedido": "Crie um app de pedidos do dia para a minha marmitaria, a Sabor de Casa. Quero anotar cliente, marmita, quantidade, horário da entrega e pagamento. Cardápio: frango grelhado R$ 22, feijoada R$ 28, parmegiana R$ 26 e vegetariana R$ 22. Mostre a lista por horário, um botão de entregue, o caixa do dia e me avise 10 minutos antes de cada entrega.",
+    "a": {
+     "ao": "Abra"
+    },
+    "acoes": [
+     {
+      "ao": "caixa",
+      "txt": "Criando o artefato Pedidos do Dia"
+     }
+    ],
+    "fim": {
+     "ao": "aviso",
+     "txt": "Pronto! Criei o Pedidos do Dia: lista por horário, botão de entregue, caixa do dia e aviso antes de cada entrega."
+    },
+    "thumb": "render/app-thumb.png"
+   }
+  },
+  {
+   "id": "C08",
+   "tipo": "navegador-print",
+   "pantera": false,
+   "broll": false,
+   "fala": "Logo depois, o aplicativo aparece do lado da conversa. Esse painel é o que o Claude chama de artefato. E ele já funciona: dá pra cadastrar pedidos e testar tudo aqui mesmo, antes de instalar.",
+   "dados": {
+    "janela": "Claude",
+    "janelaCor": "#D97757",
+    "selo": "O app aparece ao lado da conversa",
+    "digitar": {
+     "ao": "Logo"
+    },
+    "telas": [
+     {
+      "ao": "Logo",
+      "arq": "claude-artefato.png"
+     }
+    ],
+    "destaque": {
+     "ao": "painel",
+     "x": 812,
+     "y": 2,
+     "w": 786,
+     "h": 520
+    }
+   }
+  },
+  {
+   "id": "C09",
+   "tipo": "navegador-print",
+   "pantera": false,
+   "broll": false,
+   "fala": "Passo dois: testar. Olha o resultado de verdade. Eu coloco o cliente, escolho a marmita, a quantidade, o horário e a forma de pagamento, e clico em adicionar. A lista se organiza sozinha pelo horário, e as entregas que estão chegando ficam em amarelo.",
+   "dados": {
+    "janela": "Pedidos do Dia",
+    "selo": "O app que o Claude criou",
+    "digitar": {
+     "ao": "Passo"
+    },
+    "telas": [
+     {
+      "ao": "Passo",
+      "arq": "app-tres.png"
+     },
+     {
+      "ao": "lista",
+      "arq": "app-cheio.png"
+     }
+    ],
+    "cliques": [
+     {
+      "ao": "adicionar",
+      "x": 246,
+      "y": 609
+     }
+    ],
+    "destaque": {
+     "ao": "amarelo",
+     "x": 500,
+     "y": 425,
+     "w": 1042,
+     "h": 96
+    }
+   }
+  },
+  {
+   "id": "C10",
+   "tipo": "navegador-print",
+   "pantera": false,
+   "broll": false,
+   "fala": "Saiu a marmita? Clique em marcar entregue. O pedido fica riscado, e o caixa do dia soma na hora: de cento e vinte e dois, foi pra cento e quarenta e quatro reais. No fim do expediente: oito entregas, quatrocentos e sessenta reais no caixa, sem calculadora.",
+   "dados": {
+    "janela": "Pedidos do Dia",
+    "selo": "Caixa do dia somado na hora",
+    "digitar": {
+     "ao": "Saiu"
+    },
+    "telas": [
+     {
+      "ao": "Saiu",
+      "arq": "app-cheio.png"
+     },
+     {
+      "ao": "riscado",
+      "arq": "app-marcou.png"
+     },
+     {
+      "ao": "expediente",
+      "arq": "app-fim.png"
+     }
+    ],
+    "cliques": [
+     {
+      "ao": "Clique",
+      "x": 1398,
+      "y": 448
+     }
+    ],
+    "destaque": {
+     "ao": "quatrocentos",
+     "x": 1196,
+     "y": 126,
+     "w": 368,
+     "h": 95
+    }
+   }
+  },
+  {
+   "id": "C11",
+   "tipo": "navegador-print",
+   "pantera": false,
+   "broll": false,
+   "fala": "Passo três: instalar. Abra o menu no título do aplicativo, ou clique nele com o botão direito, e escolha Install as app, que quer dizer instalar como aplicativo. Essa opção também fica no botão Share. Confirme em Install, e pronto.",
+   "dados": {
+    "janela": "Claude",
+    "janelaCor": "#D97757",
+    "selo": "Install as app = instalar como aplicativo",
+    "digitar": {
+     "ao": "Passo"
+    },
+    "telas": [
+     {
+      "ao": "Passo",
+      "arq": "claude-artefato.png"
+     },
+     {
+      "ao": "escolha",
+      "arq": "claude-menu.png"
+     },
+     {
+      "ao": "Confirme",
+      "arq": "claude-instalar.png"
+     }
+    ],
+    "cliques": [
+     {
+      "ao": "título",
+      "x": 460,
+      "y": 18
+     },
+     {
+      "ao": "Install",
+      "x": 497,
+      "y": 70
+     },
+     {
+      "ao": "Install#2",
+      "x": 1294,
+      "y": 237
+     }
+    ]
+   }
+  },
+  {
+   "id": "C12",
+   "tipo": "navegador-print",
+   "pantera": false,
+   "broll": false,
+   "fala": "Agora ele é um programa seu. No Windows, ele fica no menu Iniciar, dentro da pasta Claude Apps, e ganha um atalho na área de trabalho. No Mac, ele fica em Aplicativos, também na pasta Claude Apps, e dá pra deixar no Dock.",
+   "dados": {
+    "janela": "Seu computador",
+    "janelaCor": "#0067C0",
+    "selo": "Abre como qualquer programa",
+    "digitar": {
+     "ao": "Agora"
+    },
+    "telas": [
+     {
+      "ao": "Agora",
+      "arq": "abrir-app.png"
+     }
+    ],
+    "cliques": [
+     {
+      "ao": "Iniciar",
+      "x": 210,
+      "y": 654
+     },
+     {
+      "ao": "Mac",
+      "x": 490,
+      "y": 590
+     }
+    ]
+   }
+  },
+  {
+   "id": "C13",
+   "tipo": "navegador-print",
+   "pantera": false,
+   "broll": false,
+   "fala": "Na primeira vez, o aplicativo pede licença pra mostrar notificações. Clique em permitir. E pronto: dez minutos antes de cada entrega, aparece o aviso na tela, mesmo se você estiver usando outro programa.",
+   "dados": {
+    "janela": "Pedidos do Dia",
+    "selo": "Aviso 10 minutos antes da entrega",
+    "digitar": {
+     "ao": "Na"
+    },
+    "telas": [
+     {
+      "ao": "Na",
+      "arq": "app-permissao.png"
+     },
+     {
+      "ao": "pronto",
+      "arq": "app-aviso.png"
+     }
+    ],
+    "cliques": [
+     {
+      "ao": "permitir",
+      "x": 1287,
+      "y": 642
+     }
+    ],
+    "destaque": {
+     "ao": "aviso",
+     "x": 1090,
+     "y": 528,
+     "w": 472,
+     "h": 118
+    }
+   }
+  },
+  {
+   "id": "C14",
+   "tipo": "desktop-pedido",
+   "pantera": false,
+   "broll": false,
+   "pose": "feliz",
+   "fala": "Quer mudar alguma coisa? Volte na mesma conversa e peça. Por exemplo: acrescente o telefone do cliente em cada pedido. O aplicativo instalado se atualiza sozinho, e pede a sua licença de novo, por segurança.",
+   "dados": {
+    "pedido": "Acrescente o telefone do cliente em cada pedido.",
+    "a": {
+     "ao": "acrescente"
+    },
+    "fim": {
+     "ao": "sozinho",
+     "txt": "Pronto! Agora cada pedido tem o telefone do cliente. O app instalado é atualizado junto com o artefato."
+    }
+   }
+  },
+  {
+   "id": "C15",
+   "tipo": "cartoes",
+   "broll": "humano",
+   "pose": "feliz",
+   "fala": "E não para nos pedidos. Do mesmo jeito, você cria a agenda de clientes de um salão, o controle de estoque de uma loja, a caderneta do fiado, ou um cronômetro de atendimento. Você descreve em português, e o aplicativo fica no seu computador.",
+   "dados": {
+    "titulo": "Do mesmo jeito, você cria",
+    "cols": 2,
+    "w": 760,
+    "itens": [
+     {
+      "ao": "agenda",
+      "t": "Agenda de clientes",
+      "sub": "salão, clínica, estúdio",
+      "cor": "ouro"
+     },
+     {
+      "ao": "estoque",
+      "t": "Controle de estoque",
+      "sub": "da sua loja",
+      "cor": "ciano"
+     },
+     {
+      "ao": "fiado",
+      "t": "Caderneta do fiado",
+      "sub": "quem deve e quanto",
+      "cor": "verde"
+     },
+     {
+      "ao": "cronômetro",
+      "t": "Cronômetro",
+      "sub": "de atendimento",
+      "cor": "violeta"
+     }
+    ]
+   }
+  },
+  {
+   "id": "C16",
+   "tipo": "cartoes",
+   "pantera": false,
+   "broll": false,
+   "pose": "pensando",
+   "fala": "Quatro cuidados rápidos. É uma versão de teste, e por enquanto funciona só no Windows e no Mac, não no celular. Pra abrir, precisa de internet e do Claude conectado. Criar e usar o aplicativo conta no seu limite de uso. E se um aplicativo pedir acesso total ao computador, só permita nos que você mesmo criou.",
+   "dados": {
+    "titulo": "Quatro cuidados",
+    "cols": 1,
+    "w": 1150,
+    "numerar": true,
+    "itens": [
+     {
+      "ao": "teste",
+      "t": "Versão de teste",
+      "sub": "só Windows e Mac, não no celular",
+      "cor": "ouro"
+     },
+     {
+      "ao": "internet",
+      "t": "Precisa de internet",
+      "sub": "e do Claude conectado",
+      "cor": "ciano"
+     },
+     {
+      "ao": "limite",
+      "t": "Conta no seu limite de uso",
+      "sub": "criar e usar o app",
+      "cor": "violeta"
+     },
+     {
+      "ao": "total",
+      "t": "Acesso total ao computador",
+      "sub": "só em app que você criou",
+      "cor": "vermelho"
+     }
+    ]
+   }
+  },
+  {
+   "id": "C17",
+   "tipo": "cartoes",
+   "pantera": false,
+   "broll": false,
+   "pose": "comemorando",
+   "fala": "Resumindo: tenha o Claude atualizado no computador, peça o aplicativo descrevendo o seu negócio, teste na conversa, e instale com Install as app. O link da página oficial está na descrição.",
+   "dados": {
+    "titulo": "Resumo",
+    "cols": 2,
+    "w": 760,
+    "check": true,
+    "itens": [
+     {
+      "ao": "atualizado",
+      "t": "Claude atualizado",
+      "sub": "Windows ou Mac"
+     },
+     {
+      "ao": "peça",
+      "t": "Peça o app",
+      "sub": "descrevendo o seu negócio"
+     },
+     {
+      "ao": "teste",
+      "t": "Teste",
+      "sub": "ali na conversa"
+     },
+     {
+      "ao": "instale",
+      "t": "Instale",
+      "sub": "Install as app"
+     }
+    ],
+    "pilula": {
+     "ao": "descrição",
+     "txt": "Link oficial na descrição",
+     "cor": "ouro"
+    }
+   }
+  },
+  {
+   "id": "C18",
+   "tipo": "cta-proximo",
+   "broll": "humano",
+   "pose": "apontando",
+   "fala": "E se você quer mais jeitos de colocar a inteligência artificial pra trabalhar no seu negócio, o próximo vídeo está aqui do lado. Clica nele agora!",
+   "dados": {
+    "titulo": "Próximo passo",
+    "seta": {
+     "ao": "próximo"
+    },
+    "clique": {
+     "ao": "Clica"
+    },
+    "bg": "pexels/marmita-1.mp4"
+   }
+  }
+ ],
+ "cauda": 6.0
+}

@@ -1,0 +1,8920 @@
+{
+ "slug": "2026-11-30-primeiros-30-segundos",
+ "fps": 30,
+ "lead": 0.5,
+ "musica": "CuriousFocus.mp3",
+ "musicaVolume": 0.17,
+ "totalFrames": 9279,
+ "scenes": [
+  {
+   "id": "C01",
+   "tipo": "gancho-video",
+   "fala": "Por que a galera larga o seu vídeo antes dos trinta segundos? O YouTube conta CADA uma dessas pessoas. E você pode ver esse número! Tá no seu Studio, com nome e sobrenome. Hoje eu te mostro onde ele fica... e como fazer ele subir!",
+   "dados": {
+    "bg": "pexels/pulando-1.mp4",
+    "esc": 0.55,
+    "l1": "Os 30 segundos",
+    "l2": "que o YouTube mede",
+    "pilulas": [
+     {
+      "ao": "trinta",
+      "txt": "Antes dos 30 segundos",
+      "cor": "vermelho",
+      "em": 78
+     },
+     {
+      "ao": "CADA",
+      "txt": "O YouTube conta cada um",
+      "cor": "ciano",
+      "em": 147
+     },
+     {
+      "ao": "Studio",
+      "txt": "Tá no seu Studio",
+      "cor": "ouro",
+      "em": 266
+     }
+    ],
+    "bgDur": 19
+   },
+   "words": [
+    {
+     "w": "Por",
+     "s": 0,
+     "e": 0.16
+    },
+    {
+     "w": "que",
+     "s": 0.2,
+     "e": 0.24
+    },
+    {
+     "w": "a",
+     "s": 0.28,
+     "e": 0.32
+    },
+    {
+     "w": "galera",
+     "s": 0.4,
+     "e": 0.72
+    },
+    {
+     "w": "larga",
+     "s": 0.8,
+     "e": 1.12
+    },
+    {
+     "w": "o",
+     "s": 1.16,
+     "e": 1.2
+    },
+    {
+     "w": "seu",
+     "s": 1.24,
+     "e": 1.44
+    },
+    {
+     "w": "vídeo",
+     "s": 1.56,
+     "e": 1.92
+    },
+    {
+     "w": "antes",
+     "s": 2.12,
+     "e": 2.32
+    },
+    {
+     "w": "dos",
+     "s": 2.44,
+     "e": 2.56
+    },
+    {
+     "w": "trinta",
+     "s": 2.6,
+     "e": 2.8
+    },
+    {
+     "w": "segundos?",
+     "s": 2.88,
+     "e": 3.84
+    },
+    {
+     "w": "O",
+     "s": 3.867,
+     "e": 3.893
+    },
+    {
+     "w": "YouTube",
+     "s": 3.92,
+     "e": 4.32
+    },
+    {
+     "w": "conta",
+     "s": 4.44,
+     "e": 4.8
+    },
+    {
+     "w": "CADA",
+     "s": 4.907,
+     "e": 5.12
+    },
+    {
+     "w": "uma",
+     "s": 5.2,
+     "e": 5.36
+    },
+    {
+     "w": "dessas",
+     "s": 5.44,
+     "e": 5.68
+    },
+    {
+     "w": "pessoas.",
+     "s": 5.76,
+     "e": 6.56
+    },
+    {
+     "w": "E",
+     "s": 6.587,
+     "e": 6.613
+    },
+    {
+     "w": "você",
+     "s": 6.64,
+     "e": 6.96
+    },
+    {
+     "w": "pode",
+     "s": 7.067,
+     "e": 7.28
+    },
+    {
+     "w": "ver",
+     "s": 7.36,
+     "e": 7.52
+    },
+    {
+     "w": "esse",
+     "s": 7.64,
+     "e": 7.76
+    },
+    {
+     "w": "número!",
+     "s": 7.8,
+     "e": 8.4
+    },
+    {
+     "w": "Tá",
+     "s": 8.44,
+     "e": 8.52
+    },
+    {
+     "w": "no",
+     "s": 8.56,
+     "e": 8.64
+    },
+    {
+     "w": "seu",
+     "s": 8.68,
+     "e": 8.8
+    },
+    {
+     "w": "Studio,",
+     "s": 8.88,
+     "e": 9.36
+    },
+    {
+     "w": "com",
+     "s": 9.44,
+     "e": 9.52
+    },
+    {
+     "w": "nome",
+     "s": 9.6,
+     "e": 10
+    },
+    {
+     "w": "e",
+     "s": 10.04,
+     "e": 10.08
+    },
+    {
+     "w": "sobrenome.",
+     "s": 10.24,
+     "e": 11.2
+    },
+    {
+     "w": "Hoje",
+     "s": 11.24,
+     "e": 11.36
+    },
+    {
+     "w": "eu",
+     "s": 11.4,
+     "e": 11.44
+    },
+    {
+     "w": "te",
+     "s": 11.52,
+     "e": 11.6
+    },
+    {
+     "w": "mostro",
+     "s": 11.76,
+     "e": 12.08
+    },
+    {
+     "w": "onde",
+     "s": 12.2,
+     "e": 12.32
+    },
+    {
+     "w": "ele",
+     "s": 12.44,
+     "e": 12.56
+    },
+    {
+     "w": "fica...",
+     "s": 12.773,
+     "e": 13.28
+    },
+    {
+     "w": "e",
+     "s": 13.36,
+     "e": 13.44
+    },
+    {
+     "w": "como",
+     "s": 13.56,
+     "e": 13.68
+    },
+    {
+     "w": "fazer",
+     "s": 13.76,
+     "e": 14
+    },
+    {
+     "w": "ele",
+     "s": 14.08,
+     "e": 14.16
+    },
+    {
+     "w": "subir!",
+     "s": 14.24,
+     "e": 14.88
+    }
+   ],
+   "startFrame": 15,
+   "endFrame": 470
+  },
+  {
+   "id": "C02",
+   "tipo": "cartoes",
+   "fala": "Hoje é Mito versus Realidade. O mito: o começo do vídeo é só aquecimento. Oi, gente! Vinheta de dez segundos. Me apresento, conto da minha semana... e o conteúdo bom chega lá no minuto três. Só que o espectador já foi embora. Mais rápido que o Flash indo comprar pão!",
+   "dados": {
+    "bg": "pexels/frustrado-1.mp4",
+    "titulo": "Mito vs. Realidade",
+    "cols": 1,
+    "w": 1250,
+    "itens": [
+     {
+      "ao": "aquecimento",
+      "t": "MITO: o começo é só aquecimento",
+      "sub": "oi gente, vinheta, apresentação",
+      "icone": "?",
+      "cor": "ouro",
+      "em": 152
+     },
+     {
+      "ao": "minuto",
+      "t": "O conteúdo bom no minuto 3",
+      "sub": "depois da semana inteira contada",
+      "icone": "✕",
+      "cor": "laranja",
+      "em": 394
+     },
+     {
+      "ao": "embora",
+      "t": "O espectador já foi embora",
+      "sub": "antes de chegar na parte boa",
+      "icone": "✕",
+      "cor": "laranja",
+      "em": 458
+     }
+    ],
+    "pilula": {
+     "ao": "Flash",
+     "txt": "Mais rápido que o Flash",
+     "cor": "ciano",
+     "em": 514
+    },
+    "bgDur": 30
+   },
+   "words": [
+    {
+     "w": "Hoje",
+     "s": 0,
+     "e": 0.32
+    },
+    {
+     "w": "é",
+     "s": 0.4,
+     "e": 0.48
+    },
+    {
+     "w": "Mito",
+     "s": 0.56,
+     "e": 0.96
+    },
+    {
+     "w": "versus",
+     "s": 1.04,
+     "e": 1.44
+    },
+    {
+     "w": "Realidade.",
+     "s": 1.52,
+     "e": 2.4
+    },
+    {
+     "w": "O",
+     "s": 2.56,
+     "e": 2.64
+    },
+    {
+     "w": "mito:",
+     "s": 2.8,
+     "e": 3.44
+    },
+    {
+     "w": "o",
+     "s": 3.52,
+     "e": 3.56
+    },
+    {
+     "w": "começo",
+     "s": 3.6,
+     "e": 3.92
+    },
+    {
+     "w": "do",
+     "s": 4,
+     "e": 4.08
+    },
+    {
+     "w": "vídeo",
+     "s": 4.2,
+     "e": 4.56
+    },
+    {
+     "w": "é",
+     "s": 4.68,
+     "e": 4.8
+    },
+    {
+     "w": "só",
+     "s": 4.84,
+     "e": 4.96
+    },
+    {
+     "w": "aquecimento.",
+     "s": 5.08,
+     "e": 6.08
+    },
+    {
+     "w": "Oi,",
+     "s": 6.16,
+     "e": 6.347
+    },
+    {
+     "w": "gente!",
+     "s": 6.373,
+     "e": 6.96
+    },
+    {
+     "w": "Vinheta",
+     "s": 7.12,
+     "e": 7.44
+    },
+    {
+     "w": "de",
+     "s": 7.48,
+     "e": 7.52
+    },
+    {
+     "w": "dez",
+     "s": 7.6,
+     "e": 7.68
+    },
+    {
+     "w": "segundos.",
+     "s": 7.76,
+     "e": 8.72
+    },
+    {
+     "w": "Me",
+     "s": 8.76,
+     "e": 8.8
+    },
+    {
+     "w": "apresento,",
+     "s": 8.88,
+     "e": 9.76
+    },
+    {
+     "w": "conto",
+     "s": 9.88,
+     "e": 10
+    },
+    {
+     "w": "da",
+     "s": 10.04,
+     "e": 10.08
+    },
+    {
+     "w": "minha",
+     "s": 10.16,
+     "e": 10.24
+    },
+    {
+     "w": "semana...",
+     "s": 10.32,
+     "e": 11.28
+    },
+    {
+     "w": "e",
+     "s": 11.32,
+     "e": 11.36
+    },
+    {
+     "w": "o",
+     "s": 11.4,
+     "e": 11.44
+    },
+    {
+     "w": "conteúdo",
+     "s": 11.56,
+     "e": 11.84
+    },
+    {
+     "w": "bom",
+     "s": 12,
+     "e": 12.32
+    },
+    {
+     "w": "chega",
+     "s": 12.4,
+     "e": 12.64
+    },
+    {
+     "w": "lá",
+     "s": 12.8,
+     "e": 12.88
+    },
+    {
+     "w": "no",
+     "s": 12.96,
+     "e": 13.04
+    },
+    {
+     "w": "minuto",
+     "s": 13.12,
+     "e": 13.36
+    },
+    {
+     "w": "três.",
+     "s": 13.44,
+     "e": 14.16
+    },
+    {
+     "w": "Só",
+     "s": 14.2,
+     "e": 14.28
+    },
+    {
+     "w": "que",
+     "s": 14.32,
+     "e": 14.36
+    },
+    {
+     "w": "o",
+     "s": 14.4,
+     "e": 14.453
+    },
+    {
+     "w": "espectador",
+     "s": 14.507,
+     "e": 14.96
+    },
+    {
+     "w": "já",
+     "s": 15,
+     "e": 15.12
+    },
+    {
+     "w": "foi",
+     "s": 15.16,
+     "e": 15.24
+    },
+    {
+     "w": "embora.",
+     "s": 15.28,
+     "e": 16
+    },
+    {
+     "w": "Mais",
+     "s": 16.12,
+     "e": 16.24
+    },
+    {
+     "w": "rápido",
+     "s": 16.32,
+     "e": 16.64
+    },
+    {
+     "w": "que",
+     "s": 16.68,
+     "e": 16.72
+    },
+    {
+     "w": "o",
+     "s": 16.8,
+     "e": 16.96
+    },
+    {
+     "w": "Flash",
+     "s": 17.12,
+     "e": 17.28
+    },
+    {
+     "w": "indo",
+     "s": 17.36,
+     "e": 17.44
+    },
+    {
+     "w": "comprar",
+     "s": 17.52,
+     "e": 17.76
+    },
+    {
+     "w": "pão!",
+     "s": 17.92,
+     "e": 18.48
+    }
+   ],
+   "startFrame": 470,
+   "endFrame": 1032
+  },
+  {
+   "id": "C17",
+   "tipo": "cartoes",
+   "fala": "E calma, não é culpa sua! A gente aprende a gravar, a editar, a fazer capa... e ninguém conta que os primeiros trinta segundos têm um item só deles no relatório do YouTube. Então bora. Hora de morphar esse começo!",
+   "dados": {
+    "titulo": "Ninguém te contou",
+    "cols": 1,
+    "w": 1200,
+    "itens": [
+     {
+      "ao": "gravar",
+      "t": "Gravar, editar, fazer capa",
+      "sub": "isso todo mundo ensina",
+      "icone": "✓",
+      "cor": "ciano",
+      "em": 96
+     },
+     {
+      "ao": "item",
+      "t": "Os 30 segundos têm item próprio",
+      "sub": "no relatório do YouTube",
+      "icone": "!",
+      "cor": "ouro",
+      "em": 269
+     }
+    ],
+    "pilula": {
+     "ao": "morphar",
+     "txt": "Hora de morphar o começo!",
+     "cor": "vermelho",
+     "em": 388
+    }
+   },
+   "words": [
+    {
+     "w": "E",
+     "s": 0,
+     "e": 0.16
+    },
+    {
+     "w": "calma,",
+     "s": 0.32,
+     "e": 0.88
+    },
+    {
+     "w": "não",
+     "s": 0.96,
+     "e": 1.2
+    },
+    {
+     "w": "é",
+     "s": 1.28,
+     "e": 1.36
+    },
+    {
+     "w": "culpa",
+     "s": 1.44,
+     "e": 1.68
+    },
+    {
+     "w": "sua!",
+     "s": 1.76,
+     "e": 2.4
+    },
+    {
+     "w": "A",
+     "s": 2.44,
+     "e": 2.48
+    },
+    {
+     "w": "gente",
+     "s": 2.52,
+     "e": 2.64
+    },
+    {
+     "w": "aprende",
+     "s": 2.72,
+     "e": 2.96
+    },
+    {
+     "w": "a",
+     "s": 3,
+     "e": 3.04
+    },
+    {
+     "w": "gravar,",
+     "s": 3.2,
+     "e": 3.76
+    },
+    {
+     "w": "a",
+     "s": 3.8,
+     "e": 3.84
+    },
+    {
+     "w": "editar,",
+     "s": 4.16,
+     "e": 4.64
+    },
+    {
+     "w": "a",
+     "s": 4.667,
+     "e": 4.693
+    },
+    {
+     "w": "fazer",
+     "s": 4.72,
+     "e": 4.96
+    },
+    {
+     "w": "capa...",
+     "s": 5.12,
+     "e": 6
+    },
+    {
+     "w": "e",
+     "s": 6.04,
+     "e": 6.08
+    },
+    {
+     "w": "ninguém",
+     "s": 6.2,
+     "e": 6.56
+    },
+    {
+     "w": "conta",
+     "s": 6.68,
+     "e": 6.88
+    },
+    {
+     "w": "que",
+     "s": 6.92,
+     "e": 6.96
+    },
+    {
+     "w": "os",
+     "s": 7,
+     "e": 7.04
+    },
+    {
+     "w": "primeiros",
+     "s": 7.12,
+     "e": 7.52
+    },
+    {
+     "w": "trinta",
+     "s": 7.6,
+     "e": 7.84
+    },
+    {
+     "w": "segundos",
+     "s": 7.92,
+     "e": 8.4
+    },
+    {
+     "w": "têm",
+     "s": 8.48,
+     "e": 8.72
+    },
+    {
+     "w": "um",
+     "s": 8.8,
+     "e": 8.88
+    },
+    {
+     "w": "item",
+     "s": 8.96,
+     "e": 9.28
+    },
+    {
+     "w": "só",
+     "s": 9.36,
+     "e": 9.52
+    },
+    {
+     "w": "deles",
+     "s": 9.6,
+     "e": 9.92
+    },
+    {
+     "w": "no",
+     "s": 9.96,
+     "e": 10
+    },
+    {
+     "w": "relatório",
+     "s": 10.08,
+     "e": 10.48
+    },
+    {
+     "w": "do",
+     "s": 10.52,
+     "e": 10.56
+    },
+    {
+     "w": "YouTube.",
+     "s": 10.8,
+     "e": 11.44
+    },
+    {
+     "w": "Então",
+     "s": 11.52,
+     "e": 11.68
+    },
+    {
+     "w": "bora.",
+     "s": 11.76,
+     "e": 12.32
+    },
+    {
+     "w": "Hora",
+     "s": 12.44,
+     "e": 12.56
+    },
+    {
+     "w": "de",
+     "s": 12.64,
+     "e": 12.72
+    },
+    {
+     "w": "morphar",
+     "s": 12.92,
+     "e": 13.2
+    },
+    {
+     "w": "esse",
+     "s": 13.32,
+     "e": 13.44
+    },
+    {
+     "w": "começo!",
+     "s": 13.6,
+     "e": 14.24
+    }
+   ],
+   "startFrame": 1032,
+   "endFrame": 1467
+  },
+  {
+   "id": "C03",
+   "tipo": "navegador-print",
+   "pantera": false,
+   "fala": "A realidade tá aqui, na Central de Ajuda do YouTube. Página oficial: Avaliar os momentos importantes de retenção de público. E olha esse item, chamado Introduções. Ele informa qual porcentagem do público ainda assistiu ao vídeo depois dos primeiros TRINTA segundos.",
+   "dados": {
+    "url": "support.google.com/youtube/answer/9314415",
+    "selo": "Ajuda do YouTube (oficial)",
+    "digitar": {
+     "ao": "realidade",
+     "em": 6
+    },
+    "telas": [
+     {
+      "ao": "realidade",
+      "arq": "cena-topo.png",
+      "em": 6
+     },
+     {
+      "ao": "Introduções",
+      "arq": "cena-intro.png",
+      "em": 295
+     }
+    ],
+    "destaque": {
+     "ao": "porcentagem",
+     "x": 198,
+     "y": 106,
+     "w": 670,
+     "h": 68,
+     "em": 367
+    },
+    "zoom": {
+     "z": 2,
+     "vx": 140,
+     "vy": 0
+    }
+   },
+   "words": [
+    {
+     "w": "A",
+     "s": 0,
+     "e": 0.08
+    },
+    {
+     "w": "realidade",
+     "s": 0.2,
+     "e": 0.64
+    },
+    {
+     "w": "tá",
+     "s": 0.72,
+     "e": 0.8
+    },
+    {
+     "w": "aqui,",
+     "s": 0.88,
+     "e": 1.36
+    },
+    {
+     "w": "na",
+     "s": 1.44,
+     "e": 1.52
+    },
+    {
+     "w": "Central",
+     "s": 1.6,
+     "e": 2
+    },
+    {
+     "w": "de",
+     "s": 2.08,
+     "e": 2.12
+    },
+    {
+     "w": "Ajuda",
+     "s": 2.16,
+     "e": 2.48
+    },
+    {
+     "w": "do",
+     "s": 2.56,
+     "e": 2.6
+    },
+    {
+     "w": "YouTube.",
+     "s": 2.64,
+     "e": 3.28
+    },
+    {
+     "w": "Página",
+     "s": 3.44,
+     "e": 3.76
+    },
+    {
+     "w": "oficial:",
+     "s": 3.84,
+     "e": 4.56
+    },
+    {
+     "w": "Avaliar",
+     "s": 4.64,
+     "e": 5.12
+    },
+    {
+     "w": "os",
+     "s": 5.16,
+     "e": 5.2
+    },
+    {
+     "w": "momentos",
+     "s": 5.28,
+     "e": 5.68
+    },
+    {
+     "w": "importantes",
+     "s": 5.76,
+     "e": 6.56
+    },
+    {
+     "w": "de",
+     "s": 6.6,
+     "e": 6.64
+    },
+    {
+     "w": "retenção",
+     "s": 6.72,
+     "e": 7.12
+    },
+    {
+     "w": "de",
+     "s": 7.2,
+     "e": 7.36
+    },
+    {
+     "w": "público.",
+     "s": 7.4,
+     "e": 8.16
+    },
+    {
+     "w": "E",
+     "s": 8.2,
+     "e": 8.24
+    },
+    {
+     "w": "olha",
+     "s": 8.32,
+     "e": 8.44
+    },
+    {
+     "w": "esse",
+     "s": 8.48,
+     "e": 8.64
+    },
+    {
+     "w": "item,",
+     "s": 8.72,
+     "e": 9.2
+    },
+    {
+     "w": "chamado",
+     "s": 9.24,
+     "e": 9.68
+    },
+    {
+     "w": "Introduções.",
+     "s": 9.84,
+     "e": 10.88
+    },
+    {
+     "w": "Ele",
+     "s": 11.28,
+     "e": 11.44
+    },
+    {
+     "w": "informa",
+     "s": 11.64,
+     "e": 11.92
+    },
+    {
+     "w": "qual",
+     "s": 12,
+     "e": 12.16
+    },
+    {
+     "w": "porcentagem",
+     "s": 12.24,
+     "e": 12.88
+    },
+    {
+     "w": "do",
+     "s": 12.96,
+     "e": 13.04
+    },
+    {
+     "w": "público",
+     "s": 13.12,
+     "e": 13.52
+    },
+    {
+     "w": "ainda",
+     "s": 13.6,
+     "e": 13.893
+    },
+    {
+     "w": "assistiu",
+     "s": 14.027,
+     "e": 14.32
+    },
+    {
+     "w": "ao",
+     "s": 14.4,
+     "e": 14.48
+    },
+    {
+     "w": "vídeo",
+     "s": 14.56,
+     "e": 14.88
+    },
+    {
+     "w": "depois",
+     "s": 14.96,
+     "e": 15.2
+    },
+    {
+     "w": "dos",
+     "s": 15.28,
+     "e": 15.36
+    },
+    {
+     "w": "primeiros",
+     "s": 15.44,
+     "e": 15.92
+    },
+    {
+     "w": "TRINTA",
+     "s": 16,
+     "e": 16.24
+    },
+    {
+     "w": "segundos.",
+     "s": 16.32,
+     "e": 17.2
+    }
+   ],
+   "startFrame": 1467,
+   "endFrame": 1991
+  },
+  {
+   "id": "C04",
+   "tipo": "cta",
+   "fala": "Rapidinho: se você também briga com o começo dos seus vídeos, deixa o like e se inscreve no Aprenda YouTube. Aqui é o laboratório de canal pequeno. Sem pose de guru!",
+   "dados": {
+    "bg": "pexels/comemora-1.mp4",
+    "sub2": "laboratório de canal pequeno",
+    "like": {
+     "ao": "like",
+     "em": 127
+    },
+    "sub": {
+     "ao": "inscreve",
+     "em": 140
+    },
+    "bgDur": 11
+   },
+   "words": [
+    {
+     "w": "Rapidinho:",
+     "s": 0,
+     "e": 0.96
+    },
+    {
+     "w": "se",
+     "s": 1,
+     "e": 1.04
+    },
+    {
+     "w": "você",
+     "s": 1.12,
+     "e": 1.36
+    },
+    {
+     "w": "também",
+     "s": 1.413,
+     "e": 1.68
+    },
+    {
+     "w": "briga",
+     "s": 1.76,
+     "e": 2.08
+    },
+    {
+     "w": "com",
+     "s": 2.12,
+     "e": 2.16
+    },
+    {
+     "w": "o",
+     "s": 2.2,
+     "e": 2.24
+    },
+    {
+     "w": "começo",
+     "s": 2.4,
+     "e": 2.72
+    },
+    {
+     "w": "dos",
+     "s": 2.76,
+     "e": 2.8
+    },
+    {
+     "w": "seus",
+     "s": 2.84,
+     "e": 3.04
+    },
+    {
+     "w": "vídeos,",
+     "s": 3.16,
+     "e": 3.68
+    },
+    {
+     "w": "deixa",
+     "s": 3.76,
+     "e": 4
+    },
+    {
+     "w": "o",
+     "s": 4.04,
+     "e": 4.08
+    },
+    {
+     "w": "like",
+     "s": 4.24,
+     "e": 4.4
+    },
+    {
+     "w": "e",
+     "s": 4.44,
+     "e": 4.48
+    },
+    {
+     "w": "se",
+     "s": 4.52,
+     "e": 4.56
+    },
+    {
+     "w": "inscreve",
+     "s": 4.68,
+     "e": 5.04
+    },
+    {
+     "w": "no",
+     "s": 5.12,
+     "e": 5.16
+    },
+    {
+     "w": "Aprenda",
+     "s": 5.2,
+     "e": 5.52
+    },
+    {
+     "w": "YouTube.",
+     "s": 5.76,
+     "e": 6.32
+    },
+    {
+     "w": "Aqui",
+     "s": 6.44,
+     "e": 6.64
+    },
+    {
+     "w": "é",
+     "s": 6.72,
+     "e": 6.747
+    },
+    {
+     "w": "o",
+     "s": 6.773,
+     "e": 6.8
+    },
+    {
+     "w": "laboratório",
+     "s": 6.907,
+     "e": 7.44
+    },
+    {
+     "w": "de",
+     "s": 7.48,
+     "e": 7.52
+    },
+    {
+     "w": "canal",
+     "s": 7.6,
+     "e": 7.76
+    },
+    {
+     "w": "pequeno.",
+     "s": 7.84,
+     "e": 8.667
+    },
+    {
+     "w": "Sem",
+     "s": 8.773,
+     "e": 8.88
+    },
+    {
+     "w": "pose",
+     "s": 9,
+     "e": 9.12
+    },
+    {
+     "w": "de",
+     "s": 9.16,
+     "e": 9.2
+    },
+    {
+     "w": "guru!",
+     "s": 9.28,
+     "e": 9.92
+    }
+   ],
+   "startFrame": 1991,
+   "endFrame": 2297
+  },
+  {
+   "id": "C05",
+   "tipo": "navegador-print",
+   "pantera": false,
+   "fala": "Agora a parte que muda tudo! Segundo o YouTube, uma porcentagem alta pode significar que o conteúdo dos primeiros trinta segundos correspondeu à expectativa criada pela miniatura e pelo título. Leu isso? Não é sobre falar rápido. É sobre CUMPRIR a promessa!",
+   "dados": {
+    "url": "support.google.com/youtube/answer/9314415",
+    "selo": "O que um número alto significa",
+    "digitar": {
+     "ao": "Agora",
+     "em": 0
+    },
+    "telas": [
+     {
+      "ao": "Agora",
+      "arq": "cena-expectativa.png",
+      "em": 0
+     }
+    ],
+    "destaque": {
+     "ao": "correspondeu",
+     "x": 213,
+     "y": 86,
+     "w": 640,
+     "h": 68,
+     "em": 238
+    },
+    "zoom": {
+     "z": 2,
+     "vx": 153,
+     "vy": 0
+    }
+   },
+   "words": [
+    {
+     "w": "Agora",
+     "s": 0,
+     "e": 0.36
+    },
+    {
+     "w": "a",
+     "s": 0.4,
+     "e": 0.48
+    },
+    {
+     "w": "parte",
+     "s": 0.56,
+     "e": 0.84
+    },
+    {
+     "w": "que",
+     "s": 0.88,
+     "e": 1.04
+    },
+    {
+     "w": "muda",
+     "s": 1.08,
+     "e": 1.36
+    },
+    {
+     "w": "tudo!",
+     "s": 1.6,
+     "e": 2.2
+    },
+    {
+     "w": "Segundo",
+     "s": 2.4,
+     "e": 2.72
+    },
+    {
+     "w": "o",
+     "s": 2.76,
+     "e": 2.8
+    },
+    {
+     "w": "YouTube,",
+     "s": 3.04,
+     "e": 3.44
+    },
+    {
+     "w": "uma",
+     "s": 3.52,
+     "e": 3.6
+    },
+    {
+     "w": "porcentagem",
+     "s": 3.68,
+     "e": 4.32
+    },
+    {
+     "w": "alta",
+     "s": 4.52,
+     "e": 4.72
+    },
+    {
+     "w": "pode",
+     "s": 4.8,
+     "e": 4.96
+    },
+    {
+     "w": "significar",
+     "s": 5.08,
+     "e": 5.52
+    },
+    {
+     "w": "que",
+     "s": 5.6,
+     "e": 5.68
+    },
+    {
+     "w": "o",
+     "s": 5.72,
+     "e": 5.76
+    },
+    {
+     "w": "conteúdo",
+     "s": 5.92,
+     "e": 6.24
+    },
+    {
+     "w": "dos",
+     "s": 6.32,
+     "e": 6.4
+    },
+    {
+     "w": "primeiros",
+     "s": 6.48,
+     "e": 6.88
+    },
+    {
+     "w": "trinta",
+     "s": 6.96,
+     "e": 7.2
+    },
+    {
+     "w": "segundos",
+     "s": 7.28,
+     "e": 7.84
+    },
+    {
+     "w": "correspondeu",
+     "s": 7.92,
+     "e": 8.56
+    },
+    {
+     "w": "à",
+     "s": 8.6,
+     "e": 8.64
+    },
+    {
+     "w": "expectativa",
+     "s": 8.8,
+     "e": 9.28
+    },
+    {
+     "w": "criada",
+     "s": 9.36,
+     "e": 9.68
+    },
+    {
+     "w": "pela",
+     "s": 9.76,
+     "e": 9.92
+    },
+    {
+     "w": "miniatura",
+     "s": 10.04,
+     "e": 10.56
+    },
+    {
+     "w": "e",
+     "s": 10.64,
+     "e": 10.72
+    },
+    {
+     "w": "pelo",
+     "s": 10.76,
+     "e": 10.96
+    },
+    {
+     "w": "título.",
+     "s": 11.04,
+     "e": 11.68
+    },
+    {
+     "w": "Leu",
+     "s": 11.92,
+     "e": 12.08
+    },
+    {
+     "w": "isso?",
+     "s": 12.16,
+     "e": 12.48
+    },
+    {
+     "w": "Não",
+     "s": 12.96,
+     "e": 13.04
+    },
+    {
+     "w": "é",
+     "s": 13.12,
+     "e": 13.2
+    },
+    {
+     "w": "sobre",
+     "s": 13.28,
+     "e": 13.44
+    },
+    {
+     "w": "falar",
+     "s": 13.52,
+     "e": 13.76
+    },
+    {
+     "w": "rápido.",
+     "s": 13.84,
+     "e": 14.32
+    },
+    {
+     "w": "É",
+     "s": 14.56,
+     "e": 14.64
+    },
+    {
+     "w": "sobre",
+     "s": 14.72,
+     "e": 14.96
+    },
+    {
+     "w": "CUMPRIR",
+     "s": 15.04,
+     "e": 15.6
+    },
+    {
+     "w": "a",
+     "s": 15.64,
+     "e": 15.68
+    },
+    {
+     "w": "promessa!",
+     "s": 15.76,
+     "e": 16.64
+    }
+   ],
+   "startFrame": 2297,
+   "endFrame": 2804
+  },
+  {
+   "id": "C06",
+   "tipo": "cartoes",
+   "fala": "Pensa comigo. A pessoa clicou numa capa que prometia três erros de título. E o vídeo abre falando da sua semana? Ela se sente enganada e sai. É tipo pedir um Pikachu e receber um Magikarp! Agora, se a primeira frase entrega o que a capa prometeu, ela fica. Porque achou o que veio buscar.",
+   "dados": {
+    "bg": "pexels/plateia-1.mp4",
+    "titulo": "A promessa da capa",
+    "cols": 2,
+    "w": 760,
+    "itens": [
+     {
+      "ao": "capa",
+      "t": "A capa promete",
+      "sub": "três erros de título",
+      "cor": "ciano",
+      "em": 72
+     },
+     {
+      "ao": "semana",
+      "t": "O vídeo abre com outra coisa",
+      "sub": "a sua semana",
+      "cor": "laranja",
+      "em": 204
+     },
+     {
+      "ao": "enganada",
+      "t": "Se sente enganada",
+      "sub": "e sai",
+      "cor": "laranja",
+      "em": 254
+     },
+     {
+      "ao": "primeira",
+      "t": "A primeira frase entrega",
+      "sub": "e ela fica",
+      "cor": "verde",
+      "em": 420
+     }
+    ],
+    "pilula": {
+     "ao": "Pikachu",
+     "txt": "Pediu Pikachu, veio Magikarp",
+     "cor": "ouro",
+     "em": 324
+    },
+    "bgDur": 37
+   },
+   "words": [
+    {
+     "w": "Pensa",
+     "s": 0,
+     "e": 0.24
+    },
+    {
+     "w": "comigo.",
+     "s": 0.32,
+     "e": 0.92
+    },
+    {
+     "w": "A",
+     "s": 1.12,
+     "e": 1.2
+    },
+    {
+     "w": "pessoa",
+     "s": 1.28,
+     "e": 1.52
+    },
+    {
+     "w": "clicou",
+     "s": 1.6,
+     "e": 1.92
+    },
+    {
+     "w": "numa",
+     "s": 2,
+     "e": 2.24
+    },
+    {
+     "w": "capa",
+     "s": 2.4,
+     "e": 2.6
+    },
+    {
+     "w": "que",
+     "s": 2.64,
+     "e": 2.72
+    },
+    {
+     "w": "prometia",
+     "s": 2.8,
+     "e": 3.36
+    },
+    {
+     "w": "três",
+     "s": 3.44,
+     "e": 3.76
+    },
+    {
+     "w": "erros",
+     "s": 3.84,
+     "e": 4.08
+    },
+    {
+     "w": "de",
+     "s": 4.16,
+     "e": 4.24
+    },
+    {
+     "w": "título.",
+     "s": 4.32,
+     "e": 4.92
+    },
+    {
+     "w": "E",
+     "s": 5.12,
+     "e": 5.2
+    },
+    {
+     "w": "o",
+     "s": 5.24,
+     "e": 5.28
+    },
+    {
+     "w": "vídeo",
+     "s": 5.36,
+     "e": 5.6
+    },
+    {
+     "w": "abre",
+     "s": 5.68,
+     "e": 5.92
+    },
+    {
+     "w": "falando",
+     "s": 6,
+     "e": 6.24
+    },
+    {
+     "w": "da",
+     "s": 6.32,
+     "e": 6.4
+    },
+    {
+     "w": "sua",
+     "s": 6.48,
+     "e": 6.72
+    },
+    {
+     "w": "semana?",
+     "s": 6.8,
+     "e": 7.52
+    },
+    {
+     "w": "Ela",
+     "s": 7.76,
+     "e": 7.92
+    },
+    {
+     "w": "se",
+     "s": 8,
+     "e": 8.08
+    },
+    {
+     "w": "sente",
+     "s": 8.16,
+     "e": 8.32
+    },
+    {
+     "w": "enganada",
+     "s": 8.48,
+     "e": 8.96
+    },
+    {
+     "w": "e",
+     "s": 9.12,
+     "e": 9.28
+    },
+    {
+     "w": "sai.",
+     "s": 9.32,
+     "e": 9.8
+    },
+    {
+     "w": "É",
+     "s": 10,
+     "e": 10.16
+    },
+    {
+     "w": "tipo",
+     "s": 10.28,
+     "e": 10.4
+    },
+    {
+     "w": "pedir",
+     "s": 10.48,
+     "e": 10.64
+    },
+    {
+     "w": "um",
+     "s": 10.68,
+     "e": 10.72
+    },
+    {
+     "w": "Pikachu",
+     "s": 10.8,
+     "e": 11.36
+    },
+    {
+     "w": "e",
+     "s": 11.4,
+     "e": 11.44
+    },
+    {
+     "w": "receber",
+     "s": 11.56,
+     "e": 11.76
+    },
+    {
+     "w": "um",
+     "s": 11.8,
+     "e": 11.84
+    },
+    {
+     "w": "Magikarp!",
+     "s": 11.92,
+     "e": 12.64
+    },
+    {
+     "w": "Agora,",
+     "s": 13.04,
+     "e": 13.6
+    },
+    {
+     "w": "se",
+     "s": 13.68,
+     "e": 13.76
+    },
+    {
+     "w": "a",
+     "s": 13.8,
+     "e": 13.84
+    },
+    {
+     "w": "primeira",
+     "s": 14,
+     "e": 14.24
+    },
+    {
+     "w": "frase",
+     "s": 14.4,
+     "e": 14.72
+    },
+    {
+     "w": "entrega",
+     "s": 14.84,
+     "e": 15.2
+    },
+    {
+     "w": "o",
+     "s": 15.24,
+     "e": 15.28
+    },
+    {
+     "w": "que",
+     "s": 15.307,
+     "e": 15.333
+    },
+    {
+     "w": "a",
+     "s": 15.36,
+     "e": 15.4
+    },
+    {
+     "w": "capa",
+     "s": 15.44,
+     "e": 15.68
+    },
+    {
+     "w": "prometeu,",
+     "s": 15.76,
+     "e": 16.56
+    },
+    {
+     "w": "ela",
+     "s": 16.68,
+     "e": 16.8
+    },
+    {
+     "w": "fica.",
+     "s": 16.88,
+     "e": 17.52
+    },
+    {
+     "w": "Porque",
+     "s": 17.6,
+     "e": 17.76
+    },
+    {
+     "w": "achou",
+     "s": 17.88,
+     "e": 18.08
+    },
+    {
+     "w": "o",
+     "s": 18.16,
+     "e": 18.2
+    },
+    {
+     "w": "que",
+     "s": 18.24,
+     "e": 18.28
+    },
+    {
+     "w": "veio",
+     "s": 18.32,
+     "e": 18.48
+    },
+    {
+     "w": "buscar.",
+     "s": 18.56,
+     "e": 19.2
+    }
+   ],
+   "startFrame": 2804,
+   "endFrame": 3388
+  },
+  {
+   "id": "C07",
+   "tipo": "navegador-print",
+   "pantera": false,
+   "fala": "E o que o YouTube recomenda pra melhorar esse número? Duas coisas. Uma: mudar a miniatura e o título pra refletir melhor o conteúdo. Duas: modificar os primeiros trinta segundos e testar estilos diferentes, até achar o que segura o público. Repara na palavra: testar. Ninguém acerta o começo perfeito de primeira!",
+   "dados": {
+    "url": "support.google.com/youtube/answer/9314415",
+    "selo": "O que o YouTube recomenda",
+    "digitar": {
+     "ao": "E",
+     "em": 0
+    },
+    "telas": [
+     {
+      "ao": "E",
+      "arq": "cena-recomenda.png",
+      "em": 0
+     }
+    ],
+    "destaque": {
+     "ao": "Duas",
+     "x": 205,
+     "y": 86,
+     "w": 720,
+     "h": 86,
+     "em": 89
+    },
+    "zoom": {
+     "z": 2,
+     "vx": 145,
+     "vy": 0
+    }
+   },
+   "words": [
+    {
+     "w": "E",
+     "s": 0,
+     "e": 0.16
+    },
+    {
+     "w": "o",
+     "s": 0.187,
+     "e": 0.213
+    },
+    {
+     "w": "que",
+     "s": 0.24,
+     "e": 0.32
+    },
+    {
+     "w": "o",
+     "s": 0.36,
+     "e": 0.4
+    },
+    {
+     "w": "YouTube",
+     "s": 0.6,
+     "e": 0.8
+    },
+    {
+     "w": "recomenda",
+     "s": 0.88,
+     "e": 1.36
+    },
+    {
+     "w": "pra",
+     "s": 1.44,
+     "e": 1.52
+    },
+    {
+     "w": "melhorar",
+     "s": 1.6,
+     "e": 1.92
+    },
+    {
+     "w": "esse",
+     "s": 2.04,
+     "e": 2.16
+    },
+    {
+     "w": "número?",
+     "s": 2.2,
+     "e": 2.64
+    },
+    {
+     "w": "Duas",
+     "s": 2.96,
+     "e": 3.2
+    },
+    {
+     "w": "coisas.",
+     "s": 3.28,
+     "e": 3.76
+    },
+    {
+     "w": "Uma:",
+     "s": 4.08,
+     "e": 4.72
+    },
+    {
+     "w": "mudar",
+     "s": 4.76,
+     "e": 5.12
+    },
+    {
+     "w": "a",
+     "s": 5.16,
+     "e": 5.2
+    },
+    {
+     "w": "miniatura",
+     "s": 5.32,
+     "e": 5.84
+    },
+    {
+     "w": "e",
+     "s": 5.88,
+     "e": 5.92
+    },
+    {
+     "w": "o",
+     "s": 6,
+     "e": 6.08
+    },
+    {
+     "w": "título",
+     "s": 6.16,
+     "e": 6.48
+    },
+    {
+     "w": "pra",
+     "s": 6.56,
+     "e": 6.64
+    },
+    {
+     "w": "refletir",
+     "s": 6.72,
+     "e": 7.12
+    },
+    {
+     "w": "melhor",
+     "s": 7.2,
+     "e": 7.6
+    },
+    {
+     "w": "o",
+     "s": 7.64,
+     "e": 7.68
+    },
+    {
+     "w": "conteúdo.",
+     "s": 7.84,
+     "e": 8.32
+    },
+    {
+     "w": "Duas:",
+     "s": 8.8,
+     "e": 9.6
+    },
+    {
+     "w": "modificar",
+     "s": 9.68,
+     "e": 10.16
+    },
+    {
+     "w": "os",
+     "s": 10.24,
+     "e": 10.32
+    },
+    {
+     "w": "primeiros",
+     "s": 10.44,
+     "e": 10.8
+    },
+    {
+     "w": "trinta",
+     "s": 10.88,
+     "e": 11.12
+    },
+    {
+     "w": "segundos",
+     "s": 11.2,
+     "e": 11.76
+    },
+    {
+     "w": "e",
+     "s": 11.84,
+     "e": 11.92
+    },
+    {
+     "w": "testar",
+     "s": 12.04,
+     "e": 12.24
+    },
+    {
+     "w": "estilos",
+     "s": 12.32,
+     "e": 12.72
+    },
+    {
+     "w": "diferentes,",
+     "s": 12.8,
+     "e": 13.52
+    },
+    {
+     "w": "até",
+     "s": 13.64,
+     "e": 13.84
+    },
+    {
+     "w": "achar",
+     "s": 13.92,
+     "e": 14.08
+    },
+    {
+     "w": "o",
+     "s": 14.12,
+     "e": 14.16
+    },
+    {
+     "w": "que",
+     "s": 14.2,
+     "e": 14.24
+    },
+    {
+     "w": "segura",
+     "s": 14.32,
+     "e": 14.56
+    },
+    {
+     "w": "o",
+     "s": 14.6,
+     "e": 14.64
+    },
+    {
+     "w": "público.",
+     "s": 14.68,
+     "e": 15.12
+    },
+    {
+     "w": "Repara",
+     "s": 15.6,
+     "e": 15.92
+    },
+    {
+     "w": "na",
+     "s": 16,
+     "e": 16.08
+    },
+    {
+     "w": "palavra:",
+     "s": 16.16,
+     "e": 16.8
+    },
+    {
+     "w": "testar.",
+     "s": 17,
+     "e": 17.52
+    },
+    {
+     "w": "Ninguém",
+     "s": 17.84,
+     "e": 18.24
+    },
+    {
+     "w": "acerta",
+     "s": 18.32,
+     "e": 18.64
+    },
+    {
+     "w": "o",
+     "s": 18.68,
+     "e": 18.72
+    },
+    {
+     "w": "começo",
+     "s": 18.8,
+     "e": 19.04
+    },
+    {
+     "w": "perfeito",
+     "s": 19.12,
+     "e": 19.6
+    },
+    {
+     "w": "de",
+     "s": 19.64,
+     "e": 19.68
+    },
+    {
+     "w": "primeira!",
+     "s": 19.76,
+     "e": 20.48
+    }
+   ],
+   "startFrame": 3388,
+   "endFrame": 4011
+  },
+  {
+   "id": "C08",
+   "tipo": "cartoes",
+   "pantera": false,
+   "fala": "Na prática, três jeitos de abrir o vídeo. Um: a primeira frase repete a promessa do título, com força. Dois: mostra o resultado logo de cara, e explica depois. Três: a apresentação e a vinheta ficam pra depois do gancho. Ou somem! O Naruto grita o próprio nome... mas só depois do primeiro golpe!",
+   "dados": {
+    "titulo": "3 jeitos de abrir",
+    "cols": 1,
+    "w": 1200,
+    "numerar": true,
+    "itens": [
+     {
+      "ao": "primeira",
+      "t": "Primeira frase = promessa do título",
+      "sub": "com força, sem rodeio",
+      "cor": "ciano",
+      "em": 113
+     },
+     {
+      "ao": "resultado",
+      "t": "Resultado de cara",
+      "sub": "a explicação vem depois",
+      "cor": "verde",
+      "em": 273
+     },
+     {
+      "ao": "apresentação",
+      "t": "Apresentação e vinheta depois do gancho",
+      "sub": "ou somem",
+      "cor": "ouro",
+      "em": 380
+     }
+    ],
+    "pilula": {
+     "ao": "Naruto",
+     "txt": "Primeiro o golpe, depois o nome",
+     "cor": "vermelho",
+     "em": 511
+    }
+   },
+   "words": [
+    {
+     "w": "Na",
+     "s": 0,
+     "e": 0.16
+    },
+    {
+     "w": "prática,",
+     "s": 0.24,
+     "e": 0.96
+    },
+    {
+     "w": "três",
+     "s": 1.04,
+     "e": 1.2
+    },
+    {
+     "w": "jeitos",
+     "s": 1.28,
+     "e": 1.68
+    },
+    {
+     "w": "de",
+     "s": 1.72,
+     "e": 1.76
+    },
+    {
+     "w": "abrir",
+     "s": 1.84,
+     "e": 2
+    },
+    {
+     "w": "o",
+     "s": 2.08,
+     "e": 2.12
+    },
+    {
+     "w": "vídeo.",
+     "s": 2.16,
+     "e": 2.76
+    },
+    {
+     "w": "Um:",
+     "s": 2.96,
+     "e": 3.6
+    },
+    {
+     "w": "a",
+     "s": 3.68,
+     "e": 3.72
+    },
+    {
+     "w": "primeira",
+     "s": 3.76,
+     "e": 4.08
+    },
+    {
+     "w": "frase",
+     "s": 4.16,
+     "e": 4.56
+    },
+    {
+     "w": "repete",
+     "s": 4.68,
+     "e": 5
+    },
+    {
+     "w": "a",
+     "s": 5.04,
+     "e": 5.08
+    },
+    {
+     "w": "promessa",
+     "s": 5.12,
+     "e": 5.44
+    },
+    {
+     "w": "do",
+     "s": 5.52,
+     "e": 5.6
+    },
+    {
+     "w": "título,",
+     "s": 5.68,
+     "e": 6.24
+    },
+    {
+     "w": "com",
+     "s": 6.32,
+     "e": 6.4
+    },
+    {
+     "w": "força.",
+     "s": 6.56,
+     "e": 7.32
+    },
+    {
+     "w": "Dois:",
+     "s": 7.6,
+     "e": 8.32
+    },
+    {
+     "w": "mostra",
+     "s": 8.4,
+     "e": 8.64
+    },
+    {
+     "w": "o",
+     "s": 8.72,
+     "e": 8.907
+    },
+    {
+     "w": "resultado",
+     "s": 9.093,
+     "e": 9.28
+    },
+    {
+     "w": "logo",
+     "s": 9.36,
+     "e": 9.6
+    },
+    {
+     "w": "de",
+     "s": 9.68,
+     "e": 9.76
+    },
+    {
+     "w": "cara,",
+     "s": 9.8,
+     "e": 10.24
+    },
+    {
+     "w": "e",
+     "s": 10.267,
+     "e": 10.293
+    },
+    {
+     "w": "explica",
+     "s": 10.32,
+     "e": 10.72
+    },
+    {
+     "w": "depois.",
+     "s": 10.8,
+     "e": 11.28
+    },
+    {
+     "w": "Três:",
+     "s": 11.76,
+     "e": 12.48
+    },
+    {
+     "w": "a",
+     "s": 12.56,
+     "e": 12.613
+    },
+    {
+     "w": "apresentação",
+     "s": 12.667,
+     "e": 13.36
+    },
+    {
+     "w": "e",
+     "s": 13.4,
+     "e": 13.44
+    },
+    {
+     "w": "a",
+     "s": 13.48,
+     "e": 13.52
+    },
+    {
+     "w": "vinheta",
+     "s": 13.6,
+     "e": 14
+    },
+    {
+     "w": "ficam",
+     "s": 14.08,
+     "e": 14.32
+    },
+    {
+     "w": "pra",
+     "s": 14.4,
+     "e": 14.48
+    },
+    {
+     "w": "depois",
+     "s": 14.6,
+     "e": 14.88
+    },
+    {
+     "w": "do",
+     "s": 14.96,
+     "e": 15.04
+    },
+    {
+     "w": "gancho.",
+     "s": 15.12,
+     "e": 15.64
+    },
+    {
+     "w": "Ou",
+     "s": 15.76,
+     "e": 15.92
+    },
+    {
+     "w": "somem!",
+     "s": 16.08,
+     "e": 16.56
+    },
+    {
+     "w": "O",
+     "s": 16.88,
+     "e": 16.96
+    },
+    {
+     "w": "Naruto",
+     "s": 17.04,
+     "e": 17.44
+    },
+    {
+     "w": "grita",
+     "s": 17.52,
+     "e": 17.76
+    },
+    {
+     "w": "o",
+     "s": 17.84,
+     "e": 17.92
+    },
+    {
+     "w": "próprio",
+     "s": 17.96,
+     "e": 18.24
+    },
+    {
+     "w": "nome...",
+     "s": 18.4,
+     "e": 18.88
+    },
+    {
+     "w": "mas",
+     "s": 19,
+     "e": 19.12
+    },
+    {
+     "w": "só",
+     "s": 19.2,
+     "e": 19.28
+    },
+    {
+     "w": "depois",
+     "s": 19.36,
+     "e": 19.76
+    },
+    {
+     "w": "do",
+     "s": 19.84,
+     "e": 19.92
+    },
+    {
+     "w": "primeiro",
+     "s": 20.04,
+     "e": 20.24
+    },
+    {
+     "w": "golpe!",
+     "s": 20.32,
+     "e": 20.96
+    }
+   ],
+   "startFrame": 4011,
+   "endFrame": 4648
+  },
+  {
+   "id": "C16",
+   "tipo": "cartoes",
+   "pantera": false,
+   "fala": "Olha um exemplo, lado a lado. Antes: Oi, gente, tudo bem? Hoje eu quero conversar com vocês sobre títulos. Depois: Esses três erros no título travam o seu vídeo em cinquenta views. E o primeiro... quase todo mundo comete! Sentiu a diferença? O segundo já cumpre a promessa da capa. E ainda abre uma pergunta na cabeça de quem assiste.",
+   "dados": {
+    "titulo": "Antes e depois",
+    "cols": 2,
+    "w": 760,
+    "itens": [
+     {
+      "ao": "Antes",
+      "t": "Antes",
+      "sub": "Oi, gente, tudo bem? Hoje eu quero conversar sobre títulos",
+      "icone": "✕",
+      "cor": "laranja",
+      "em": 65
+     },
+     {
+      "ao": "Depois",
+      "t": "Depois",
+      "sub": "Esses 3 erros no título travam seu vídeo em 50 views",
+      "icone": "✓",
+      "cor": "verde",
+      "em": 221
+     },
+     {
+      "ao": "cumpre",
+      "t": "Cumpre a promessa",
+      "sub": "da capa, na primeira frase",
+      "icone": "✓",
+      "cor": "ciano",
+      "em": 535
+     },
+     {
+      "ao": "pergunta",
+      "t": "Abre uma pergunta",
+      "sub": "qual é o primeiro erro?",
+      "icone": "?",
+      "cor": "ouro",
+      "em": 607
+     }
+    ]
+   },
+   "words": [
+    {
+     "w": "Olha",
+     "s": 0,
+     "e": 0.2
+    },
+    {
+     "w": "um",
+     "s": 0.24,
+     "e": 0.28
+    },
+    {
+     "w": "exemplo,",
+     "s": 0.32,
+     "e": 1.04
+    },
+    {
+     "w": "lado",
+     "s": 1.12,
+     "e": 1.28
+    },
+    {
+     "w": "a",
+     "s": 1.36,
+     "e": 1.4
+    },
+    {
+     "w": "lado.",
+     "s": 1.44,
+     "e": 1.96
+    },
+    {
+     "w": "Antes:",
+     "s": 2.16,
+     "e": 2.72
+    },
+    {
+     "w": "Oi,",
+     "s": 3.12,
+     "e": 3.24
+    },
+    {
+     "w": "gente,",
+     "s": 3.28,
+     "e": 3.68
+    },
+    {
+     "w": "tudo",
+     "s": 3.76,
+     "e": 3.92
+    },
+    {
+     "w": "bem?",
+     "s": 3.96,
+     "e": 4.24
+    },
+    {
+     "w": "Hoje",
+     "s": 4.56,
+     "e": 4.72
+    },
+    {
+     "w": "eu",
+     "s": 4.76,
+     "e": 4.8
+    },
+    {
+     "w": "quero",
+     "s": 4.853,
+     "e": 4.96
+    },
+    {
+     "w": "conversar",
+     "s": 5.04,
+     "e": 5.36
+    },
+    {
+     "w": "com",
+     "s": 5.44,
+     "e": 5.52
+    },
+    {
+     "w": "vocês",
+     "s": 5.56,
+     "e": 6
+    },
+    {
+     "w": "sobre",
+     "s": 6.04,
+     "e": 6.24
+    },
+    {
+     "w": "títulos.",
+     "s": 6.4,
+     "e": 7.04
+    },
+    {
+     "w": "Depois:",
+     "s": 7.36,
+     "e": 8.16
+    },
+    {
+     "w": "Esses",
+     "s": 8.32,
+     "e": 8.64
+    },
+    {
+     "w": "três",
+     "s": 8.72,
+     "e": 9.04
+    },
+    {
+     "w": "erros",
+     "s": 9.12,
+     "e": 9.36
+    },
+    {
+     "w": "no",
+     "s": 9.4,
+     "e": 9.44
+    },
+    {
+     "w": "título",
+     "s": 9.52,
+     "e": 9.92
+    },
+    {
+     "w": "travam",
+     "s": 10.08,
+     "e": 10.4
+    },
+    {
+     "w": "o",
+     "s": 10.44,
+     "e": 10.48
+    },
+    {
+     "w": "seu",
+     "s": 10.52,
+     "e": 10.64
+    },
+    {
+     "w": "vídeo",
+     "s": 10.72,
+     "e": 10.96
+    },
+    {
+     "w": "em",
+     "s": 11.04,
+     "e": 11.12
+    },
+    {
+     "w": "cinquenta",
+     "s": 11.24,
+     "e": 11.68
+    },
+    {
+     "w": "views.",
+     "s": 11.76,
+     "e": 12.24
+    },
+    {
+     "w": "E",
+     "s": 12.48,
+     "e": 12.56
+    },
+    {
+     "w": "o",
+     "s": 12.6,
+     "e": 12.64
+    },
+    {
+     "w": "primeiro...",
+     "s": 12.8,
+     "e": 13.44
+    },
+    {
+     "w": "quase",
+     "s": 13.48,
+     "e": 13.84
+    },
+    {
+     "w": "todo",
+     "s": 14.08,
+     "e": 14.32
+    },
+    {
+     "w": "mundo",
+     "s": 14.48,
+     "e": 14.72
+    },
+    {
+     "w": "comete!",
+     "s": 14.84,
+     "e": 15.36
+    },
+    {
+     "w": "Sentiu",
+     "s": 15.68,
+     "e": 16
+    },
+    {
+     "w": "a",
+     "s": 16.027,
+     "e": 16.053
+    },
+    {
+     "w": "diferença?",
+     "s": 16.08,
+     "e": 16.64
+    },
+    {
+     "w": "O",
+     "s": 16.88,
+     "e": 16.96
+    },
+    {
+     "w": "segundo",
+     "s": 17.04,
+     "e": 17.52
+    },
+    {
+     "w": "já",
+     "s": 17.6,
+     "e": 17.76
+    },
+    {
+     "w": "cumpre",
+     "s": 17.84,
+     "e": 18.16
+    },
+    {
+     "w": "a",
+     "s": 18.187,
+     "e": 18.213
+    },
+    {
+     "w": "promessa",
+     "s": 18.24,
+     "e": 18.56
+    },
+    {
+     "w": "da",
+     "s": 18.64,
+     "e": 18.72
+    },
+    {
+     "w": "capa.",
+     "s": 18.8,
+     "e": 19.36
+    },
+    {
+     "w": "E",
+     "s": 19.4,
+     "e": 19.44
+    },
+    {
+     "w": "ainda",
+     "s": 19.52,
+     "e": 19.76
+    },
+    {
+     "w": "abre",
+     "s": 19.84,
+     "e": 20
+    },
+    {
+     "w": "uma",
+     "s": 20.08,
+     "e": 20.16
+    },
+    {
+     "w": "pergunta",
+     "s": 20.24,
+     "e": 20.72
+    },
+    {
+     "w": "na",
+     "s": 20.8,
+     "e": 20.88
+    },
+    {
+     "w": "cabeça",
+     "s": 20.96,
+     "e": 21.2
+    },
+    {
+     "w": "de",
+     "s": 21.28,
+     "e": 21.32
+    },
+    {
+     "w": "quem",
+     "s": 21.36,
+     "e": 21.44
+    },
+    {
+     "w": "assiste.",
+     "s": 21.52,
+     "e": 22.24
+    }
+   ],
+   "startFrame": 4648,
+   "endFrame": 5323
+  },
+  {
+   "id": "C09",
+   "tipo": "navegador-print",
+   "pantera": false,
+   "fala": "E tem um truque escondido nessa página! Ela fala dos momentos importantes, onde quase ninguém sai do vídeo. Se eles estão lá pro meio ou pro fim, o YouTube sugere trazer esse conteúdo para o INÍCIO. Porque, em geral, o público diminui com o decorrer do vídeo.",
+   "dados": {
+    "url": "support.google.com/youtube/answer/9314415",
+    "selo": "Momentos importantes",
+    "digitar": {
+     "ao": "E",
+     "em": 0
+    },
+    "telas": [
+     {
+      "ao": "E",
+      "arq": "cena-momentos.png",
+      "em": 0
+     }
+    ],
+    "destaque": {
+     "ao": "sugere",
+     "x": 205,
+     "y": 92,
+     "w": 700,
+     "h": 54,
+     "em": 306
+    },
+    "zoom": {
+     "z": 2,
+     "vx": 145,
+     "vy": 0
+    }
+   },
+   "words": [
+    {
+     "w": "E",
+     "s": 0,
+     "e": 0.08
+    },
+    {
+     "w": "tem",
+     "s": 0.16,
+     "e": 0.32
+    },
+    {
+     "w": "um",
+     "s": 0.4,
+     "e": 0.48
+    },
+    {
+     "w": "truque",
+     "s": 0.56,
+     "e": 0.8
+    },
+    {
+     "w": "escondido",
+     "s": 0.88,
+     "e": 1.52
+    },
+    {
+     "w": "nessa",
+     "s": 1.6,
+     "e": 1.76
+    },
+    {
+     "w": "página!",
+     "s": 1.84,
+     "e": 2.4
+    },
+    {
+     "w": "Ela",
+     "s": 2.72,
+     "e": 2.96
+    },
+    {
+     "w": "fala",
+     "s": 3,
+     "e": 3.2
+    },
+    {
+     "w": "dos",
+     "s": 3.28,
+     "e": 3.36
+    },
+    {
+     "w": "momentos",
+     "s": 3.52,
+     "e": 3.76
+    },
+    {
+     "w": "importantes,",
+     "s": 4.12,
+     "e": 4.8
+    },
+    {
+     "w": "onde",
+     "s": 4.88,
+     "e": 5.12
+    },
+    {
+     "w": "quase",
+     "s": 5.28,
+     "e": 5.6
+    },
+    {
+     "w": "ninguém",
+     "s": 5.72,
+     "e": 6
+    },
+    {
+     "w": "sai",
+     "s": 6.08,
+     "e": 6.24
+    },
+    {
+     "w": "do",
+     "s": 6.32,
+     "e": 6.4
+    },
+    {
+     "w": "vídeo.",
+     "s": 6.48,
+     "e": 6.88
+    },
+    {
+     "w": "Se",
+     "s": 7.28,
+     "e": 7.36
+    },
+    {
+     "w": "eles",
+     "s": 7.413,
+     "e": 7.52
+    },
+    {
+     "w": "estão",
+     "s": 7.6,
+     "e": 7.84
+    },
+    {
+     "w": "lá",
+     "s": 7.92,
+     "e": 8
+    },
+    {
+     "w": "pro",
+     "s": 8.12,
+     "e": 8.24
+    },
+    {
+     "w": "meio",
+     "s": 8.36,
+     "e": 8.72
+    },
+    {
+     "w": "ou",
+     "s": 8.8,
+     "e": 8.88
+    },
+    {
+     "w": "pro",
+     "s": 9,
+     "e": 9.12
+    },
+    {
+     "w": "fim,",
+     "s": 9.2,
+     "e": 9.68
+    },
+    {
+     "w": "o",
+     "s": 9.72,
+     "e": 9.76
+    },
+    {
+     "w": "YouTube",
+     "s": 9.84,
+     "e": 10.16
+    },
+    {
+     "w": "sugere",
+     "s": 10.2,
+     "e": 10.56
+    },
+    {
+     "w": "trazer",
+     "s": 10.64,
+     "e": 10.88
+    },
+    {
+     "w": "esse",
+     "s": 10.96,
+     "e": 11.04
+    },
+    {
+     "w": "conteúdo",
+     "s": 11.12,
+     "e": 11.52
+    },
+    {
+     "w": "para",
+     "s": 11.6,
+     "e": 11.68
+    },
+    {
+     "w": "o",
+     "s": 11.76,
+     "e": 11.8
+    },
+    {
+     "w": "INÍCIO.",
+     "s": 11.84,
+     "e": 12.4
+    },
+    {
+     "w": "Porque,",
+     "s": 12.8,
+     "e": 13.28
+    },
+    {
+     "w": "em",
+     "s": 13.36,
+     "e": 13.44
+    },
+    {
+     "w": "geral,",
+     "s": 13.52,
+     "e": 14.08
+    },
+    {
+     "w": "o",
+     "s": 14.16,
+     "e": 14.24
+    },
+    {
+     "w": "público",
+     "s": 14.28,
+     "e": 14.56
+    },
+    {
+     "w": "diminui",
+     "s": 14.64,
+     "e": 15.12
+    },
+    {
+     "w": "com",
+     "s": 15.2,
+     "e": 15.28
+    },
+    {
+     "w": "o",
+     "s": 15.307,
+     "e": 15.333
+    },
+    {
+     "w": "decorrer",
+     "s": 15.36,
+     "e": 15.76
+    },
+    {
+     "w": "do",
+     "s": 15.8,
+     "e": 15.84
+    },
+    {
+     "w": "vídeo.",
+     "s": 15.92,
+     "e": 16.48
+    }
+   ],
+   "startFrame": 5323,
+   "endFrame": 5826
+  },
+  {
+   "id": "C10",
+   "tipo": "cartoes",
+   "pantera": false,
+   "fala": "Traduzindo: o seu melhor momento não pode ficar escondido no minuto quatro, igual o tesouro do One Piece! Pega aquele pedaço que segura a galera e coloca uma prévia logo no começo. E aproveita: o YouTube também sugere criar vídeos novos com base nesses momentos.",
+   "dados": {
+    "titulo": "O melhor momento vem pra frente",
+    "cols": 1,
+    "w": 1200,
+    "itens": [
+     {
+      "ao": "escondido",
+      "t": "Melhor momento no minuto 4?",
+      "sub": "quase ninguém chega lá",
+      "icone": "✕",
+      "cor": "laranja",
+      "em": 94
+     },
+     {
+      "ao": "prévia",
+      "t": "Uma prévia dele no começo",
+      "sub": "o pedaço que segura a galera",
+      "icone": "✓",
+      "cor": "verde",
+      "em": 281
+     },
+     {
+      "ao": "novos",
+      "t": "Vídeo novo a partir dele",
+      "sub": "sugestão da própria página",
+      "icone": "+",
+      "cor": "ciano",
+      "em": 422
+     }
+    ],
+    "pilula": {
+     "ao": "tesouro",
+     "txt": "O tesouro do One Piece",
+     "cor": "ouro",
+     "em": 154
+    }
+   },
+   "words": [
+    {
+     "w": "Traduzindo:",
+     "s": 0,
+     "e": 0.72
+    },
+    {
+     "w": "o",
+     "s": 1.04,
+     "e": 1.12
+    },
+    {
+     "w": "seu",
+     "s": 1.2,
+     "e": 1.32
+    },
+    {
+     "w": "melhor",
+     "s": 1.36,
+     "e": 1.6
+    },
+    {
+     "w": "momento",
+     "s": 1.68,
+     "e": 2.24
+    },
+    {
+     "w": "não",
+     "s": 2.293,
+     "e": 2.4
+    },
+    {
+     "w": "pode",
+     "s": 2.56,
+     "e": 2.8
+    },
+    {
+     "w": "ficar",
+     "s": 2.88,
+     "e": 3.04
+    },
+    {
+     "w": "escondido",
+     "s": 3.12,
+     "e": 3.6
+    },
+    {
+     "w": "no",
+     "s": 3.64,
+     "e": 3.68
+    },
+    {
+     "w": "minuto",
+     "s": 3.76,
+     "e": 4
+    },
+    {
+     "w": "quatro,",
+     "s": 4.16,
+     "e": 4.72
+    },
+    {
+     "w": "igual",
+     "s": 4.8,
+     "e": 4.96
+    },
+    {
+     "w": "o",
+     "s": 5,
+     "e": 5.04
+    },
+    {
+     "w": "tesouro",
+     "s": 5.12,
+     "e": 5.52
+    },
+    {
+     "w": "do",
+     "s": 5.56,
+     "e": 5.6
+    },
+    {
+     "w": "One",
+     "s": 5.68,
+     "e": 5.76
+    },
+    {
+     "w": "Piece!",
+     "s": 5.84,
+     "e": 6.32
+    },
+    {
+     "w": "Pega",
+     "s": 6.8,
+     "e": 6.96
+    },
+    {
+     "w": "aquele",
+     "s": 7.04,
+     "e": 7.28
+    },
+    {
+     "w": "pedaço",
+     "s": 7.4,
+     "e": 7.68
+    },
+    {
+     "w": "que",
+     "s": 7.76,
+     "e": 7.84
+    },
+    {
+     "w": "segura",
+     "s": 7.92,
+     "e": 8.16
+    },
+    {
+     "w": "a",
+     "s": 8.2,
+     "e": 8.24
+    },
+    {
+     "w": "galera",
+     "s": 8.32,
+     "e": 8.64
+    },
+    {
+     "w": "e",
+     "s": 8.72,
+     "e": 8.8
+    },
+    {
+     "w": "coloca",
+     "s": 8.88,
+     "e": 9.12
+    },
+    {
+     "w": "uma",
+     "s": 9.2,
+     "e": 9.28
+    },
+    {
+     "w": "prévia",
+     "s": 9.36,
+     "e": 9.68
+    },
+    {
+     "w": "logo",
+     "s": 9.76,
+     "e": 10
+    },
+    {
+     "w": "no",
+     "s": 10.04,
+     "e": 10.08
+    },
+    {
+     "w": "começo.",
+     "s": 10.16,
+     "e": 10.8
+    },
+    {
+     "w": "E",
+     "s": 10.96,
+     "e": 11
+    },
+    {
+     "w": "aproveita:",
+     "s": 11.04,
+     "e": 11.92
+    },
+    {
+     "w": "o",
+     "s": 12,
+     "e": 12.04
+    },
+    {
+     "w": "YouTube",
+     "s": 12.08,
+     "e": 12.48
+    },
+    {
+     "w": "também",
+     "s": 12.52,
+     "e": 12.88
+    },
+    {
+     "w": "sugere",
+     "s": 12.96,
+     "e": 13.36
+    },
+    {
+     "w": "criar",
+     "s": 13.44,
+     "e": 13.68
+    },
+    {
+     "w": "vídeos",
+     "s": 13.76,
+     "e": 14
+    },
+    {
+     "w": "novos",
+     "s": 14.08,
+     "e": 14.4
+    },
+    {
+     "w": "com",
+     "s": 14.48,
+     "e": 14.56
+    },
+    {
+     "w": "base",
+     "s": 14.64,
+     "e": 14.88
+    },
+    {
+     "w": "nesses",
+     "s": 14.96,
+     "e": 15.2
+    },
+    {
+     "w": "momentos.",
+     "s": 15.4,
+     "e": 16.08
+    }
+   ],
+   "startFrame": 5826,
+   "endFrame": 6316
+  },
+  {
+   "id": "C11",
+   "tipo": "navegador-print",
+   "pantera": false,
+   "fala": "E onde fica esse número? Entra no YouTube Studio. No menu, clica em Conteúdo. Escolhe o vídeo e clica em Analytics. Na guia Visão geral, ou Engajamento, procura a retenção de público. Um detalhe: pra esses momentos aparecerem, o vídeo precisa ter pelo menos sessenta segundos e cem visualizações.",
+   "dados": {
+    "url": "support.google.com/youtube/answer/9314415",
+    "selo": "Onde ver no YouTube Studio",
+    "digitar": {
+     "ao": "E",
+     "em": 0
+    },
+    "telas": [
+     {
+      "ao": "E",
+      "arq": "cena-ver.png",
+      "em": 0
+     }
+    ],
+    "destaque": {
+     "ao": "Studio",
+     "x": 180,
+     "y": 170,
+     "w": 780,
+     "h": 170,
+     "em": 77
+    },
+    "zoom": {
+     "z": 1.7,
+     "vx": 120,
+     "vy": 110
+    }
+   },
+   "words": [
+    {
+     "w": "E",
+     "s": 0,
+     "e": 0.04
+    },
+    {
+     "w": "onde",
+     "s": 0.08,
+     "e": 0.29
+    },
+    {
+     "w": "fica",
+     "s": 0.32,
+     "e": 0.587
+    },
+    {
+     "w": "esse",
+     "s": 0.64,
+     "e": 0.85
+    },
+    {
+     "w": "número?",
+     "s": 0.88,
+     "e": 1.28
+    },
+    {
+     "w": "Entra",
+     "s": 1.48,
+     "e": 1.947
+    },
+    {
+     "w": "no",
+     "s": 2,
+     "e": 2.06
+    },
+    {
+     "w": "YouTube",
+     "s": 2.08,
+     "e": 2.4
+    },
+    {
+     "w": "Studio.",
+     "s": 2.56,
+     "e": 3.04
+    },
+    {
+     "w": "No",
+     "s": 3.36,
+     "e": 3.44
+    },
+    {
+     "w": "menu,",
+     "s": 3.64,
+     "e": 4
+    },
+    {
+     "w": "clica",
+     "s": 4.08,
+     "e": 4.4
+    },
+    {
+     "w": "em",
+     "s": 4.44,
+     "e": 4.48
+    },
+    {
+     "w": "Conteúdo.",
+     "s": 4.64,
+     "e": 5.36
+    },
+    {
+     "w": "Escolhe",
+     "s": 5.68,
+     "e": 6.04
+    },
+    {
+     "w": "o",
+     "s": 6.08,
+     "e": 6.12
+    },
+    {
+     "w": "vídeo",
+     "s": 6.16,
+     "e": 6.56
+    },
+    {
+     "w": "e",
+     "s": 6.64,
+     "e": 6.72
+    },
+    {
+     "w": "clica",
+     "s": 6.8,
+     "e": 7.12
+    },
+    {
+     "w": "em",
+     "s": 7.16,
+     "e": 7.2
+    },
+    {
+     "w": "Analytics.",
+     "s": 7.36,
+     "e": 8.16
+    },
+    {
+     "w": "Na",
+     "s": 8.56,
+     "e": 8.64
+    },
+    {
+     "w": "guia",
+     "s": 8.72,
+     "e": 8.96
+    },
+    {
+     "w": "Visão",
+     "s": 9.04,
+     "e": 9.36
+    },
+    {
+     "w": "geral,",
+     "s": 9.44,
+     "e": 10
+    },
+    {
+     "w": "ou",
+     "s": 10.08,
+     "e": 10.16
+    },
+    {
+     "w": "Engajamento,",
+     "s": 10.24,
+     "e": 11.12
+    },
+    {
+     "w": "procura",
+     "s": 11.24,
+     "e": 11.52
+    },
+    {
+     "w": "a",
+     "s": 11.68,
+     "e": 11.76
+    },
+    {
+     "w": "retenção",
+     "s": 11.84,
+     "e": 12.4
+    },
+    {
+     "w": "de",
+     "s": 12.48,
+     "e": 12.56
+    },
+    {
+     "w": "público.",
+     "s": 12.72,
+     "e": 13.28
+    },
+    {
+     "w": "Um",
+     "s": 13.44,
+     "e": 13.52
+    },
+    {
+     "w": "detalhe:",
+     "s": 13.64,
+     "e": 14.24
+    },
+    {
+     "w": "pra",
+     "s": 14.28,
+     "e": 14.32
+    },
+    {
+     "w": "esses",
+     "s": 14.4,
+     "e": 14.64
+    },
+    {
+     "w": "momentos",
+     "s": 14.8,
+     "e": 15.04
+    },
+    {
+     "w": "aparecerem,",
+     "s": 15.12,
+     "e": 15.92
+    },
+    {
+     "w": "o",
+     "s": 15.96,
+     "e": 16
+    },
+    {
+     "w": "vídeo",
+     "s": 16.08,
+     "e": 16.24
+    },
+    {
+     "w": "precisa",
+     "s": 16.32,
+     "e": 16.64
+    },
+    {
+     "w": "ter",
+     "s": 16.76,
+     "e": 16.88
+    },
+    {
+     "w": "pelo",
+     "s": 16.96,
+     "e": 17.12
+    },
+    {
+     "w": "menos",
+     "s": 17.2,
+     "e": 17.36
+    },
+    {
+     "w": "sessenta",
+     "s": 17.44,
+     "e": 17.92
+    },
+    {
+     "w": "segundos",
+     "s": 18,
+     "e": 18.56
+    },
+    {
+     "w": "e",
+     "s": 18.64,
+     "e": 18.72
+    },
+    {
+     "w": "cem",
+     "s": 18.88,
+     "e": 19.04
+    },
+    {
+     "w": "visualizações.",
+     "s": 19.12,
+     "e": 20.24
+    }
+   ],
+   "startFrame": 6316,
+   "endFrame": 6931
+  },
+  {
+   "id": "C12",
+   "tipo": "navegador-print",
+   "pantera": false,
+   "fala": "E como ler o gráfico? Linha uniforme: a galera tá assistindo aquele trecho do começo ao fim. Queda aos poucos: o interesse vai caindo. Pico: gente voltando pra assistir de novo, ou compartilhando. E queda brusca? A galera pulou ou parou de assistir bem ali. Olha onde fica a primeira queda brusca. Se for bem na vinheta... você já sabe o que cortar!",
+   "dados": {
+    "url": "support.google.com/youtube/answer/9314415",
+    "selo": "Como ler o gráfico",
+    "digitar": {
+     "ao": "E",
+     "em": 0
+    },
+    "telas": [
+     {
+      "ao": "E",
+      "arq": "cena-grafico.png",
+      "em": 0
+     }
+    ],
+    "destaque": {
+     "ao": "uniforme",
+     "x": 185,
+     "y": 55,
+     "w": 780,
+     "h": 400,
+     "em": 64
+    },
+    "zoom": {
+     "z": 1.6,
+     "vx": 120,
+     "vy": 20
+    }
+   },
+   "words": [
+    {
+     "w": "E",
+     "s": 0,
+     "e": 0.08
+    },
+    {
+     "w": "como",
+     "s": 0.16,
+     "e": 0.36
+    },
+    {
+     "w": "ler",
+     "s": 0.4,
+     "e": 0.587
+    },
+    {
+     "w": "o",
+     "s": 0.64,
+     "e": 0.68
+    },
+    {
+     "w": "gráfico?",
+     "s": 0.72,
+     "e": 1.48
+    },
+    {
+     "w": "Linha",
+     "s": 1.68,
+     "e": 1.84
+    },
+    {
+     "w": "uniforme:",
+     "s": 2.12,
+     "e": 2.8
+    },
+    {
+     "w": "a",
+     "s": 2.84,
+     "e": 2.88
+    },
+    {
+     "w": "galera",
+     "s": 2.96,
+     "e": 3.2
+    },
+    {
+     "w": "tá",
+     "s": 3.28,
+     "e": 3.36
+    },
+    {
+     "w": "assistindo",
+     "s": 3.48,
+     "e": 3.76
+    },
+    {
+     "w": "aquele",
+     "s": 3.84,
+     "e": 4.08
+    },
+    {
+     "w": "trecho",
+     "s": 4.16,
+     "e": 4.4
+    },
+    {
+     "w": "do",
+     "s": 4.48,
+     "e": 4.56
+    },
+    {
+     "w": "começo",
+     "s": 4.76,
+     "e": 5.12
+    },
+    {
+     "w": "ao",
+     "s": 5.2,
+     "e": 5.28
+    },
+    {
+     "w": "fim.",
+     "s": 5.36,
+     "e": 5.8
+    },
+    {
+     "w": "Queda",
+     "s": 6,
+     "e": 6.16
+    },
+    {
+     "w": "aos",
+     "s": 6.28,
+     "e": 6.4
+    },
+    {
+     "w": "poucos:",
+     "s": 6.48,
+     "e": 7.2
+    },
+    {
+     "w": "o",
+     "s": 7.24,
+     "e": 7.28
+    },
+    {
+     "w": "interesse",
+     "s": 7.44,
+     "e": 7.76
+    },
+    {
+     "w": "vai",
+     "s": 7.8,
+     "e": 7.92
+    },
+    {
+     "w": "caindo.",
+     "s": 8,
+     "e": 8.64
+    },
+    {
+     "w": "Pico:",
+     "s": 8.8,
+     "e": 9.44
+    },
+    {
+     "w": "gente",
+     "s": 9.52,
+     "e": 9.76
+    },
+    {
+     "w": "voltando",
+     "s": 9.84,
+     "e": 10.32
+    },
+    {
+     "w": "pra",
+     "s": 10.36,
+     "e": 10.4
+    },
+    {
+     "w": "assistir",
+     "s": 10.56,
+     "e": 10.8
+    },
+    {
+     "w": "de",
+     "s": 10.84,
+     "e": 10.88
+    },
+    {
+     "w": "novo,",
+     "s": 10.96,
+     "e": 11.36
+    },
+    {
+     "w": "ou",
+     "s": 11.44,
+     "e": 11.52
+    },
+    {
+     "w": "compartilhando.",
+     "s": 11.6,
+     "e": 12.64
+    },
+    {
+     "w": "E",
+     "s": 12.68,
+     "e": 12.72
+    },
+    {
+     "w": "queda",
+     "s": 12.8,
+     "e": 12.96
+    },
+    {
+     "w": "brusca?",
+     "s": 13.04,
+     "e": 13.76
+    },
+    {
+     "w": "A",
+     "s": 13.8,
+     "e": 13.84
+    },
+    {
+     "w": "galera",
+     "s": 13.92,
+     "e": 14.24
+    },
+    {
+     "w": "pulou",
+     "s": 14.28,
+     "e": 14.72
+    },
+    {
+     "w": "ou",
+     "s": 14.8,
+     "e": 14.96
+    },
+    {
+     "w": "parou",
+     "s": 15.04,
+     "e": 15.2
+    },
+    {
+     "w": "de",
+     "s": 15.28,
+     "e": 15.387
+    },
+    {
+     "w": "assistir",
+     "s": 15.493,
+     "e": 15.84
+    },
+    {
+     "w": "bem",
+     "s": 15.893,
+     "e": 16
+    },
+    {
+     "w": "ali.",
+     "s": 16.08,
+     "e": 16.64
+    },
+    {
+     "w": "Olha",
+     "s": 16.72,
+     "e": 16.88
+    },
+    {
+     "w": "onde",
+     "s": 16.96,
+     "e": 17.04
+    },
+    {
+     "w": "fica",
+     "s": 17.08,
+     "e": 17.2
+    },
+    {
+     "w": "a",
+     "s": 17.28,
+     "e": 17.36
+    },
+    {
+     "w": "primeira",
+     "s": 17.52,
+     "e": 17.76
+    },
+    {
+     "w": "queda",
+     "s": 17.84,
+     "e": 18.08
+    },
+    {
+     "w": "brusca.",
+     "s": 18.16,
+     "e": 18.88
+    },
+    {
+     "w": "Se",
+     "s": 18.96,
+     "e": 19.04
+    },
+    {
+     "w": "for",
+     "s": 19.12,
+     "e": 19.36
+    },
+    {
+     "w": "bem",
+     "s": 19.4,
+     "e": 19.52
+    },
+    {
+     "w": "na",
+     "s": 19.6,
+     "e": 19.68
+    },
+    {
+     "w": "vinheta...",
+     "s": 19.76,
+     "e": 20.8
+    },
+    {
+     "w": "você",
+     "s": 20.84,
+     "e": 21.04
+    },
+    {
+     "w": "já",
+     "s": 21.12,
+     "e": 21.36
+    },
+    {
+     "w": "sabe",
+     "s": 21.44,
+     "e": 21.6
+    },
+    {
+     "w": "o",
+     "s": 21.64,
+     "e": 21.68
+    },
+    {
+     "w": "que",
+     "s": 21.72,
+     "e": 21.76
+    },
+    {
+     "w": "cortar!",
+     "s": 21.84,
+     "e": 22.56
+    }
+   ],
+   "startFrame": 6931,
+   "endFrame": 7616
+  },
+  {
+   "id": "C13",
+   "tipo": "cartoes",
+   "pantera": false,
+   "fala": "Então, a missão da semana! Abre o seu último vídeo e anota a porcentagem da introdução. No próximo, reescreve só os trinta segundos do começo. Primeira frase com a promessa da capa, sem vinheta. Depois compara os dois números. Subiu? Achou o seu estilo! Caiu? Testou, aprendeu, e o próximo vem melhor. É o treino na Sala do Tempo... só que sem passar um ano lá dentro!",
+   "dados": {
+    "titulo": "Missão da semana",
+    "cols": 1,
+    "w": 1200,
+    "numerar": true,
+    "itens": [
+     {
+      "ao": "anota",
+      "t": "Anota a % da introdução",
+      "sub": "do seu último vídeo",
+      "cor": "ciano",
+      "em": 121
+     },
+     {
+      "ao": "reescreve",
+      "t": "Reescreve os 30 segundos do próximo",
+      "sub": "promessa da capa, sem vinheta",
+      "cor": "ouro",
+      "em": 215
+     },
+     {
+      "ao": "compara",
+      "t": "Compara os dois números",
+      "sub": "e fica com o estilo que segurou mais",
+      "cor": "verde",
+      "em": 406
+     }
+    ],
+    "pilula": {
+     "ao": "Sala",
+     "txt": "Treino na Sala do Tempo",
+     "cor": "vermelho",
+     "em": 660
+    }
+   },
+   "words": [
+    {
+     "w": "Então,",
+     "s": 0,
+     "e": 0.4
+    },
+    {
+     "w": "a",
+     "s": 0.64,
+     "e": 0.72
+    },
+    {
+     "w": "missão",
+     "s": 0.8,
+     "e": 1.213
+    },
+    {
+     "w": "da",
+     "s": 1.28,
+     "e": 1.4
+    },
+    {
+     "w": "semana!",
+     "s": 1.44,
+     "e": 2
+    },
+    {
+     "w": "Abre",
+     "s": 2.48,
+     "e": 2.64
+    },
+    {
+     "w": "o",
+     "s": 2.68,
+     "e": 2.72
+    },
+    {
+     "w": "seu",
+     "s": 2.8,
+     "e": 2.96
+    },
+    {
+     "w": "último",
+     "s": 3,
+     "e": 3.28
+    },
+    {
+     "w": "vídeo",
+     "s": 3.36,
+     "e": 3.84
+    },
+    {
+     "w": "e",
+     "s": 3.88,
+     "e": 3.92
+    },
+    {
+     "w": "anota",
+     "s": 4.04,
+     "e": 4.32
+    },
+    {
+     "w": "a",
+     "s": 4.36,
+     "e": 4.4
+    },
+    {
+     "w": "porcentagem",
+     "s": 4.48,
+     "e": 5.04
+    },
+    {
+     "w": "da",
+     "s": 5.08,
+     "e": 5.12
+    },
+    {
+     "w": "introdução.",
+     "s": 5.2,
+     "e": 6.04
+    },
+    {
+     "w": "No",
+     "s": 6.24,
+     "e": 6.32
+    },
+    {
+     "w": "próximo,",
+     "s": 6.4,
+     "e": 7.04
+    },
+    {
+     "w": "reescreve",
+     "s": 7.16,
+     "e": 7.6
+    },
+    {
+     "w": "só",
+     "s": 7.76,
+     "e": 7.92
+    },
+    {
+     "w": "os",
+     "s": 8.04,
+     "e": 8.16
+    },
+    {
+     "w": "trinta",
+     "s": 8.24,
+     "e": 8.4
+    },
+    {
+     "w": "segundos",
+     "s": 8.48,
+     "e": 8.88
+    },
+    {
+     "w": "do",
+     "s": 8.96,
+     "e": 9
+    },
+    {
+     "w": "começo.",
+     "s": 9.04,
+     "e": 9.72
+    },
+    {
+     "w": "Primeira",
+     "s": 9.92,
+     "e": 10.24
+    },
+    {
+     "w": "frase",
+     "s": 10.32,
+     "e": 10.64
+    },
+    {
+     "w": "com",
+     "s": 10.68,
+     "e": 10.72
+    },
+    {
+     "w": "a",
+     "s": 10.76,
+     "e": 10.8
+    },
+    {
+     "w": "promessa",
+     "s": 10.88,
+     "e": 11.2
+    },
+    {
+     "w": "da",
+     "s": 11.24,
+     "e": 11.28
+    },
+    {
+     "w": "capa,",
+     "s": 11.44,
+     "e": 11.92
+    },
+    {
+     "w": "sem",
+     "s": 12.04,
+     "e": 12.16
+    },
+    {
+     "w": "vinheta.",
+     "s": 12.24,
+     "e": 13.04
+    },
+    {
+     "w": "Depois",
+     "s": 13.16,
+     "e": 13.44
+    },
+    {
+     "w": "compara",
+     "s": 13.52,
+     "e": 13.92
+    },
+    {
+     "w": "os",
+     "s": 14,
+     "e": 14.08
+    },
+    {
+     "w": "dois",
+     "s": 14.12,
+     "e": 14.24
+    },
+    {
+     "w": "números.",
+     "s": 14.32,
+     "e": 15.04
+    },
+    {
+     "w": "Subiu?",
+     "s": 15.16,
+     "e": 15.76
+    },
+    {
+     "w": "Achou",
+     "s": 15.84,
+     "e": 16.24
+    },
+    {
+     "w": "o",
+     "s": 16.32,
+     "e": 16.4
+    },
+    {
+     "w": "seu",
+     "s": 16.44,
+     "e": 16.52
+    },
+    {
+     "w": "estilo!",
+     "s": 16.56,
+     "e": 17.36
+    },
+    {
+     "w": "Caiu?",
+     "s": 17.4,
+     "e": 18.16
+    },
+    {
+     "w": "Testou,",
+     "s": 18.32,
+     "e": 18.8
+    },
+    {
+     "w": "aprendeu,",
+     "s": 18.88,
+     "e": 19.52
+    },
+    {
+     "w": "e",
+     "s": 19.56,
+     "e": 19.6
+    },
+    {
+     "w": "o",
+     "s": 19.68,
+     "e": 19.76
+    },
+    {
+     "w": "próximo",
+     "s": 19.84,
+     "e": 20.16
+    },
+    {
+     "w": "vem",
+     "s": 20.2,
+     "e": 20.32
+    },
+    {
+     "w": "melhor.",
+     "s": 20.4,
+     "e": 21.12
+    },
+    {
+     "w": "É",
+     "s": 21.16,
+     "e": 21.2
+    },
+    {
+     "w": "o",
+     "s": 21.28,
+     "e": 21.36
+    },
+    {
+     "w": "treino",
+     "s": 21.44,
+     "e": 21.68
+    },
+    {
+     "w": "na",
+     "s": 21.76,
+     "e": 21.92
+    },
+    {
+     "w": "Sala",
+     "s": 22,
+     "e": 22.16
+    },
+    {
+     "w": "do",
+     "s": 22.24,
+     "e": 22.32
+    },
+    {
+     "w": "Tempo...",
+     "s": 22.4,
+     "e": 23.04
+    },
+    {
+     "w": "só",
+     "s": 23.08,
+     "e": 23.2
+    },
+    {
+     "w": "que",
+     "s": 23.28,
+     "e": 23.52
+    },
+    {
+     "w": "sem",
+     "s": 23.6,
+     "e": 23.76
+    },
+    {
+     "w": "passar",
+     "s": 23.88,
+     "e": 24.16
+    },
+    {
+     "w": "um",
+     "s": 24.24,
+     "e": 24.32
+    },
+    {
+     "w": "ano",
+     "s": 24.44,
+     "e": 24.56
+    },
+    {
+     "w": "lá",
+     "s": 24.64,
+     "e": 24.72
+    },
+    {
+     "w": "dentro!",
+     "s": 24.84,
+     "e": 25.28
+    }
+   ],
+   "startFrame": 7616,
+   "endFrame": 8383
+  },
+  {
+   "id": "C14",
+   "tipo": "cartoes",
+   "pantera": false,
+   "fala": "Resumindo! O YouTube mede os seus primeiros trinta segundos. Número alto quer dizer que o começo cumpriu a promessa da capa e do título. Abre com a promessa, traz o melhor momento pra frente, e testa estilos. O link da página oficial e o artigo com o passo a passo estão na descrição.",
+   "dados": {
+    "titulo": "Resumo",
+    "cols": 2,
+    "w": 760,
+    "check": true,
+    "itens": [
+     {
+      "ao": "mede",
+      "t": "O YouTube mede 30 s",
+      "sub": "o item Introduções",
+      "em": 50
+     },
+     {
+      "ao": "cumpriu",
+      "t": "Cumpre a promessa",
+      "sub": "da capa e do título",
+      "em": 181
+     },
+     {
+      "ao": "melhor",
+      "t": "Destaque no começo",
+      "sub": "o melhor momento pra frente",
+      "em": 308
+     },
+     {
+      "ao": "testa",
+      "t": "Testa estilos",
+      "sub": "e compara os números",
+      "em": 360
+     }
+    ],
+    "pilula": {
+     "ao": "descrição",
+     "txt": "Fonte oficial e artigo na descrição",
+     "cor": "ouro",
+     "em": 504
+    }
+   },
+   "words": [
+    {
+     "w": "Resumindo!",
+     "s": 0,
+     "e": 0.72
+    },
+    {
+     "w": "O",
+     "s": 1.04,
+     "e": 1.12
+    },
+    {
+     "w": "YouTube",
+     "s": 1.36,
+     "e": 1.6
+    },
+    {
+     "w": "mede",
+     "s": 1.68,
+     "e": 1.947
+    },
+    {
+     "w": "os",
+     "s": 1.973,
+     "e": 2
+    },
+    {
+     "w": "seus",
+     "s": 2.04,
+     "e": 2.24
+    },
+    {
+     "w": "primeiros",
+     "s": 2.36,
+     "e": 2.8
+    },
+    {
+     "w": "trinta",
+     "s": 2.84,
+     "e": 3.04
+    },
+    {
+     "w": "segundos.",
+     "s": 3.12,
+     "e": 3.84
+    },
+    {
+     "w": "Número",
+     "s": 4.16,
+     "e": 4.4
+    },
+    {
+     "w": "alto",
+     "s": 4.56,
+     "e": 4.88
+    },
+    {
+     "w": "quer",
+     "s": 4.96,
+     "e": 5.04
+    },
+    {
+     "w": "dizer",
+     "s": 5.12,
+     "e": 5.36
+    },
+    {
+     "w": "que",
+     "s": 5.4,
+     "e": 5.44
+    },
+    {
+     "w": "o",
+     "s": 5.48,
+     "e": 5.52
+    },
+    {
+     "w": "começo",
+     "s": 5.6,
+     "e": 6
+    },
+    {
+     "w": "cumpriu",
+     "s": 6.04,
+     "e": 6.48
+    },
+    {
+     "w": "a",
+     "s": 6.52,
+     "e": 6.56
+    },
+    {
+     "w": "promessa",
+     "s": 6.68,
+     "e": 6.96
+    },
+    {
+     "w": "da",
+     "s": 7,
+     "e": 7.04
+    },
+    {
+     "w": "capa",
+     "s": 7.2,
+     "e": 7.52
+    },
+    {
+     "w": "e",
+     "s": 7.56,
+     "e": 7.6
+    },
+    {
+     "w": "do",
+     "s": 7.64,
+     "e": 7.68
+    },
+    {
+     "w": "título.",
+     "s": 7.76,
+     "e": 8.24
+    },
+    {
+     "w": "Abre",
+     "s": 8.64,
+     "e": 8.88
+    },
+    {
+     "w": "com",
+     "s": 8.92,
+     "e": 8.96
+    },
+    {
+     "w": "a",
+     "s": 9,
+     "e": 9.04
+    },
+    {
+     "w": "promessa,",
+     "s": 9.2,
+     "e": 9.84
+    },
+    {
+     "w": "traz",
+     "s": 9.88,
+     "e": 10.08
+    },
+    {
+     "w": "o",
+     "s": 10.12,
+     "e": 10.16
+    },
+    {
+     "w": "melhor",
+     "s": 10.28,
+     "e": 10.56
+    },
+    {
+     "w": "momento",
+     "s": 10.72,
+     "e": 10.96
+    },
+    {
+     "w": "pra",
+     "s": 11.04,
+     "e": 11.12
+    },
+    {
+     "w": "frente,",
+     "s": 11.2,
+     "e": 11.76
+    },
+    {
+     "w": "e",
+     "s": 11.8,
+     "e": 11.84
+    },
+    {
+     "w": "testa",
+     "s": 12,
+     "e": 12.32
+    },
+    {
+     "w": "estilos.",
+     "s": 12.44,
+     "e": 13.04
+    },
+    {
+     "w": "O",
+     "s": 13.52,
+     "e": 13.6
+    },
+    {
+     "w": "link",
+     "s": 13.72,
+     "e": 13.84
+    },
+    {
+     "w": "da",
+     "s": 13.88,
+     "e": 13.92
+    },
+    {
+     "w": "página",
+     "s": 14,
+     "e": 14.24
+    },
+    {
+     "w": "oficial",
+     "s": 14.28,
+     "e": 14.8
+    },
+    {
+     "w": "e",
+     "s": 14.84,
+     "e": 14.88
+    },
+    {
+     "w": "o",
+     "s": 14.92,
+     "e": 14.96
+    },
+    {
+     "w": "artigo",
+     "s": 15.12,
+     "e": 15.44
+    },
+    {
+     "w": "com",
+     "s": 15.52,
+     "e": 15.6
+    },
+    {
+     "w": "o",
+     "s": 15.64,
+     "e": 15.68
+    },
+    {
+     "w": "passo",
+     "s": 15.76,
+     "e": 15.92
+    },
+    {
+     "w": "a",
+     "s": 15.973,
+     "e": 16.027
+    },
+    {
+     "w": "passo",
+     "s": 16.08,
+     "e": 16.36
+    },
+    {
+     "w": "estão",
+     "s": 16.4,
+     "e": 16.64
+    },
+    {
+     "w": "na",
+     "s": 16.68,
+     "e": 16.72
+    },
+    {
+     "w": "descrição.",
+     "s": 16.8,
+     "e": 17.6
+    }
+   ],
+   "startFrame": 8383,
+   "endFrame": 8919
+  },
+  {
+   "id": "C15",
+   "tipo": "cta-proximo",
+   "fala": "E se você quer ver outro mito caindo, o próximo vídeo do laboratório tá aqui do lado. Clica nele agora!",
+   "dados": {
+    "bg": "pexels/criador-2.mp4",
+    "titulo": "Próximo teste do laboratório",
+    "seta": {
+     "ao": "próximo",
+     "em": 74
+    },
+    "clique": {
+     "ao": "Clica",
+     "em": 148
+    },
+    "bgDur": 10
+   },
+   "words": [
+    {
+     "w": "E",
+     "s": 0,
+     "e": 0.08
+    },
+    {
+     "w": "se",
+     "s": 0.12,
+     "e": 0.16
+    },
+    {
+     "w": "você",
+     "s": 0.24,
+     "e": 0.4
+    },
+    {
+     "w": "quer",
+     "s": 0.48,
+     "e": 0.64
+    },
+    {
+     "w": "ver",
+     "s": 0.76,
+     "e": 0.88
+    },
+    {
+     "w": "outro",
+     "s": 0.96,
+     "e": 1.28
+    },
+    {
+     "w": "mito",
+     "s": 1.36,
+     "e": 1.6
+    },
+    {
+     "w": "caindo,",
+     "s": 1.64,
+     "e": 2.24
+    },
+    {
+     "w": "o",
+     "s": 2.32,
+     "e": 2.4
+    },
+    {
+     "w": "próximo",
+     "s": 2.48,
+     "e": 2.88
+    },
+    {
+     "w": "vídeo",
+     "s": 2.96,
+     "e": 3.12
+    },
+    {
+     "w": "do",
+     "s": 3.16,
+     "e": 3.2
+    },
+    {
+     "w": "laboratório",
+     "s": 3.28,
+     "e": 3.84
+    },
+    {
+     "w": "tá",
+     "s": 3.92,
+     "e": 4
+    },
+    {
+     "w": "aqui",
+     "s": 4.08,
+     "e": 4.24
+    },
+    {
+     "w": "do",
+     "s": 4.28,
+     "e": 4.32
+    },
+    {
+     "w": "lado.",
+     "s": 4.4,
+     "e": 4.88
+    },
+    {
+     "w": "Clica",
+     "s": 4.92,
+     "e": 5.12
+    },
+    {
+     "w": "nele",
+     "s": 5.16,
+     "e": 5.28
+    },
+    {
+     "w": "agora!",
+     "s": 5.36,
+     "e": 6.08
+    }
+   ],
+   "startFrame": 8919,
+   "endFrame": 9279
+  }
+ ],
+ "cortes": [
+  {
+   "id": "K001",
+   "cena": "C01",
+   "tipo": "video",
+   "src": "pexels/criador-1.mp4",
+   "from": 0,
+   "startFrame": 110,
+   "endFrame": 162
+  },
+  {
+   "id": "K002",
+   "cena": "C01",
+   "tipo": "video",
+   "src": "pexels/plateia-2.mp4",
+   "from": 0,
+   "startFrame": 257,
+   "endFrame": 311
+  },
+  {
+   "id": "K003",
+   "cena": "C01",
+   "tipo": "video",
+   "src": "pexels/frustrado-2.mp4",
+   "from": 0,
+   "startFrame": 412,
+   "endFrame": 468
+  },
+  {
+   "id": "K004",
+   "cena": "C02",
+   "tipo": "video",
+   "src": "pexels/pulando-2.mp4",
+   "from": 0,
+   "startFrame": 561,
+   "endFrame": 606
+  },
+  {
+   "id": "K005",
+   "cena": "C02",
+   "tipo": "video",
+   "src": "pexels/criador-2.mp4",
+   "from": 0,
+   "startFrame": 713,
+   "endFrame": 767
+  },
+  {
+   "id": "K006",
+   "cena": "C02",
+   "tipo": "video",
+   "src": "pexels/frustrado-1.mp4",
+   "from": 0,
+   "startFrame": 843,
+   "endFrame": 896
+  },
+  {
+   "id": "K007",
+   "cena": "C17",
+   "tipo": "video",
+   "src": "pexels/comemora-1.mp4",
+   "from": 0,
+   "startFrame": 1126,
+   "endFrame": 1171
+  },
+  {
+   "id": "K008",
+   "cena": "C17",
+   "tipo": "video",
+   "src": "pexels/plateia-1.mp4",
+   "from": 0,
+   "startFrame": 1268,
+   "endFrame": 1313
+  },
+  {
+   "id": "K009",
+   "cena": "C04",
+   "tipo": "video",
+   "src": "pexels/pulando-1.mp4",
+   "from": 0,
+   "startFrame": 2060,
+   "endFrame": 2112
+  }
+ ],
+ "words": [
+  {
+   "w": "Por",
+   "start": 0.5,
+   "end": 0.66
+  },
+  {
+   "w": "que",
+   "start": 0.7,
+   "end": 0.74
+  },
+  {
+   "w": "a",
+   "start": 0.78,
+   "end": 0.82
+  },
+  {
+   "w": "galera",
+   "start": 0.9,
+   "end": 1.22
+  },
+  {
+   "w": "larga",
+   "start": 1.3,
+   "end": 1.62
+  },
+  {
+   "w": "o",
+   "start": 1.66,
+   "end": 1.7
+  },
+  {
+   "w": "seu",
+   "start": 1.74,
+   "end": 1.94
+  },
+  {
+   "w": "vídeo",
+   "start": 2.06,
+   "end": 2.42
+  },
+  {
+   "w": "antes",
+   "start": 2.62,
+   "end": 2.82
+  },
+  {
+   "w": "dos",
+   "start": 2.94,
+   "end": 3.06
+  },
+  {
+   "w": "trinta",
+   "start": 3.1,
+   "end": 3.3
+  },
+  {
+   "w": "segundos?",
+   "start": 3.38,
+   "end": 4.34
+  },
+  {
+   "w": "O",
+   "start": 4.367,
+   "end": 4.393
+  },
+  {
+   "w": "YouTube",
+   "start": 4.42,
+   "end": 4.82
+  },
+  {
+   "w": "conta",
+   "start": 4.94,
+   "end": 5.3
+  },
+  {
+   "w": "CADA",
+   "start": 5.407,
+   "end": 5.62
+  },
+  {
+   "w": "uma",
+   "start": 5.7,
+   "end": 5.86
+  },
+  {
+   "w": "dessas",
+   "start": 5.94,
+   "end": 6.18
+  },
+  {
+   "w": "pessoas.",
+   "start": 6.26,
+   "end": 7.06
+  },
+  {
+   "w": "E",
+   "start": 7.087,
+   "end": 7.113
+  },
+  {
+   "w": "você",
+   "start": 7.14,
+   "end": 7.46
+  },
+  {
+   "w": "pode",
+   "start": 7.567,
+   "end": 7.78
+  },
+  {
+   "w": "ver",
+   "start": 7.86,
+   "end": 8.02
+  },
+  {
+   "w": "esse",
+   "start": 8.14,
+   "end": 8.26
+  },
+  {
+   "w": "número!",
+   "start": 8.3,
+   "end": 8.9
+  },
+  {
+   "w": "Tá",
+   "start": 8.94,
+   "end": 9.02
+  },
+  {
+   "w": "no",
+   "start": 9.06,
+   "end": 9.14
+  },
+  {
+   "w": "seu",
+   "start": 9.18,
+   "end": 9.3
+  },
+  {
+   "w": "Studio,",
+   "start": 9.38,
+   "end": 9.86
+  },
+  {
+   "w": "com",
+   "start": 9.94,
+   "end": 10.02
+  },
+  {
+   "w": "nome",
+   "start": 10.1,
+   "end": 10.5
+  },
+  {
+   "w": "e",
+   "start": 10.54,
+   "end": 10.58
+  },
+  {
+   "w": "sobrenome.",
+   "start": 10.74,
+   "end": 11.7
+  },
+  {
+   "w": "Hoje",
+   "start": 11.74,
+   "end": 11.86
+  },
+  {
+   "w": "eu",
+   "start": 11.9,
+   "end": 11.94
+  },
+  {
+   "w": "te",
+   "start": 12.02,
+   "end": 12.1
+  },
+  {
+   "w": "mostro",
+   "start": 12.26,
+   "end": 12.58
+  },
+  {
+   "w": "onde",
+   "start": 12.7,
+   "end": 12.82
+  },
+  {
+   "w": "ele",
+   "start": 12.94,
+   "end": 13.06
+  },
+  {
+   "w": "fica...",
+   "start": 13.273,
+   "end": 13.78
+  },
+  {
+   "w": "e",
+   "start": 13.86,
+   "end": 13.94
+  },
+  {
+   "w": "como",
+   "start": 14.06,
+   "end": 14.18
+  },
+  {
+   "w": "fazer",
+   "start": 14.26,
+   "end": 14.5
+  },
+  {
+   "w": "ele",
+   "start": 14.58,
+   "end": 14.66
+  },
+  {
+   "w": "subir!",
+   "start": 14.74,
+   "end": 15.38
+  },
+  {
+   "w": "Hoje",
+   "start": 15.65,
+   "end": 15.97
+  },
+  {
+   "w": "é",
+   "start": 16.05,
+   "end": 16.13
+  },
+  {
+   "w": "Mito",
+   "start": 16.21,
+   "end": 16.61
+  },
+  {
+   "w": "versus",
+   "start": 16.69,
+   "end": 17.09
+  },
+  {
+   "w": "Realidade.",
+   "start": 17.17,
+   "end": 18.05
+  },
+  {
+   "w": "O",
+   "start": 18.21,
+   "end": 18.29
+  },
+  {
+   "w": "mito:",
+   "start": 18.45,
+   "end": 19.09
+  },
+  {
+   "w": "o",
+   "start": 19.17,
+   "end": 19.21
+  },
+  {
+   "w": "começo",
+   "start": 19.25,
+   "end": 19.57
+  },
+  {
+   "w": "do",
+   "start": 19.65,
+   "end": 19.73
+  },
+  {
+   "w": "vídeo",
+   "start": 19.85,
+   "end": 20.21
+  },
+  {
+   "w": "é",
+   "start": 20.33,
+   "end": 20.45
+  },
+  {
+   "w": "só",
+   "start": 20.49,
+   "end": 20.61
+  },
+  {
+   "w": "aquecimento.",
+   "start": 20.73,
+   "end": 21.73
+  },
+  {
+   "w": "Oi,",
+   "start": 21.81,
+   "end": 21.997
+  },
+  {
+   "w": "gente!",
+   "start": 22.023,
+   "end": 22.61
+  },
+  {
+   "w": "Vinheta",
+   "start": 22.77,
+   "end": 23.09
+  },
+  {
+   "w": "de",
+   "start": 23.13,
+   "end": 23.17
+  },
+  {
+   "w": "dez",
+   "start": 23.25,
+   "end": 23.33
+  },
+  {
+   "w": "segundos.",
+   "start": 23.41,
+   "end": 24.37
+  },
+  {
+   "w": "Me",
+   "start": 24.41,
+   "end": 24.45
+  },
+  {
+   "w": "apresento,",
+   "start": 24.53,
+   "end": 25.41
+  },
+  {
+   "w": "conto",
+   "start": 25.53,
+   "end": 25.65
+  },
+  {
+   "w": "da",
+   "start": 25.69,
+   "end": 25.73
+  },
+  {
+   "w": "minha",
+   "start": 25.81,
+   "end": 25.89
+  },
+  {
+   "w": "semana...",
+   "start": 25.97,
+   "end": 26.93
+  },
+  {
+   "w": "e",
+   "start": 26.97,
+   "end": 27.01
+  },
+  {
+   "w": "o",
+   "start": 27.05,
+   "end": 27.09
+  },
+  {
+   "w": "conteúdo",
+   "start": 27.21,
+   "end": 27.49
+  },
+  {
+   "w": "bom",
+   "start": 27.65,
+   "end": 27.97
+  },
+  {
+   "w": "chega",
+   "start": 28.05,
+   "end": 28.29
+  },
+  {
+   "w": "lá",
+   "start": 28.45,
+   "end": 28.53
+  },
+  {
+   "w": "no",
+   "start": 28.61,
+   "end": 28.69
+  },
+  {
+   "w": "minuto",
+   "start": 28.77,
+   "end": 29.01
+  },
+  {
+   "w": "três.",
+   "start": 29.09,
+   "end": 29.81
+  },
+  {
+   "w": "Só",
+   "start": 29.85,
+   "end": 29.93
+  },
+  {
+   "w": "que",
+   "start": 29.97,
+   "end": 30.01
+  },
+  {
+   "w": "o",
+   "start": 30.05,
+   "end": 30.103
+  },
+  {
+   "w": "espectador",
+   "start": 30.157,
+   "end": 30.61
+  },
+  {
+   "w": "já",
+   "start": 30.65,
+   "end": 30.77
+  },
+  {
+   "w": "foi",
+   "start": 30.81,
+   "end": 30.89
+  },
+  {
+   "w": "embora.",
+   "start": 30.93,
+   "end": 31.65
+  },
+  {
+   "w": "Mais",
+   "start": 31.77,
+   "end": 31.89
+  },
+  {
+   "w": "rápido",
+   "start": 31.97,
+   "end": 32.29
+  },
+  {
+   "w": "que",
+   "start": 32.33,
+   "end": 32.37
+  },
+  {
+   "w": "o",
+   "start": 32.45,
+   "end": 32.61
+  },
+  {
+   "w": "Flash",
+   "start": 32.77,
+   "end": 32.93
+  },
+  {
+   "w": "indo",
+   "start": 33.01,
+   "end": 33.09
+  },
+  {
+   "w": "comprar",
+   "start": 33.17,
+   "end": 33.41
+  },
+  {
+   "w": "pão!",
+   "start": 33.57,
+   "end": 34.13
+  },
+  {
+   "w": "E",
+   "start": 34.4,
+   "end": 34.56
+  },
+  {
+   "w": "calma,",
+   "start": 34.72,
+   "end": 35.28
+  },
+  {
+   "w": "não",
+   "start": 35.36,
+   "end": 35.6
+  },
+  {
+   "w": "é",
+   "start": 35.68,
+   "end": 35.76
+  },
+  {
+   "w": "culpa",
+   "start": 35.84,
+   "end": 36.08
+  },
+  {
+   "w": "sua!",
+   "start": 36.16,
+   "end": 36.8
+  },
+  {
+   "w": "A",
+   "start": 36.84,
+   "end": 36.88
+  },
+  {
+   "w": "gente",
+   "start": 36.92,
+   "end": 37.04
+  },
+  {
+   "w": "aprende",
+   "start": 37.12,
+   "end": 37.36
+  },
+  {
+   "w": "a",
+   "start": 37.4,
+   "end": 37.44
+  },
+  {
+   "w": "gravar,",
+   "start": 37.6,
+   "end": 38.16
+  },
+  {
+   "w": "a",
+   "start": 38.2,
+   "end": 38.24
+  },
+  {
+   "w": "editar,",
+   "start": 38.56,
+   "end": 39.04
+  },
+  {
+   "w": "a",
+   "start": 39.067,
+   "end": 39.093
+  },
+  {
+   "w": "fazer",
+   "start": 39.12,
+   "end": 39.36
+  },
+  {
+   "w": "capa...",
+   "start": 39.52,
+   "end": 40.4
+  },
+  {
+   "w": "e",
+   "start": 40.44,
+   "end": 40.48
+  },
+  {
+   "w": "ninguém",
+   "start": 40.6,
+   "end": 40.96
+  },
+  {
+   "w": "conta",
+   "start": 41.08,
+   "end": 41.28
+  },
+  {
+   "w": "que",
+   "start": 41.32,
+   "end": 41.36
+  },
+  {
+   "w": "os",
+   "start": 41.4,
+   "end": 41.44
+  },
+  {
+   "w": "primeiros",
+   "start": 41.52,
+   "end": 41.92
+  },
+  {
+   "w": "trinta",
+   "start": 42,
+   "end": 42.24
+  },
+  {
+   "w": "segundos",
+   "start": 42.32,
+   "end": 42.8
+  },
+  {
+   "w": "têm",
+   "start": 42.88,
+   "end": 43.12
+  },
+  {
+   "w": "um",
+   "start": 43.2,
+   "end": 43.28
+  },
+  {
+   "w": "item",
+   "start": 43.36,
+   "end": 43.68
+  },
+  {
+   "w": "só",
+   "start": 43.76,
+   "end": 43.92
+  },
+  {
+   "w": "deles",
+   "start": 44,
+   "end": 44.32
+  },
+  {
+   "w": "no",
+   "start": 44.36,
+   "end": 44.4
+  },
+  {
+   "w": "relatório",
+   "start": 44.48,
+   "end": 44.88
+  },
+  {
+   "w": "do",
+   "start": 44.92,
+   "end": 44.96
+  },
+  {
+   "w": "YouTube.",
+   "start": 45.2,
+   "end": 45.84
+  },
+  {
+   "w": "Então",
+   "start": 45.92,
+   "end": 46.08
+  },
+  {
+   "w": "bora.",
+   "start": 46.16,
+   "end": 46.72
+  },
+  {
+   "w": "Hora",
+   "start": 46.84,
+   "end": 46.96
+  },
+  {
+   "w": "de",
+   "start": 47.04,
+   "end": 47.12
+  },
+  {
+   "w": "morphar",
+   "start": 47.32,
+   "end": 47.6
+  },
+  {
+   "w": "esse",
+   "start": 47.72,
+   "end": 47.84
+  },
+  {
+   "w": "começo!",
+   "start": 48,
+   "end": 48.64
+  },
+  {
+   "w": "A",
+   "start": 48.91,
+   "end": 48.99
+  },
+  {
+   "w": "realidade",
+   "start": 49.11,
+   "end": 49.55
+  },
+  {
+   "w": "tá",
+   "start": 49.63,
+   "end": 49.71
+  },
+  {
+   "w": "aqui,",
+   "start": 49.79,
+   "end": 50.27
+  },
+  {
+   "w": "na",
+   "start": 50.35,
+   "end": 50.43
+  },
+  {
+   "w": "Central",
+   "start": 50.51,
+   "end": 50.91
+  },
+  {
+   "w": "de",
+   "start": 50.99,
+   "end": 51.03
+  },
+  {
+   "w": "Ajuda",
+   "start": 51.07,
+   "end": 51.39
+  },
+  {
+   "w": "do",
+   "start": 51.47,
+   "end": 51.51
+  },
+  {
+   "w": "YouTube.",
+   "start": 51.55,
+   "end": 52.19
+  },
+  {
+   "w": "Página",
+   "start": 52.35,
+   "end": 52.67
+  },
+  {
+   "w": "oficial:",
+   "start": 52.75,
+   "end": 53.47
+  },
+  {
+   "w": "Avaliar",
+   "start": 53.55,
+   "end": 54.03
+  },
+  {
+   "w": "os",
+   "start": 54.07,
+   "end": 54.11
+  },
+  {
+   "w": "momentos",
+   "start": 54.19,
+   "end": 54.59
+  },
+  {
+   "w": "importantes",
+   "start": 54.67,
+   "end": 55.47
+  },
+  {
+   "w": "de",
+   "start": 55.51,
+   "end": 55.55
+  },
+  {
+   "w": "retenção",
+   "start": 55.63,
+   "end": 56.03
+  },
+  {
+   "w": "de",
+   "start": 56.11,
+   "end": 56.27
+  },
+  {
+   "w": "público.",
+   "start": 56.31,
+   "end": 57.07
+  },
+  {
+   "w": "E",
+   "start": 57.11,
+   "end": 57.15
+  },
+  {
+   "w": "olha",
+   "start": 57.23,
+   "end": 57.35
+  },
+  {
+   "w": "esse",
+   "start": 57.39,
+   "end": 57.55
+  },
+  {
+   "w": "item,",
+   "start": 57.63,
+   "end": 58.11
+  },
+  {
+   "w": "chamado",
+   "start": 58.15,
+   "end": 58.59
+  },
+  {
+   "w": "Introduções.",
+   "start": 58.75,
+   "end": 59.79
+  },
+  {
+   "w": "Ele",
+   "start": 60.19,
+   "end": 60.35
+  },
+  {
+   "w": "informa",
+   "start": 60.55,
+   "end": 60.83
+  },
+  {
+   "w": "qual",
+   "start": 60.91,
+   "end": 61.07
+  },
+  {
+   "w": "porcentagem",
+   "start": 61.15,
+   "end": 61.79
+  },
+  {
+   "w": "do",
+   "start": 61.87,
+   "end": 61.95
+  },
+  {
+   "w": "público",
+   "start": 62.03,
+   "end": 62.43
+  },
+  {
+   "w": "ainda",
+   "start": 62.51,
+   "end": 62.803
+  },
+  {
+   "w": "assistiu",
+   "start": 62.937,
+   "end": 63.23
+  },
+  {
+   "w": "ao",
+   "start": 63.31,
+   "end": 63.39
+  },
+  {
+   "w": "vídeo",
+   "start": 63.47,
+   "end": 63.79
+  },
+  {
+   "w": "depois",
+   "start": 63.87,
+   "end": 64.11
+  },
+  {
+   "w": "dos",
+   "start": 64.19,
+   "end": 64.27
+  },
+  {
+   "w": "primeiros",
+   "start": 64.35,
+   "end": 64.83
+  },
+  {
+   "w": "TRINTA",
+   "start": 64.91,
+   "end": 65.15
+  },
+  {
+   "w": "segundos.",
+   "start": 65.23,
+   "end": 66.11
+  },
+  {
+   "w": "Rapidinho:",
+   "start": 66.38,
+   "end": 67.34
+  },
+  {
+   "w": "se",
+   "start": 67.38,
+   "end": 67.42
+  },
+  {
+   "w": "você",
+   "start": 67.5,
+   "end": 67.74
+  },
+  {
+   "w": "também",
+   "start": 67.793,
+   "end": 68.06
+  },
+  {
+   "w": "briga",
+   "start": 68.14,
+   "end": 68.46
+  },
+  {
+   "w": "com",
+   "start": 68.5,
+   "end": 68.54
+  },
+  {
+   "w": "o",
+   "start": 68.58,
+   "end": 68.62
+  },
+  {
+   "w": "começo",
+   "start": 68.78,
+   "end": 69.1
+  },
+  {
+   "w": "dos",
+   "start": 69.14,
+   "end": 69.18
+  },
+  {
+   "w": "seus",
+   "start": 69.22,
+   "end": 69.42
+  },
+  {
+   "w": "vídeos,",
+   "start": 69.54,
+   "end": 70.06
+  },
+  {
+   "w": "deixa",
+   "start": 70.14,
+   "end": 70.38
+  },
+  {
+   "w": "o",
+   "start": 70.42,
+   "end": 70.46
+  },
+  {
+   "w": "like",
+   "start": 70.62,
+   "end": 70.78
+  },
+  {
+   "w": "e",
+   "start": 70.82,
+   "end": 70.86
+  },
+  {
+   "w": "se",
+   "start": 70.9,
+   "end": 70.94
+  },
+  {
+   "w": "inscreve",
+   "start": 71.06,
+   "end": 71.42
+  },
+  {
+   "w": "no",
+   "start": 71.5,
+   "end": 71.54
+  },
+  {
+   "w": "Aprenda",
+   "start": 71.58,
+   "end": 71.9
+  },
+  {
+   "w": "YouTube.",
+   "start": 72.14,
+   "end": 72.7
+  },
+  {
+   "w": "Aqui",
+   "start": 72.82,
+   "end": 73.02
+  },
+  {
+   "w": "é",
+   "start": 73.1,
+   "end": 73.127
+  },
+  {
+   "w": "o",
+   "start": 73.153,
+   "end": 73.18
+  },
+  {
+   "w": "laboratório",
+   "start": 73.287,
+   "end": 73.82
+  },
+  {
+   "w": "de",
+   "start": 73.86,
+   "end": 73.9
+  },
+  {
+   "w": "canal",
+   "start": 73.98,
+   "end": 74.14
+  },
+  {
+   "w": "pequeno.",
+   "start": 74.22,
+   "end": 75.047
+  },
+  {
+   "w": "Sem",
+   "start": 75.153,
+   "end": 75.26
+  },
+  {
+   "w": "pose",
+   "start": 75.38,
+   "end": 75.5
+  },
+  {
+   "w": "de",
+   "start": 75.54,
+   "end": 75.58
+  },
+  {
+   "w": "guru!",
+   "start": 75.66,
+   "end": 76.3
+  },
+  {
+   "w": "Agora",
+   "start": 76.57,
+   "end": 76.93
+  },
+  {
+   "w": "a",
+   "start": 76.97,
+   "end": 77.05
+  },
+  {
+   "w": "parte",
+   "start": 77.13,
+   "end": 77.41
+  },
+  {
+   "w": "que",
+   "start": 77.45,
+   "end": 77.61
+  },
+  {
+   "w": "muda",
+   "start": 77.65,
+   "end": 77.93
+  },
+  {
+   "w": "tudo!",
+   "start": 78.17,
+   "end": 78.77
+  },
+  {
+   "w": "Segundo",
+   "start": 78.97,
+   "end": 79.29
+  },
+  {
+   "w": "o",
+   "start": 79.33,
+   "end": 79.37
+  },
+  {
+   "w": "YouTube,",
+   "start": 79.61,
+   "end": 80.01
+  },
+  {
+   "w": "uma",
+   "start": 80.09,
+   "end": 80.17
+  },
+  {
+   "w": "porcentagem",
+   "start": 80.25,
+   "end": 80.89
+  },
+  {
+   "w": "alta",
+   "start": 81.09,
+   "end": 81.29
+  },
+  {
+   "w": "pode",
+   "start": 81.37,
+   "end": 81.53
+  },
+  {
+   "w": "significar",
+   "start": 81.65,
+   "end": 82.09
+  },
+  {
+   "w": "que",
+   "start": 82.17,
+   "end": 82.25
+  },
+  {
+   "w": "o",
+   "start": 82.29,
+   "end": 82.33
+  },
+  {
+   "w": "conteúdo",
+   "start": 82.49,
+   "end": 82.81
+  },
+  {
+   "w": "dos",
+   "start": 82.89,
+   "end": 82.97
+  },
+  {
+   "w": "primeiros",
+   "start": 83.05,
+   "end": 83.45
+  },
+  {
+   "w": "trinta",
+   "start": 83.53,
+   "end": 83.77
+  },
+  {
+   "w": "segundos",
+   "start": 83.85,
+   "end": 84.41
+  },
+  {
+   "w": "correspondeu",
+   "start": 84.49,
+   "end": 85.13
+  },
+  {
+   "w": "à",
+   "start": 85.17,
+   "end": 85.21
+  },
+  {
+   "w": "expectativa",
+   "start": 85.37,
+   "end": 85.85
+  },
+  {
+   "w": "criada",
+   "start": 85.93,
+   "end": 86.25
+  },
+  {
+   "w": "pela",
+   "start": 86.33,
+   "end": 86.49
+  },
+  {
+   "w": "miniatura",
+   "start": 86.61,
+   "end": 87.13
+  },
+  {
+   "w": "e",
+   "start": 87.21,
+   "end": 87.29
+  },
+  {
+   "w": "pelo",
+   "start": 87.33,
+   "end": 87.53
+  },
+  {
+   "w": "título.",
+   "start": 87.61,
+   "end": 88.25
+  },
+  {
+   "w": "Leu",
+   "start": 88.49,
+   "end": 88.65
+  },
+  {
+   "w": "isso?",
+   "start": 88.73,
+   "end": 89.05
+  },
+  {
+   "w": "Não",
+   "start": 89.53,
+   "end": 89.61
+  },
+  {
+   "w": "é",
+   "start": 89.69,
+   "end": 89.77
+  },
+  {
+   "w": "sobre",
+   "start": 89.85,
+   "end": 90.01
+  },
+  {
+   "w": "falar",
+   "start": 90.09,
+   "end": 90.33
+  },
+  {
+   "w": "rápido.",
+   "start": 90.41,
+   "end": 90.89
+  },
+  {
+   "w": "É",
+   "start": 91.13,
+   "end": 91.21
+  },
+  {
+   "w": "sobre",
+   "start": 91.29,
+   "end": 91.53
+  },
+  {
+   "w": "CUMPRIR",
+   "start": 91.61,
+   "end": 92.17
+  },
+  {
+   "w": "a",
+   "start": 92.21,
+   "end": 92.25
+  },
+  {
+   "w": "promessa!",
+   "start": 92.33,
+   "end": 93.21
+  },
+  {
+   "w": "Pensa",
+   "start": 93.48,
+   "end": 93.72
+  },
+  {
+   "w": "comigo.",
+   "start": 93.8,
+   "end": 94.4
+  },
+  {
+   "w": "A",
+   "start": 94.6,
+   "end": 94.68
+  },
+  {
+   "w": "pessoa",
+   "start": 94.76,
+   "end": 95
+  },
+  {
+   "w": "clicou",
+   "start": 95.08,
+   "end": 95.4
+  },
+  {
+   "w": "numa",
+   "start": 95.48,
+   "end": 95.72
+  },
+  {
+   "w": "capa",
+   "start": 95.88,
+   "end": 96.08
+  },
+  {
+   "w": "que",
+   "start": 96.12,
+   "end": 96.2
+  },
+  {
+   "w": "prometia",
+   "start": 96.28,
+   "end": 96.84
+  },
+  {
+   "w": "três",
+   "start": 96.92,
+   "end": 97.24
+  },
+  {
+   "w": "erros",
+   "start": 97.32,
+   "end": 97.56
+  },
+  {
+   "w": "de",
+   "start": 97.64,
+   "end": 97.72
+  },
+  {
+   "w": "título.",
+   "start": 97.8,
+   "end": 98.4
+  },
+  {
+   "w": "E",
+   "start": 98.6,
+   "end": 98.68
+  },
+  {
+   "w": "o",
+   "start": 98.72,
+   "end": 98.76
+  },
+  {
+   "w": "vídeo",
+   "start": 98.84,
+   "end": 99.08
+  },
+  {
+   "w": "abre",
+   "start": 99.16,
+   "end": 99.4
+  },
+  {
+   "w": "falando",
+   "start": 99.48,
+   "end": 99.72
+  },
+  {
+   "w": "da",
+   "start": 99.8,
+   "end": 99.88
+  },
+  {
+   "w": "sua",
+   "start": 99.96,
+   "end": 100.2
+  },
+  {
+   "w": "semana?",
+   "start": 100.28,
+   "end": 101
+  },
+  {
+   "w": "Ela",
+   "start": 101.24,
+   "end": 101.4
+  },
+  {
+   "w": "se",
+   "start": 101.48,
+   "end": 101.56
+  },
+  {
+   "w": "sente",
+   "start": 101.64,
+   "end": 101.8
+  },
+  {
+   "w": "enganada",
+   "start": 101.96,
+   "end": 102.44
+  },
+  {
+   "w": "e",
+   "start": 102.6,
+   "end": 102.76
+  },
+  {
+   "w": "sai.",
+   "start": 102.8,
+   "end": 103.28
+  },
+  {
+   "w": "É",
+   "start": 103.48,
+   "end": 103.64
+  },
+  {
+   "w": "tipo",
+   "start": 103.76,
+   "end": 103.88
+  },
+  {
+   "w": "pedir",
+   "start": 103.96,
+   "end": 104.12
+  },
+  {
+   "w": "um",
+   "start": 104.16,
+   "end": 104.2
+  },
+  {
+   "w": "Pikachu",
+   "start": 104.28,
+   "end": 104.84
+  },
+  {
+   "w": "e",
+   "start": 104.88,
+   "end": 104.92
+  },
+  {
+   "w": "receber",
+   "start": 105.04,
+   "end": 105.24
+  },
+  {
+   "w": "um",
+   "start": 105.28,
+   "end": 105.32
+  },
+  {
+   "w": "Magikarp!",
+   "start": 105.4,
+   "end": 106.12
+  },
+  {
+   "w": "Agora,",
+   "start": 106.52,
+   "end": 107.08
+  },
+  {
+   "w": "se",
+   "start": 107.16,
+   "end": 107.24
+  },
+  {
+   "w": "a",
+   "start": 107.28,
+   "end": 107.32
+  },
+  {
+   "w": "primeira",
+   "start": 107.48,
+   "end": 107.72
+  },
+  {
+   "w": "frase",
+   "start": 107.88,
+   "end": 108.2
+  },
+  {
+   "w": "entrega",
+   "start": 108.32,
+   "end": 108.68
+  },
+  {
+   "w": "o",
+   "start": 108.72,
+   "end": 108.76
+  },
+  {
+   "w": "que",
+   "start": 108.787,
+   "end": 108.813
+  },
+  {
+   "w": "a",
+   "start": 108.84,
+   "end": 108.88
+  },
+  {
+   "w": "capa",
+   "start": 108.92,
+   "end": 109.16
+  },
+  {
+   "w": "prometeu,",
+   "start": 109.24,
+   "end": 110.04
+  },
+  {
+   "w": "ela",
+   "start": 110.16,
+   "end": 110.28
+  },
+  {
+   "w": "fica.",
+   "start": 110.36,
+   "end": 111
+  },
+  {
+   "w": "Porque",
+   "start": 111.08,
+   "end": 111.24
+  },
+  {
+   "w": "achou",
+   "start": 111.36,
+   "end": 111.56
+  },
+  {
+   "w": "o",
+   "start": 111.64,
+   "end": 111.68
+  },
+  {
+   "w": "que",
+   "start": 111.72,
+   "end": 111.76
+  },
+  {
+   "w": "veio",
+   "start": 111.8,
+   "end": 111.96
+  },
+  {
+   "w": "buscar.",
+   "start": 112.04,
+   "end": 112.68
+  },
+  {
+   "w": "E",
+   "start": 112.95,
+   "end": 113.11
+  },
+  {
+   "w": "o",
+   "start": 113.137,
+   "end": 113.163
+  },
+  {
+   "w": "que",
+   "start": 113.19,
+   "end": 113.27
+  },
+  {
+   "w": "o",
+   "start": 113.31,
+   "end": 113.35
+  },
+  {
+   "w": "YouTube",
+   "start": 113.55,
+   "end": 113.75
+  },
+  {
+   "w": "recomenda",
+   "start": 113.83,
+   "end": 114.31
+  },
+  {
+   "w": "pra",
+   "start": 114.39,
+   "end": 114.47
+  },
+  {
+   "w": "melhorar",
+   "start": 114.55,
+   "end": 114.87
+  },
+  {
+   "w": "esse",
+   "start": 114.99,
+   "end": 115.11
+  },
+  {
+   "w": "número?",
+   "start": 115.15,
+   "end": 115.59
+  },
+  {
+   "w": "Duas",
+   "start": 115.91,
+   "end": 116.15
+  },
+  {
+   "w": "coisas.",
+   "start": 116.23,
+   "end": 116.71
+  },
+  {
+   "w": "Uma:",
+   "start": 117.03,
+   "end": 117.67
+  },
+  {
+   "w": "mudar",
+   "start": 117.71,
+   "end": 118.07
+  },
+  {
+   "w": "a",
+   "start": 118.11,
+   "end": 118.15
+  },
+  {
+   "w": "miniatura",
+   "start": 118.27,
+   "end": 118.79
+  },
+  {
+   "w": "e",
+   "start": 118.83,
+   "end": 118.87
+  },
+  {
+   "w": "o",
+   "start": 118.95,
+   "end": 119.03
+  },
+  {
+   "w": "título",
+   "start": 119.11,
+   "end": 119.43
+  },
+  {
+   "w": "pra",
+   "start": 119.51,
+   "end": 119.59
+  },
+  {
+   "w": "refletir",
+   "start": 119.67,
+   "end": 120.07
+  },
+  {
+   "w": "melhor",
+   "start": 120.15,
+   "end": 120.55
+  },
+  {
+   "w": "o",
+   "start": 120.59,
+   "end": 120.63
+  },
+  {
+   "w": "conteúdo.",
+   "start": 120.79,
+   "end": 121.27
+  },
+  {
+   "w": "Duas:",
+   "start": 121.75,
+   "end": 122.55
+  },
+  {
+   "w": "modificar",
+   "start": 122.63,
+   "end": 123.11
+  },
+  {
+   "w": "os",
+   "start": 123.19,
+   "end": 123.27
+  },
+  {
+   "w": "primeiros",
+   "start": 123.39,
+   "end": 123.75
+  },
+  {
+   "w": "trinta",
+   "start": 123.83,
+   "end": 124.07
+  },
+  {
+   "w": "segundos",
+   "start": 124.15,
+   "end": 124.71
+  },
+  {
+   "w": "e",
+   "start": 124.79,
+   "end": 124.87
+  },
+  {
+   "w": "testar",
+   "start": 124.99,
+   "end": 125.19
+  },
+  {
+   "w": "estilos",
+   "start": 125.27,
+   "end": 125.67
+  },
+  {
+   "w": "diferentes,",
+   "start": 125.75,
+   "end": 126.47
+  },
+  {
+   "w": "até",
+   "start": 126.59,
+   "end": 126.79
+  },
+  {
+   "w": "achar",
+   "start": 126.87,
+   "end": 127.03
+  },
+  {
+   "w": "o",
+   "start": 127.07,
+   "end": 127.11
+  },
+  {
+   "w": "que",
+   "start": 127.15,
+   "end": 127.19
+  },
+  {
+   "w": "segura",
+   "start": 127.27,
+   "end": 127.51
+  },
+  {
+   "w": "o",
+   "start": 127.55,
+   "end": 127.59
+  },
+  {
+   "w": "público.",
+   "start": 127.63,
+   "end": 128.07
+  },
+  {
+   "w": "Repara",
+   "start": 128.55,
+   "end": 128.87
+  },
+  {
+   "w": "na",
+   "start": 128.95,
+   "end": 129.03
+  },
+  {
+   "w": "palavra:",
+   "start": 129.11,
+   "end": 129.75
+  },
+  {
+   "w": "testar.",
+   "start": 129.95,
+   "end": 130.47
+  },
+  {
+   "w": "Ninguém",
+   "start": 130.79,
+   "end": 131.19
+  },
+  {
+   "w": "acerta",
+   "start": 131.27,
+   "end": 131.59
+  },
+  {
+   "w": "o",
+   "start": 131.63,
+   "end": 131.67
+  },
+  {
+   "w": "começo",
+   "start": 131.75,
+   "end": 131.99
+  },
+  {
+   "w": "perfeito",
+   "start": 132.07,
+   "end": 132.55
+  },
+  {
+   "w": "de",
+   "start": 132.59,
+   "end": 132.63
+  },
+  {
+   "w": "primeira!",
+   "start": 132.71,
+   "end": 133.43
+  },
+  {
+   "w": "Na",
+   "start": 133.7,
+   "end": 133.86
+  },
+  {
+   "w": "prática,",
+   "start": 133.94,
+   "end": 134.66
+  },
+  {
+   "w": "três",
+   "start": 134.74,
+   "end": 134.9
+  },
+  {
+   "w": "jeitos",
+   "start": 134.98,
+   "end": 135.38
+  },
+  {
+   "w": "de",
+   "start": 135.42,
+   "end": 135.46
+  },
+  {
+   "w": "abrir",
+   "start": 135.54,
+   "end": 135.7
+  },
+  {
+   "w": "o",
+   "start": 135.78,
+   "end": 135.82
+  },
+  {
+   "w": "vídeo.",
+   "start": 135.86,
+   "end": 136.46
+  },
+  {
+   "w": "Um:",
+   "start": 136.66,
+   "end": 137.3
+  },
+  {
+   "w": "a",
+   "start": 137.38,
+   "end": 137.42
+  },
+  {
+   "w": "primeira",
+   "start": 137.46,
+   "end": 137.78
+  },
+  {
+   "w": "frase",
+   "start": 137.86,
+   "end": 138.26
+  },
+  {
+   "w": "repete",
+   "start": 138.38,
+   "end": 138.7
+  },
+  {
+   "w": "a",
+   "start": 138.74,
+   "end": 138.78
+  },
+  {
+   "w": "promessa",
+   "start": 138.82,
+   "end": 139.14
+  },
+  {
+   "w": "do",
+   "start": 139.22,
+   "end": 139.3
+  },
+  {
+   "w": "título,",
+   "start": 139.38,
+   "end": 139.94
+  },
+  {
+   "w": "com",
+   "start": 140.02,
+   "end": 140.1
+  },
+  {
+   "w": "força.",
+   "start": 140.26,
+   "end": 141.02
+  },
+  {
+   "w": "Dois:",
+   "start": 141.3,
+   "end": 142.02
+  },
+  {
+   "w": "mostra",
+   "start": 142.1,
+   "end": 142.34
+  },
+  {
+   "w": "o",
+   "start": 142.42,
+   "end": 142.607
+  },
+  {
+   "w": "resultado",
+   "start": 142.793,
+   "end": 142.98
+  },
+  {
+   "w": "logo",
+   "start": 143.06,
+   "end": 143.3
+  },
+  {
+   "w": "de",
+   "start": 143.38,
+   "end": 143.46
+  },
+  {
+   "w": "cara,",
+   "start": 143.5,
+   "end": 143.94
+  },
+  {
+   "w": "e",
+   "start": 143.967,
+   "end": 143.993
+  },
+  {
+   "w": "explica",
+   "start": 144.02,
+   "end": 144.42
+  },
+  {
+   "w": "depois.",
+   "start": 144.5,
+   "end": 144.98
+  },
+  {
+   "w": "Três:",
+   "start": 145.46,
+   "end": 146.18
+  },
+  {
+   "w": "a",
+   "start": 146.26,
+   "end": 146.313
+  },
+  {
+   "w": "apresentação",
+   "start": 146.367,
+   "end": 147.06
+  },
+  {
+   "w": "e",
+   "start": 147.1,
+   "end": 147.14
+  },
+  {
+   "w": "a",
+   "start": 147.18,
+   "end": 147.22
+  },
+  {
+   "w": "vinheta",
+   "start": 147.3,
+   "end": 147.7
+  },
+  {
+   "w": "ficam",
+   "start": 147.78,
+   "end": 148.02
+  },
+  {
+   "w": "pra",
+   "start": 148.1,
+   "end": 148.18
+  },
+  {
+   "w": "depois",
+   "start": 148.3,
+   "end": 148.58
+  },
+  {
+   "w": "do",
+   "start": 148.66,
+   "end": 148.74
+  },
+  {
+   "w": "gancho.",
+   "start": 148.82,
+   "end": 149.34
+  },
+  {
+   "w": "Ou",
+   "start": 149.46,
+   "end": 149.62
+  },
+  {
+   "w": "somem!",
+   "start": 149.78,
+   "end": 150.26
+  },
+  {
+   "w": "O",
+   "start": 150.58,
+   "end": 150.66
+  },
+  {
+   "w": "Naruto",
+   "start": 150.74,
+   "end": 151.14
+  },
+  {
+   "w": "grita",
+   "start": 151.22,
+   "end": 151.46
+  },
+  {
+   "w": "o",
+   "start": 151.54,
+   "end": 151.62
+  },
+  {
+   "w": "próprio",
+   "start": 151.66,
+   "end": 151.94
+  },
+  {
+   "w": "nome...",
+   "start": 152.1,
+   "end": 152.58
+  },
+  {
+   "w": "mas",
+   "start": 152.7,
+   "end": 152.82
+  },
+  {
+   "w": "só",
+   "start": 152.9,
+   "end": 152.98
+  },
+  {
+   "w": "depois",
+   "start": 153.06,
+   "end": 153.46
+  },
+  {
+   "w": "do",
+   "start": 153.54,
+   "end": 153.62
+  },
+  {
+   "w": "primeiro",
+   "start": 153.74,
+   "end": 153.94
+  },
+  {
+   "w": "golpe!",
+   "start": 154.02,
+   "end": 154.66
+  },
+  {
+   "w": "Olha",
+   "start": 154.93,
+   "end": 155.13
+  },
+  {
+   "w": "um",
+   "start": 155.17,
+   "end": 155.21
+  },
+  {
+   "w": "exemplo,",
+   "start": 155.25,
+   "end": 155.97
+  },
+  {
+   "w": "lado",
+   "start": 156.05,
+   "end": 156.21
+  },
+  {
+   "w": "a",
+   "start": 156.29,
+   "end": 156.33
+  },
+  {
+   "w": "lado.",
+   "start": 156.37,
+   "end": 156.89
+  },
+  {
+   "w": "Antes:",
+   "start": 157.09,
+   "end": 157.65
+  },
+  {
+   "w": "Oi,",
+   "start": 158.05,
+   "end": 158.17
+  },
+  {
+   "w": "gente,",
+   "start": 158.21,
+   "end": 158.61
+  },
+  {
+   "w": "tudo",
+   "start": 158.69,
+   "end": 158.85
+  },
+  {
+   "w": "bem?",
+   "start": 158.89,
+   "end": 159.17
+  },
+  {
+   "w": "Hoje",
+   "start": 159.49,
+   "end": 159.65
+  },
+  {
+   "w": "eu",
+   "start": 159.69,
+   "end": 159.73
+  },
+  {
+   "w": "quero",
+   "start": 159.783,
+   "end": 159.89
+  },
+  {
+   "w": "conversar",
+   "start": 159.97,
+   "end": 160.29
+  },
+  {
+   "w": "com",
+   "start": 160.37,
+   "end": 160.45
+  },
+  {
+   "w": "vocês",
+   "start": 160.49,
+   "end": 160.93
+  },
+  {
+   "w": "sobre",
+   "start": 160.97,
+   "end": 161.17
+  },
+  {
+   "w": "títulos.",
+   "start": 161.33,
+   "end": 161.97
+  },
+  {
+   "w": "Depois:",
+   "start": 162.29,
+   "end": 163.09
+  },
+  {
+   "w": "Esses",
+   "start": 163.25,
+   "end": 163.57
+  },
+  {
+   "w": "três",
+   "start": 163.65,
+   "end": 163.97
+  },
+  {
+   "w": "erros",
+   "start": 164.05,
+   "end": 164.29
+  },
+  {
+   "w": "no",
+   "start": 164.33,
+   "end": 164.37
+  },
+  {
+   "w": "título",
+   "start": 164.45,
+   "end": 164.85
+  },
+  {
+   "w": "travam",
+   "start": 165.01,
+   "end": 165.33
+  },
+  {
+   "w": "o",
+   "start": 165.37,
+   "end": 165.41
+  },
+  {
+   "w": "seu",
+   "start": 165.45,
+   "end": 165.57
+  },
+  {
+   "w": "vídeo",
+   "start": 165.65,
+   "end": 165.89
+  },
+  {
+   "w": "em",
+   "start": 165.97,
+   "end": 166.05
+  },
+  {
+   "w": "cinquenta",
+   "start": 166.17,
+   "end": 166.61
+  },
+  {
+   "w": "views.",
+   "start": 166.69,
+   "end": 167.17
+  },
+  {
+   "w": "E",
+   "start": 167.41,
+   "end": 167.49
+  },
+  {
+   "w": "o",
+   "start": 167.53,
+   "end": 167.57
+  },
+  {
+   "w": "primeiro...",
+   "start": 167.73,
+   "end": 168.37
+  },
+  {
+   "w": "quase",
+   "start": 168.41,
+   "end": 168.77
+  },
+  {
+   "w": "todo",
+   "start": 169.01,
+   "end": 169.25
+  },
+  {
+   "w": "mundo",
+   "start": 169.41,
+   "end": 169.65
+  },
+  {
+   "w": "comete!",
+   "start": 169.77,
+   "end": 170.29
+  },
+  {
+   "w": "Sentiu",
+   "start": 170.61,
+   "end": 170.93
+  },
+  {
+   "w": "a",
+   "start": 170.957,
+   "end": 170.983
+  },
+  {
+   "w": "diferença?",
+   "start": 171.01,
+   "end": 171.57
+  },
+  {
+   "w": "O",
+   "start": 171.81,
+   "end": 171.89
+  },
+  {
+   "w": "segundo",
+   "start": 171.97,
+   "end": 172.45
+  },
+  {
+   "w": "já",
+   "start": 172.53,
+   "end": 172.69
+  },
+  {
+   "w": "cumpre",
+   "start": 172.77,
+   "end": 173.09
+  },
+  {
+   "w": "a",
+   "start": 173.117,
+   "end": 173.143
+  },
+  {
+   "w": "promessa",
+   "start": 173.17,
+   "end": 173.49
+  },
+  {
+   "w": "da",
+   "start": 173.57,
+   "end": 173.65
+  },
+  {
+   "w": "capa.",
+   "start": 173.73,
+   "end": 174.29
+  },
+  {
+   "w": "E",
+   "start": 174.33,
+   "end": 174.37
+  },
+  {
+   "w": "ainda",
+   "start": 174.45,
+   "end": 174.69
+  },
+  {
+   "w": "abre",
+   "start": 174.77,
+   "end": 174.93
+  },
+  {
+   "w": "uma",
+   "start": 175.01,
+   "end": 175.09
+  },
+  {
+   "w": "pergunta",
+   "start": 175.17,
+   "end": 175.65
+  },
+  {
+   "w": "na",
+   "start": 175.73,
+   "end": 175.81
+  },
+  {
+   "w": "cabeça",
+   "start": 175.89,
+   "end": 176.13
+  },
+  {
+   "w": "de",
+   "start": 176.21,
+   "end": 176.25
+  },
+  {
+   "w": "quem",
+   "start": 176.29,
+   "end": 176.37
+  },
+  {
+   "w": "assiste.",
+   "start": 176.45,
+   "end": 177.17
+  },
+  {
+   "w": "E",
+   "start": 177.44,
+   "end": 177.52
+  },
+  {
+   "w": "tem",
+   "start": 177.6,
+   "end": 177.76
+  },
+  {
+   "w": "um",
+   "start": 177.84,
+   "end": 177.92
+  },
+  {
+   "w": "truque",
+   "start": 178,
+   "end": 178.24
+  },
+  {
+   "w": "escondido",
+   "start": 178.32,
+   "end": 178.96
+  },
+  {
+   "w": "nessa",
+   "start": 179.04,
+   "end": 179.2
+  },
+  {
+   "w": "página!",
+   "start": 179.28,
+   "end": 179.84
+  },
+  {
+   "w": "Ela",
+   "start": 180.16,
+   "end": 180.4
+  },
+  {
+   "w": "fala",
+   "start": 180.44,
+   "end": 180.64
+  },
+  {
+   "w": "dos",
+   "start": 180.72,
+   "end": 180.8
+  },
+  {
+   "w": "momentos",
+   "start": 180.96,
+   "end": 181.2
+  },
+  {
+   "w": "importantes,",
+   "start": 181.56,
+   "end": 182.24
+  },
+  {
+   "w": "onde",
+   "start": 182.32,
+   "end": 182.56
+  },
+  {
+   "w": "quase",
+   "start": 182.72,
+   "end": 183.04
+  },
+  {
+   "w": "ninguém",
+   "start": 183.16,
+   "end": 183.44
+  },
+  {
+   "w": "sai",
+   "start": 183.52,
+   "end": 183.68
+  },
+  {
+   "w": "do",
+   "start": 183.76,
+   "end": 183.84
+  },
+  {
+   "w": "vídeo.",
+   "start": 183.92,
+   "end": 184.32
+  },
+  {
+   "w": "Se",
+   "start": 184.72,
+   "end": 184.8
+  },
+  {
+   "w": "eles",
+   "start": 184.853,
+   "end": 184.96
+  },
+  {
+   "w": "estão",
+   "start": 185.04,
+   "end": 185.28
+  },
+  {
+   "w": "lá",
+   "start": 185.36,
+   "end": 185.44
+  },
+  {
+   "w": "pro",
+   "start": 185.56,
+   "end": 185.68
+  },
+  {
+   "w": "meio",
+   "start": 185.8,
+   "end": 186.16
+  },
+  {
+   "w": "ou",
+   "start": 186.24,
+   "end": 186.32
+  },
+  {
+   "w": "pro",
+   "start": 186.44,
+   "end": 186.56
+  },
+  {
+   "w": "fim,",
+   "start": 186.64,
+   "end": 187.12
+  },
+  {
+   "w": "o",
+   "start": 187.16,
+   "end": 187.2
+  },
+  {
+   "w": "YouTube",
+   "start": 187.28,
+   "end": 187.6
+  },
+  {
+   "w": "sugere",
+   "start": 187.64,
+   "end": 188
+  },
+  {
+   "w": "trazer",
+   "start": 188.08,
+   "end": 188.32
+  },
+  {
+   "w": "esse",
+   "start": 188.4,
+   "end": 188.48
+  },
+  {
+   "w": "conteúdo",
+   "start": 188.56,
+   "end": 188.96
+  },
+  {
+   "w": "para",
+   "start": 189.04,
+   "end": 189.12
+  },
+  {
+   "w": "o",
+   "start": 189.2,
+   "end": 189.24
+  },
+  {
+   "w": "INÍCIO.",
+   "start": 189.28,
+   "end": 189.84
+  },
+  {
+   "w": "Porque,",
+   "start": 190.24,
+   "end": 190.72
+  },
+  {
+   "w": "em",
+   "start": 190.8,
+   "end": 190.88
+  },
+  {
+   "w": "geral,",
+   "start": 190.96,
+   "end": 191.52
+  },
+  {
+   "w": "o",
+   "start": 191.6,
+   "end": 191.68
+  },
+  {
+   "w": "público",
+   "start": 191.72,
+   "end": 192
+  },
+  {
+   "w": "diminui",
+   "start": 192.08,
+   "end": 192.56
+  },
+  {
+   "w": "com",
+   "start": 192.64,
+   "end": 192.72
+  },
+  {
+   "w": "o",
+   "start": 192.747,
+   "end": 192.773
+  },
+  {
+   "w": "decorrer",
+   "start": 192.8,
+   "end": 193.2
+  },
+  {
+   "w": "do",
+   "start": 193.24,
+   "end": 193.28
+  },
+  {
+   "w": "vídeo.",
+   "start": 193.36,
+   "end": 193.92
+  },
+  {
+   "w": "Traduzindo:",
+   "start": 194.19,
+   "end": 194.91
+  },
+  {
+   "w": "o",
+   "start": 195.23,
+   "end": 195.31
+  },
+  {
+   "w": "seu",
+   "start": 195.39,
+   "end": 195.51
+  },
+  {
+   "w": "melhor",
+   "start": 195.55,
+   "end": 195.79
+  },
+  {
+   "w": "momento",
+   "start": 195.87,
+   "end": 196.43
+  },
+  {
+   "w": "não",
+   "start": 196.483,
+   "end": 196.59
+  },
+  {
+   "w": "pode",
+   "start": 196.75,
+   "end": 196.99
+  },
+  {
+   "w": "ficar",
+   "start": 197.07,
+   "end": 197.23
+  },
+  {
+   "w": "escondido",
+   "start": 197.31,
+   "end": 197.79
+  },
+  {
+   "w": "no",
+   "start": 197.83,
+   "end": 197.87
+  },
+  {
+   "w": "minuto",
+   "start": 197.95,
+   "end": 198.19
+  },
+  {
+   "w": "quatro,",
+   "start": 198.35,
+   "end": 198.91
+  },
+  {
+   "w": "igual",
+   "start": 198.99,
+   "end": 199.15
+  },
+  {
+   "w": "o",
+   "start": 199.19,
+   "end": 199.23
+  },
+  {
+   "w": "tesouro",
+   "start": 199.31,
+   "end": 199.71
+  },
+  {
+   "w": "do",
+   "start": 199.75,
+   "end": 199.79
+  },
+  {
+   "w": "One",
+   "start": 199.87,
+   "end": 199.95
+  },
+  {
+   "w": "Piece!",
+   "start": 200.03,
+   "end": 200.51
+  },
+  {
+   "w": "Pega",
+   "start": 200.99,
+   "end": 201.15
+  },
+  {
+   "w": "aquele",
+   "start": 201.23,
+   "end": 201.47
+  },
+  {
+   "w": "pedaço",
+   "start": 201.59,
+   "end": 201.87
+  },
+  {
+   "w": "que",
+   "start": 201.95,
+   "end": 202.03
+  },
+  {
+   "w": "segura",
+   "start": 202.11,
+   "end": 202.35
+  },
+  {
+   "w": "a",
+   "start": 202.39,
+   "end": 202.43
+  },
+  {
+   "w": "galera",
+   "start": 202.51,
+   "end": 202.83
+  },
+  {
+   "w": "e",
+   "start": 202.91,
+   "end": 202.99
+  },
+  {
+   "w": "coloca",
+   "start": 203.07,
+   "end": 203.31
+  },
+  {
+   "w": "uma",
+   "start": 203.39,
+   "end": 203.47
+  },
+  {
+   "w": "prévia",
+   "start": 203.55,
+   "end": 203.87
+  },
+  {
+   "w": "logo",
+   "start": 203.95,
+   "end": 204.19
+  },
+  {
+   "w": "no",
+   "start": 204.23,
+   "end": 204.27
+  },
+  {
+   "w": "começo.",
+   "start": 204.35,
+   "end": 204.99
+  },
+  {
+   "w": "E",
+   "start": 205.15,
+   "end": 205.19
+  },
+  {
+   "w": "aproveita:",
+   "start": 205.23,
+   "end": 206.11
+  },
+  {
+   "w": "o",
+   "start": 206.19,
+   "end": 206.23
+  },
+  {
+   "w": "YouTube",
+   "start": 206.27,
+   "end": 206.67
+  },
+  {
+   "w": "também",
+   "start": 206.71,
+   "end": 207.07
+  },
+  {
+   "w": "sugere",
+   "start": 207.15,
+   "end": 207.55
+  },
+  {
+   "w": "criar",
+   "start": 207.63,
+   "end": 207.87
+  },
+  {
+   "w": "vídeos",
+   "start": 207.95,
+   "end": 208.19
+  },
+  {
+   "w": "novos",
+   "start": 208.27,
+   "end": 208.59
+  },
+  {
+   "w": "com",
+   "start": 208.67,
+   "end": 208.75
+  },
+  {
+   "w": "base",
+   "start": 208.83,
+   "end": 209.07
+  },
+  {
+   "w": "nesses",
+   "start": 209.15,
+   "end": 209.39
+  },
+  {
+   "w": "momentos.",
+   "start": 209.59,
+   "end": 210.27
+  },
+  {
+   "w": "E",
+   "start": 210.54,
+   "end": 210.58
+  },
+  {
+   "w": "onde",
+   "start": 210.62,
+   "end": 210.83
+  },
+  {
+   "w": "fica",
+   "start": 210.86,
+   "end": 211.127
+  },
+  {
+   "w": "esse",
+   "start": 211.18,
+   "end": 211.39
+  },
+  {
+   "w": "número?",
+   "start": 211.42,
+   "end": 211.82
+  },
+  {
+   "w": "Entra",
+   "start": 212.02,
+   "end": 212.487
+  },
+  {
+   "w": "no",
+   "start": 212.54,
+   "end": 212.6
+  },
+  {
+   "w": "YouTube",
+   "start": 212.62,
+   "end": 212.94
+  },
+  {
+   "w": "Studio.",
+   "start": 213.1,
+   "end": 213.58
+  },
+  {
+   "w": "No",
+   "start": 213.9,
+   "end": 213.98
+  },
+  {
+   "w": "menu,",
+   "start": 214.18,
+   "end": 214.54
+  },
+  {
+   "w": "clica",
+   "start": 214.62,
+   "end": 214.94
+  },
+  {
+   "w": "em",
+   "start": 214.98,
+   "end": 215.02
+  },
+  {
+   "w": "Conteúdo.",
+   "start": 215.18,
+   "end": 215.9
+  },
+  {
+   "w": "Escolhe",
+   "start": 216.22,
+   "end": 216.58
+  },
+  {
+   "w": "o",
+   "start": 216.62,
+   "end": 216.66
+  },
+  {
+   "w": "vídeo",
+   "start": 216.7,
+   "end": 217.1
+  },
+  {
+   "w": "e",
+   "start": 217.18,
+   "end": 217.26
+  },
+  {
+   "w": "clica",
+   "start": 217.34,
+   "end": 217.66
+  },
+  {
+   "w": "em",
+   "start": 217.7,
+   "end": 217.74
+  },
+  {
+   "w": "Analytics.",
+   "start": 217.9,
+   "end": 218.7
+  },
+  {
+   "w": "Na",
+   "start": 219.1,
+   "end": 219.18
+  },
+  {
+   "w": "guia",
+   "start": 219.26,
+   "end": 219.5
+  },
+  {
+   "w": "Visão",
+   "start": 219.58,
+   "end": 219.9
+  },
+  {
+   "w": "geral,",
+   "start": 219.98,
+   "end": 220.54
+  },
+  {
+   "w": "ou",
+   "start": 220.62,
+   "end": 220.7
+  },
+  {
+   "w": "Engajamento,",
+   "start": 220.78,
+   "end": 221.66
+  },
+  {
+   "w": "procura",
+   "start": 221.78,
+   "end": 222.06
+  },
+  {
+   "w": "a",
+   "start": 222.22,
+   "end": 222.3
+  },
+  {
+   "w": "retenção",
+   "start": 222.38,
+   "end": 222.94
+  },
+  {
+   "w": "de",
+   "start": 223.02,
+   "end": 223.1
+  },
+  {
+   "w": "público.",
+   "start": 223.26,
+   "end": 223.82
+  },
+  {
+   "w": "Um",
+   "start": 223.98,
+   "end": 224.06
+  },
+  {
+   "w": "detalhe:",
+   "start": 224.18,
+   "end": 224.78
+  },
+  {
+   "w": "pra",
+   "start": 224.82,
+   "end": 224.86
+  },
+  {
+   "w": "esses",
+   "start": 224.94,
+   "end": 225.18
+  },
+  {
+   "w": "momentos",
+   "start": 225.34,
+   "end": 225.58
+  },
+  {
+   "w": "aparecerem,",
+   "start": 225.66,
+   "end": 226.46
+  },
+  {
+   "w": "o",
+   "start": 226.5,
+   "end": 226.54
+  },
+  {
+   "w": "vídeo",
+   "start": 226.62,
+   "end": 226.78
+  },
+  {
+   "w": "precisa",
+   "start": 226.86,
+   "end": 227.18
+  },
+  {
+   "w": "ter",
+   "start": 227.3,
+   "end": 227.42
+  },
+  {
+   "w": "pelo",
+   "start": 227.5,
+   "end": 227.66
+  },
+  {
+   "w": "menos",
+   "start": 227.74,
+   "end": 227.9
+  },
+  {
+   "w": "sessenta",
+   "start": 227.98,
+   "end": 228.46
+  },
+  {
+   "w": "segundos",
+   "start": 228.54,
+   "end": 229.1
+  },
+  {
+   "w": "e",
+   "start": 229.18,
+   "end": 229.26
+  },
+  {
+   "w": "cem",
+   "start": 229.42,
+   "end": 229.58
+  },
+  {
+   "w": "visualizações.",
+   "start": 229.66,
+   "end": 230.78
+  },
+  {
+   "w": "E",
+   "start": 231.05,
+   "end": 231.13
+  },
+  {
+   "w": "como",
+   "start": 231.21,
+   "end": 231.41
+  },
+  {
+   "w": "ler",
+   "start": 231.45,
+   "end": 231.637
+  },
+  {
+   "w": "o",
+   "start": 231.69,
+   "end": 231.73
+  },
+  {
+   "w": "gráfico?",
+   "start": 231.77,
+   "end": 232.53
+  },
+  {
+   "w": "Linha",
+   "start": 232.73,
+   "end": 232.89
+  },
+  {
+   "w": "uniforme:",
+   "start": 233.17,
+   "end": 233.85
+  },
+  {
+   "w": "a",
+   "start": 233.89,
+   "end": 233.93
+  },
+  {
+   "w": "galera",
+   "start": 234.01,
+   "end": 234.25
+  },
+  {
+   "w": "tá",
+   "start": 234.33,
+   "end": 234.41
+  },
+  {
+   "w": "assistindo",
+   "start": 234.53,
+   "end": 234.81
+  },
+  {
+   "w": "aquele",
+   "start": 234.89,
+   "end": 235.13
+  },
+  {
+   "w": "trecho",
+   "start": 235.21,
+   "end": 235.45
+  },
+  {
+   "w": "do",
+   "start": 235.53,
+   "end": 235.61
+  },
+  {
+   "w": "começo",
+   "start": 235.81,
+   "end": 236.17
+  },
+  {
+   "w": "ao",
+   "start": 236.25,
+   "end": 236.33
+  },
+  {
+   "w": "fim.",
+   "start": 236.41,
+   "end": 236.85
+  },
+  {
+   "w": "Queda",
+   "start": 237.05,
+   "end": 237.21
+  },
+  {
+   "w": "aos",
+   "start": 237.33,
+   "end": 237.45
+  },
+  {
+   "w": "poucos:",
+   "start": 237.53,
+   "end": 238.25
+  },
+  {
+   "w": "o",
+   "start": 238.29,
+   "end": 238.33
+  },
+  {
+   "w": "interesse",
+   "start": 238.49,
+   "end": 238.81
+  },
+  {
+   "w": "vai",
+   "start": 238.85,
+   "end": 238.97
+  },
+  {
+   "w": "caindo.",
+   "start": 239.05,
+   "end": 239.69
+  },
+  {
+   "w": "Pico:",
+   "start": 239.85,
+   "end": 240.49
+  },
+  {
+   "w": "gente",
+   "start": 240.57,
+   "end": 240.81
+  },
+  {
+   "w": "voltando",
+   "start": 240.89,
+   "end": 241.37
+  },
+  {
+   "w": "pra",
+   "start": 241.41,
+   "end": 241.45
+  },
+  {
+   "w": "assistir",
+   "start": 241.61,
+   "end": 241.85
+  },
+  {
+   "w": "de",
+   "start": 241.89,
+   "end": 241.93
+  },
+  {
+   "w": "novo,",
+   "start": 242.01,
+   "end": 242.41
+  },
+  {
+   "w": "ou",
+   "start": 242.49,
+   "end": 242.57
+  },
+  {
+   "w": "compartilhando.",
+   "start": 242.65,
+   "end": 243.69
+  },
+  {
+   "w": "E",
+   "start": 243.73,
+   "end": 243.77
+  },
+  {
+   "w": "queda",
+   "start": 243.85,
+   "end": 244.01
+  },
+  {
+   "w": "brusca?",
+   "start": 244.09,
+   "end": 244.81
+  },
+  {
+   "w": "A",
+   "start": 244.85,
+   "end": 244.89
+  },
+  {
+   "w": "galera",
+   "start": 244.97,
+   "end": 245.29
+  },
+  {
+   "w": "pulou",
+   "start": 245.33,
+   "end": 245.77
+  },
+  {
+   "w": "ou",
+   "start": 245.85,
+   "end": 246.01
+  },
+  {
+   "w": "parou",
+   "start": 246.09,
+   "end": 246.25
+  },
+  {
+   "w": "de",
+   "start": 246.33,
+   "end": 246.437
+  },
+  {
+   "w": "assistir",
+   "start": 246.543,
+   "end": 246.89
+  },
+  {
+   "w": "bem",
+   "start": 246.943,
+   "end": 247.05
+  },
+  {
+   "w": "ali.",
+   "start": 247.13,
+   "end": 247.69
+  },
+  {
+   "w": "Olha",
+   "start": 247.77,
+   "end": 247.93
+  },
+  {
+   "w": "onde",
+   "start": 248.01,
+   "end": 248.09
+  },
+  {
+   "w": "fica",
+   "start": 248.13,
+   "end": 248.25
+  },
+  {
+   "w": "a",
+   "start": 248.33,
+   "end": 248.41
+  },
+  {
+   "w": "primeira",
+   "start": 248.57,
+   "end": 248.81
+  },
+  {
+   "w": "queda",
+   "start": 248.89,
+   "end": 249.13
+  },
+  {
+   "w": "brusca.",
+   "start": 249.21,
+   "end": 249.93
+  },
+  {
+   "w": "Se",
+   "start": 250.01,
+   "end": 250.09
+  },
+  {
+   "w": "for",
+   "start": 250.17,
+   "end": 250.41
+  },
+  {
+   "w": "bem",
+   "start": 250.45,
+   "end": 250.57
+  },
+  {
+   "w": "na",
+   "start": 250.65,
+   "end": 250.73
+  },
+  {
+   "w": "vinheta...",
+   "start": 250.81,
+   "end": 251.85
+  },
+  {
+   "w": "você",
+   "start": 251.89,
+   "end": 252.09
+  },
+  {
+   "w": "já",
+   "start": 252.17,
+   "end": 252.41
+  },
+  {
+   "w": "sabe",
+   "start": 252.49,
+   "end": 252.65
+  },
+  {
+   "w": "o",
+   "start": 252.69,
+   "end": 252.73
+  },
+  {
+   "w": "que",
+   "start": 252.77,
+   "end": 252.81
+  },
+  {
+   "w": "cortar!",
+   "start": 252.89,
+   "end": 253.61
+  },
+  {
+   "w": "Então,",
+   "start": 253.88,
+   "end": 254.28
+  },
+  {
+   "w": "a",
+   "start": 254.52,
+   "end": 254.6
+  },
+  {
+   "w": "missão",
+   "start": 254.68,
+   "end": 255.093
+  },
+  {
+   "w": "da",
+   "start": 255.16,
+   "end": 255.28
+  },
+  {
+   "w": "semana!",
+   "start": 255.32,
+   "end": 255.88
+  },
+  {
+   "w": "Abre",
+   "start": 256.36,
+   "end": 256.52
+  },
+  {
+   "w": "o",
+   "start": 256.56,
+   "end": 256.6
+  },
+  {
+   "w": "seu",
+   "start": 256.68,
+   "end": 256.84
+  },
+  {
+   "w": "último",
+   "start": 256.88,
+   "end": 257.16
+  },
+  {
+   "w": "vídeo",
+   "start": 257.24,
+   "end": 257.72
+  },
+  {
+   "w": "e",
+   "start": 257.76,
+   "end": 257.8
+  },
+  {
+   "w": "anota",
+   "start": 257.92,
+   "end": 258.2
+  },
+  {
+   "w": "a",
+   "start": 258.24,
+   "end": 258.28
+  },
+  {
+   "w": "porcentagem",
+   "start": 258.36,
+   "end": 258.92
+  },
+  {
+   "w": "da",
+   "start": 258.96,
+   "end": 259
+  },
+  {
+   "w": "introdução.",
+   "start": 259.08,
+   "end": 259.92
+  },
+  {
+   "w": "No",
+   "start": 260.12,
+   "end": 260.2
+  },
+  {
+   "w": "próximo,",
+   "start": 260.28,
+   "end": 260.92
+  },
+  {
+   "w": "reescreve",
+   "start": 261.04,
+   "end": 261.48
+  },
+  {
+   "w": "só",
+   "start": 261.64,
+   "end": 261.8
+  },
+  {
+   "w": "os",
+   "start": 261.92,
+   "end": 262.04
+  },
+  {
+   "w": "trinta",
+   "start": 262.12,
+   "end": 262.28
+  },
+  {
+   "w": "segundos",
+   "start": 262.36,
+   "end": 262.76
+  },
+  {
+   "w": "do",
+   "start": 262.84,
+   "end": 262.88
+  },
+  {
+   "w": "começo.",
+   "start": 262.92,
+   "end": 263.6
+  },
+  {
+   "w": "Primeira",
+   "start": 263.8,
+   "end": 264.12
+  },
+  {
+   "w": "frase",
+   "start": 264.2,
+   "end": 264.52
+  },
+  {
+   "w": "com",
+   "start": 264.56,
+   "end": 264.6
+  },
+  {
+   "w": "a",
+   "start": 264.64,
+   "end": 264.68
+  },
+  {
+   "w": "promessa",
+   "start": 264.76,
+   "end": 265.08
+  },
+  {
+   "w": "da",
+   "start": 265.12,
+   "end": 265.16
+  },
+  {
+   "w": "capa,",
+   "start": 265.32,
+   "end": 265.8
+  },
+  {
+   "w": "sem",
+   "start": 265.92,
+   "end": 266.04
+  },
+  {
+   "w": "vinheta.",
+   "start": 266.12,
+   "end": 266.92
+  },
+  {
+   "w": "Depois",
+   "start": 267.04,
+   "end": 267.32
+  },
+  {
+   "w": "compara",
+   "start": 267.4,
+   "end": 267.8
+  },
+  {
+   "w": "os",
+   "start": 267.88,
+   "end": 267.96
+  },
+  {
+   "w": "dois",
+   "start": 268,
+   "end": 268.12
+  },
+  {
+   "w": "números.",
+   "start": 268.2,
+   "end": 268.92
+  },
+  {
+   "w": "Subiu?",
+   "start": 269.04,
+   "end": 269.64
+  },
+  {
+   "w": "Achou",
+   "start": 269.72,
+   "end": 270.12
+  },
+  {
+   "w": "o",
+   "start": 270.2,
+   "end": 270.28
+  },
+  {
+   "w": "seu",
+   "start": 270.32,
+   "end": 270.4
+  },
+  {
+   "w": "estilo!",
+   "start": 270.44,
+   "end": 271.24
+  },
+  {
+   "w": "Caiu?",
+   "start": 271.28,
+   "end": 272.04
+  },
+  {
+   "w": "Testou,",
+   "start": 272.2,
+   "end": 272.68
+  },
+  {
+   "w": "aprendeu,",
+   "start": 272.76,
+   "end": 273.4
+  },
+  {
+   "w": "e",
+   "start": 273.44,
+   "end": 273.48
+  },
+  {
+   "w": "o",
+   "start": 273.56,
+   "end": 273.64
+  },
+  {
+   "w": "próximo",
+   "start": 273.72,
+   "end": 274.04
+  },
+  {
+   "w": "vem",
+   "start": 274.08,
+   "end": 274.2
+  },
+  {
+   "w": "melhor.",
+   "start": 274.28,
+   "end": 275
+  },
+  {
+   "w": "É",
+   "start": 275.04,
+   "end": 275.08
+  },
+  {
+   "w": "o",
+   "start": 275.16,
+   "end": 275.24
+  },
+  {
+   "w": "treino",
+   "start": 275.32,
+   "end": 275.56
+  },
+  {
+   "w": "na",
+   "start": 275.64,
+   "end": 275.8
+  },
+  {
+   "w": "Sala",
+   "start": 275.88,
+   "end": 276.04
+  },
+  {
+   "w": "do",
+   "start": 276.12,
+   "end": 276.2
+  },
+  {
+   "w": "Tempo...",
+   "start": 276.28,
+   "end": 276.92
+  },
+  {
+   "w": "só",
+   "start": 276.96,
+   "end": 277.08
+  },
+  {
+   "w": "que",
+   "start": 277.16,
+   "end": 277.4
+  },
+  {
+   "w": "sem",
+   "start": 277.48,
+   "end": 277.64
+  },
+  {
+   "w": "passar",
+   "start": 277.76,
+   "end": 278.04
+  },
+  {
+   "w": "um",
+   "start": 278.12,
+   "end": 278.2
+  },
+  {
+   "w": "ano",
+   "start": 278.32,
+   "end": 278.44
+  },
+  {
+   "w": "lá",
+   "start": 278.52,
+   "end": 278.6
+  },
+  {
+   "w": "dentro!",
+   "start": 278.72,
+   "end": 279.16
+  },
+  {
+   "w": "Resumindo!",
+   "start": 279.43,
+   "end": 280.15
+  },
+  {
+   "w": "O",
+   "start": 280.47,
+   "end": 280.55
+  },
+  {
+   "w": "YouTube",
+   "start": 280.79,
+   "end": 281.03
+  },
+  {
+   "w": "mede",
+   "start": 281.11,
+   "end": 281.377
+  },
+  {
+   "w": "os",
+   "start": 281.403,
+   "end": 281.43
+  },
+  {
+   "w": "seus",
+   "start": 281.47,
+   "end": 281.67
+  },
+  {
+   "w": "primeiros",
+   "start": 281.79,
+   "end": 282.23
+  },
+  {
+   "w": "trinta",
+   "start": 282.27,
+   "end": 282.47
+  },
+  {
+   "w": "segundos.",
+   "start": 282.55,
+   "end": 283.27
+  },
+  {
+   "w": "Número",
+   "start": 283.59,
+   "end": 283.83
+  },
+  {
+   "w": "alto",
+   "start": 283.99,
+   "end": 284.31
+  },
+  {
+   "w": "quer",
+   "start": 284.39,
+   "end": 284.47
+  },
+  {
+   "w": "dizer",
+   "start": 284.55,
+   "end": 284.79
+  },
+  {
+   "w": "que",
+   "start": 284.83,
+   "end": 284.87
+  },
+  {
+   "w": "o",
+   "start": 284.91,
+   "end": 284.95
+  },
+  {
+   "w": "começo",
+   "start": 285.03,
+   "end": 285.43
+  },
+  {
+   "w": "cumpriu",
+   "start": 285.47,
+   "end": 285.91
+  },
+  {
+   "w": "a",
+   "start": 285.95,
+   "end": 285.99
+  },
+  {
+   "w": "promessa",
+   "start": 286.11,
+   "end": 286.39
+  },
+  {
+   "w": "da",
+   "start": 286.43,
+   "end": 286.47
+  },
+  {
+   "w": "capa",
+   "start": 286.63,
+   "end": 286.95
+  },
+  {
+   "w": "e",
+   "start": 286.99,
+   "end": 287.03
+  },
+  {
+   "w": "do",
+   "start": 287.07,
+   "end": 287.11
+  },
+  {
+   "w": "título.",
+   "start": 287.19,
+   "end": 287.67
+  },
+  {
+   "w": "Abre",
+   "start": 288.07,
+   "end": 288.31
+  },
+  {
+   "w": "com",
+   "start": 288.35,
+   "end": 288.39
+  },
+  {
+   "w": "a",
+   "start": 288.43,
+   "end": 288.47
+  },
+  {
+   "w": "promessa,",
+   "start": 288.63,
+   "end": 289.27
+  },
+  {
+   "w": "traz",
+   "start": 289.31,
+   "end": 289.51
+  },
+  {
+   "w": "o",
+   "start": 289.55,
+   "end": 289.59
+  },
+  {
+   "w": "melhor",
+   "start": 289.71,
+   "end": 289.99
+  },
+  {
+   "w": "momento",
+   "start": 290.15,
+   "end": 290.39
+  },
+  {
+   "w": "pra",
+   "start": 290.47,
+   "end": 290.55
+  },
+  {
+   "w": "frente,",
+   "start": 290.63,
+   "end": 291.19
+  },
+  {
+   "w": "e",
+   "start": 291.23,
+   "end": 291.27
+  },
+  {
+   "w": "testa",
+   "start": 291.43,
+   "end": 291.75
+  },
+  {
+   "w": "estilos.",
+   "start": 291.87,
+   "end": 292.47
+  },
+  {
+   "w": "O",
+   "start": 292.95,
+   "end": 293.03
+  },
+  {
+   "w": "link",
+   "start": 293.15,
+   "end": 293.27
+  },
+  {
+   "w": "da",
+   "start": 293.31,
+   "end": 293.35
+  },
+  {
+   "w": "página",
+   "start": 293.43,
+   "end": 293.67
+  },
+  {
+   "w": "oficial",
+   "start": 293.71,
+   "end": 294.23
+  },
+  {
+   "w": "e",
+   "start": 294.27,
+   "end": 294.31
+  },
+  {
+   "w": "o",
+   "start": 294.35,
+   "end": 294.39
+  },
+  {
+   "w": "artigo",
+   "start": 294.55,
+   "end": 294.87
+  },
+  {
+   "w": "com",
+   "start": 294.95,
+   "end": 295.03
+  },
+  {
+   "w": "o",
+   "start": 295.07,
+   "end": 295.11
+  },
+  {
+   "w": "passo",
+   "start": 295.19,
+   "end": 295.35
+  },
+  {
+   "w": "a",
+   "start": 295.403,
+   "end": 295.457
+  },
+  {
+   "w": "passo",
+   "start": 295.51,
+   "end": 295.79
+  },
+  {
+   "w": "estão",
+   "start": 295.83,
+   "end": 296.07
+  },
+  {
+   "w": "na",
+   "start": 296.11,
+   "end": 296.15
+  },
+  {
+   "w": "descrição.",
+   "start": 296.23,
+   "end": 297.03
+  },
+  {
+   "w": "E",
+   "start": 297.3,
+   "end": 297.38
+  },
+  {
+   "w": "se",
+   "start": 297.42,
+   "end": 297.46
+  },
+  {
+   "w": "você",
+   "start": 297.54,
+   "end": 297.7
+  },
+  {
+   "w": "quer",
+   "start": 297.78,
+   "end": 297.94
+  },
+  {
+   "w": "ver",
+   "start": 298.06,
+   "end": 298.18
+  },
+  {
+   "w": "outro",
+   "start": 298.26,
+   "end": 298.58
+  },
+  {
+   "w": "mito",
+   "start": 298.66,
+   "end": 298.9
+  },
+  {
+   "w": "caindo,",
+   "start": 298.94,
+   "end": 299.54
+  },
+  {
+   "w": "o",
+   "start": 299.62,
+   "end": 299.7
+  },
+  {
+   "w": "próximo",
+   "start": 299.78,
+   "end": 300.18
+  },
+  {
+   "w": "vídeo",
+   "start": 300.26,
+   "end": 300.42
+  },
+  {
+   "w": "do",
+   "start": 300.46,
+   "end": 300.5
+  },
+  {
+   "w": "laboratório",
+   "start": 300.58,
+   "end": 301.14
+  },
+  {
+   "w": "tá",
+   "start": 301.22,
+   "end": 301.3
+  },
+  {
+   "w": "aqui",
+   "start": 301.38,
+   "end": 301.54
+  },
+  {
+   "w": "do",
+   "start": 301.58,
+   "end": 301.62
+  },
+  {
+   "w": "lado.",
+   "start": 301.7,
+   "end": 302.18
+  },
+  {
+   "w": "Clica",
+   "start": 302.22,
+   "end": 302.42
+  },
+  {
+   "w": "nele",
+   "start": 302.46,
+   "end": 302.58
+  },
+  {
+   "w": "agora!",
+   "start": 302.66,
+   "end": 303.38
+  }
+ ]
+}

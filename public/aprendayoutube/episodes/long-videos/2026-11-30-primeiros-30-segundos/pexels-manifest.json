@@ -1,0 +1,86 @@
+{
+ "videos": [
+  {
+   "nome": "pulando-1",
+   "id": 32606402,
+   "termo": "person scrolling phone skipping videos bored",
+   "duracao": 19,
+   "largura": 1280,
+   "autor": "Hamim Rony",
+   "pagina": "https://www.pexels.com/video/smartphone-user-engaged-with-social-media-32606402/"
+  },
+  {
+   "nome": "pulando-2",
+   "id": 10238038,
+   "termo": "person scrolling phone skipping videos bored",
+   "duracao": 17,
+   "largura": 1280,
+   "autor": "Josh Tavernier | iCapture Media Digital Marketing Agency",
+   "pagina": "https://www.pexels.com/video/woman-scrolling-social-media-10238038/"
+  },
+  {
+   "nome": "frustrado-1",
+   "id": 7578608,
+   "termo": "frustrated man looking at laptop screen",
+   "duracao": 30,
+   "largura": 1366,
+   "autor": "Tima Miroshnichenko",
+   "pagina": "https://www.pexels.com/video/tired-man-using-laptop-7578608/"
+  },
+  {
+   "nome": "frustrado-2",
+   "id": 8135920,
+   "termo": "frustrated man looking at laptop screen",
+   "duracao": 14,
+   "largura": 1280,
+   "autor": "ANTONI SHKRABA production",
+   "pagina": "https://www.pexels.com/video/frustrated-man-working-at-the-office-8135920/"
+  },
+  {
+   "nome": "comemora-1",
+   "id": 6628024,
+   "termo": "happy woman celebrating in front of laptop",
+   "duracao": 11,
+   "largura": 1366,
+   "autor": "KoolShooters",
+   "pagina": "https://www.pexels.com/video/happy-woman-using-laptop-6628024/"
+  },
+  {
+   "nome": "plateia-1",
+   "id": 13983396,
+   "termo": "woman watching video on smartphone",
+   "duracao": 37,
+   "largura": 1280,
+   "autor": "Artur Apsitis",
+   "pagina": "https://www.pexels.com/video/woman-on-sofa-using-smartphone-13983396/"
+  },
+  {
+   "nome": "plateia-2",
+   "id": 7450232,
+   "termo": "woman watching video on smartphone",
+   "duracao": 27,
+   "largura": 1280,
+   "autor": "August de Richelieu",
+   "pagina": "https://www.pexels.com/video/woman-using-a-smartphone-7450232/"
+  },
+  {
+   "nome": "criador-1",
+   "id": 6332247,
+   "termo": "youtuber recording video with camera at home",
+   "duracao": 7,
+   "largura": 1366,
+   "autor": "kaboompics",
+   "pagina": "https://www.pexels.com/video/man-fixing-his-ring-light-for-making-videos-6332247/"
+  },
+  {
+   "nome": "criador-2",
+   "id": 7514343,
+   "termo": "youtuber recording video with camera at home",
+   "duracao": 10,
+   "largura": 1280,
+   "autor": "Kampus Production",
+   "pagina": "https://www.pexels.com/video/a-man-using-smartphone-for-video-recording-7514343/"
+  }
+ ],
+ "fotos": []
+}

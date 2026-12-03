@@ -37,3 +37,33 @@ public/*/episodes/*/timeline.json
 # Gerados pelo pipeline afamiliaquadrada
 public/afamiliaquadrada/episodes/*/timing.json
 public/afamiliaquadrada/episodes/*/props.json
+
+# Midia de montagem dos episodios. Do episodio so vai para o git o roteiro,
+# legendas e metadados. Imagem, video, voz e render ficam fora.
+/public/**/*.mp4
+/public/**/*.mov
+/public/**/*.m4a
+/public/**/*.mp3
+/public/**/*.wav
+/public/**/*.png
+/public/**/*.jpg
+/public/**/*.jpeg
+/public/**/*.webp
+/public/**/pexels/
+/public/**/prints/
+/public/**/bg/
+/public/**/clipes/
+/public/**/fotos/
+/public/**/videos/
+/public/**/img/
+/public/**/refs/
+/public/**/miniaturas/
+/public/**/audio/
+/public/**/voz/
+/public/**/render/
+*.pyc
+
+# Credenciais locais e capas de video (midia)
+/secrets/
+/marcas/**/videos/**/*.jpg
+/marcas/**/videos/**/*.png

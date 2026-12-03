@@ -1,0 +1,5 @@
+[
+ {"formato": "livre", "referencia": "OLD/NEW com SaaS riscado (Greg Isenberg, 3.4x) e 'Chat -> App' com o diálogo de instalação (busca do tema): aproveitado o antes riscado à esquerda e o app à direita, aqui como caderninho de pedidos virando app com o caixa real do vídeo (R$ 460).", "dados": {}},
+ {"formato": "notificacao", "referencia": "Thumbs de 'Claude Apps' na busca do tema mostram o app/ícone em destaque; usado o aviso de notificação, que é o recurso que o leigo entende. Avisos são do próprio app do vídeo (dados fictícios da marmitaria mostrados na tela).", "dados": {"avisos": ["Entrega em 10 minutos: Juliana", "5 parmegianas para as 12:00", "Caixa do dia: R$ 460,00"], "chamada": "Seu app te avisa", "faisca": true}},
+ {"formato": "velho-novo", "referencia": "OLD vs NEW (Greg Isenberg, 3.4x): antes riscado x agora em verde.", "dados": {"velho": ["Caderninho", "e calculadora"], "novo": ["App seu", "no computador"], "pose": "apontando"}}
+]
