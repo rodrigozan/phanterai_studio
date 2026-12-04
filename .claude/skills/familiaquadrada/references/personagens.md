@@ -104,12 +104,21 @@ Hashtags padrão: #shorts #humor #familia
 
 ## Fórmula padrão de cada episódio
 
-1. **Gancho (0–3s):** close no rosto do Léo, em choque, com o título na tela ("E se…" ou "Minha mãe virou…").
-2. **Escalada:** de Dia 1 a Dia 5, cada dia mais absurdo. Selo amarelo "DIA X" no canto.
-3. **Reviravolta (dia 5):** o personagem "louco" sai ganhando, ou o Léo vira parte do problema.
-4. **CTA:** "Comenta [uma palavra] se a sua também…".
-5. **Loop:** a última fala é "Tudo começou quando…" e emenda no primeiro frame.
-6. Duração-alvo: 35 a 45s.
+Regras novas a partir de 05/12/2026 (auditoria do John Johns, aprovada pelo Rod):
+
+1. **Gancho (0–3,5s):** close no Léo, frase de até 10 palavras. Alternar 3 fórmulas, nunca a mesma em dias seguidos:
+   - **Pergunta provocativa:** "E se a sua mãe…?" / "O que você faria se…?"
+   - **In media res:** já no auge do caos, com prop ou ação no frame 0.
+   - **Conflito direto:** uma fala de briga reconhecível ("Vô, desliga! Isso é golpe!").
+   Proibido abrir com "Minha mãe/Meu pai [fez X]. E [frase genérica]". Proibida `sala` sem `props` na cena de abertura.
+2. **3,5s–5,5s:** já entra a fala engraçada de outro personagem (resposta ao gancho). Nunca "No primeiro dia…": o selo "DIA X" já mostra o tempo, a narração não repete.
+3. **Escalada:** 4 ou 5 dias, cada um com 2 falas de diálogo e sem narrador. Selo amarelo "DIA X" no canto.
+4. **Reviravolta:** o personagem "louco" sai ganhando, ou o Léo vira parte do problema. O narrador só pode aparecer aqui, numa frase curta.
+5. **Fim e loop:** a última fala é uma pergunta de debate ou de escolha, que emenda na primeira fala sem avisar que vai recomeçar. Proibidos "Comenta [palavra] se…" e "Tudo começou quando…" no áudio. A cena final repete `setting`, `props` e `cast` da cena de abertura.
+6. **`ctaComment`:** a escolha da pergunta, sem espaço e com até 7 caracteres, para caber na caixa "COMENTA": `SIM/NÃO`, `MÃE/TIA`, `BOM/MAU`, `EU`.
+7. **Comentário fixado:** puxa a votação e um relato curto ou uma marcação ("marca quem…").
+8. **Série:** as histórias da semana se citam (callbacks), e a descrição liga o episódio anterior.
+9. Duração-alvo: 35 a 45s.
 
 ---
 

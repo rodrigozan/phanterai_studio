@@ -30,7 +30,7 @@ Leia antes `references/personagens.md` (bíblia da Família Quadrada): só os 4 
 
 ### 3. Decupagem
 Gere `public/afamiliaquadrada/episodes/<slug>/scenes.json` no contrato de `marcas/afamiliaquadrada/src/schema/scenes.ts`, respeitando `references/metas.md`. A música de cada cena segue a skill `familia-quadrada-musica` (só as 4 faixas fixas). Regras práticas que fazem a auditoria passar de primeira:
-- Primeira fala: personagem principal em `close`, cena igual à última (mesmo `setting`, `cast`, sem `props`).
+- Primeira fala: Léo em `close`, cena igual à última (mesmo `setting`, `props` e `cast`). Gancho, fim e loop seguem a "Fórmula padrão" de `references/personagens.md` (regras de 05/12/2026: sem "No primeiro dia…", sem "Comenta… Tudo começou quando…").
 - Cada fala com 2–4 `visualBeats` (`punchIn`, `cut` com plano, `shake`, `expression`, `pan`) amarrados a palavras do texto.
 - Pelo menos um terço das falas em `close`.
 - Narrador: `voiceId: "$NARRATOR"` (voz clonada do `.env`) e `focusCharacterId` para dizer quem aparece.

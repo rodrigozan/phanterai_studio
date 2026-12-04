@@ -1,0 +1,696 @@
+{
+  "slug": "vo-golpe",
+  "title": "O golpista ligou 5 dias pro meu avô",
+  "hook": "Tentaram dar golpe no meu avô",
+  "ctaComment": "SIM/NÃO",
+  "loop": {
+    "firstSceneId": "s0",
+    "lastSceneId": "s7"
+  },
+  "characters": [
+    {
+      "id": "narrador",
+      "name": "Narrador",
+      "voiceId": "$NARRATOR",
+      "narrator": true
+    },
+    {
+      "id": "leo",
+      "name": "Léo",
+      "voiceId": "36rVQA1AOIPwpA3Hg1tC",
+      "look": {
+        "build": "kid",
+        "height": 0.95,
+        "skinColor": "#F2C38B",
+        "skinSide": "#D9A66E",
+        "hairColor": "#4A2E1A",
+        "hairStyle": "short",
+        "browColor": "#151515",
+        "accessory": "cap",
+        "capColor": "#2F7FE0",
+        "capBrimColor": "#2459A8",
+        "shirtColor": "#2F7FE0",
+        "pantsColor": "#1F2A44",
+        "shoeColor": "#F5F5F5"
+      }
+    },
+    {
+      "id": "mae",
+      "name": "Dona Neide",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "look": {
+        "build": "adult",
+        "height": 1,
+        "skinColor": "#C68642",
+        "skinSide": "#A86E33",
+        "hairColor": "#2B1B12",
+        "hairStyle": "volume",
+        "accessory": "glasses",
+        "glassesColor": "#1A1A1A",
+        "blushColor": "#F08A8A",
+        "shirtColor": "#E85A5A",
+        "pantsColor": "#4B3A6B",
+        "item": "phone",
+        "itemColor": "#7AD7F0"
+      }
+    },
+    {
+      "id": "pai",
+      "name": "Seu Carlos",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "look": {
+        "build": "adult",
+        "height": 1.02,
+        "skinColor": "#E0AC69",
+        "skinSide": "#C4914F",
+        "hairColor": "#5A3A22",
+        "hairStyle": "bald-sides",
+        "accessory": "none",
+        "mustache": true,
+        "belly": true,
+        "sleeveless": true,
+        "shirtColor": "#F5F5F5",
+        "pantsColor": "#6B7A3A",
+        "shorts": true,
+        "shoeColor": "#2459A8",
+        "item": "remote"
+      }
+    },
+    {
+      "id": "ze",
+      "name": "Vô Zé",
+      "voiceId": "RGbeQtiShYRDVCrd9b9w",
+      "look": {
+        "build": "adult",
+        "height": 0.97,
+        "skinColor": "#D9A066",
+        "skinSide": "#BD8650",
+        "hairColor": "#C9C9C9",
+        "hairStyle": "bald-sides",
+        "browColor": "#EDEDED",
+        "accessory": "round-glasses",
+        "glassesColor": "#D4AF37",
+        "shirtColor": "#8B5A2B",
+        "shirtLineColor": "#5C3A1A",
+        "pantsColor": "#C8B48A",
+        "shoeColor": "#4A2E1A",
+        "stoop": true,
+        "missingTooth": true,
+        "item": "cane",
+        "itemColor": "#8B5A2B"
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "setting": "sala",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "leo",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "a01",
+          "characterId": "leo",
+          "text": "Vô, desliga! Isso é golpe!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "desliga",
+              "type": "shake"
+            },
+            {
+              "atWord": "golpe",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "golpe",
+              "type": "expression",
+              "value": "ze:happy"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "golpe",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "a02",
+          "characterId": "ze",
+          "text": "Calma, menino. O moço é do banco!",
+          "expression": "happy",
+          "pose": "phone",
+          "item": "phone",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Calma",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "moço",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "banco",
+              "type": "cut",
+              "value": "close"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "banco",
+              "file": "ding"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "day": 1,
+      "setting": "sala",
+      "props": [],
+      "cast": [
+        "ze",
+        "leo"
+      ],
+      "lines": [
+        {
+          "id": "b01",
+          "characterId": "ze",
+          "text": "Fala mais alto, moço! Banco do quê?",
+          "expression": "suspicious",
+          "pose": "phone",
+          "item": "phone",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "alto",
+              "type": "shake"
+            },
+            {
+              "atWord": "Banco",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "quê",
+              "type": "punchIn"
+            }
+          ]
+        },
+        {
+          "id": "b02",
+          "characterId": "leo",
+          "text": "Vô, o banco não liga pedindo senha!",
+          "expression": "angry",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "banco",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "senha",
+              "type": "shake"
+            },
+            {
+              "atWord": "senha",
+              "type": "pan",
+              "value": "ze"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "senha",
+              "file": "error"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "day": 2,
+      "setting": "quintal",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "ze",
+        "leo"
+      ],
+      "lines": [
+        {
+          "id": "c01",
+          "characterId": "ze",
+          "text": "Antes da senha, deixa eu te contar da minha juventude.",
+          "expression": "happy",
+          "pose": "phone",
+          "item": "phone",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "senha",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "contar",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "juventude",
+              "type": "expression",
+              "value": "laughing"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "juventude",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "c02",
+          "characterId": "leo",
+          "text": "Vô, faz quarenta minutos que ele tá ouvindo!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "quarenta",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "minutos",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "ouvindo",
+              "type": "cut",
+              "value": "close"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "day": 3,
+      "setting": "cozinha",
+      "props": [],
+      "cast": [
+        "ze",
+        "mae",
+        "leo"
+      ],
+      "lines": [
+        {
+          "id": "d01",
+          "characterId": "ze",
+          "text": "Moço, passa na padaria e traz dez pães.",
+          "expression": "evil-smile",
+          "pose": "phone",
+          "item": "phone",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "padaria",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "dez",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "pães",
+              "type": "pan",
+              "value": "mae"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "pães",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "d02",
+          "characterId": "mae",
+          "text": "Gente, olha isso! O golpista trouxe pão!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "olha",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "golpista",
+              "type": "shake"
+            },
+            {
+              "atWord": "pão",
+              "type": "expression",
+              "value": "laughing"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "pão",
+              "file": "ding"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "day": 4,
+      "setting": "sala",
+      "props": [],
+      "cast": [
+        "ze",
+        "pai",
+        "leo"
+      ],
+      "lines": [
+        {
+          "id": "e01",
+          "characterId": "pai",
+          "text": "Seu Zé, o moço do banco tá ligando de novo.",
+          "expression": "sleepy",
+          "item": "remote",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "moço",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "ligando",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "novo",
+              "type": "pan",
+              "value": "ze"
+            }
+          ]
+        },
+        {
+          "id": "e02",
+          "characterId": "ze",
+          "text": "Agora ele liga pra pedir conselho de namoro.",
+          "expression": "laughing",
+          "pose": "phone",
+          "item": "phone",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "pedir",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "conselho",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "namoro",
+              "type": "expression",
+              "value": "pai:shocked"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "namoro",
+              "file": "pop"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "day": 5,
+      "setting": "sala",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "ze",
+        "leo",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "f01",
+          "characterId": "leo",
+          "text": "Vô, ele te chamou de vô!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "chamou",
+              "type": "shake"
+            },
+            {
+              "atWord": "vô",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "vô",
+              "type": "pan",
+              "value": "ze"
+            }
+          ]
+        },
+        {
+          "id": "f02",
+          "characterId": "ze",
+          "text": "Ô, menino! Ele vem pro almoço de domingo!",
+          "expression": "happy",
+          "pose": "armsUp",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "menino",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "almoço",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "domingo",
+              "type": "expression",
+              "value": "mae:shocked"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "domingo",
+              "file": "coin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "setting": "sala",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "ze",
+        "leo"
+      ],
+      "lines": [
+        {
+          "id": "g01",
+          "characterId": "narrador",
+          "focusCharacterId": "leo",
+          "text": "Aí o vô contou a verdade.",
+          "expression": "suspicious",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "vô",
+              "type": "pan",
+              "value": "ze"
+            },
+            {
+              "atWord": "verdade",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "verdade",
+              "type": "punchIn"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "verdade",
+              "file": "riser"
+            }
+          ]
+        },
+        {
+          "id": "g02",
+          "characterId": "ze",
+          "text": "Eu sabia que era golpe desde o primeiro dia.",
+          "expression": "evil-smile",
+          "item": "cane",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "sabia",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "golpe",
+              "type": "expression",
+              "value": "leo:shocked"
+            },
+            {
+              "atWord": "primeiro",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "dia",
+              "type": "cut",
+              "value": "close"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "dia",
+              "file": "ding"
+            }
+          ]
+        },
+        {
+          "id": "g03",
+          "characterId": "ze",
+          "text": "Agora ele largou o crime e tá no grupo da família!",
+          "expression": "laughing",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "largou",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "crime",
+              "type": "shake"
+            },
+            {
+              "atWord": "grupo",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "família",
+              "type": "pan",
+              "value": "leo"
+            }
+          ]
+        },
+        {
+          "id": "g04",
+          "characterId": "leo",
+          "text": "E manda bom dia com flor!",
+          "expression": "crying",
+          "pose": "facepalm",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "manda",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "flor",
+              "type": "shake"
+            },
+            {
+              "atWord": "flor",
+              "type": "expression",
+              "value": "crying"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "flor",
+              "file": "error"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "none",
+        "transition": "stop"
+      }
+    },
+    {
+      "id": "s7",
+      "setting": "sala",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "leo",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "h01",
+          "characterId": "leo",
+          "text": "Seu avô cairia nesse golpe?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "avô",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "cairia",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "golpe",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "golpe",
+              "type": "expression",
+              "value": "shocked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
