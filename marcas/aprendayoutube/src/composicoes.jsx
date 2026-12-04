@@ -28,6 +28,7 @@ import { ShortClipsmithDeGraca, CapaClipsmithDeGraca, CSM_FPS, calculateClipsmit
 import { ShortCurvaDoPico, CapaCurvaDoPico, CDP_FPS, calculateCurvaDoPicoMetadata } from "./short/ShortCurvaDoPico";
 import { ShortPadraoEnvio, CapaPadraoEnvio, PEN_FPS, calculatePadraoEnvioMetadata } from "./short/ShortPadraoEnvio";
 import { ShortPostarTodoDia, CapaPostarTodoDia, PTD_FPS, calculatePostarTodoDiaMetadata } from "./short/ShortPostarTodoDia";
+import { ShortNotaDoGancho, CapaNotaDoGancho, NDG_FPS, calculateNotaDoGanchoMetadata } from "./short/ShortNotaDoGancho";
 
 export const ComposicoesAprendaYouTube = () => (
   <>
@@ -150,5 +151,7 @@ export const ComposicoesAprendaYouTube = () => (
   <Composition id="AYCapaClipsmithDeGraca" component={CapaClipsmithDeGraca} width={1080} height={1920} fps={30} durationInFrames={1} />
   <Composition id="AYPostarTodoDia" component={ShortPostarTodoDia} width={1080} height={1920} fps={PTD_FPS} durationInFrames={1800} defaultProps={{ words: [] }} calculateMetadata={calculatePostarTodoDiaMetadata} />
   <Composition id="AYCapaPostarTodoDia" component={CapaPostarTodoDia} width={1080} height={1920} fps={30} durationInFrames={1} />
+  <Composition id="AYNotaDoGancho" component={ShortNotaDoGancho} width={1080} height={1920} fps={NDG_FPS} durationInFrames={1800} defaultProps={{ words: [] }} calculateMetadata={calculateNotaDoGanchoMetadata} />
+  <Composition id="AYCapaNotaDoGancho" component={CapaNotaDoGancho} width={1080} height={1920} fps={30} durationInFrames={1} />
   </>
 );
