@@ -1,0 +1,38 @@
+{
+  "gancho": [
+    "Você pede um texto.",
+    "A tarefa toda termina "
+  ],
+  "ganchoDestaque": "em você.",
+  "instrucao": "Cole o pedido assim, em três camadas:",
+  "cartoes": [
+    {
+      "rotulo": "PRA ELA PLANEJAR",
+      "texto": [
+        "“Liste as etapas antes de começar",
+        "e o que você precisa de mim.”"
+      ]
+    },
+    {
+      "rotulo": "PRA ELA IR ATÉ O FIM",
+      "texto": [
+        "“Execute todas as etapas. Só",
+        "pergunte o que travar.”"
+      ]
+    },
+    {
+      "rotulo": "PRA ELA REVISAR",
+      "texto": [
+        "“Compare com o pedido original",
+        "e aponte o que faltou.”"
+      ]
+    }
+  ],
+  "fecho": [
+    "A ferramenta é a mesma.",
+    "O que muda",
+    "é o "
+  ],
+  "fechoDestaque": "pedido.",
+  "pose": "pensando"
+}
