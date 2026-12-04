@@ -85,15 +85,24 @@ const Post = ({ slug, autor, linhas, pose = "surpresa", fundo = "#BFE3F7" }) => 
   );
 };
 
-// 4. Escalada: três colunas que crescem (1K, 10K, 30K / dia 1, 7, 30).
-const Escalada = ({ passos, titulo, cor = "#FF2D2D" }) => (
-  <AbsoluteFill style={{ background: "linear-gradient(180deg,#0A0A0C,#26080B)" }}>
-    <Linhas l={titulo} size={caber(titulo, 1180, 130, 0.5)} style={{ ...abs({ left: 0, top: 28, width: 1280 }), textAlign: "center", color: "#fff" }} />
-    {passos.map((p, i) => (
-      <div key={i} style={abs({ left: 70 + i * 400, bottom: 0, width: 340, height: 220 + i * 140, background: `linear-gradient(180deg, ${cor}, #5c070c)`, opacity: 0.55 + i * 0.22, borderRadius: "24px 24px 0 0", display: "flex", justifyContent: "center" })}>
-        <Linhas l={p} size={caber(p, 300, 150, 0.52)} style={{ color: "#fff", marginTop: 28 }} />
-      </div>
-    ))}
+// 4. Escalada: três colunas que crescem (1K, 10K, 30K / dia 1, 7, 30). Opcionais: `corFinal` pinta a última coluna
+// (ex.: amarelo) e a deixa mais larga, `faisca` põe a faísca do Claude no topo dela, `fundo` troca o degradê do fundo,
+// `tituloMax` limita o tamanho do título.
+const Escalada = ({ passos, titulo, cor = "#FF2D2D", corFinal, faisca = false, fundo = "linear-gradient(180deg,#0A0A0C,#26080B)", tituloMax = 130 }) => (
+  <AbsoluteFill style={{ background: fundo }}>
+    <Linhas l={titulo} size={caber(titulo, 1180, tituloMax, 0.5)} style={{ ...abs({ left: 0, top: 28, width: 1280 }), textAlign: "center", color: "#fff" }} />
+    {passos.map((p, i) => {
+      const ultimo = i === passos.length - 1 && corFinal;
+      const h = 220 + i * 140;
+      const larg = corFinal ? [320, 350, 500][i] : 340;
+      const x = corFinal ? [40, 380, 750][i] : 70 + i * 400;
+      return (
+        <div key={i} style={abs({ left: x, bottom: 0, width: larg, height: h, background: ultimo ? `linear-gradient(180deg, ${corFinal}, #8a6200)` : corFinal ? `linear-gradient(180deg, ${cor}, #04110A)` : `linear-gradient(180deg, ${cor}, #5c070c)`, opacity: corFinal ? 1 : 0.55 + i * 0.22, borderRadius: "24px 24px 0 0", display: "flex", justifyContent: "center", boxShadow: ultimo ? `0 0 70px ${corFinal}88` : "none" })}>
+          <Linhas l={p} size={caber(p, larg - 40, ultimo ? 190 : 150, 0.5)} style={{ color: ultimo ? "#140B2E" : "#fff", marginTop: 28 }} />
+          {ultimo && faisca ? <div style={abs({ right: 14, top: -92 })}><Faisca size={150} /></div> : null}
+        </div>
+      );
+    })}
   </AbsoluteFill>
 );
 
@@ -196,7 +205,23 @@ const Gigante = ({ slug, palavra, selo, pose = "feliz", fundo = "#E8742C", faisc
 );
 
 // 12. Marca-texto: título empilhado com a palavra-chave em caixa amarela + print real.
-const Marcatexto = ({ slug, linha, destaque, img, fundo = "#1440FF" }) => (
+// Com `marcas` (caixas [x,y,w,h] em % do recorte) o print vira uma faixa grande com o marca-texto amarelo por cima
+// (usado para destacar um número no print real); `etiqueta` é um chip pequeno em cima da faixa.
+const Marcatexto = ({ slug, linha, destaque, img, fundo = "#1440FF", marcas, etiqueta, proporcao = 780 / 336 }) => marcas ? (
+  <AbsoluteFill style={{ background: `radial-gradient(circle at 30% 40%, ${fundo}, #050B2E 80%)` }}>
+    <div style={abs({ left: 50, top: 0, height: 720, display: "flex", flexDirection: "column", justifyContent: "center", gap: 22 })}>
+      <Linhas l={linha} size={caber(linha, 560, 120, 0.5)} style={{ color: "#fff", textShadow: "0 8px 0 rgba(0,0,40,0.5)" }} />
+      <div style={{ background: "#FFE31A", transform: "rotate(-3deg)", padding: "0 30px", alignSelf: "flex-start", boxShadow: "0 22px 44px rgba(0,0,40,0.55)" }}><Linhas l={destaque} size={caber(destaque, 520, 320, 0.5)} style={{ color: "#0A0A0A" }} /></div>
+    </div>
+    <div style={abs({ left: 640, top: 170, width: 600, transform: "rotate(2.5deg)" })}>
+      {etiqueta ? <div style={{ display: "inline-block", marginBottom: 16, padding: "8px 26px", borderRadius: 40, background: "#fff", color: "#111", fontFamily: INTER, fontWeight: 900, fontSize: 34, whiteSpace: "nowrap", boxShadow: "0 12px 26px rgba(0,0,40,0.5)" }}>{etiqueta}</div> : null}
+      <div style={{ position: "relative", width: 600, height: 600 / proporcao, borderRadius: 18, overflow: "hidden", border: "8px solid #fff", boxSizing: "content-box", boxShadow: "0 40px 70px rgba(0,0,0,0.6)" }}>
+        <Foto slug={slug} src={img} style={{ width: 600, height: 600 / proporcao, objectPosition: "center" }} />
+        {marcas.map(([x, y, w, h], i) => <div key={i} style={abs({ left: `${x}%`, top: `${y}%`, width: `${w}%`, height: `${h}%`, background: "rgba(255,227,26,0.42)", border: "5px solid #FFE31A", borderRadius: 10, boxSizing: "border-box", boxShadow: "0 0 24px rgba(255,227,26,0.6)" })} />)}
+      </div>
+    </div>
+  </AbsoluteFill>
+) : (
   <AbsoluteFill style={{ background: `radial-gradient(circle at 30% 40%, ${fundo}, #050B2E 80%)` }}>
     <div style={abs({ left: 40, top: 0, height: 720, display: "flex", flexDirection: "column", justifyContent: "center", gap: 26 })}>
       <Linhas l={linha} size={caber(linha, 600, 190, 0.5)} style={{ color: "#fff" }} />

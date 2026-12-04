@@ -1,0 +1,62 @@
+[
+ {
+  "formato": "livre",
+  "referencia": "Pesquisa 04/12 (Annabeth, capa-pesquisa/yt-viral, folha em /tmp/annabeth-capa-nichos): os outliers do tema usam UM número real gigante, elementos da interface do YouTube (contador de views, seta verde, chip de inscritos), o logo laranja do Claude e uma reação forte (ex.: 'Spo0ky 1,9 mi / 2,5 mi', '15M 23M 43M 12M', 'Canal dark com Claude'). Aproveitado: o número gigante, o card de views com seta verde e a faísca. Arte nossa: card desenhado por nós, faísca virando lupa, pantera chocada. Dado real do vídeo (cap-03): canal de finanças, 7,3 mil inscritos, 1,7 mi de views, 4.590x. Sem nome nem arte do canal.",
+  "dados": {
+   "livre": "2026-12-02-nichos-virais-claude-v2"
+  }
+ },
+ {
+  "formato": "escalada",
+  "referencia": "Mesma pesquisa: progressão de números em degraus ('15M 23M 43M 12M'). Três degraus com o dado real: 7 mil inscritos, 1,7 mi de views, 4.590x. Último degrau amarelo com a faísca do Claude.",
+  "dados": {
+   "titulo": "CANAL DE FINANÇAS",
+   "passos": [
+    [
+     "7,3 MIL",
+     "INSCRITOS"
+    ],
+    [
+     "1,7 MI",
+     "VIEWS"
+    ],
+    [
+     "4.590x"
+    ]
+   ],
+   "cor": "#16A34A",
+   "corFinal": "#FBBF24",
+   "faisca": true,
+   "fundo": "linear-gradient(180deg,#04110A,#0B2A1C)",
+   "tituloMax": 96
+  }
+ },
+ {
+  "formato": "marcatexto",
+  "referencia": "Mesma pesquisa: print de interface com o número destacado ('R$ 4.589,12', 'R$ 60.172,43'). Print real da tabela do Claude (cap-03), recortado só nos números (sem o nome do canal) e com o marca-texto amarelo em 1,7 mi e (4.590x).",
+  "dados": {
+   "linha": [
+    "ACIMA",
+    "DA MÉDIA"
+   ],
+   "destaque": "4.590x",
+   "img": "capturas/cap-03-recorte-v2.png",
+   "fundo": "#1440FF",
+   "etiqueta": "FINANÇAS · 7,3 MIL INSCRITOS",
+   "marcas": [
+    [
+     37,
+     10,
+     37,
+     34
+    ],
+    [
+     9,
+     54,
+     56,
+     36
+    ]
+   ]
+  }
+ }
+]

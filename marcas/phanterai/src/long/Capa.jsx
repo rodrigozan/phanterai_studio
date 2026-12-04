@@ -7,7 +7,7 @@ const livres = require.context("./capas-livres", false, /\.jsx$/);
 
 export const LongCapa = ({ slug, formato, dados = {} }) => {
   if (!formato) return <AbsoluteFill />;
-  const C = formato === "livre" ? livres(`./${slug}.jsx`).default : FORMATOS[formato]?.C;
+  const C = formato === "livre" ? livres(`./${dados.livre || slug}.jsx`).default : FORMATOS[formato]?.C;
   if (!C) throw new Error(`formato de capa desconhecido: ${formato}`);
   return <AbsoluteFill style={{ overflow: "hidden" }}><C slug={slug} {...dados} /></AbsoluteFill>;
 };
