@@ -2,7 +2,12 @@
 
 Canal: PhanterAI Creative (pt-BR). Vídeo longo, 5:52, 16:9. Status: rascunho, nada publicado. Capa: fica com a Piper.
 
-## Título escolhido (58 caracteres), revisado pelo Rod em 03/12
+## Título escolhido (52 caracteres), trocado pelo Rod em 04/12
+A IA achou 10 nichos virais pra monetizar no YouTube
+
+Troca de 04/12: o título de 03/12 ("10 nichos virais pra criar canal no YouTube (com o Claude)") ficou genérico e não dizia o problema que o vídeo resolve: usar IA para achar nicho viral e monetizar. Nota 98/100 com a capa "PARE DE CHUTAR NICHO". A linha 1 da descrição passou a abrir com "Como usar IA para achar nichos virais e monetizar no YouTube".
+
+### Título de 03/12 (substituído)
 10 nichos virais pra criar canal no YouTube (com o Claude)
 
 Correção do Rod: o foco do vídeo é achar nichos virais para criar canais, e a régua de 8.000 horas é só o contexto. O título anterior ("8.000 horas pra monetizar...") foi descartado.
@@ -17,7 +22,7 @@ Por quê:
 
 | # | Título | Caracteres | Nota | Observação |
 |---|---|---|---|---|
-| 1 | 10 nichos virais pra criar canal no YouTube (com o Claude) | 58 | 94 | **Escolhido** |
+| 1 | 10 nichos virais pra criar canal no YouTube (com o Claude) | 58 | 94 | Escolhido em 03/12, substituído em 04/12 |
 | 2 | O Claude achou 10 nichos virais pra canal novo no YouTube | 57 | 94 | Boa alternativa, começa pela ferramenta |
 | 3 | Achei 10 nichos virais pra criar canal usando o Claude | 54 | 94 | Primeira pessoa, no tom do Rod |
 | 4 | Nicho viral pra canal novo: o Claude achou 10 com dados | 55 | 94 | Mais seca |
@@ -26,7 +31,7 @@ Por quê:
 | 7 | Pare de chutar nicho: ache nichos virais com o Claude | 53 | 76 | Frase do roteiro |
 | 8 | Como achar nichos virais no YouTube antes de criar o canal | 58 | 76 | Genérica |
 
-Título escolhido + capa "PARE DE CHUTAR": 98/100.
+Título de 03/12 + capa "PARE DE CHUTAR": 98/100. Título de 04/12 ("A IA achou 10 nichos virais pra monetizar no YouTube") + capa "PARE DE CHUTAR NICHO": 98/100.
 
 ## Ideias de texto de capa (até 3 palavras, sem repetir o título)
 1. **PARE DE CHUTAR**: conversa com a frase do roteiro ("para de chutar e começa a caçar").
