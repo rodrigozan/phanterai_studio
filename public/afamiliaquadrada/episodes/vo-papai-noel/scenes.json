@@ -1,0 +1,698 @@
+{
+  "slug": "vo-papai-noel",
+  "title": "Meu avô virou Papai Noel do bairro",
+  "hook": "Meu avô virou Papai Noel",
+  "ctaComment": "BOM/MAU",
+  "loop": {
+    "firstSceneId": "s0",
+    "lastSceneId": "s7"
+  },
+  "characters": [
+    {
+      "id": "narrador",
+      "name": "Narrador",
+      "voiceId": "$NARRATOR",
+      "narrator": true
+    },
+    {
+      "id": "leo",
+      "name": "Léo",
+      "voiceId": "36rVQA1AOIPwpA3Hg1tC",
+      "look": {
+        "build": "kid",
+        "height": 0.95,
+        "skinColor": "#F2C38B",
+        "skinSide": "#D9A66E",
+        "hairColor": "#4A2E1A",
+        "hairStyle": "short",
+        "browColor": "#151515",
+        "accessory": "cap",
+        "capColor": "#2F7FE0",
+        "capBrimColor": "#2459A8",
+        "shirtColor": "#2F7FE0",
+        "pantsColor": "#1F2A44",
+        "shoeColor": "#F5F5F5"
+      }
+    },
+    {
+      "id": "mae",
+      "name": "Dona Neide",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "look": {
+        "build": "adult",
+        "height": 1,
+        "skinColor": "#C68642",
+        "skinSide": "#A86E33",
+        "hairColor": "#2B1B12",
+        "hairStyle": "volume",
+        "accessory": "glasses",
+        "glassesColor": "#1A1A1A",
+        "blushColor": "#F08A8A",
+        "shirtColor": "#E85A5A",
+        "pantsColor": "#4B3A6B",
+        "item": "phone",
+        "itemColor": "#7AD7F0"
+      }
+    },
+    {
+      "id": "pai",
+      "name": "Seu Carlos",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "look": {
+        "build": "adult",
+        "height": 1.02,
+        "skinColor": "#E0AC69",
+        "skinSide": "#C4914F",
+        "hairColor": "#5A3A22",
+        "hairStyle": "bald-sides",
+        "accessory": "none",
+        "mustache": true,
+        "belly": true,
+        "sleeveless": true,
+        "shirtColor": "#F5F5F5",
+        "pantsColor": "#6B7A3A",
+        "shorts": true,
+        "shoeColor": "#2459A8",
+        "item": "remote"
+      }
+    },
+    {
+      "id": "ze",
+      "name": "Vô Zé",
+      "voiceId": "RGbeQtiShYRDVCrd9b9w",
+      "look": {
+        "build": "adult",
+        "height": 0.97,
+        "skinColor": "#D9A066",
+        "skinSide": "#BD8650",
+        "hairColor": "#C9C9C9",
+        "hairStyle": "bald-sides",
+        "browColor": "#EDEDED",
+        "accessory": "round-glasses",
+        "glassesColor": "#D4AF37",
+        "shirtColor": "#8B5A2B",
+        "shirtLineColor": "#5C3A1A",
+        "pantsColor": "#C8B48A",
+        "shoeColor": "#4A2E1A",
+        "stoop": true,
+        "missingTooth": true,
+        "item": "cane",
+        "itemColor": "#8B5A2B"
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "setting": "quintal",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "a01",
+          "characterId": "leo",
+          "text": "Vô, as crianças estão chorando!",
+          "expression": "angry",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "crianças",
+              "type": "shake"
+            },
+            {
+              "atWord": "chorando",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "chorando",
+              "type": "expression",
+              "value": "ze:shocked"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "chorando",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "a02",
+          "characterId": "ze",
+          "text": "Ô, menino! No meu tempo, Papai Noel dava bronca!",
+          "expression": "laughing",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "menino",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "tempo",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "bronca",
+              "type": "expression",
+              "value": "laughing"
+            }
+          ],
+          "pose": "hold",
+          "item": "cane",
+          "sfx": [
+            {
+              "atWord": "bronca",
+              "file": "ding"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "day": 1,
+      "setting": "sala",
+      "props": [],
+      "cast": [
+        "mae",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "b01",
+          "characterId": "mae",
+          "text": "Seu Zé, o senhor vai ser o Papai Noel da rua!",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "senhor",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Papai",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "rua",
+              "type": "pan",
+              "value": "ze"
+            }
+          ]
+        },
+        {
+          "id": "b02",
+          "characterId": "ze",
+          "text": "Eu? Só se tiver almoço.",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Eu",
+              "type": "shake"
+            },
+            {
+              "atWord": "tiver",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "almoço",
+              "type": "expression",
+              "value": "mae:shocked"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "almoço",
+              "file": "pop"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "day": 2,
+      "setting": "quintal",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "ze",
+        "leo"
+      ],
+      "lines": [
+        {
+          "id": "c01",
+          "characterId": "ze",
+          "text": "Quer bicicleta? Primeiro me conta: lavou a louça?",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "bicicleta",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "conta",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "louça",
+              "type": "shake"
+            }
+          ],
+          "pose": "hold",
+          "item": "cane"
+        },
+        {
+          "id": "c02",
+          "characterId": "leo",
+          "text": "Vô, ele tem cinco anos!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "cinco",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "anos",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "anos",
+              "type": "expression",
+              "value": "ze:happy"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "anos",
+              "file": "error"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "day": 3,
+      "setting": "quintal",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "ze",
+        "pai",
+        "leo"
+      ],
+      "lines": [
+        {
+          "id": "d01",
+          "characterId": "ze",
+          "text": "Senta aí que eu vou contar como era o Natal de mil novecentos e sessenta.",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Senta",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "contar",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "sessenta",
+              "type": "expression",
+              "value": "laughing"
+            }
+          ],
+          "pose": "hold",
+          "item": "cane",
+          "sfx": [
+            {
+              "atWord": "sessenta",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "d02",
+          "characterId": "pai",
+          "text": "Seu Zé, a fila tá dobrando a esquina!",
+          "expression": "sleepy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "fila",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "dobrando",
+              "type": "shake"
+            },
+            {
+              "atWord": "esquina",
+              "type": "pan",
+              "value": "ze"
+            }
+          ],
+          "pose": "hold",
+          "item": "remote",
+          "sfx": [
+            {
+              "atWord": "esquina",
+              "file": "ding"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "day": 4,
+      "setting": "quintal",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "ze",
+        "mae",
+        "leo"
+      ],
+      "lines": [
+        {
+          "id": "e01",
+          "characterId": "ze",
+          "text": "Presente aqui é só pra quem desliga o celular!",
+          "expression": "angry",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Presente",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "desliga",
+              "type": "shake"
+            },
+            {
+              "atWord": "celular",
+              "type": "cut",
+              "value": "medium"
+            }
+          ],
+          "pose": "hold",
+          "item": "cane"
+        },
+        {
+          "id": "e02",
+          "characterId": "mae",
+          "text": "Mas eu tô filmando!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "filmando",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "filmando",
+              "type": "expression",
+              "value": "ze:angry"
+            },
+            {
+              "atWord": "filmando",
+              "type": "shake"
+            }
+          ],
+          "pose": "phone",
+          "item": "phone",
+          "sfx": [
+            {
+              "atWord": "filmando",
+              "file": "error"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "day": 5,
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "f01",
+          "characterId": "leo",
+          "text": "Vô, você dormiu no meio da fila!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "dormiu",
+              "type": "shake"
+            },
+            {
+              "atWord": "meio",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "fila",
+              "type": "pan",
+              "value": "ze"
+            }
+          ]
+        },
+        {
+          "id": "f02",
+          "characterId": "ze",
+          "text": "Papai Noel também tira cochilo, menino.",
+          "expression": "sleepy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "cochilo",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "menino",
+              "type": "expression",
+              "value": "leo:shocked"
+            },
+            {
+              "atWord": "também",
+              "type": "cut",
+              "value": "medium"
+            }
+          ],
+          "pose": "hold",
+          "item": "cane",
+          "sfx": [
+            {
+              "atWord": "cochilo",
+              "file": "pop"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "setting": "quintal",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "ze",
+        "mae",
+        "leo"
+      ],
+      "lines": [
+        {
+          "id": "g01",
+          "characterId": "narrador",
+          "text": "Aí o vídeo da minha mãe viralizou.",
+          "expression": "suspicious",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "vídeo",
+              "type": "pan",
+              "value": "mae"
+            },
+            {
+              "atWord": "viralizou",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "viralizou",
+              "type": "punchIn"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "viralizou",
+              "file": "riser"
+            }
+          ],
+          "focusCharacterId": "leo"
+        },
+        {
+          "id": "g02",
+          "characterId": "mae",
+          "text": "Gente, olha isso! Dois milhões de views!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "olha",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "milhões",
+              "type": "shake"
+            },
+            {
+              "atWord": "views",
+              "type": "expression",
+              "value": "ze:happy"
+            }
+          ],
+          "pose": "phone",
+          "item": "phone",
+          "sfx": [
+            {
+              "atWord": "views",
+              "file": "ding"
+            }
+          ]
+        },
+        {
+          "id": "g03",
+          "characterId": "ze",
+          "text": "Agora a foto é cinquenta reais.",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "foto",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "cinquenta",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "reais",
+              "type": "expression",
+              "value": "mae:shocked"
+            }
+          ],
+          "pose": "hold",
+          "item": "cane",
+          "sfx": [
+            {
+              "atWord": "reais",
+              "file": "coin"
+            }
+          ]
+        },
+        {
+          "id": "g04",
+          "characterId": "leo",
+          "text": "Vô, eu também quero uma foto!",
+          "expression": "crying",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "também",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "foto",
+              "type": "shake"
+            },
+            {
+              "atWord": "foto",
+              "type": "expression",
+              "value": "crying"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "foto",
+              "file": "error"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "none",
+        "transition": "stop"
+      }
+    },
+    {
+      "id": "s7",
+      "setting": "quintal",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "h01",
+          "characterId": "leo",
+          "text": "Seu avô seria Papai Noel bom ou mau?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "avô",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "bom",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "mau",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "mau",
+              "type": "expression",
+              "value": "shocked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
