@@ -1,0 +1,13 @@
+{
+  "gancho": ["Você pede a mensagem.", "O texto sai no tom "],
+  "ganchoDestaque": "de outra empresa.",
+  "instrucao": "Cole um exemplo seu e mande um destes comandos:",
+  "cartoes": [
+    { "rotulo": "PRA ELA PEGAR SEU TOM", "texto": ["“Use esta mensagem que eu escrevi", "como modelo de tom.”"] },
+    { "rotulo": "PRA MANTER O FORMATO", "texto": ["“Mantenha esta ordem: saudação,", "valor e prazo.”"] },
+    { "rotulo": "PRA MUDAR SÓ O QUE PRECISA", "texto": ["“Troque só o que eu pedir e", "mantenha o resto igual.”"] }
+  ],
+  "fecho": ["Um exemplo seu", "ensina mais", "que "],
+  "fechoDestaque": "dez adjetivos.",
+  "pose": "comemorando"
+}

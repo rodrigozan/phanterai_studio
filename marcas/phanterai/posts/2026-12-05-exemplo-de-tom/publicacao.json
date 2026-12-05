@@ -1,0 +1,23 @@
+{
+  "id": "6b140b54a12d6c22aa0e9aba",
+  "accountId": "6add4cd536ae2e4fafd52b97",
+  "destination": "instagram",
+  "type": "post",
+  "mediaIds": [
+    "6b140b51a12d6c22aa0e9ab9"
+  ],
+  "altTexts": [],
+  "seoTitle": "",
+  "seoKeywords": [],
+  "scheduledAt": "2026-12-05T13:02:12.291Z",
+  "status": "published",
+  "publishRequestedAt": "2026-12-05T13:02:12.291Z",
+  "publicationStage": "completed",
+  "serverNow": "2026-12-05T13:02:27.352Z",
+  "attempts": 1,
+  "igMediaId": "18003773919042044",
+  "permalink": "https://www.instagram.com/p/DgkVxiuljrm/",
+  "publishedAt": "2026-12-05T13:02:25.794Z",
+  "createdAt": "2026-12-05T13:02:12.297Z",
+  "updatedAt": "2026-12-05T13:02:25.795Z"
+}
