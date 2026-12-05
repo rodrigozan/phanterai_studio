@@ -1,0 +1,83 @@
+{
+  "slug": "pai-pisca-pisca",
+  "approved": true,
+  "warnings": [],
+  "generatedAt": "2026-12-05T05:12:55.841Z",
+  "video": "/var/lib/openbot/OpenBot/Shared/repos/phanterai_studio/out/afamiliaquadrada/pai-pisca-pisca.mp4",
+  "metrics": {
+    "visualChangesPer10s": {
+      "value": 17.82,
+      "meta": ">= 13",
+      "pass": true,
+      "detail": {
+        "changes": 64,
+        "seconds": 35.92
+      }
+    },
+    "closeShare": {
+      "value": 0.506,
+      "meta": ">= 0.33",
+      "pass": true
+    },
+    "firstFrameFace": {
+      "value": 0.464,
+      "meta": "0.40-0.50 da altura",
+      "pass": true,
+      "detail": {
+        "shot": "close",
+        "focus": "leo"
+      }
+    },
+    "volumeDrops": {
+      "value": 0,
+      "meta": "nenhuma janela 10 dB abaixo da média (fora da travessura e do silêncio da reviravolta)",
+      "pass": true,
+      "detail": {
+        "meanDb": -23.1,
+        "minDb": -33.1,
+        "drops": []
+      }
+    },
+    "loop": {
+      "value": 0.0003,
+      "meta": "< 0.02",
+      "pass": true
+    },
+    "duration": {
+      "value": 35.92,
+      "meta": "<= 60s",
+      "pass": true
+    },
+    "music": {
+      "value": 0,
+      "meta": "só as 4 faixas, no máximo 3, silêncio só na reviravolta, final em tema",
+      "pass": true,
+      "detail": {
+        "errors": [],
+        "scenes": [
+          "s0:tema",
+          "s1:tema",
+          "s2:travessura",
+          "s3:travessura",
+          "s4:brasil",
+          "s5:brasil",
+          "s6:none",
+          "s7:tema"
+        ],
+        "segments": [
+          "tema 0-542",
+          "travessura 534-995",
+          "brasil 987-1645",
+          "brasil 1675-2046",
+          "tema 2038-2155"
+        ]
+      }
+    },
+    "subscribeCtaMidVideo": {
+      "value": 0,
+      "meta": "proibido",
+      "pass": true,
+      "detail": []
+    }
+  }
+}

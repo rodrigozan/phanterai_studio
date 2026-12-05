@@ -1,0 +1,723 @@
+{
+  "characters": [
+    {
+      "id": "narrador",
+      "name": "Narrador",
+      "voiceId": "$NARRATOR",
+      "narrator": true
+    },
+    {
+      "id": "leo",
+      "name": "Léo",
+      "voiceId": "36rVQA1AOIPwpA3Hg1tC",
+      "look": {
+        "build": "kid",
+        "height": 0.95,
+        "skinColor": "#F2C38B",
+        "skinSide": "#D9A66E",
+        "hairColor": "#4A2E1A",
+        "hairStyle": "short",
+        "browColor": "#151515",
+        "accessory": "cap",
+        "capColor": "#2F7FE0",
+        "capBrimColor": "#2459A8",
+        "shirtColor": "#2F7FE0",
+        "pantsColor": "#1F2A44",
+        "shoeColor": "#F5F5F5"
+      }
+    },
+    {
+      "id": "mae",
+      "name": "Dona Neide",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "look": {
+        "build": "adult",
+        "height": 1,
+        "skinColor": "#C68642",
+        "skinSide": "#A86E33",
+        "hairColor": "#2B1B12",
+        "hairStyle": "volume",
+        "accessory": "glasses",
+        "glassesColor": "#1A1A1A",
+        "blushColor": "#F08A8A",
+        "shirtColor": "#E85A5A",
+        "pantsColor": "#4B3A6B",
+        "item": "phone",
+        "itemColor": "#7AD7F0"
+      }
+    },
+    {
+      "id": "pai",
+      "name": "Seu Carlos",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "look": {
+        "build": "adult",
+        "height": 1.02,
+        "skinColor": "#E0AC69",
+        "skinSide": "#C4914F",
+        "hairColor": "#5A3A22",
+        "hairStyle": "bald-sides",
+        "accessory": "none",
+        "mustache": true,
+        "belly": true,
+        "sleeveless": true,
+        "shirtColor": "#F5F5F5",
+        "pantsColor": "#6B7A3A",
+        "shorts": true,
+        "shoeColor": "#2459A8",
+        "item": "remote"
+      }
+    },
+    {
+      "id": "ze",
+      "name": "Vô Zé",
+      "voiceId": "RGbeQtiShYRDVCrd9b9w",
+      "look": {
+        "build": "adult",
+        "height": 0.97,
+        "skinColor": "#D9A066",
+        "skinSide": "#BD8650",
+        "hairColor": "#C9C9C9",
+        "hairStyle": "bald-sides",
+        "browColor": "#EDEDED",
+        "accessory": "round-glasses",
+        "glassesColor": "#D4AF37",
+        "shirtColor": "#8B5A2B",
+        "shirtLineColor": "#5C3A1A",
+        "pantsColor": "#C8B48A",
+        "shoeColor": "#4A2E1A",
+        "stoop": true,
+        "missingTooth": true,
+        "item": "cane",
+        "itemColor": "#8B5A2B"
+      }
+    }
+  ],
+  "slug": "pai-pisca-pisca",
+  "title": "Meu pai pôs 3 km de pisca-pisca na casa",
+  "hook": "3 KM DE PISCA-PISCA",
+  "ctaComment": "SIM/NÃO",
+  "loop": {
+    "firstSceneId": "s0",
+    "lastSceneId": "s7"
+  },
+  "scenes": [
+    {
+      "id": "s0",
+      "setting": "quintal",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "pai"
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "cut"
+      },
+      "lines": [
+        {
+          "id": "l01",
+          "characterId": "leo",
+          "text": "Pai, o avião acha que aqui é aeroporto!",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Pai",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "o",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "avião",
+              "type": "cut",
+              "value": "close"
+            }
+          ],
+          "pose": "point"
+        },
+        {
+          "id": "l02",
+          "characterId": "pai",
+          "text": "Três quilômetros de pisca-pisca, filho!",
+          "expression": "sleepy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Três",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "quilômetros",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "de",
+              "type": "expression",
+              "value": "evil-smile"
+            }
+          ],
+          "pose": "crossed",
+          "item": "remote",
+          "sfx": [
+            {
+              "atWord": "filho",
+              "file": "error"
+            }
+          ]
+        }
+      ],
+      "day": 1
+    },
+    {
+      "id": "s1",
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "pai",
+        "mae"
+      ],
+      "day": 2,
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      },
+      "lines": [
+        {
+          "id": "l03",
+          "characterId": "pai",
+          "text": "Esse ano a nossa casa vai sair no jornal.",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Esse",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "ano",
+              "type": "shake"
+            },
+            {
+              "atWord": "a",
+              "type": "expression",
+              "value": "crying"
+            }
+          ],
+          "pose": "phone",
+          "item": "phone",
+          "sfx": [
+            {
+              "atWord": "jornal",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "l04",
+          "characterId": "mae",
+          "text": "Carlos, você briga pela luz do banheiro.",
+          "expression": "sleepy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Carlos",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "você",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "briga",
+              "type": "expression",
+              "value": "evil-smile"
+            }
+          ],
+          "pose": "crossed",
+          "item": "remote",
+          "sfx": [
+            {
+              "atWord": "banheiro",
+              "file": "ding"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "setting": "quintal",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "ze",
+        "pai"
+      ],
+      "day": 3,
+      "music": {
+        "track": "travessura",
+        "transition": "crossfade"
+      },
+      "lines": [
+        {
+          "id": "l05",
+          "characterId": "ze",
+          "text": "Ô, menino! Como é que desliga isso?",
+          "expression": "angry",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Ô",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "menino",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "Como",
+              "type": "expression",
+              "value": "crying"
+            }
+          ],
+          "pose": "point",
+          "sfx": [
+            {
+              "atWord": "isso",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "l06",
+          "characterId": "pai",
+          "text": "Não desliga, Seu Zé. Nunca mais.",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Não",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "desliga",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "Seu",
+              "type": "expression",
+              "value": "laughing"
+            }
+          ],
+          "pose": "point",
+          "item": "remote",
+          "sfx": [
+            {
+              "atWord": "mais",
+              "file": "ding"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "setting": "sala",
+      "props": [],
+      "cast": [
+        "leo",
+        "pai"
+      ],
+      "day": 4,
+      "music": {
+        "track": "travessura",
+        "transition": "crossfade"
+      },
+      "lines": [
+        {
+          "id": "l07",
+          "characterId": "leo",
+          "text": "Pai, a geladeira desligou!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Pai",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "a",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "geladeira",
+              "type": "shake"
+            }
+          ],
+          "pose": "armsUp",
+          "item": "cane",
+          "sfx": [
+            {
+              "atWord": "desligou",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "l08",
+          "characterId": "pai",
+          "text": "Ela tá economizando pra árvore.",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Ela",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "tá",
+              "type": "expression",
+              "value": "evil-smile"
+            }
+          ],
+          "pose": "crossed",
+          "item": "remote",
+          "sfx": [
+            {
+              "atWord": "árvore",
+              "file": "pop"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "setting": "quintal",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "mae",
+        "pai"
+      ],
+      "day": 5,
+      "music": {
+        "track": "brasil",
+        "transition": "crossfade"
+      },
+      "lines": [
+        {
+          "id": "l09",
+          "characterId": "mae",
+          "text": "Gente, olha isso! Excursão pra ver a nossa casa!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Gente",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "olha",
+              "type": "shake"
+            },
+            {
+              "atWord": "isso",
+              "type": "expression",
+              "value": "crying"
+            }
+          ],
+          "pose": "point",
+          "sfx": [
+            {
+              "atWord": "casa",
+              "file": "whoosh"
+            }
+          ]
+        },
+        {
+          "id": "l10",
+          "characterId": "pai",
+          "text": "Foto com a rena é cinco reais!",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Foto",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "com",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "a",
+              "type": "expression",
+              "value": "laughing"
+            }
+          ],
+          "pose": "phone",
+          "item": "phone",
+          "sfx": [
+            {
+              "atWord": "reais",
+              "file": "ding"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "setting": "quintal",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "pai"
+      ],
+      "music": {
+        "track": "brasil",
+        "transition": "crossfade"
+      },
+      "lines": [
+        {
+          "id": "l11",
+          "characterId": "leo",
+          "text": "Pai, o bairro inteiro apagou!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Pai",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "o",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "bairro",
+              "type": "expression",
+              "value": "crying"
+            }
+          ],
+          "pose": "point",
+          "sfx": [
+            {
+              "atWord": "apagou",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "l12",
+          "characterId": "pai",
+          "text": "Menos a gente. Essa casa tá iluminando até a lua inteira, mesmo de noite.",
+          "expression": "crying",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Menos",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "casa",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "noite",
+              "type": "expression",
+              "value": "sleepy"
+            }
+          ],
+          "pose": "point",
+          "sfx": [
+            {
+              "atWord": "gente",
+              "file": "error"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "setting": "sala",
+      "props": [],
+      "cast": [
+        "leo",
+        "pai"
+      ],
+      "music": {
+        "track": "none",
+        "transition": "stop"
+      },
+      "lines": [
+        {
+          "id": "l15",
+          "characterId": "narrador",
+          "focusCharacterId": "pai",
+          "text": "Aí chegou a conta de luz.",
+          "expression": "shocked",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "Aí",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "chegou",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "a",
+              "type": "expression",
+              "value": "shocked"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "luz",
+              "file": "ding"
+            }
+          ]
+        },
+        {
+          "id": "l16",
+          "characterId": "pai",
+          "text": "Dois mil e quatrocentos reais?!",
+          "expression": "angry",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Dois",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "mil",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "e",
+              "type": "expression",
+              "value": "angry"
+            }
+          ],
+          "pose": "point",
+          "sfx": [
+            {
+              "atWord": "reais",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "l17",
+          "characterId": "pai",
+          "text": "Léo! Apaga essa luz!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Léo",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Apaga",
+              "type": "shake"
+            }
+          ],
+          "pose": "point",
+          "item": "remote",
+          "sfx": [
+            {
+              "atWord": "luz",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "l18",
+          "characterId": "leo",
+          "text": "Pai, eu tô no escuro faz três dias!",
+          "expression": "crying",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Pai",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "eu",
+              "type": "expression",
+              "value": "crying"
+            }
+          ],
+          "pose": "point",
+          "item": "remote"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "setting": "quintal",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo"
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      },
+      "lines": [
+        {
+          "id": "l20",
+          "characterId": "leo",
+          "text": "Seu pai também exagera no pisca-pisca?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Seu",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "pai",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "também",
+              "type": "expression",
+              "value": "shocked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
