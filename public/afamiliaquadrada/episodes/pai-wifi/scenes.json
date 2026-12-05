@@ -1,0 +1,826 @@
+{
+  "characters": [
+    {
+      "id": "narrador",
+      "name": "Narrador",
+      "voiceId": "$NARRATOR",
+      "narrator": true
+    },
+    {
+      "id": "leo",
+      "name": "Léo",
+      "voiceId": "36rVQA1AOIPwpA3Hg1tC",
+      "look": {
+        "build": "kid",
+        "height": 0.95,
+        "skinColor": "#F2C38B",
+        "skinSide": "#D9A66E",
+        "hairColor": "#4A2E1A",
+        "hairStyle": "short",
+        "browColor": "#151515",
+        "accessory": "cap",
+        "capColor": "#2F7FE0",
+        "capBrimColor": "#2459A8",
+        "shirtColor": "#2F7FE0",
+        "pantsColor": "#1F2A44",
+        "shoeColor": "#F5F5F5"
+      }
+    },
+    {
+      "id": "mae",
+      "name": "Dona Neide",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "look": {
+        "build": "adult",
+        "height": 1,
+        "skinColor": "#C68642",
+        "skinSide": "#A86E33",
+        "hairColor": "#2B1B12",
+        "hairStyle": "volume",
+        "accessory": "glasses",
+        "glassesColor": "#1A1A1A",
+        "blushColor": "#F08A8A",
+        "shirtColor": "#E85A5A",
+        "pantsColor": "#4B3A6B",
+        "item": "phone",
+        "itemColor": "#7AD7F0"
+      }
+    },
+    {
+      "id": "pai",
+      "name": "Seu Carlos",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "look": {
+        "build": "adult",
+        "height": 1.02,
+        "skinColor": "#E0AC69",
+        "skinSide": "#C4914F",
+        "hairColor": "#5A3A22",
+        "hairStyle": "bald-sides",
+        "accessory": "none",
+        "mustache": true,
+        "belly": true,
+        "sleeveless": true,
+        "shirtColor": "#F5F5F5",
+        "pantsColor": "#6B7A3A",
+        "shorts": true,
+        "shoeColor": "#2459A8",
+        "item": "remote"
+      }
+    },
+    {
+      "id": "ze",
+      "name": "Vô Zé",
+      "voiceId": "RGbeQtiShYRDVCrd9b9w",
+      "look": {
+        "build": "adult",
+        "height": 0.97,
+        "skinColor": "#D9A066",
+        "skinSide": "#BD8650",
+        "hairColor": "#C9C9C9",
+        "hairStyle": "bald-sides",
+        "browColor": "#EDEDED",
+        "accessory": "round-glasses",
+        "glassesColor": "#D4AF37",
+        "shirtColor": "#8B5A2B",
+        "shirtLineColor": "#5C3A1A",
+        "pantsColor": "#C8B48A",
+        "shoeColor": "#4A2E1A",
+        "stoop": true,
+        "missingTooth": true,
+        "item": "cane",
+        "itemColor": "#8B5A2B"
+      }
+    }
+  ],
+  "slug": "pai-wifi",
+  "title": "Meu pai escondeu o Wi-Fi de casa",
+  "hook": "Meu pai escondeu o Wi-Fi",
+  "ctaComment": "LÉO/PAI",
+  "loop": {
+    "firstSceneId": "s0",
+    "lastSceneId": "s7"
+  },
+  "scenes": [
+    {
+      "id": "s0",
+      "setting": "quarto-leo",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "pai"
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      },
+      "lines": [
+        {
+          "id": "l01",
+          "characterId": "leo",
+          "focusCharacterId": "leo",
+          "text": "E se o seu pai escondesse o Wi-Fi da casa?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "pai",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "escondesse",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "Wi-Fi",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "casa",
+              "type": "expression",
+              "value": "shocked"
+            }
+          ],
+          "pose": "point"
+        },
+        {
+          "id": "l02",
+          "characterId": "pai",
+          "focusCharacterId": "pai",
+          "text": "Família que conversa não precisa de internet.",
+          "expression": "sleepy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Família",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "conversa",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "internet",
+              "type": "expression",
+              "value": "evil-smile"
+            }
+          ],
+          "pose": "crossed",
+          "item": "remote",
+          "sfx": [
+            {
+              "atWord": "internet",
+              "file": "error"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "setting": "cozinha",
+      "props": [],
+      "cast": [
+        "mae",
+        "pai"
+      ],
+      "day": 1,
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      },
+      "lines": [
+        {
+          "id": "l03",
+          "characterId": "mae",
+          "focusCharacterId": "mae",
+          "text": "Carlos, minha live caiu!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Carlos",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "live",
+              "type": "shake"
+            },
+            {
+              "atWord": "caiu",
+              "type": "expression",
+              "value": "crying"
+            }
+          ],
+          "pose": "phone",
+          "item": "phone",
+          "sfx": [
+            {
+              "atWord": "caiu",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "l04",
+          "characterId": "pai",
+          "focusCharacterId": "pai",
+          "text": "Em casa a gente conversa, Neide.",
+          "expression": "sleepy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "casa",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "conversa",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "Neide",
+              "type": "expression",
+              "value": "evil-smile"
+            }
+          ],
+          "pose": "crossed",
+          "item": "remote",
+          "sfx": [
+            {
+              "atWord": "conversa",
+              "file": "ding"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "setting": "quarto-leo",
+      "props": [],
+      "cast": [
+        "leo",
+        "pai"
+      ],
+      "day": 2,
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      },
+      "lines": [
+        {
+          "id": "l05",
+          "characterId": "leo",
+          "focusCharacterId": "leo",
+          "text": "Pai, a senha mudou de novo!",
+          "expression": "angry",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Pai",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "senha",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "novo",
+              "type": "expression",
+              "value": "crying"
+            }
+          ],
+          "pose": "point",
+          "sfx": [
+            {
+              "atWord": "novo",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "l06",
+          "characterId": "pai",
+          "focusCharacterId": "pai",
+          "text": "Agora a senha é: lava a louça.",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "senha",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "lava",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "louça",
+              "type": "expression",
+              "value": "laughing"
+            }
+          ],
+          "pose": "point",
+          "item": "remote",
+          "sfx": [
+            {
+              "atWord": "louça",
+              "file": "ding"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "setting": "sala",
+      "props": [],
+      "cast": [
+        "ze",
+        "pai"
+      ],
+      "day": 3,
+      "music": {
+        "track": "travessura",
+        "transition": "crossfade"
+      },
+      "lines": [
+        {
+          "id": "l07",
+          "characterId": "ze",
+          "focusCharacterId": "ze",
+          "text": "Ô, menino! Meu bom dia com flor não foi!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "menino",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "bom",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "foi",
+              "type": "shake"
+            }
+          ],
+          "pose": "armsUp",
+          "item": "cane",
+          "sfx": [
+            {
+              "atWord": "foi",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "l08",
+          "characterId": "pai",
+          "focusCharacterId": "pai",
+          "text": "Manda por carta, Seu Zé.",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "carta",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Zé",
+              "type": "expression",
+              "value": "evil-smile"
+            }
+          ],
+          "pose": "crossed",
+          "item": "remote",
+          "sfx": [
+            {
+              "atWord": "carta",
+              "file": "pop"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "setting": "cozinha",
+      "props": [],
+      "cast": [
+        "leo",
+        "mae",
+        "pai"
+      ],
+      "day": 4,
+      "music": {
+        "track": "escalada",
+        "transition": "crossfade"
+      },
+      "lines": [
+        {
+          "id": "l09",
+          "characterId": "leo",
+          "focusCharacterId": "leo",
+          "text": "Mãe, cadê o roteador?",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Mãe",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "cadê",
+              "type": "shake"
+            },
+            {
+              "atWord": "roteador",
+              "type": "expression",
+              "value": "crying"
+            }
+          ],
+          "pose": "point",
+          "sfx": [
+            {
+              "atWord": "roteador",
+              "file": "whoosh"
+            }
+          ]
+        },
+        {
+          "id": "l10",
+          "characterId": "mae",
+          "focusCharacterId": "mae",
+          "text": "Seu pai dorme abraçado com ele!",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "pai",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "dorme",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "ele",
+              "type": "expression",
+              "value": "laughing"
+            }
+          ],
+          "pose": "phone",
+          "item": "phone",
+          "sfx": [
+            {
+              "atWord": "ele",
+              "file": "ding"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "setting": "sala",
+      "props": [],
+      "cast": [
+        "leo",
+        "pai"
+      ],
+      "day": 5,
+      "music": {
+        "track": "escalada",
+        "transition": "crossfade"
+      },
+      "lines": [
+        {
+          "id": "l11",
+          "characterId": "leo",
+          "focusCharacterId": "leo",
+          "text": "Pai, você bloqueou até a geladeira!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Pai",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "bloqueou",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "geladeira",
+              "type": "expression",
+              "value": "crying"
+            }
+          ],
+          "pose": "point",
+          "sfx": [
+            {
+              "atWord": "geladeira",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "l12",
+          "characterId": "leo",
+          "focusCharacterId": "leo",
+          "text": "Pai, até a televisão pediu senha!",
+          "expression": "crying",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Pai",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "televisão",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "senha",
+              "type": "expression",
+              "value": "crying"
+            }
+          ],
+          "pose": "point",
+          "sfx": [
+            {
+              "atWord": "senha",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "l13",
+          "characterId": "pai",
+          "focusCharacterId": "pai",
+          "text": "Economia de dados, filho.",
+          "expression": "sleepy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Economia",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "dados",
+              "type": "expression",
+              "value": "evil-smile"
+            }
+          ],
+          "pose": "crossed",
+          "item": "remote",
+          "sfx": [
+            {
+              "atWord": "dados",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "l14",
+          "characterId": "pai",
+          "focusCharacterId": "pai",
+          "text": "Sem senha, sem novela, filho.",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Sem",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "sem",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "filho",
+              "type": "expression",
+              "value": "evil-smile"
+            }
+          ],
+          "pose": "crossed",
+          "item": "remote",
+          "sfx": [
+            {
+              "atWord": "novela",
+              "file": "ding"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "setting": "sala",
+      "props": [],
+      "cast": [
+        "leo",
+        "pai"
+      ],
+      "music": {
+        "track": "none",
+        "transition": "stop"
+      },
+      "lines": [
+        {
+          "id": "l15",
+          "characterId": "narrador",
+          "focusCharacterId": "pai",
+          "text": "Aí começou o jogo do time do meu pai.",
+          "expression": "shocked",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "começou",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "jogo",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "pai",
+              "type": "expression",
+              "value": "shocked"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "Aí",
+              "file": "ding"
+            }
+          ]
+        },
+        {
+          "id": "l16",
+          "characterId": "leo",
+          "focusCharacterId": "leo",
+          "text": "Mas eu só queria assistir ao jogo!",
+          "expression": "angry",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Mas",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "queria",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "jogo",
+              "type": "expression",
+              "value": "angry"
+            }
+          ],
+          "pose": "point",
+          "sfx": [
+            {
+              "atWord": "jogo",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "l17",
+          "characterId": "pai",
+          "focusCharacterId": "pai",
+          "text": "Só passa na internet?!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "passa",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "internet",
+              "type": "shake"
+            }
+          ],
+          "pose": "point",
+          "item": "remote",
+          "sfx": [
+            {
+              "atWord": "internet",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "l18",
+          "characterId": "pai",
+          "focusCharacterId": "pai",
+          "text": "Filho... qual é a senha?",
+          "expression": "crying",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Filho",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "senha",
+              "type": "expression",
+              "value": "crying"
+            }
+          ],
+          "pose": "point",
+          "item": "remote"
+        },
+        {
+          "id": "l19",
+          "characterId": "leo",
+          "focusCharacterId": "leo",
+          "text": "Lava a louça, pai.",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Lava",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "louça",
+              "type": "shake"
+            },
+            {
+              "atWord": "pai",
+              "type": "expression",
+              "value": "laughing"
+            }
+          ],
+          "pose": "point",
+          "sfx": [
+            {
+              "atWord": "louça",
+              "file": "coin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "setting": "quarto-leo",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo"
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      },
+      "lines": [
+        {
+          "id": "l20",
+          "characterId": "leo",
+          "focusCharacterId": "leo",
+          "text": "Quem ganhou essa: eu ou o meu pai?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "ganhou",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "eu",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "pai",
+              "type": "expression",
+              "value": "shocked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
