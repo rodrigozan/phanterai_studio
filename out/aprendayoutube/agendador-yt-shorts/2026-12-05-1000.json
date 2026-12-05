@@ -1,0 +1,31 @@
+{
+  "slug": "yt-short-2026-12-05-1000-corrija-sem-apagar",
+  "titulo_final": "Errou no vídeo? Corrija sem apagar",
+  "fontes": [
+    "https://support.google.com/youtube/answer/57407?hl=pt-BR",
+    "https://support.google.com/youtube/answer/57404?hl=pt-BR"
+  ],
+  "horario_agendado": "2026-12-05T13:00:00Z",
+  "id": "xla0c0E4mqY",
+  "link": "https://youtube.com/watch?v=xla0c0E4mqY",
+  "youtube_publishAt": "2026-12-05T13:00:00.000Z",
+  "instagram_status": "agendado",
+  "instagram_post_id": "6b13cfa7a12d6c22aa0e9ab1",
+  "blog_url": "https://phanterai.com/blog/errou-no-video-corrija-sem-apagar-e-avise-sua-audiencia",
+  "blog_status": "scheduled",
+  "description_linked": false,
+  "description_error": "Cannot find module /var/lib/openbot/phantertools/phantertools_api/dist/config.js",
+  "hookscore": [
+    34,
+    34,
+    34
+  ],
+  "title_score": "76/100",
+  "skills_yt_usadas": [
+    "yt-script",
+    "yt-package",
+    "yt-seo",
+    "make-reels-aprendayoutube"
+  ],
+  "status": "agendado"
+}

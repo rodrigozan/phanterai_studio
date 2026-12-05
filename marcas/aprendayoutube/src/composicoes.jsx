@@ -29,6 +29,7 @@ import { ShortCurvaDoPico, CapaCurvaDoPico, CDP_FPS, calculateCurvaDoPicoMetadat
 import { ShortPadraoEnvio, CapaPadraoEnvio, PEN_FPS, calculatePadraoEnvioMetadata } from "./short/ShortPadraoEnvio";
 import { ShortPostarTodoDia, CapaPostarTodoDia, PTD_FPS, calculatePostarTodoDiaMetadata } from "./short/ShortPostarTodoDia";
 import { ShortNotaDoGancho, CapaNotaDoGancho, NDG_FPS, calculateNotaDoGanchoMetadata } from "./short/ShortNotaDoGancho";
+import { ShortCorrijaSemApagar, CapaCorrijaSemApagar, PTD_FPS as CSA_FPS, calculateCorrijaMetadata } from "./short/ShortCorrijaSemApagar";
 
 export const ComposicoesAprendaYouTube = () => (
   <>
@@ -153,5 +154,7 @@ export const ComposicoesAprendaYouTube = () => (
   <Composition id="AYCapaPostarTodoDia" component={CapaPostarTodoDia} width={1080} height={1920} fps={30} durationInFrames={1} />
   <Composition id="AYNotaDoGancho" component={ShortNotaDoGancho} width={1080} height={1920} fps={NDG_FPS} durationInFrames={1800} defaultProps={{ words: [] }} calculateMetadata={calculateNotaDoGanchoMetadata} />
   <Composition id="AYCapaNotaDoGancho" component={CapaNotaDoGancho} width={1080} height={1920} fps={30} durationInFrames={1} />
+  <Composition id="AYCorrijaSemApagar" component={ShortCorrijaSemApagar} width={1080} height={1920} fps={CSA_FPS} durationInFrames={1800} defaultProps={{ words: [] }} calculateMetadata={calculateCorrijaMetadata} />
+  <Composition id="AYCapaCorrijaSemApagar" component={CapaCorrijaSemApagar} width={1080} height={1920} fps={30} durationInFrames={1} />
   </>
 );

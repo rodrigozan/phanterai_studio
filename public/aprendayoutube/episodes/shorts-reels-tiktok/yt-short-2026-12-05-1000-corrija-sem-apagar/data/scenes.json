@@ -1,0 +1,70 @@
+{
+  "slug": "yt-short-2026-12-05-1000-corrija-sem-apagar",
+  "marca": "aprendayoutube",
+  "formato": "short",
+  "duracao_s": 42.0,
+  "tema": {
+    "planejado": "Errou no vídeo? Corrija sem apagar, passo a passo",
+    "final": "Apagou o vídeo por um erro? Corrija sem apagar",
+    "motivo": "Tutorial confirmado nas páginas oficiais do YouTube; a curiosidade é preservar o histórico e avisar a audiência."
+  },
+  "estrutura": {
+    "nome": "erro e correção (dor, demonstração do aviso, restrição, resultado)",
+    "por_que": "O tema é uma única correção prática; abrir com o medo de apagar e fechar com o resultado evita lista e repete o benefício.",
+    "referencias": [
+      "YouTube Help 57407",
+      "YouTube Help 57404"
+    ],
+    "alternativas_descartadas": [
+      "receita enxuta, usada em 02/12",
+      "pergunta e resposta, usada em 04/12"
+    ]
+  },
+  "gancho": {
+    "texto": "Apagou o vídeo por um erro? Calma!",
+    "opcoes": [
+      {
+        "texto": "Apagou o vídeo por um erro? Calma!",
+        "hookscore": 34
+      },
+      {
+        "texto": "Um erro no vídeo não exige apagar nada!",
+        "hookscore": 34
+      },
+      {
+        "texto": "O botão que salva seu vídeo fica escondido.",
+        "hookscore": 34
+      }
+    ],
+    "nota": "Todos WEAK pelo hookscore; escolhido o mais direto e reescrito com promessa."
+  },
+  "titulo_final": "Errou no vídeo? Corrija sem apagar",
+  "capa": "CORRIJA AQUI",
+  "title_score": "76/100 (34 caracteres)",
+  "piadas_memes": [
+    "vergonha editorial (autoironia)"
+  ],
+  "musica": "Coding_at_Night.mp3",
+  "fontes": [
+    "https://support.google.com/youtube/answer/57407?hl=pt-BR",
+    "https://support.google.com/youtube/answer/57404?hl=pt-BR"
+  ],
+  "skills_yt_usadas": [
+    "yt-script",
+    "yt-package",
+    "yt-seo",
+    "make-reels-aprendayoutube"
+  ],
+  "midia_real": {
+    "prints": [
+      "youtube-help-correction",
+      "youtube-description-correction",
+      "view-corrections-card"
+    ],
+    "pexels": [
+      "criador-revisando-video",
+      "digitando-descricao",
+      "aliviado"
+    ]
+  }
+}
