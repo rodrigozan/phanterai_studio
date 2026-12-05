@@ -1,0 +1,785 @@
+{
+  "slug": "leo-sem-celular",
+  "title": "Minha mãe tomou meu celular por 7 dias",
+  "hook": "7 DIAS SEM CELULAR",
+  "ctaComment": "EU",
+  "characters": [
+    {
+      "id": "narrador",
+      "name": "Narrador",
+      "voiceId": "$NARRATOR",
+      "narrator": true
+    },
+    {
+      "id": "leo",
+      "name": "Léo",
+      "voiceId": "36rVQA1AOIPwpA3Hg1tC",
+      "look": {
+        "build": "kid",
+        "height": 0.95,
+        "skinColor": "#F2C38B",
+        "skinSide": "#D9A66E",
+        "hairColor": "#4A2E1A",
+        "hairStyle": "short",
+        "browColor": "#151515",
+        "accessory": "cap",
+        "capColor": "#2F7FE0",
+        "capBrimColor": "#2459A8",
+        "shirtColor": "#2F7FE0",
+        "pantsColor": "#1F2A44",
+        "shoeColor": "#F5F5F5"
+      }
+    },
+    {
+      "id": "mae",
+      "name": "Dona Neide",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "look": {
+        "build": "adult",
+        "height": 1,
+        "skinColor": "#C68642",
+        "skinSide": "#A86E33",
+        "hairColor": "#2B1B12",
+        "hairStyle": "volume",
+        "accessory": "glasses",
+        "glassesColor": "#1A1A1A",
+        "blushColor": "#F08A8A",
+        "shirtColor": "#E85A5A",
+        "pantsColor": "#4B3A6B",
+        "item": "phone",
+        "itemColor": "#7AD7F0"
+      }
+    },
+    {
+      "id": "pai",
+      "name": "Seu Carlos",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "look": {
+        "build": "adult",
+        "height": 1.02,
+        "skinColor": "#E0AC69",
+        "skinSide": "#C4914F",
+        "hairColor": "#5A3A22",
+        "hairStyle": "bald-sides",
+        "accessory": "none",
+        "mustache": true,
+        "belly": true,
+        "sleeveless": true,
+        "shirtColor": "#F5F5F5",
+        "pantsColor": "#6B7A3A",
+        "shorts": true,
+        "shoeColor": "#2459A8",
+        "item": "remote"
+      }
+    },
+    {
+      "id": "ze",
+      "name": "Vô Zé",
+      "voiceId": "RGbeQtiShYRDVCrd9b9w",
+      "look": {
+        "build": "adult",
+        "height": 0.97,
+        "skinColor": "#D9A066",
+        "skinSide": "#BD8650",
+        "hairColor": "#C9C9C9",
+        "hairStyle": "bald-sides",
+        "browColor": "#EDEDED",
+        "accessory": "round-glasses",
+        "glassesColor": "#D4AF37",
+        "shirtColor": "#8B5A2B",
+        "shirtLineColor": "#5C3A1A",
+        "pantsColor": "#C8B48A",
+        "shoeColor": "#4A2E1A",
+        "stoop": true,
+        "missingTooth": true,
+        "item": "cane",
+        "itemColor": "#8B5A2B"
+      }
+    }
+  ],
+  "loop": {
+    "firstSceneId": "s0",
+    "lastSceneId": "s7"
+  },
+  "scenes": [
+    {
+      "id": "s0",
+      "setting": "quarto-leo",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "mae"
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      },
+      "lines": [
+        {
+          "id": "l01",
+          "characterId": "leo",
+          "focusCharacterId": "leo",
+          "text": "E se sua mãe tomasse seu celular por 7 dias?",
+          "expression": "crying",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "mãe",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "tomasse",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "celular",
+              "type": "shake"
+            },
+            {
+              "atWord": "dias",
+              "type": "expression",
+              "value": "crying"
+            }
+          ],
+          "pose": "point",
+          "sfx": [
+            {
+              "atWord": "celular",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "l02",
+          "characterId": "mae",
+          "focusCharacterId": "mae",
+          "text": "Em casa a gente conversa, Léo.",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "casa",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "conversa",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "Léo",
+              "type": "expression",
+              "value": "evil-smile"
+            }
+          ],
+          "pose": "phone",
+          "item": "phone",
+          "sfx": [
+            {
+              "atWord": "conversa",
+              "file": "ding"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "day": 1,
+      "setting": "quarto-leo",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "leo",
+        "mae"
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      },
+      "lines": [
+        {
+          "id": "l03",
+          "characterId": "leo",
+          "focusCharacterId": "leo",
+          "text": "Já conversei com a planta. Ela me ouviu.",
+          "expression": "sleepy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "conversei",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "planta",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "ouviu",
+              "type": "expression",
+              "value": "shocked"
+            }
+          ],
+          "pose": "point",
+          "sfx": [
+            {
+              "atWord": "ouviu",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "l04",
+          "characterId": "mae",
+          "focusCharacterId": "mae",
+          "text": "Tá vendo? Já tá socializando!",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "vendo",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "socializando",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "socializando",
+              "type": "expression",
+              "value": "laughing"
+            }
+          ],
+          "pose": "phone",
+          "item": "phone",
+          "sfx": [
+            {
+              "atWord": "socializando",
+              "file": "ding"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "day": 2,
+      "setting": "sala",
+      "props": [],
+      "cast": [
+        "ze",
+        "leo"
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      },
+      "lines": [
+        {
+          "id": "l05",
+          "characterId": "ze",
+          "focusCharacterId": "ze",
+          "text": "Ô, menino! O golpista quer falar com você!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "menino",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "golpista",
+              "type": "shake"
+            },
+            {
+              "atWord": "você",
+              "type": "expression",
+              "value": "shocked"
+            }
+          ],
+          "pose": "armsUp",
+          "item": "cane",
+          "sfx": [
+            {
+              "atWord": "golpista",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "l06",
+          "characterId": "leo",
+          "focusCharacterId": "leo",
+          "text": "Vô, eu tô de castigo!",
+          "expression": "crying",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Vô",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "castigo",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "castigo",
+              "type": "expression",
+              "value": "crying"
+            }
+          ],
+          "pose": "point",
+          "sfx": [
+            {
+              "atWord": "castigo",
+              "file": "ding"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "day": 3,
+      "setting": "cozinha",
+      "props": [],
+      "cast": [
+        "mae",
+        "leo"
+      ],
+      "music": {
+        "track": "travessura",
+        "transition": "crossfade"
+      },
+      "lines": [
+        {
+          "id": "l07",
+          "characterId": "mae",
+          "focusCharacterId": "mae",
+          "text": "Filho, como é que entra na live?",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Filho",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "entra",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "live",
+              "type": "expression",
+              "value": "shocked"
+            }
+          ],
+          "pose": "phone",
+          "item": "phone",
+          "sfx": [
+            {
+              "atWord": "live",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "l08",
+          "characterId": "leo",
+          "focusCharacterId": "leo",
+          "text": "Ué, mãe. Em casa a gente conversa.",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Ué",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "casa",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "conversa",
+              "type": "expression",
+              "value": "laughing"
+            }
+          ],
+          "pose": "point",
+          "sfx": [
+            {
+              "atWord": "conversa",
+              "file": "ding"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "day": 4,
+      "setting": "sala",
+      "props": [],
+      "cast": [
+        "pai",
+        "leo"
+      ],
+      "music": {
+        "track": "escalada",
+        "transition": "crossfade"
+      },
+      "lines": [
+        {
+          "id": "l09",
+          "characterId": "pai",
+          "focusCharacterId": "pai",
+          "text": "Filho, esqueci a senha do Wi-Fi!",
+          "expression": "crying",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Filho",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "esqueci",
+              "type": "shake"
+            },
+            {
+              "atWord": "senha",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "Wi-Fi",
+              "type": "expression",
+              "value": "crying"
+            }
+          ],
+          "pose": "point",
+          "item": "remote",
+          "sfx": [
+            {
+              "atWord": "Wi-Fi",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "l10",
+          "characterId": "leo",
+          "focusCharacterId": "leo",
+          "text": "É lava a louça, pai.",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "lava",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "louça",
+              "type": "shake"
+            },
+            {
+              "atWord": "pai",
+              "type": "expression",
+              "value": "laughing"
+            }
+          ],
+          "pose": "point",
+          "sfx": [
+            {
+              "atWord": "louça",
+              "file": "coin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "day": 5,
+      "setting": "quarto-leo",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "mae"
+      ],
+      "music": {
+        "track": "escalada",
+        "transition": "crossfade"
+      },
+      "lines": [
+        {
+          "id": "l11",
+          "characterId": "leo",
+          "focusCharacterId": "leo",
+          "text": "Tem fila na porta do meu quarto!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "fila",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "porta",
+              "type": "shake"
+            },
+            {
+              "atWord": "quarto",
+              "type": "expression",
+              "value": "shocked"
+            }
+          ],
+          "pose": "point",
+          "sfx": [
+            {
+              "atWord": "fila",
+              "file": "riser"
+            }
+          ]
+        },
+        {
+          "id": "l12",
+          "characterId": "mae",
+          "focusCharacterId": "mae",
+          "text": "Gente, olha isso! Senha quarenta e sete!",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Gente",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "olha",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "quarenta",
+              "type": "shake"
+            },
+            {
+              "atWord": "sete",
+              "type": "expression",
+              "value": "laughing"
+            }
+          ],
+          "pose": "phone",
+          "item": "phone",
+          "sfx": [
+            {
+              "atWord": "sete",
+              "file": "ding"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "setting": "quarto-leo",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "mae",
+        "pai"
+      ],
+      "music": {
+        "track": "none",
+        "transition": "stop"
+      },
+      "lines": [
+        {
+          "id": "l13",
+          "characterId": "narrador",
+          "focusCharacterId": "mae",
+          "text": "Aí minha mãe devolveu o celular.",
+          "expression": "suspicious",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "mãe",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "devolveu",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "celular",
+              "type": "expression",
+              "value": "shocked"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "Aí",
+              "file": "ding"
+            }
+          ]
+        },
+        {
+          "id": "l14",
+          "characterId": "mae",
+          "focusCharacterId": "mae",
+          "text": "Toma, filho. O castigo acabou.",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Toma",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "castigo",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "acabou",
+              "type": "expression",
+              "value": "happy"
+            }
+          ],
+          "pose": "phone",
+          "item": "phone",
+          "sfx": [
+            {
+              "atWord": "acabou",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "l15",
+          "characterId": "leo",
+          "focusCharacterId": "leo",
+          "text": "Agora o castigo é de vocês. Suporte técnico: duzentos reais.",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Agora",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "castigo",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "Suporte",
+              "type": "shake"
+            },
+            {
+              "atWord": "reais",
+              "type": "expression",
+              "value": "laughing"
+            }
+          ],
+          "pose": "point",
+          "sfx": [
+            {
+              "atWord": "tecnico",
+              "file": "ding"
+            },
+            {
+              "atWord": "reais",
+              "file": "coin"
+            }
+          ]
+        },
+        {
+          "id": "l16",
+          "characterId": "pai",
+          "focusCharacterId": "pai",
+          "text": "Isso aí é coisa da sua mãe!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Isso",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "coisa",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "mãe",
+              "type": "expression",
+              "value": "shocked"
+            }
+          ],
+          "pose": "point",
+          "item": "remote",
+          "sfx": [
+            {
+              "atWord": "mãe",
+              "file": "error"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "setting": "quarto-leo",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo"
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      },
+      "lines": [
+        {
+          "id": "l17",
+          "characterId": "leo",
+          "focusCharacterId": "leo",
+          "text": "Na sua casa, quem é o técnico da família?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "casa",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "técnico",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "família",
+              "type": "expression",
+              "value": "shocked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
