@@ -1,0 +1,635 @@
+{
+  "slug": "mae-grupo-escola",
+  "title": "Minha mãe mandou 47 mensagens no grupo da escola",
+  "hook": "Minha mãe no grupo da escola",
+  "ctaComment": "FALA/VÊ",
+  "loop": {
+    "firstSceneId": "s0",
+    "lastSceneId": "s7"
+  },
+  "characters": [
+    {
+      "id": "narrador",
+      "name": "Narrador",
+      "voiceId": "$NARRATOR",
+      "narrator": true
+    },
+    {
+      "id": "leo",
+      "name": "Léo",
+      "voiceId": "36rVQA1AOIPwpA3Hg1tC",
+      "look": {
+        "build": "kid",
+        "height": 0.95,
+        "skinColor": "#F2C38B",
+        "skinSide": "#D9A66E",
+        "hairColor": "#4A2E1A",
+        "hairStyle": "short",
+        "browColor": "#151515",
+        "accessory": "cap",
+        "capColor": "#2F7FE0",
+        "capBrimColor": "#2459A8",
+        "shirtColor": "#2F7FE0",
+        "pantsColor": "#1F2A44",
+        "shoeColor": "#F5F5F5"
+      }
+    },
+    {
+      "id": "mae",
+      "name": "Dona Neide",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "look": {
+        "build": "adult",
+        "height": 1,
+        "skinColor": "#C68642",
+        "skinSide": "#A86E33",
+        "hairColor": "#2B1B12",
+        "hairStyle": "volume",
+        "accessory": "glasses",
+        "glassesColor": "#1A1A1A",
+        "blushColor": "#F08A8A",
+        "shirtColor": "#E85A5A",
+        "pantsColor": "#4B3A6B",
+        "item": "phone",
+        "itemColor": "#7AD7F0"
+      }
+    },
+    {
+      "id": "pai",
+      "name": "Seu Carlos",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "look": {
+        "build": "adult",
+        "height": 1.02,
+        "skinColor": "#E0AC69",
+        "skinSide": "#C4914F",
+        "hairColor": "#5A3A22",
+        "hairStyle": "bald-sides",
+        "accessory": "none",
+        "mustache": true,
+        "belly": true,
+        "sleeveless": true,
+        "shirtColor": "#F5F5F5",
+        "pantsColor": "#6B7A3A",
+        "shorts": true,
+        "shoeColor": "#2459A8",
+        "item": "remote"
+      }
+    },
+    {
+      "id": "ze",
+      "name": "Vô Zé",
+      "voiceId": "RGbeQtiShYRDVCrd9b9w",
+      "look": {
+        "build": "adult",
+        "height": 0.97,
+        "skinColor": "#D9A066",
+        "skinSide": "#BD8650",
+        "hairColor": "#C9C9C9",
+        "hairStyle": "bald-sides",
+        "browColor": "#EDEDED",
+        "accessory": "round-glasses",
+        "glassesColor": "#D4AF37",
+        "shirtColor": "#8B5A2B",
+        "shirtLineColor": "#5C3A1A",
+        "pantsColor": "#C8B48A",
+        "shoeColor": "#4A2E1A",
+        "stoop": true,
+        "missingTooth": true,
+        "item": "cane",
+        "itemColor": "#8B5A2B"
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "setting": "cozinha",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "leo",
+        "mae"
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      },
+      "lines": [
+        {
+          "id": "s0-1",
+          "characterId": "leo",
+          "focusCharacterId": "leo",
+          "text": "Mãe, para de mandar áudio no grupo da escola!",
+          "expression": "angry",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Mãe",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "para",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "mandar",
+              "type": "expression",
+              "value": "angry"
+            }
+          ]
+        },
+        {
+          "id": "s0-2",
+          "characterId": "mae",
+          "focusCharacterId": "mae",
+          "text": "Só mais um recadinho rápido, filho.",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "mais",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "recadinho",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "rápido",
+              "type": "expression",
+              "value": "evil-smile"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "setting": "sala",
+      "props": [],
+      "cast": [
+        "leo",
+        "mae"
+      ],
+      "day": 1,
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      },
+      "lines": [
+        {
+          "id": "s1-1",
+          "characterId": "leo",
+          "focusCharacterId": "leo",
+          "text": "Mãe, são quarenta e sete mensagens seguidas no grupo!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Mãe",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "são",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "quarenta",
+              "type": "expression",
+              "value": "shocked"
+            }
+          ]
+        },
+        {
+          "id": "s1-2",
+          "characterId": "mae",
+          "focusCharacterId": "mae",
+          "text": "E todas importantes, de verdade! Bom dia, mamães!",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "todas",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "importantes",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "verdade",
+              "type": "expression",
+              "value": "happy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "setting": "cozinha",
+      "props": [],
+      "cast": [
+        "mae",
+        "pai"
+      ],
+      "day": 2,
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      },
+      "lines": [
+        {
+          "id": "s2-1",
+          "characterId": "mae",
+          "focusCharacterId": "mae",
+          "text": "Enquete: festa de fim de ano rosa ou dourada no grupo?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Enquete",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "festa",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "fim",
+              "type": "expression",
+              "value": "suspicious"
+            }
+          ]
+        },
+        {
+          "id": "s2-2",
+          "characterId": "pai",
+          "focusCharacterId": "pai",
+          "text": "Isso aí é coisa da sua mãe.",
+          "expression": "sleepy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Isso",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "coisa",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "sua",
+              "type": "expression",
+              "value": "sleepy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "setting": "sala",
+      "props": [],
+      "cast": [
+        "mae",
+        "leo"
+      ],
+      "day": 3,
+      "music": {
+        "track": "travessura",
+        "transition": "crossfade"
+      },
+      "lines": [
+        {
+          "id": "s3-1",
+          "characterId": "mae",
+          "focusCharacterId": "mae",
+          "text": "Agora o grupo inteiro se chama Mães da Neide.",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Agora",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "grupo",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "inteiro",
+              "type": "expression",
+              "value": "evil-smile"
+            }
+          ]
+        },
+        {
+          "id": "s3-2",
+          "characterId": "leo",
+          "focusCharacterId": "leo",
+          "text": "A professora saiu do grupo!",
+          "expression": "crying",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "professora",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "saiu",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "grupo",
+              "type": "expression",
+              "value": "crying"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "ze",
+        "mae"
+      ],
+      "day": 4,
+      "music": {
+        "track": "brasil",
+        "transition": "crossfade"
+      },
+      "lines": [
+        {
+          "id": "s4-1",
+          "characterId": "ze",
+          "focusCharacterId": "ze",
+          "text": "Ô, menino! Tem trinta mães na nossa sala aqui!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "menino",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Tem",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "trinta",
+              "type": "expression",
+              "value": "shocked"
+            }
+          ]
+        },
+        {
+          "id": "s4-2",
+          "characterId": "mae",
+          "focusCharacterId": "mae",
+          "text": "Reunião presencial, Seu Zé. Tem comida em casa!",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Reunião",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "presencial",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "Seu",
+              "type": "expression",
+              "value": "happy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "setting": "sala",
+      "props": [],
+      "cast": [
+        "mae",
+        "leo"
+      ],
+      "day": 5,
+      "music": {
+        "track": "brasil",
+        "transition": "crossfade"
+      },
+      "lines": [
+        {
+          "id": "s5-1",
+          "characterId": "mae",
+          "focusCharacterId": "mae",
+          "text": "Convenci a escola mesmo a cancelar a prova!",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Convenci",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "escola",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "mesmo",
+              "type": "expression",
+              "value": "happy"
+            }
+          ]
+        },
+        {
+          "id": "s5-2",
+          "characterId": "leo",
+          "focusCharacterId": "leo",
+          "text": "Cancelar a prova agora?!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Cancelar",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "prova",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "agora",
+              "type": "expression",
+              "value": "shocked"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "setting": "cozinha",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "leo",
+        "mae"
+      ],
+      "music": {
+        "track": "none",
+        "transition": "cut"
+      },
+      "lines": [
+        {
+          "id": "s6-1",
+          "characterId": "narrador",
+          "focusCharacterId": "mae",
+          "text": "Aí veio o pior.",
+          "expression": "suspicious",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "veio",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "pior",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "pior",
+              "type": "expression",
+              "value": "suspicious"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "pior",
+              "file": "riser"
+            }
+          ]
+        },
+        {
+          "id": "s6-2",
+          "characterId": "leo",
+          "focusCharacterId": "leo",
+          "text": "Mãe, eu estudei pela primeira vez na vida!",
+          "expression": "crying",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Mãe",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "estudei",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "pela",
+              "type": "expression",
+              "value": "crying"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "vida",
+              "file": "ding"
+            }
+          ]
+        },
+        {
+          "id": "s6-3",
+          "characterId": "mae",
+          "focusCharacterId": "mae",
+          "text": "Em casa a gente conversa.",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "casa",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "gente",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "conversa",
+              "type": "expression",
+              "value": "evil-smile"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "setting": "cozinha",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "leo",
+        "mae"
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      },
+      "lines": [
+        {
+          "id": "s7-1",
+          "characterId": "leo",
+          "focusCharacterId": "leo",
+          "text": "Sua mãe no grupo: fala demais ou só vê? Fala ou vê?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Sua",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "mãe",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "grupo",
+              "type": "expression",
+              "value": "suspicious"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
