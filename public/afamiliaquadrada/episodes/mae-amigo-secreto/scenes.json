@@ -1,0 +1,745 @@
+{
+  "slug": "mae-amigo-secreto",
+  "title": "Minha mãe organizou o amigo secreto",
+  "hook": "E se sua mãe organizasse o amigo secreto?",
+  "ctaComment": "MAE/TIA",
+  "loop": {
+    "firstSceneId": "s0",
+    "lastSceneId": "s7"
+  },
+  "characters": [
+    {
+      "id": "narrador",
+      "name": "Narrador",
+      "voiceId": "$NARRATOR",
+      "narrator": true
+    },
+    {
+      "id": "leo",
+      "name": "Léo",
+      "voiceId": "36rVQA1AOIPwpA3Hg1tC",
+      "look": {
+        "build": "kid",
+        "height": 0.95,
+        "skinColor": "#F2C38B",
+        "skinSide": "#D9A66E",
+        "hairColor": "#4A2E1A",
+        "hairStyle": "short",
+        "browColor": "#151515",
+        "accessory": "cap",
+        "capColor": "#2F7FE0",
+        "capBrimColor": "#2459A8",
+        "shirtColor": "#2F7FE0",
+        "pantsColor": "#1F2A44",
+        "shoeColor": "#F5F5F5"
+      }
+    },
+    {
+      "id": "mae",
+      "name": "Dona Neide",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "look": {
+        "build": "adult",
+        "height": 1,
+        "skinColor": "#C68642",
+        "skinSide": "#A86E33",
+        "hairColor": "#2B1B12",
+        "hairStyle": "volume",
+        "accessory": "glasses",
+        "glassesColor": "#1A1A1A",
+        "blushColor": "#F08A8A",
+        "shirtColor": "#E85A5A",
+        "pantsColor": "#4B3A6B",
+        "item": "phone",
+        "itemColor": "#7AD7F0"
+      }
+    },
+    {
+      "id": "pai",
+      "name": "Seu Carlos",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "look": {
+        "build": "adult",
+        "height": 1.02,
+        "skinColor": "#E0AC69",
+        "skinSide": "#C4914F",
+        "hairColor": "#5A3A22",
+        "hairStyle": "bald-sides",
+        "accessory": "none",
+        "mustache": true,
+        "belly": true,
+        "sleeveless": true,
+        "shirtColor": "#F5F5F5",
+        "pantsColor": "#6B7A3A",
+        "shorts": true,
+        "shoeColor": "#2459A8",
+        "item": "remote"
+      }
+    },
+    {
+      "id": "ze",
+      "name": "Vô Zé",
+      "voiceId": "RGbeQtiShYRDVCrd9b9w",
+      "look": {
+        "build": "adult",
+        "height": 0.97,
+        "skinColor": "#D9A066",
+        "skinSide": "#BD8650",
+        "hairColor": "#C9C9C9",
+        "hairStyle": "bald-sides",
+        "browColor": "#EDEDED",
+        "accessory": "round-glasses",
+        "glassesColor": "#D4AF37",
+        "shirtColor": "#8B5A2B",
+        "shirtLineColor": "#5C3A1A",
+        "pantsColor": "#C8B48A",
+        "shoeColor": "#4A2E1A",
+        "stoop": true,
+        "missingTooth": true,
+        "item": "cane",
+        "itemColor": "#8B5A2B"
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "mae"
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      },
+      "lines": [
+        {
+          "id": "a01",
+          "characterId": "leo",
+          "text": "E se a sua mãe organizasse o amigo secreto?",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "mãe",
+              "type": "shake"
+            },
+            {
+              "atWord": "organizasse",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "secreto",
+              "type": "expression",
+              "value": "mae:evil-smile"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "secreto",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "a02",
+          "characterId": "mae",
+          "text": "Regra número um: valor mínimo de duzentos reais!",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Regra",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "mínimo",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "duzentos",
+              "type": "shake"
+            }
+          ],
+          "pose": "phone",
+          "item": "phone",
+          "sfx": [
+            {
+              "atWord": "duzentos",
+              "file": "coin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "day": 1,
+      "setting": "sala",
+      "props": [],
+      "cast": [
+        "pai",
+        "mae"
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      },
+      "lines": [
+        {
+          "id": "b01",
+          "characterId": "pai",
+          "text": "Duzentos reais? Eu ia dar uma meia!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Duzentos",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "ia",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "meia",
+              "type": "shake"
+            }
+          ],
+          "item": "remote",
+          "sfx": [
+            {
+              "atWord": "meia",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "b02",
+          "characterId": "mae",
+          "text": "Meia só se for de seda, Carlos.",
+          "expression": "angry",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Meia",
+              "type": "expression",
+              "value": "angry"
+            },
+            {
+              "atWord": "seda",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Carlos",
+              "type": "pan",
+              "value": "pai"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "day": 2,
+      "setting": "cozinha",
+      "props": [],
+      "cast": [
+        "mae",
+        "ze"
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      },
+      "lines": [
+        {
+          "id": "c01",
+          "characterId": "mae",
+          "text": "Regra quinze: nada de presente repetido do ano passado.",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Regra",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "nada",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "repetido",
+              "type": "shake"
+            }
+          ],
+          "item": "paper",
+          "sfx": [
+            {
+              "atWord": "repetido",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "c02",
+          "characterId": "ze",
+          "text": "Ô, menino! Lá se vai o meu panetone.",
+          "expression": "crying",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "menino",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "vai",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "panetone",
+              "type": "expression",
+              "value": "crying"
+            }
+          ],
+          "pose": "phone",
+          "item": "cane",
+          "sfx": [
+            {
+              "atWord": "panetone",
+              "file": "error"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "day": 3,
+      "setting": "sala",
+      "props": [],
+      "cast": [
+        "leo",
+        "mae"
+      ],
+      "music": {
+        "track": "travessura",
+        "transition": "crossfade"
+      },
+      "lines": [
+        {
+          "id": "d01",
+          "characterId": "leo",
+          "text": "Mãe, é o sexto sorteio!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "sexto",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "sorteio",
+              "type": "shake"
+            },
+            {
+              "atWord": "sorteio",
+              "type": "pan",
+              "value": "mae"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "sorteio",
+              "file": "riser"
+            }
+          ]
+        },
+        {
+          "id": "d02",
+          "characterId": "mae",
+          "text": "Ninguém sai daqui enquanto eu não gostar do resultado!",
+          "expression": "angry",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Ninguém",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "enquanto",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "gostar",
+              "type": "shake"
+            },
+            {
+              "atWord": "resultado",
+              "type": "expression",
+              "value": "mae:evil-smile"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "resultado",
+              "file": "error"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "day": 4,
+      "setting": "quintal",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "pai",
+        "mae"
+      ],
+      "music": {
+        "track": "escalada",
+        "transition": "crossfade"
+      },
+      "lines": [
+        {
+          "id": "e01",
+          "characterId": "pai",
+          "text": "Neide, você convidou até o vizinho?",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "convidou",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "vizinho",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "vizinho",
+              "type": "shake"
+            }
+          ]
+        },
+        {
+          "id": "e02",
+          "characterId": "mae",
+          "text": "Gente, olha isso! Quarenta e sete participantes!",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "olha",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Quarenta",
+              "type": "shake"
+            },
+            {
+              "atWord": "sete",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "participantes",
+              "type": "expression",
+              "value": "happy"
+            }
+          ],
+          "pose": "armsUp",
+          "sfx": [
+            {
+              "atWord": "participantes",
+              "file": "ding"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "day": 5,
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "ze",
+        "leo"
+      ],
+      "music": {
+        "track": "escalada",
+        "transition": "crossfade"
+      },
+      "lines": [
+        {
+          "id": "f01",
+          "characterId": "ze",
+          "text": "Ô, menino! O moço do banco também tá no amigo secreto!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "menino",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "banco",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "amigo",
+              "type": "shake"
+            }
+          ],
+          "pose": "phone",
+          "item": "phone",
+          "sfx": [
+            {
+              "atWord": "secreto",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "f02",
+          "characterId": "leo",
+          "text": "Vô, convidaram o golpista?!",
+          "expression": "crying",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "convidaram",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "golpista",
+              "type": "shake"
+            },
+            {
+              "atWord": "golpista",
+              "type": "expression",
+              "value": "crying"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "golpista",
+              "file": "error"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "mae",
+        "pai",
+        "leo"
+      ],
+      "music": {
+        "track": "none",
+        "transition": "stop"
+      },
+      "lines": [
+        {
+          "id": "g01",
+          "characterId": "narrador",
+          "text": "Aí chegou a revelação.",
+          "expression": "suspicious",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "chegou",
+              "type": "pan",
+              "value": "mae"
+            },
+            {
+              "atWord": "revelação",
+              "type": "cut",
+              "value": "close"
+            },
+            {
+              "atWord": "revelação",
+              "type": "punchIn"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "revelação",
+              "file": "riser"
+            }
+          ],
+          "focusCharacterId": "mae"
+        },
+        {
+          "id": "g02",
+          "characterId": "pai",
+          "text": "Eu tirei a Neide.",
+          "expression": "neutral",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "tirei",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Neide",
+              "type": "expression",
+              "value": "shocked"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "Neide",
+              "file": "ding"
+            }
+          ]
+        },
+        {
+          "id": "g03",
+          "characterId": "mae",
+          "text": "Eu também tirei a Neide.",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "também",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "tirei",
+              "type": "shake"
+            },
+            {
+              "atWord": "Neide",
+              "type": "cut",
+              "value": "medium"
+            }
+          ]
+        },
+        {
+          "id": "g04",
+          "characterId": "leo",
+          "text": "Mãe... todo mundo tirou você!",
+          "expression": "crying",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "mundo",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "tirou",
+              "type": "shake"
+            },
+            {
+              "atWord": "você",
+              "type": "expression",
+              "value": "crying"
+            }
+          ]
+        },
+        {
+          "id": "g05",
+          "characterId": "mae",
+          "text": "Quarenta e sete presentes de duzentos. Feliz Natal pra mim!",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Quarenta",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "presentes",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "duzentos",
+              "type": "shake"
+            },
+            {
+              "atWord": "Feliz",
+              "type": "expression",
+              "value": "happy"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "duzentos",
+              "file": "coin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "mae"
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      },
+      "lines": [
+        {
+          "id": "h01",
+          "characterId": "leo",
+          "text": "Na sua família, quem é a Dona Neide do amigo secreto?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "família",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Dona",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "Neide",
+              "type": "shake"
+            },
+            {
+              "atWord": "secreto",
+              "type": "expression",
+              "value": "shocked"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

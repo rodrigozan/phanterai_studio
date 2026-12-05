@@ -1,0 +1,90 @@
+{
+  "slug": "mae-amigo-secreto",
+  "approved": true,
+  "warnings": [
+    "volumeDrops"
+  ],
+  "generatedAt": "2026-12-05T01:04:41.395Z",
+  "video": "/var/lib/openbot/OpenBot/Shared/repos/phanterai_studio/out/afamiliaquadrada/mae-amigo-secreto.mp4",
+  "metrics": {
+    "visualChangesPer10s": {
+      "value": 17.56,
+      "meta": ">= 13",
+      "pass": true,
+      "detail": {
+        "changes": 74,
+        "seconds": 42.15
+      }
+    },
+    "closeShare": {
+      "value": 0.589,
+      "meta": ">= 0.33",
+      "pass": true
+    },
+    "firstFrameFace": {
+      "value": 0.464,
+      "meta": "0.40-0.50 da altura",
+      "pass": true,
+      "detail": {
+        "shot": "close",
+        "focus": "leo"
+      }
+    },
+    "volumeDrops": {
+      "value": 1,
+      "meta": "nenhuma janela 10 dB abaixo da média (fora da travessura e do silêncio da reviravolta)",
+      "pass": false,
+      "detail": {
+        "meanDb": -24.2,
+        "minDb": -34.8,
+        "drops": [
+          {
+            "t": 28,
+            "db": -34.8
+          }
+        ]
+      }
+    },
+    "loop": {
+      "value": 0.0003,
+      "meta": "< 0.02",
+      "pass": true
+    },
+    "duration": {
+      "value": 42.16,
+      "meta": "<= 60s",
+      "pass": true
+    },
+    "music": {
+      "value": 0,
+      "meta": "só as 4 faixas, no máximo 3, silêncio só na reviravolta, final em tema",
+      "pass": true,
+      "detail": {
+        "errors": [],
+        "scenes": [
+          "s0:tema",
+          "s1:tema",
+          "s2:tema",
+          "s3:travessura",
+          "s4:escalada",
+          "s5:escalada",
+          "s6:none",
+          "s7:tema"
+        ],
+        "segments": [
+          "tema 0-949",
+          "travessura 941-1183",
+          "escalada 1175-1792",
+          "escalada 1822-2370",
+          "tema 2362-2529"
+        ]
+      }
+    },
+    "subscribeCtaMidVideo": {
+      "value": 0,
+      "meta": "proibido",
+      "pass": true,
+      "detail": []
+    }
+  }
+}
