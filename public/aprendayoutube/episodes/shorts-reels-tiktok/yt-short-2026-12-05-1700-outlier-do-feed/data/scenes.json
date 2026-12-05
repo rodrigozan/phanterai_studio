@@ -1,0 +1,81 @@
+{
+  "slug": "yt-short-2026-12-05-1700-outlier-do-feed",
+  "marca": "aprendayoutube",
+  "formato": "short",
+  "duracao_s": 44.0,
+  "tema": {
+    "planejado": "Ache o Short pequeno que explodiu no seu nicho",
+    "final": "Ache o Short fora da curva pela mediana do feed público",
+    "motivo": "Feed XML público do Creator Insider confirmou títulos, datas e media:statistics; cálculo reproduzível com 15 entradas."
+  },
+  "estrutura": {
+    "nome": "um número só + demonstração de método (resultado primeiro, cálculo, limite)",
+    "por_que": "O conteúdo tem um único achado quantitativo e precisa ensinar a conta sem virar lista numerada; o clímax é o múltiplo 4,4x e o fechamento separa sinal de causa.",
+    "referencias": [
+      "Creator Insider feed XML público, 15 vídeos",
+      "yt-viral/SKILL.md"
+    ],
+    "alternativas_descartadas": [
+      "lista de passos falada, usada em 02/12",
+      "duelo A vs B, usado em 04/12",
+      "erro e correção, usado em 05/12 10:00"
+    ]
+  },
+  "gancho": {
+    "texto": "Você está ignorando o vídeo fora da curva do seu nicho!",
+    "opcoes": [
+      {
+        "texto": "Um vídeo pequeno passou de 2,5 vezes a mediana!",
+        "hookscore": 39
+      },
+      {
+        "texto": "O feed acabou de entregar um outlier de graça!",
+        "hookscore": 34
+      },
+      {
+        "texto": "Quer achar o vídeo fora da curva do seu nicho?",
+        "hookscore": 36
+      }
+    ],
+    "nota": "Todas WEAK no hookscore; reescrito com tensão, promessa e loop aberto."
+  },
+  "titulo_final": "Ache o Short pequeno que explodiu no seu nicho (grátis)",
+  "capa": "2,5X FORA",
+  "title_score": "80/100 (55 caracteres; mobile truncation e sem número apontados)",
+  "piadas_memes": [
+    "mapa do tesouro, não o tesouro"
+  ],
+  "musica": "Coding_at_Night.mp3",
+  "fontes": [
+    "https://www.youtube.com/feeds/videos.xml?channel_id=UCGg-UqjRgzhYDPJMr-9HXCg",
+    "/var/lib/openbot/.claude/skills/yt-viral/SKILL.md"
+  ],
+  "skills_yt_usadas": [
+    "yt-viral",
+    "yt-script",
+    "yt-package",
+    "yt-seo",
+    "make-reels-aprendayoutube"
+  ],
+  "midia_real": {
+    "prints": [
+      "canal-creator-insider"
+    ],
+    "pexels": [
+      "criador-duvida",
+      "digitando",
+      "comemorando",
+      "gravando"
+    ]
+  },
+  "dados_feed": {
+    "canal": "Creator Insider",
+    "videos": 15,
+    "mediana_views": 11301,
+    "outlier": {
+      "video_id": "KSFzAy8WwlM",
+      "views": 49535,
+      "multiplo": 4.383
+    }
+  }
+}
