@@ -1,9 +1,20 @@
 {
-  "slug": "pai-wifi",
-  "title": "Meu pai escondeu o Wi-Fi de casa",
-  "description": "Senha do Wi-Fi: lava a louça 📶\n\nEpisódio anterior: Meu avô virou Papai Noel do bairro (playlist Família Quadrada). #shorts #humor #familia #wifi #pai",
+  "title_chosen": "Meu pai escondeu o Wi-Fi de casa",
+  "description": "Meu pai escondeu o Wi-Fi de casa 😂\n\nMEU PAI ESCONDEU O WI-FI. Episódio anterior: Meu avô virou Papai Noel do bairro: https://youtube.com/shorts/liCFFdvt45I\n\nFamília Quadrada: a família brasileira mais normal do mundo, só que feita de blocos. História nova toda semana. Playlist: Família Quadrada.\n\n#shorts #humor #familia #wifi #pai",
+  "tags": [
+    "família quadrada",
+    "familia quadrada",
+    "humor brasileiro",
+    "humor família",
+    "animação engraçada",
+    "shorts de humor",
+    "wifi",
+    "pai"
+  ],
+  "channel_lang": "pt-BR",
+  "anterior": {},
   "fixedComment": "LÉO ou PAI? 📶 Qual foi a senha de Wi-Fi mais absurda da sua casa?",
-  "publishAt": "2026-12-08T21:00:00Z",
+  "publishAt": "2026-12-08T21:00:00.000Z",
   "visibility": "private",
   "playlist": "Família Quadrada"
 }
