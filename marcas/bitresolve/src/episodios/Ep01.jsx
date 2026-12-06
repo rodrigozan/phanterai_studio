@@ -21,7 +21,12 @@ const CAMERAS = {
   medioBit: { p: [1.0, 2.3, 4.6], a: [1.2, 1.6, -0.6], fov: 44 },
   closeBit: { p: [1.05, 2.15, 3.4], a: [1.35, 1.95, -0.75], fov: 36 },
   aberto: { p: [0.2, 3.1, 7.9], a: [0.1, 1.4, 0], fov: 52 },
+  mesaCelular: { p: [1.4, 1.5, 4.4], a: [0.5, 1.4, 0.5], fov: 54 },
 };
+
+const CAMERA_QUEM = { davi: "closeDavi", bit: "closeBit", arnaldo: "mesaCelular" };
+const CAUDA_LOOP = 0.3;
+const VIRADA = 30.0;
 
 const MONITOR = { b03: "briefing", b05: "objetivo", b07: "publico", b12: "passos" };
 const COR_FALA = { davi: "#0f5f68", bit: "#8b5cf6", arnaldo: "#dc2626" };
@@ -35,6 +40,31 @@ const fala = (quem, t) => {
   return f && f.quem === quem ? f : null;
 };
 const boca = (quem, t, forca = 1) => (fala(quem, t) ? (0.3 + 0.6 * Math.abs(Math.sin(t * 17))) * forca : 0.1);
+const falaDaBatida = (b, t) => {
+  let idx = 0;
+  b.falas.forEach((f, i) => {
+    if (t >= f.inicio) idx = i;
+  });
+  return { idx, f: b.falas[idx] };
+};
+const cameraEm = (b, t) => {
+  const { idx, f } = falaDaBatida(b, t);
+  const base = idx === 0 ? CAMERAS[b.camera] : CAMERAS[CAMERA_QUEM[f.quem]];
+  const desde = Math.max(0, t - (idx === 0 ? b.inicio : f.inicio));
+  const soco = 1 - 0.1 * Math.max(0, 1 - desde / 0.22);
+  const passo = Math.floor(desde / 1.0) % 2 === 1 ? 0.92 : 1;
+  return { ...base, fov: base.fov * soco * passo, chave: `${b.id}-${idx}` };
+};
+const escalaMonitor = (b, t) => {
+  const { idx, f } = falaDaBatida(b, t);
+  const desde = Math.max(0, t - (idx === 0 ? b.inicio : f.inicio));
+  return (1 + 0.07 * Math.max(0, 1 - desde / 0.22)) * (Math.floor(desde / 1.0) % 2 === 1 ? 1.06 : 1);
+};
+const volumeMusica = (t) => {
+  if (t >= VIRADA - 0.05 && t < VIRADA + 0.4) return 0;
+  const perto = todasFalas.some((f) => t >= f.inicio - 0.08 && t < f.fim + 0.25);
+  return perto ? 0.3 : 0.75;
+};
 const norm = (s) => s.toLowerCase().replace(/[^a-záéíóúâêôãõç ]/g, "").trim();
 
 const Teclado = ({ x }) => (
@@ -72,14 +102,14 @@ const PostItsVoando = ({ p }) =>
 
 const Cena3D = ({ t, b, lt, p }) => {
   const { fps } = useVideoConfig();
-  const cam = CAMERAS[b.camera];
-  const push = 0.35 * p;
+  const cam = cameraEm(b, t);
+  const push = 0.25 * p;
   const id = b.id;
   const ordem = Number(id.slice(1));
 
   let giro = 0;
   if (id === "b01") giro = interpolate(spring({ frame: lt * fps, fps, config: { damping: 9, stiffness: 140 } }), [0, 1], [-1.1, 0]);
-  if (id === "b13") giro = interpolate(t, [timeline.duracao - 0.55, timeline.duracao], [0, -1.1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  if (id === "b13") giro = interpolate(t, [timeline.duracao - CAUDA_LOOP - 0.5, timeline.duracao - CAUDA_LOOP], [0, -1.1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
 
   const balanco = id === "b08" ? Math.sin(lt * 7) * 0.11 * Math.max(0, 1 - Math.max(0, lt - 1.4) * 1.5) : 0;
   const bravo = ordem <= 8;
@@ -162,10 +192,11 @@ const Cena3D = ({ t, b, lt, p }) => {
 
 const TextoTela = ({ b, lt }) => {
   const { fps, height } = useVideoConfig();
-  const pop = spring({ frame: lt * fps, fps, config: { damping: 11, stiffness: 180 } });
+  const atraso = b.id === "b13" ? 1.1 : 0;
+  const pop = b.id === "b01" ? 1 : spring({ frame: (lt - atraso) * fps, fps, config: { damping: 11, stiffness: 180 } });
   const longo = b.tela.length > 22;
   return (
-    <AbsoluteFill style={{ alignItems: "center", paddingTop: height * (MONITOR[b.id] ? 0.07 : 0.13), pointerEvents: "none" }}>
+    <AbsoluteFill style={{ alignItems: "center", paddingTop: height * (MONITOR[b.id] ? 0.1 : 0.13), pointerEvents: "none" }}>
       <div
         style={{
           fontFamily,
@@ -219,8 +250,8 @@ const Trilhas = () => {
   return (
     <>
       <Audio
-        src={staticFile("bitresolve/music/trilha-provisoria.mp3")}
-        volume={(f) => (falaEm(f / fps) ? 0.07 : 0.15)}
+        src={staticFile("bitresolve/music/ep01.mp3")}
+        volume={(f) => volumeMusica(f / fps)}
       />
       {timeline.batidas.map((b) => (
         <Sequence key={b.id} from={Math.round(b.inicio * fps)} durationInFrames={Math.round(1.5 * fps)}>
@@ -239,7 +270,9 @@ const Trilhas = () => {
 export const BitResolveEp01 = () => {
   const frame = useCurrentFrame();
   const { fps, width, height } = useVideoConfig();
-  const t = frame / fps;
+  const tReal = frame / fps;
+  const cauda = tReal >= timeline.duracao - CAUDA_LOOP;
+  const t = cauda ? 0 : tReal;
   const b = achaBatida(t);
   const lt = t - b.inicio;
   const p = Math.min(1, lt / Math.max(0.1, b.fim - b.inicio));
@@ -247,14 +280,16 @@ export const BitResolveEp01 = () => {
   return (
     <AbsoluteFill style={{ backgroundColor: "#0d0f2a", fontFamily }}>
       {modo ? (
-        <Monitor2D modo={modo} t={lt * fps} />
+        <AbsoluteFill style={{ transform: `scale(${escalaMonitor(b, t)})` }}>
+          <Monitor2D modo={modo} t={lt * fps} />
+        </AbsoluteFill>
       ) : (
         <ThreeCanvas width={width} height={height}>
           <Cena3D t={t} b={b} lt={lt} p={p} />
         </ThreeCanvas>
       )}
       <TextoTela b={b} lt={lt} />
-      <Legenda t={t} b={b} />
+      {cauda ? null : <Legenda t={t} b={b} />}
       <Trilhas />
     </AbsoluteFill>
   );

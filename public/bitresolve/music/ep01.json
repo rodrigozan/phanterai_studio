@@ -1,0 +1,109 @@
+{
+  "arquivo": "public/bitresolve/music/ep01.mp3",
+  "fonte": "ElevenLabs Music API (music_v1), conta paga plano Creator",
+  "gerado_em": "Sun, 06 Dec 2026 03:02:03 GMT",
+  "request_id": null,
+  "cabecalhos": {
+    "date": "Sun, 06 Dec 2026 03:02:03 GMT",
+    "song-id": "Y0qK6U1ZPYPq2CEqKXQW"
+  },
+  "pedido": {
+    "model_id": "music_v1",
+    "respect_sections_durations": true,
+    "composition_plan": {
+      "positive_global_styles": [
+        "instrumental",
+        "playful electronic comedy score",
+        "lo-fi tech",
+        "plucky synth",
+        "clean mix for dialogue underscore",
+        "modern cartoon short"
+      ],
+      "negative_global_styles": [
+        "vocals",
+        "singing",
+        "lyrics",
+        "spoken word",
+        "heavy distortion",
+        "dark horror",
+        "long reverb tails"
+      ],
+      "sections": [
+        {
+          "section_name": "Bit signature",
+          "positive_local_styles": [
+            "short catchy 4-note plucked synth motif",
+            "bright bell-like synth",
+            "punchy downbeat",
+            "110 bpm"
+          ],
+          "negative_local_styles": [
+            "slow build"
+          ],
+          "duration_ms": 3000,
+          "lines": []
+        },
+        {
+          "section_name": "Office tension",
+          "positive_local_styles": [
+            "light tense lo-fi tech groove",
+            "110 bpm",
+            "staccato synth bass",
+            "ticking hi-hats",
+            "mischievous comedic plucks",
+            "steady and sparse under dialogue"
+          ],
+          "negative_local_styles": [
+            "big drops",
+            "loud leads"
+          ],
+          "duration_ms": 23000,
+          "lines": []
+        },
+        {
+          "section_name": "Turnaround win",
+          "positive_local_styles": [
+            "energetic upbeat electronic",
+            "125 bpm",
+            "bright synth chords",
+            "claps",
+            "sense of victory"
+          ],
+          "negative_local_styles": [
+            "vocal chops"
+          ],
+          "duration_ms": 8000,
+          "lines": []
+        },
+        {
+          "section_name": "Explainer",
+          "positive_local_styles": [
+            "clean steady pulse",
+            "soft synth arpeggio",
+            "calm confident",
+            "minimal drums"
+          ],
+          "negative_local_styles": [
+            "busy melody"
+          ],
+          "duration_ms": 6300,
+          "lines": []
+        },
+        {
+          "section_name": "Bit signature return",
+          "positive_local_styles": [
+            "same short catchy 4-note plucked synth motif as the intro",
+            "bright bell-like synth",
+            "ends on downbeat ready to loop"
+          ],
+          "negative_local_styles": [
+            "fade out",
+            "long ending"
+          ],
+          "duration_ms": 3200,
+          "lines": []
+        }
+      ]
+    }
+  }
+}
