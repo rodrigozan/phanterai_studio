@@ -22,6 +22,7 @@ const CAMERAS = {
   closeBit: { p: [1.05, 2.15, 3.4], a: [1.35, 1.95, -0.75], fov: 36 },
   aberto: { p: [0.2, 3.1, 7.9], a: [0.1, 1.4, 0], fov: 52 },
   mesaCelular: { p: [1.4, 1.5, 4.4], a: [0.5, 1.4, 0.5], fov: 54 },
+  capa: { p: [0.5, 2.05, 5.3], a: [0.55, 1.5, -0.2], fov: 50 },
 };
 
 const CAMERA_QUEM = { davi: "closeDavi", bit: "closeBit", arnaldo: "mesaCelular" };
@@ -100,7 +101,7 @@ const PostItsVoando = ({ p }) =>
     );
   });
 
-const Cena3D = ({ t, b, lt, p }) => {
+export const Cena3D = ({ t, b, lt, p }) => {
   const { fps } = useVideoConfig();
   const cam = cameraEm(b, t);
   const push = 0.25 * p;
