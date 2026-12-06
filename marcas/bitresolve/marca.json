@@ -1,0 +1,30 @@
+{
+  "id": "bitresolve",
+  "nome": "Bit Resolve",
+  "descricao": "Shorts 3D estilizados (bonecos de massinha) feitos com Remotion + Three.js: o Davi atrapalha, a IA Bit assume, resolve e explica como fez.",
+  "dono": "Phanter AI",
+  "canal_youtube": {
+    "handle": "@bitresolve",
+    "channelId": "UCA4r77YbqkwT9UonmqDS6wg"
+  },
+  "pauta": [
+    "Um único vídeo para YouTube Shorts, TikTok e Reels: 38–45 s, alvo 40–42 s.",
+    "Abrir no auge do atrito (0–2 s); proibido narração de calendário. Nunca dois episódios seguidos com a mesma abertura, cenário de frame 0 ou fórmula de gancho.",
+    "Sem CTA de comentar uma palavra e sem pedir inscrição. Fecho dentro da história (pergunta do personagem ou emenda no frame 0). Prompt e passos no comentário fixado.",
+    "Bit é personagem original: sem logo ou visual de Anthropic/OpenAI. Claude só citado falado no epílogo.",
+    "Nada de conselho médico, jurídico ou de investimento."
+  ],
+  "pastas": {
+    "publico": "public/bitresolve",
+    "saida": "out/bitresolve",
+    "roteiros": "/var/lib/openbot/OpenBot/Shared/bit-resolve/roteiros"
+  },
+  "render": "yarn remotion render src/three/index.jsx <Composicao> out/bitresolve/<nome>-bruto.mp4 --gl=swangle --concurrency=1",
+  "pos_render": "ffmpeg -i out/bitresolve/<nome>-bruto.mp4 -c:v copy -af loudnorm=I=-15:TP=-1.5:LRA=7 -c:a aac -b:a 192k -ar 48000 out/bitresolve/<nome>.mp4 (alvo -15 LUFS; o mix sai em ~-20)",
+  "vozes": {
+    "davi": "7lu3ze7orhWaNeSPowWx (Lucas)",
+    "bit": "tS45q0QcrDHqHoaWdCDR (Lax)",
+    "arnaldo": "Qrdut83w0Cr152Yb4Xn3 (Paulo)"
+  },
+  "vozes_comando": "node marcas/bitresolve/pipeline/vozes.mjs <slug> (gera public/bitresolve/episodes/<slug>/voz e timeline.json)"
+}

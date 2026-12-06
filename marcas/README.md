@@ -11,6 +11,7 @@ O studio atende mais de uma marca. Cada marca tem a própria pasta e nada de uma
 | Rod Zandonadi | `marcas/rodzandonadi` | YouTube e Instagram @rodzandonadi |
 | Família Quadrada | `marcas/afamiliaquadrada` | YouTube Shorts e Instagram Reels @afamiliaquadrada  |
 | Palitempo | `marcas/palitempo` | YouTube @palitempo |
+| Bit Resolve | `marcas/bitresolve` | YouTube @bitresolve (3D: Remotion + Three.js, entrada `src/three/index.jsx`, render `--gl=swangle --concurrency=1`) |
 
 ## Onde fica cada coisa
 

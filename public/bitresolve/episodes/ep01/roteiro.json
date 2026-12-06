@@ -1,0 +1,24 @@
+{
+  "slug": "ep01",
+  "titulo": "A IA transformou meu briefing em 3 slides",
+  "vozes": {
+    "davi": "7lu3ze7orhWaNeSPowWx",
+    "bit": "tS45q0QcrDHqHoaWdCDR",
+    "arnaldo": "Qrdut83w0Cr152Yb4Xn3"
+  },
+  "batidas": [
+    { "id": "b01", "inicio": 0, "camera": "closeFrontal", "tela": "A CONTA É MINHA!", "som": "riser", "falas": [["davi", "A conta é MINHA!"]] },
+    { "id": "b02", "inicio": 2, "camera": "medioDois", "tela": "6 TÍTULOS DEPOIS", "som": "pop", "falas": [["davi", "Eu só vou mudar o título!"], ["bit", "Você mudou o título seis vezes."]] },
+    { "id": "b03", "inicio": 5, "camera": "monitor", "tela": "OBJETIVO ≠ ENFEITE", "som": "whoosh", "falas": [["davi", "É que o cliente gosta de detalhe."], ["bit", "O cliente gosta de entender."]] },
+    { "id": "b04", "inicio": 8, "camera": "medioBit", "tela": "3 MINUTOS", "som": "whoosh", "falas": [["davi", "Me dá o teclado!"], ["bit", "Me dá três minutos."]] },
+    { "id": "b05", "inicio": 11, "camera": "monitor", "tela": "1. OBJETIVO", "som": "pop", "falas": [["davi", "Coloca tudo!"], ["bit", "Só o que decide."]] },
+    { "id": "b06", "inicio": 14, "camera": "aberto", "tela": "CORTA O RUÍDO", "som": "whoosh", "falas": [["davi", "Isso era importante!"], ["bit", "Então cabe no apêndice."]] },
+    { "id": "b07", "inicio": 17, "camera": "monitor", "tela": "2. PÚBLICO + PROMESSA", "som": "ding", "falas": [["davi", "Ficou curto demais."], ["bit", "Ficou impossível de ignorar."]] },
+    { "id": "b08", "inicio": 20, "camera": "closeDavi", "tela": "3. PRÓXIMO PASSO", "som": "pop", "falas": [["davi", "E se perguntarem?"], ["bit", "Você responde com o próximo passo."]] },
+    { "id": "b09", "inicio": 23, "camera": "medioDois", "tela": "BRIEFING → 3 SLIDES", "som": "riser", "falas": [["davi", "Tá... isso parece apresentação."], ["bit", "Agora parece decisão."]] },
+    { "id": "b10", "inicio": 26, "camera": "medioDois", "tela": "APROVADO", "som": "coin", "falas": [["arnaldo", "É isso. Apresenta em cinco minutos."], ["davi", "Cinco?!"]] },
+    { "id": "b11", "inicio": 30, "camera": "closeBit", "tela": "TRÊS PEDIDOS", "som": "pop", "falas": [["bit", "Três pedidos claros. Um resultado."]] },
+    { "id": "b12", "inicio": 34, "camera": "monitor", "tela": "1 OBJETIVO · 2 PÚBLICO · 3 PRÓXIMO PASSO", "som": "ding", "falas": [["bit", "No Claude: objetivo, público, próximo passo. Só isso."]] },
+    { "id": "b13", "inicio": 38, "camera": "closeFrontal", "tela": "VOCÊ SOLTAVA?", "som": "riser", "falas": [["davi", "Eu podia ter feito isso sozinho... você soltaria a cadeira?"]] }
+  ]
+}

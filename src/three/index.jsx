@@ -2,9 +2,29 @@
 // Render: yarn remotion render src/three/index.jsx Teste3D out/three/teste3d.mp4 --gl=swangle --concurrency=1
 import { Composition, registerRoot } from "remotion";
 import { Teste3D } from "./Teste3D";
+import { BitResolveLookTeste } from "../../marcas/bitresolve/src/episodios/LookTeste";
+import { BitResolveEp01, EP01_FPS, EP01_FRAMES } from "../../marcas/bitresolve/src/episodios/Ep01";
 
 const Root3D = () => (
-  <Composition id="Teste3D" component={Teste3D} width={1080} height={1920} fps={30} durationInFrames={150} />
+  <>
+    <Composition id="Teste3D" component={Teste3D} width={1080} height={1920} fps={30} durationInFrames={150} />
+    <Composition
+      id="BitResolveLookTeste"
+      component={BitResolveLookTeste}
+      width={1080}
+      height={1920}
+      fps={30}
+      durationInFrames={90}
+    />
+    <Composition
+      id="BitResolveEp01"
+      component={BitResolveEp01}
+      width={1080}
+      height={1920}
+      fps={EP01_FPS}
+      durationInFrames={EP01_FRAMES}
+    />
+  </>
 );
 
 registerRoot(Root3D);
