@@ -1,0 +1,20 @@
+{
+  "id": "raiox3d",
+  "nome": "Raio-X 3D (nome provisório)",
+  "descricao": "Shorts 3D do nicho \"como funciona\": uma pergunta sobre algo que todo mundo usa, respondida com um corte em raio-X da coisa por dentro. Davi (boneco de massinha) vive a situação; um narrador explica.",
+  "dono": "Phanter AI",
+  "canal_youtube": null,
+  "pauta": [
+    "Um vídeo para Shorts, TikTok e Reels: 35-45 s.",
+    "Título em pergunta sobre algo do dia a dia (\"E se...?\", \"Como funciona...?\", \"Por que...?\").",
+    "0-2 s: a coisa dá errado na tela (ação), nunca apresentação.",
+    "Explicação em 3 a 4 partes numeradas, cada uma com a peça destacada no corte 3D.",
+    "Fecho com piada do Davi; sem CTA de comentar palavra.",
+    "Fato técnico só com fonte; nada que ensine algo perigoso."
+  ],
+  "pastas": { "publico": "public/raiox3d", "saida": "out/raiox3d", "roteiros": "/var/lib/openbot/OpenBot/Shared/raiox3d" },
+  "render": "yarn remotion render src/three/index.jsx <Composicao> out/raiox3d/<nome>-bruto.mp4 --gl=swangle --concurrency=1",
+  "pos_render": "loudnorm em 2 passadas para -15 LUFS, vídeo copiado",
+  "vozes": { "narrador": "xHUwLsLfyqiYOIVTzLRW (Marcos - Didatic, biblioteca ElevenLabs)", "davi": "7lu3ze7orhWaNeSPowWx (Lucas)" },
+  "vozes_comando": "node marcas/raiox3d/pipeline/vozes.mjs <slug>"
+}

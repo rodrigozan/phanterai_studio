@@ -1,0 +1,126 @@
+{
+  "slug": "ep01",
+  "titulo": "E se o cabo do elevador arrebentar?",
+  "vozes": {
+    "narrador": "xHUwLsLfyqiYOIVTzLRW",
+    "davi": "7lu3ze7orhWaNeSPowWx"
+  },
+  "batidas": [
+    {
+      "id": "b01",
+      "inicio": 0,
+      "tela": "E SE O CABO ARREBENTAR?",
+      "som": "whoosh",
+      "falas": [
+        [
+          "davi",
+          "O cabo arrebentou!"
+        ]
+      ]
+    },
+    {
+      "id": "b02",
+      "inicio": 1.6,
+      "tela": "ELE NÃO CAI. POR QUÊ?",
+      "som": "riser",
+      "falas": [
+        [
+          "narrador",
+          "Calma. Ele não vai cair. E não é sorte."
+        ]
+      ]
+    },
+    {
+      "id": "b03",
+      "inicio": 4,
+      "tela": "1. VÁRIOS CABOS DE AÇO",
+      "som": "pop",
+      "falas": [
+        [
+          "narrador",
+          "Não é um cabo só. São vários, e juntos aguentam mais de dez vezes o peso."
+        ]
+      ]
+    },
+    {
+      "id": "b04",
+      "inicio": 9,
+      "tela": "E SE TODOS ARREBENTAREM?",
+      "som": "error",
+      "falas": [
+        [
+          "narrador",
+          "Mas digamos que todos arrebentem."
+        ],
+        [
+          "davi",
+          "Por que você falou isso?!"
+        ]
+      ]
+    },
+    {
+      "id": "b05",
+      "inicio": 13,
+      "tela": "2. LIMITADOR DE VELOCIDADE",
+      "som": "whoosh",
+      "falas": [
+        [
+          "narrador",
+          "Lá em cima, um limitador gira junto com a cabine. Desceu rápido demais, ele trava."
+        ]
+      ]
+    },
+    {
+      "id": "b06",
+      "inicio": 19,
+      "tela": "3. FREIO DE SEGURANÇA",
+      "som": "error",
+      "falas": [
+        [
+          "narrador",
+          "E puxa o freio: cunhas de aço apertam os trilhos, e a cabine para."
+        ]
+      ]
+    },
+    {
+      "id": "b07",
+      "inicio": 24,
+      "tela": "4. AMORTECEDOR NO FOSSO",
+      "som": "pop",
+      "falas": [
+        [
+          "narrador",
+          "Sobrou velocidade? No fundo do poço tem um amortecedor."
+        ]
+      ]
+    },
+    {
+      "id": "b08",
+      "inicio": 28,
+      "tela": "DESDE 1854",
+      "som": "ding",
+      "falas": [
+        [
+          "davi",
+          "Então eu tô seguro?"
+        ],
+        [
+          "narrador",
+          "Desde 1854. O inventor mandou cortar a corda com ele em cima."
+        ]
+      ]
+    },
+    {
+      "id": "b09",
+      "inicio": 34,
+      "tela": "",
+      "som": "pop",
+      "falas": [
+        [
+          "davi",
+          "Tá. Mesmo assim... vou de escada."
+        ]
+      ]
+    }
+  ]
+}

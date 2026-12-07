@@ -1,0 +1,125 @@
+{
+  "arquivo": "public/raiox3d/music/ep01.mp3",
+  "fonte": "ElevenLabs Music API (music_v1), conta paga",
+  "gerado_em": "Mon, 07 Dec 2026 18:52:13 GMT",
+  "request_id": null,
+  "cabecalhos": {
+    "date": "Mon, 07 Dec 2026 18:52:13 GMT",
+    "song-id": "XENkk5jMQ0Pc7bWhIX65"
+  },
+  "pedido": {
+    "model_id": "music_v1",
+    "respect_sections_durations": true,
+    "composition_plan": {
+      "positive_global_styles": [
+        "instrumental",
+        "curious science explainer score",
+        "playful pizzicato and plucky synth",
+        "light cinematic percussion",
+        "clean mix for narration underscore",
+        "modern animated short"
+      ],
+      "negative_global_styles": [
+        "vocals",
+        "singing",
+        "lyrics",
+        "spoken word",
+        "heavy distortion",
+        "horror",
+        "long reverb tails"
+      ],
+      "sections": [
+        {
+          "section_name": "Snap hit",
+          "positive_local_styles": [
+            "sudden dramatic orchestral hit",
+            "metallic impact",
+            "tense string stab",
+            "100 bpm"
+          ],
+          "negative_local_styles": [
+            "slow build"
+          ],
+          "duration_ms": 3000,
+          "lines": []
+        },
+        {
+          "section_name": "Curious explainer",
+          "positive_local_styles": [
+            "light curious groove",
+            "100 bpm",
+            "pizzicato strings",
+            "soft ticking percussion",
+            "sparse under narration"
+          ],
+          "negative_local_styles": [
+            "loud leads",
+            "big drops"
+          ],
+          "duration_ms": 7000,
+          "lines": []
+        },
+        {
+          "section_name": "Tension rise",
+          "positive_local_styles": [
+            "rising tension",
+            "low pulsing synth",
+            "snare roll building",
+            "100 bpm"
+          ],
+          "negative_local_styles": [
+            "melody"
+          ],
+          "duration_ms": 4600,
+          "lines": []
+        },
+        {
+          "section_name": "Falling suspense",
+          "positive_local_styles": [
+            "driving suspense",
+            "120 bpm",
+            "staccato strings",
+            "mechanical clicking percussion",
+            "steady under narration"
+          ],
+          "negative_local_styles": [
+            "vocal chops",
+            "loud drops"
+          ],
+          "duration_ms": 10600,
+          "lines": []
+        },
+        {
+          "section_name": "Relief",
+          "positive_local_styles": [
+            "sudden release",
+            "warm sustained chord",
+            "soft bells",
+            "calm"
+          ],
+          "negative_local_styles": [
+            "drums"
+          ],
+          "duration_ms": 4000,
+          "lines": []
+        },
+        {
+          "section_name": "Playful resolution",
+          "positive_local_styles": [
+            "playful comedic resolution",
+            "105 bpm",
+            "pizzicato and plucky synth",
+            "light claps",
+            "ends on a clean downbeat"
+          ],
+          "negative_local_styles": [
+            "fade out",
+            "long ending"
+          ],
+          "duration_ms": 11000,
+          "lines": []
+        }
+      ]
+    }
+  }
+}

@@ -5,6 +5,7 @@ import { Teste3D } from "./Teste3D";
 import { BitResolveLookTeste } from "../../marcas/bitresolve/src/episodios/LookTeste";
 import { BitResolveEp01, EP01_FPS, EP01_FRAMES } from "../../marcas/bitresolve/src/episodios/Ep01";
 import { BitResolveEp01Capa } from "../../marcas/bitresolve/src/episodios/Ep01Capa";
+import { RaioXEp01, RAIOX_EP01_FPS, RAIOX_EP01_FRAMES } from "../../marcas/raiox3d/src/episodios/Ep01";
 
 const Root3D = () => (
   <>
@@ -26,6 +27,14 @@ const Root3D = () => (
       durationInFrames={EP01_FRAMES}
     />
     <Composition id="BitResolveEp01Capa" component={BitResolveEp01Capa} width={1080} height={1920} fps={30} durationInFrames={1} />
+    <Composition
+      id="RaioXEp01"
+      component={RaioXEp01}
+      width={1080}
+      height={1920}
+      fps={RAIOX_EP01_FPS}
+      durationInFrames={RAIOX_EP01_FRAMES}
+    />
   </>
 );
 
