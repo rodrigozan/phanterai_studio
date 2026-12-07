@@ -1,0 +1,20 @@
+{
+  "data": "2026-12-07",
+  "canal": "@phanteraicreative",
+  "formato": "post unico 1080x1080",
+  "fonte_textos": "Shared/phanterai-semana/2026-12-06/roteiros.md secao 2.1 v2 (Annabeth)",
+  "titulo": "NÃO RESPONDA ESSE CLIENTE AINDA",
+  "kicker": "CLIENTE RECLAMOU NO WHATSAPP?",
+  "apoio": "Antes, cola a mensagem no Claude e pede:",
+  "chat_label": "Claude",
+  "blocos": [
+    "Responde essa reclamação com calma e sem prometer o que eu não posso.",
+    "Encurta pra caber em 2 linhas.",
+    "Deixa mais simpático, sem emoji."
+  ],
+  "rodape": "Você confere e envia. · @phanteraicreative",
+  "visual": "tipografico com painel de chat do Claude (balões neutros alinhados à direita), panterinha feliz, sem selo de simulacao",
+  "pose": "feliz",
+  "saida": "out/phanterai/posts/2026-12-07-nao-responda-esse-cliente/post.png",
+  "status": "aguardando revisao visual no canal"
+}
