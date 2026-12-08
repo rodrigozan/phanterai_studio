@@ -1,0 +1,148 @@
+{
+  "slug": "ep02",
+  "titulo": "Como o trânsito para sem ter acidente?",
+  "vozes": {
+    "narrador": "xHUwLsLfyqiYOIVTzLRW",
+    "davi": "7lu3ze7orhWaNeSPowWx"
+  },
+  "batidas": [
+    {
+      "id": "b01",
+      "inicio": 0,
+      "tela": "PAROU SEM ACIDENTE?",
+      "som": "error",
+      "falas": [
+        [
+          "davi",
+          "Parou tudo. Cadê o acidente?",
+          {
+            "stability": 0.6,
+            "style": 0.25,
+            "speed": 1.0
+          }
+        ]
+      ]
+    },
+    {
+      "id": "b02",
+      "inicio": 1.5,
+      "tela": "ENGARRAFAMENTO FANTASMA",
+      "som": "riser",
+      "falas": [
+        [
+          "narrador",
+          "Não tem. É um engarrafamento fantasma."
+        ]
+      ]
+    },
+    {
+      "id": "b03",
+      "inicio": 4,
+      "tela": "1. ALGUÉM FREIA UM POUCO",
+      "som": "pop",
+      "falas": [
+        [
+          "narrador",
+          "Lá na frente, alguém freou só um pouquinho."
+        ]
+      ]
+    },
+    {
+      "id": "b04",
+      "inicio": 7,
+      "tela": "2. O DE TRÁS FREIA MAIS",
+      "som": "whoosh",
+      "falas": [
+        [
+          "narrador",
+          "O de trás reage atrasado e freia mais forte. O próximo, mais ainda."
+        ]
+      ]
+    },
+    {
+      "id": "b05",
+      "inicio": 11,
+      "tela": "3. ALGUÉM TEM QUE PARAR",
+      "som": "error",
+      "falas": [
+        [
+          "narrador",
+          "Uns carros depois, alguém para. Nasceu o engarrafamento."
+        ]
+      ]
+    },
+    {
+      "id": "b06",
+      "inicio": 15,
+      "tela": "4. A ONDA ANDA PRA TRÁS",
+      "som": "whoosh",
+      "falas": [
+        [
+          "narrador",
+          "E ele anda pra trás, a uns quinze quilômetros por hora, até chegar em você."
+        ],
+        [
+          "davi",
+          "Em mim?!",
+          {
+            "stability": 0.55,
+            "style": 0.3,
+            "speed": 1.0
+          }
+        ]
+      ]
+    },
+    {
+      "id": "b07",
+      "inicio": 21,
+      "tela": "JAPÃO, 2008: 22 CARROS",
+      "som": "pop",
+      "falas": [
+        [
+          "narrador",
+          "Em 2008, no Japão: vinte e dois carros numa pista redonda. Sem obstáculo. Engarrafou igual."
+        ]
+      ]
+    },
+    {
+      "id": "b08",
+      "inicio": 28,
+      "tela": "O REMÉDIO: DISTÂNCIA",
+      "som": "ding",
+      "falas": [
+        [
+          "narrador",
+          "O remédio: distância e velocidade constante. Em 2018, um só carro assim desfez a onda."
+        ]
+      ]
+    },
+    {
+      "id": "b09",
+      "inicio": 35,
+      "tela": "",
+      "som": "pop",
+      "falas": [
+        [
+          "davi",
+          "E quem freou primeiro?",
+          {
+            "stability": 0.5,
+            "speed": 1.0
+          }
+        ],
+        [
+          "narrador",
+          "Já chegou em casa faz tempo."
+        ],
+        [
+          "davi",
+          "Claro que chegou.",
+          {
+            "stability": 0.5,
+            "speed": 1.0
+          }
+        ]
+      ]
+    }
+  ]
+}

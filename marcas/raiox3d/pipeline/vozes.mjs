@@ -46,9 +46,10 @@ for (const b of roteiro.batidas) {
   const inicio = Math.max(b.inicio, fimAnterior);
   let t = inicio + 0.12;
   const falas = [];
-  for (const [i, [quem, texto]] of b.falas.entries()) {
+  for (const [i, [quem, texto, extra]] of b.falas.entries()) {
     const vozId = roteiro.vozes[quem];
-    const ajustes = AJUSTES[quem];
+    // extra (opcional): ajustes de voz só desta fala, ex. { stability: 0.6, speed: 1 } para fala mais clara
+    const ajustes = extra ? { ...AJUSTES[quem], ...extra } : AJUSTES[quem];
     const hash = crypto.createHash("sha1").update(JSON.stringify([MODELO, vozId, ajustes, texto])).digest("hex").slice(0, 12);
     const nome = `${b.id}-${i + 1}-${quem}-${hash}.mp3`;
     const arquivo = path.join(dir, "voz", nome);

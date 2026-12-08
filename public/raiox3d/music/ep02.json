@@ -1,0 +1,141 @@
+{
+  "arquivo": "public/raiox3d/music/ep02.mp3",
+  "fonte": "ElevenLabs Music API (music_v1), conta paga",
+  "gerado_em": "Tue, 08 Dec 2026 11:06:16 GMT",
+  "request_id": null,
+  "cabecalhos": {
+    "date": "Tue, 08 Dec 2026 11:06:16 GMT",
+    "song-id": "LDV6Lt5BlCbHrRs9xGMZ"
+  },
+  "pedido": {
+    "model_id": "music_v1",
+    "respect_sections_durations": true,
+    "composition_plan": {
+      "positive_global_styles": [
+        "instrumental",
+        "curious science explainer score",
+        "playful pizzicato and plucky synth",
+        "light cinematic percussion",
+        "clean mix for narration underscore",
+        "modern animated short"
+      ],
+      "negative_global_styles": [
+        "vocals",
+        "singing",
+        "lyrics",
+        "spoken word",
+        "heavy distortion",
+        "horror",
+        "long reverb tails"
+      ],
+      "sections": [
+        {
+          "section_name": "Sudden stop",
+          "positive_local_styles": [
+            "sudden orchestral stab",
+            "abrupt stop",
+            "then eerie mysterious pad",
+            "ghostly bell",
+            "100 bpm"
+          ],
+          "negative_local_styles": [
+            "slow build"
+          ],
+          "duration_ms": 3000,
+          "lines": []
+        },
+        {
+          "section_name": "Rewind",
+          "positive_local_styles": [
+            "reverse tape rewind effect",
+            "quick riser",
+            "mysterious"
+          ],
+          "negative_local_styles": [
+            "drums"
+          ],
+          "duration_ms": 3000,
+          "lines": []
+        },
+        {
+          "section_name": "Chain reaction",
+          "positive_local_styles": [
+            "light curious groove",
+            "100 bpm",
+            "pizzicato strings",
+            "soft ticking percussion",
+            "gradually building",
+            "sparse under narration"
+          ],
+          "negative_local_styles": [
+            "loud leads",
+            "big drops"
+          ],
+          "duration_ms": 11300,
+          "lines": []
+        },
+        {
+          "section_name": "Wave rolls back",
+          "positive_local_styles": [
+            "rising tension",
+            "low pulsing synth",
+            "staccato strings",
+            "snare roll",
+            "ends on a short hit"
+          ],
+          "negative_local_styles": [
+            "melody"
+          ],
+          "duration_ms": 5700,
+          "lines": []
+        },
+        {
+          "section_name": "Ring experiment",
+          "positive_local_styles": [
+            "curious playful groove",
+            "105 bpm",
+            "plucky synth arpeggio",
+            "light percussion",
+            "sparse under narration"
+          ],
+          "negative_local_styles": [
+            "loud drops"
+          ],
+          "duration_ms": 8700,
+          "lines": []
+        },
+        {
+          "section_name": "Remedy",
+          "positive_local_styles": [
+            "warm relief",
+            "smooth steady groove",
+            "soft bells",
+            "105 bpm"
+          ],
+          "negative_local_styles": [
+            "heavy drums"
+          ],
+          "duration_ms": 7400,
+          "lines": []
+        },
+        {
+          "section_name": "Playful ending",
+          "positive_local_styles": [
+            "playful comedic resolution",
+            "105 bpm",
+            "pizzicato and plucky synth",
+            "light claps",
+            "ends on a clean downbeat"
+          ],
+          "negative_local_styles": [
+            "fade out",
+            "long ending"
+          ],
+          "duration_ms": 5400,
+          "lines": []
+        }
+      ]
+    }
+  },
+  "pos_processamento": "Original de 44,54 s terminava em fade. Arquivo final = original[0-41,4 s] + crossfade triangular de 0,3 s com original[0-3,3 s] (fecha o loop, sem queda de volume no fim). ffmpeg, 192 kb/s."
+}
