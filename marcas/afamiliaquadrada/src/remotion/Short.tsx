@@ -47,6 +47,17 @@ const Captions: React.FC<{ words: { word: string; start: number; end: number }[]
   );
 };
 
+const Cta: React.FC<{ word: string; age: number }> = ({ word, age }) => {
+  const k = spring({ frame: age, fps: FPS, config: { damping: 11, stiffness: 200 }, durationInFrames: 16 });
+  return (
+    <div style={{ position: "absolute", top: 160, left: 0, right: 0, display: "flex", justifyContent: "center" }}>
+      <div style={{ transform: `scale(${k})`, background: "#fff", border: "8px solid #000", borderRadius: 28, padding: "14px 36px", fontFamily, fontSize: 70, color: "#000", textAlign: "center" }}>
+        COMENTA <span style={{ color: "#ff3d5a" }}>“{word}”</span>
+      </div>
+    </div>
+  );
+};
+
 export const Short: React.FC<ShortProps> = ({ episode, timing }) => {
   const real = useCurrentFrame();
   const plan = useMemo(() => (episode && timing ? buildPlan(episode, timing) : null), [episode, timing]);
@@ -84,7 +95,7 @@ export const Short: React.FC<ShortProps> = ({ episode, timing }) => {
       {tl && !showHook && <Captions words={tl.words} t={(frame - tl.startFrame) / FPS} />}
       {showHook && <Hook text={episode.hook} />}
       {!showHook && !showCta && scene.day && frame - sceneStart < 90 && <DayBadge day={scene.day} age={frame - sceneStart} />}
-      {/* Caixa "COMENTA" removida a pedido do Rod (09/12/2026). ctaComment segue no schema, sem uso na tela. */}
+      {showCta && <Cta word={episode.ctaComment} age={frame - lastLine.startFrame} />}
       <AudioBed timing={timing} music={music} sfx={sfx} />
     </AbsoluteFill>
   );
