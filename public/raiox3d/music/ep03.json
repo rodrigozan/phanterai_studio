@@ -1,0 +1,128 @@
+{
+  "arquivo": "public/raiox3d/music/ep03.mp3",
+  "fonte": "ElevenLabs Music API (music_v1), conta paga",
+  "gerado_em": "Wed, 09 Dec 2026 11:03:40 GMT",
+  "request_id": null,
+  "cabecalhos": {
+    "date": "Wed, 09 Dec 2026 11:03:40 GMT",
+    "song-id": "XfabCAb1c3LKEAETSy08"
+  },
+  "pedido": {
+    "model_id": "music_v1",
+    "respect_sections_durations": true,
+    "composition_plan": {
+      "positive_global_styles": [
+        "instrumental",
+        "curious science explainer score",
+        "playful pizzicato and plucky synth",
+        "light cinematic percussion",
+        "watery bubbly textures",
+        "clean mix for narration underscore",
+        "modern animated short"
+      ],
+      "negative_global_styles": [
+        "vocals",
+        "singing",
+        "lyrics",
+        "spoken word",
+        "heavy distortion",
+        "horror",
+        "long reverb tails"
+      ],
+      "sections": [
+        {
+          "section_name": "Flush and dive",
+          "positive_local_styles": [
+            "quick whoosh swirl",
+            "bubbly pluck hit",
+            "then rising sweep",
+            "mysterious underwater shimmer",
+            "100 bpm"
+          ],
+          "negative_local_styles": [
+            "heavy drums"
+          ],
+          "duration_ms": 4400,
+          "lines": []
+        },
+        {
+          "section_name": "Through the pipes",
+          "positive_local_styles": [
+            "light curious groove",
+            "105 bpm",
+            "pizzicato strings",
+            "bubbly synth plucks",
+            "soft ticking percussion",
+            "sparse under narration",
+            "gradually building"
+          ],
+          "negative_local_styles": [
+            "loud leads",
+            "big drops"
+          ],
+          "duration_ms": 16500,
+          "lines": []
+        },
+        {
+          "section_name": "Treatment plant",
+          "positive_local_styles": [
+            "mechanical rhythmic groove",
+            "110 bpm",
+            "industrial clicks",
+            "bubbles",
+            "steady under narration"
+          ],
+          "negative_local_styles": [
+            "loud drops"
+          ],
+          "duration_ms": 6500,
+          "lines": []
+        },
+        {
+          "section_name": "River",
+          "positive_local_styles": [
+            "warm relief",
+            "flowing",
+            "soft bells",
+            "105 bpm"
+          ],
+          "negative_local_styles": [
+            "heavy drums"
+          ],
+          "duration_ms": 3000,
+          "lines": []
+        },
+        {
+          "section_name": "Bad news",
+          "positive_local_styles": [
+            "sudden minor turn",
+            "low tense pulse",
+            "sparse"
+          ],
+          "negative_local_styles": [
+            "melody"
+          ],
+          "duration_ms": 3500,
+          "lines": []
+        },
+        {
+          "section_name": "Playful ending",
+          "positive_local_styles": [
+            "playful comedic resolution",
+            "105 bpm",
+            "pizzicato and plucky synth",
+            "light claps",
+            "ends on a clean downbeat"
+          ],
+          "negative_local_styles": [
+            "fade out",
+            "long ending"
+          ],
+          "duration_ms": 8000,
+          "lines": []
+        }
+      ]
+    }
+  },
+  "pos_processamento": "Original de 41,93 s começava com fade-in (~1 s) e terminava em fade. Arquivo final = original[0,9-39,8 s] + crossfade triangular de 0,3 s com original[0,9-3,2 s] (sem fade no começo nem no fim, loop fechado). ffmpeg, 192 kb/s."
+}

@@ -7,6 +7,7 @@ import { BitResolveEp01, EP01_FPS, EP01_FRAMES } from "../../marcas/bitresolve/s
 import { BitResolveEp01Capa } from "../../marcas/bitresolve/src/episodios/Ep01Capa";
 import { RaioXEp01, RAIOX_EP01_FPS, RAIOX_EP01_FRAMES } from "../../marcas/raiox3d/src/episodios/Ep01";
 import { RaioXEp02, RAIOX_EP02_FPS, RAIOX_EP02_FRAMES } from "../../marcas/raiox3d/src/episodios/Ep02";
+import { RaioXEp03, RAIOX_EP03_FPS, RAIOX_EP03_FRAMES } from "../../marcas/raiox3d/src/episodios/Ep03";
 
 const Root3D = () => (
   <>
@@ -43,6 +44,14 @@ const Root3D = () => (
       height={1920}
       fps={RAIOX_EP02_FPS}
       durationInFrames={RAIOX_EP02_FRAMES}
+    />
+    <Composition
+      id="RaioXEp03"
+      component={RaioXEp03}
+      width={1080}
+      height={1920}
+      fps={RAIOX_EP03_FPS}
+      durationInFrames={RAIOX_EP03_FRAMES}
     />
   </>
 );

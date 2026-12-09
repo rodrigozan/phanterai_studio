@@ -1,0 +1,148 @@
+{
+  "slug": "ep03",
+  "titulo": "Para onde vai a água quando você dá descarga?",
+  "vozes": {
+    "narrador": "xHUwLsLfyqiYOIVTzLRW",
+    "davi": "7lu3ze7orhWaNeSPowWx"
+  },
+  "batidas": [
+    {
+      "id": "b01",
+      "inicio": 0,
+      "tela": "PRA ONDE VAI A DESCARGA?",
+      "som": "whoosh",
+      "falas": [
+        [
+          "davi",
+          "Sumiu. Pra onde foi isso?",
+          {
+            "stability": 0.6,
+            "style": 0.25,
+            "speed": 1.0
+          }
+        ]
+      ]
+    },
+    {
+      "id": "b02",
+      "inicio": 1.6,
+      "tela": "VAMOS ATRÁS DELA",
+      "som": "riser",
+      "falas": [
+        [
+          "narrador",
+          "Vamos atrás dela. Em raio-X."
+        ]
+      ]
+    },
+    {
+      "id": "b03",
+      "inicio": 4,
+      "tela": "1. O SIFÃO PUXA TUDO",
+      "som": "pop",
+      "falas": [
+        [
+          "narrador",
+          "Uns seis litros caem de uma vez, enchem o cano curvo e puxam tudo, como um canudo."
+        ]
+      ]
+    },
+    {
+      "id": "b04",
+      "inicio": 9,
+      "tela": "2. A ÁGUA QUE FICA",
+      "som": "pop",
+      "falas": [
+        [
+          "narrador",
+          "A água que sobra no vaso tampa o cano. É ela que segura o cheiro do esgoto."
+        ]
+      ]
+    },
+    {
+      "id": "b05",
+      "inicio": 14,
+      "tela": "3. DESCE SEM BOMBA",
+      "som": "whoosh",
+      "falas": [
+        [
+          "narrador",
+          "Daí pra frente é só gravidade: o cano desce até a rede da rua, que junta o bairro todo."
+        ]
+      ]
+    },
+    {
+      "id": "b06",
+      "inicio": 20,
+      "tela": "4. A ESTAÇÃO DE TRATAMENTO",
+      "som": "whoosh",
+      "falas": [
+        [
+          "narrador",
+          "Na estação, grades seguram o lixo, a areia afunda e bactérias comem a sujeira."
+        ],
+        [
+          "davi",
+          "Bactérias?!",
+          {
+            "stability": 0.55,
+            "style": 0.3,
+            "speed": 1.0
+          }
+        ]
+      ]
+    },
+    {
+      "id": "b07",
+      "inicio": 27,
+      "tela": "DE VOLTA PRO RIO",
+      "som": "ding",
+      "falas": [
+        [
+          "narrador",
+          "Limpa, ela volta pro rio."
+        ]
+      ]
+    },
+    {
+      "id": "b08",
+      "inicio": 29,
+      "tela": "BRASIL: SÓ 52% É TRATADO",
+      "som": "error",
+      "falas": [
+        [
+          "narrador",
+          "Mas no Brasil, só metade do esgoto é tratada."
+        ]
+      ]
+    },
+    {
+      "id": "b09",
+      "inicio": 32,
+      "tela": "",
+      "som": "pop",
+      "falas": [
+        [
+          "davi",
+          "E a outra metade?",
+          {
+            "stability": 0.55,
+            "speed": 1.0
+          }
+        ],
+        [
+          "narrador",
+          "Vai sem tratamento. Muitas vezes, direto pro rio."
+        ],
+        [
+          "davi",
+          "Foi mal, peixe.",
+          {
+            "stability": 0.5,
+            "speed": 1.0
+          }
+        ]
+      ]
+    }
+  ]
+}
