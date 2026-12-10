@@ -1,0 +1,634 @@
+{
+  "slug": "vo-natal-roblox",
+  "title": "E se seu VOVÔ passasse o NATAL no Roblox? 🎄",
+  "hook": "Meu avô perguntou onde vende peru no Roblox",
+  "ctaComment": "NOEL/EU",
+  "loop": {
+    "firstSceneId": "s0",
+    "lastSceneId": "s7"
+  },
+  "characters": [
+    {
+      "id": "narrador",
+      "name": "Narrador",
+      "voiceId": "$NARRATOR",
+      "narrator": true
+    },
+    {
+      "id": "leo",
+      "name": "Léo",
+      "voiceId": "36rVQA1AOIPwpA3Hg1tC",
+      "look": {
+        "build": "kid",
+        "height": 0.95,
+        "skinColor": "#F2C38B",
+        "skinSide": "#D9A66E",
+        "hairColor": "#4A2E1A",
+        "hairStyle": "short",
+        "browColor": "#151515",
+        "accessory": "cap",
+        "capColor": "#2F7FE0",
+        "capBrimColor": "#2459A8",
+        "shirtColor": "#2F7FE0",
+        "pantsColor": "#1F2A44",
+        "shoeColor": "#F5F5F5"
+      }
+    },
+    {
+      "id": "mae",
+      "name": "Dona Neide",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "look": {
+        "build": "adult",
+        "height": 1,
+        "skinColor": "#C68642",
+        "skinSide": "#A86E33",
+        "hairColor": "#2B1B12",
+        "hairStyle": "volume",
+        "accessory": "glasses",
+        "glassesColor": "#1A1A1A",
+        "blushColor": "#F08A8A",
+        "shirtColor": "#E85A5A",
+        "pantsColor": "#4B3A6B",
+        "item": "phone",
+        "itemColor": "#7AD7F0"
+      }
+    },
+    {
+      "id": "pai",
+      "name": "Seu Carlos",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "look": {
+        "build": "adult",
+        "height": 1.02,
+        "skinColor": "#E0AC69",
+        "skinSide": "#C4914F",
+        "hairColor": "#5A3A22",
+        "hairStyle": "bald-sides",
+        "accessory": "none",
+        "mustache": true,
+        "belly": true,
+        "sleeveless": true,
+        "shirtColor": "#F5F5F5",
+        "pantsColor": "#6B7A3A",
+        "shorts": true,
+        "shoeColor": "#2459A8",
+        "item": "remote"
+      }
+    },
+    {
+      "id": "ze",
+      "name": "Vô Zé",
+      "voiceId": "RGbeQtiShYRDVCrd9b9w",
+      "look": {
+        "build": "adult",
+        "height": 0.97,
+        "skinColor": "#D9A066",
+        "skinSide": "#BD8650",
+        "hairColor": "#C9C9C9",
+        "hairStyle": "bald-sides",
+        "browColor": "#EDEDED",
+        "accessory": "round-glasses",
+        "glassesColor": "#D4AF37",
+        "shirtColor": "#8B5A2B",
+        "shirtLineColor": "#5C3A1A",
+        "pantsColor": "#C8B48A",
+        "shoeColor": "#4A2E1A",
+        "stoop": true,
+        "missingTooth": true,
+        "item": "cane",
+        "itemColor": "#8B5A2B"
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "setting": "quarto-leo",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "a01",
+          "characterId": "leo",
+          "text": "Meu avô perguntou onde vende peru no Roblox!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "avô",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "vende",
+              "type": "shake"
+            },
+            {
+              "atWord": "peru",
+              "type": "cut",
+              "value": "medium"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "vende",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "a02",
+          "characterId": "ze",
+          "text": "Mocinho, onde é que vende peru aqui?",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "onde",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "que",
+              "type": "expression",
+              "value": "happy"
+            },
+            {
+              "atWord": "vende",
+              "type": "cut",
+              "value": "medium"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "que",
+              "file": "ding"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "setting": "quarto-leo",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "b01",
+          "characterId": "leo",
+          "text": "Vô, aqui é um jogo! Ninguém vende peru!",
+          "expression": "angry",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "aqui",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "jogo",
+              "type": "shake"
+            },
+            {
+              "atWord": "Ninguém",
+              "type": "cut",
+              "value": "medium"
+            }
+          ]
+        },
+        {
+          "id": "b02",
+          "characterId": "ze",
+          "text": "Então eu mesmo assio. Cadê o forno?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "eu",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "assio",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "Cadê",
+              "type": "cut",
+              "value": "medium"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "setting": "cozinha",
+      "props": [],
+      "cast": [
+        "leo",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "c01",
+          "characterId": "leo",
+          "text": "Vô, esse forno é de lava! Vai queimar tudo!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "esse",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "de",
+              "type": "shake"
+            },
+            {
+              "atWord": "Vai",
+              "type": "cut",
+              "value": "medium"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "de",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "c02",
+          "characterId": "ze",
+          "text": "Melhor! Assa rápido e eu não perco a novela.",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Assa",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "eu",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "perco",
+              "type": "cut",
+              "value": "medium"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "pai",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "d01",
+          "characterId": "pai",
+          "text": "Seu Zé, o senhor virou o Papai Noel sem querer!",
+          "expression": "sleepy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Zé",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "o",
+              "type": "expression",
+              "value": "sleepy"
+            },
+            {
+              "atWord": "Papai",
+              "type": "cut",
+              "value": "medium"
+            }
+          ]
+        },
+        {
+          "id": "d02",
+          "characterId": "ze",
+          "text": "Se eu sou Papai Noel, quero cadeira e café.",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "eu",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Noel",
+              "type": "expression",
+              "value": "happy"
+            },
+            {
+              "atWord": "cadeira",
+              "type": "cut",
+              "value": "medium"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "Noel",
+              "file": "coin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "e01",
+          "characterId": "leo",
+          "text": "Vô, tem uma fila gigante de gente querendo presente!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "tem",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "gigante",
+              "type": "shake"
+            },
+            {
+              "atWord": "gente",
+              "type": "cut",
+              "value": "medium"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "gigante",
+              "file": "riser"
+            }
+          ]
+        },
+        {
+          "id": "e02",
+          "characterId": "ze",
+          "text": "Pode entrar, mas tira o sapato e fala boa noite!",
+          "expression": "angry",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "entrar",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "sapato",
+              "type": "shake"
+            },
+            {
+              "atWord": "e",
+              "type": "cut",
+              "value": "medium"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "mae",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "f01",
+          "characterId": "mae",
+          "text": "Seu Zé, o senhor entrou na chaminé!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Zé",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "senhor",
+              "type": "shake"
+            },
+            {
+              "atWord": "entrou",
+              "type": "cut",
+              "value": "medium"
+            }
+          ]
+        },
+        {
+          "id": "f02",
+          "characterId": "ze",
+          "text": "Isso aí é chaminé? Deixa eu descer!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "aí",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "chaminé",
+              "type": "shake"
+            },
+            {
+              "atWord": "Deixa",
+              "type": "cut",
+              "value": "medium"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "chaminé",
+              "file": "whoosh"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "mae",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "g01",
+          "characterId": "narrador",
+          "text": "Ele caiu em cima da ceia inteira.",
+          "expression": "suspicious",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "caiu",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "cima",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "da",
+              "type": "cut",
+              "value": "close"
+            }
+          ],
+          "focusCharacterId": "ze",
+          "voiceOver": true
+        },
+        {
+          "id": "g02",
+          "characterId": "mae",
+          "text": "Meu peru, Zé! Meu peru!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "peru",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Zé",
+              "type": "shake"
+            },
+            {
+              "atWord": "Meu",
+              "type": "cut",
+              "value": "medium"
+            }
+          ]
+        },
+        {
+          "id": "g03",
+          "characterId": "ze",
+          "text": "Então tá no ponto. Já veio amassadinho.",
+          "expression": "laughing",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "tá",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "ponto",
+              "type": "expression",
+              "value": "laughing"
+            },
+            {
+              "atWord": "Já",
+              "type": "cut",
+              "value": "medium"
+            }
+          ]
+        },
+        {
+          "id": "g04",
+          "characterId": "leo",
+          "text": "Vô, agora eu fico sem presente!",
+          "expression": "crying",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "agora",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "fico",
+              "type": "expression",
+              "value": "crying"
+            },
+            {
+              "atWord": "sem",
+              "type": "cut",
+              "value": "medium"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "none",
+        "transition": "stop"
+      }
+    },
+    {
+      "id": "s7",
+      "setting": "quarto-leo",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "h01",
+          "characterId": "leo",
+          "text": "Seu avô seria Papai Noel ou pediria presente?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "avô",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Noel",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "ou",
+              "type": "cut",
+              "value": "medium"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

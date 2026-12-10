@@ -1,0 +1,628 @@
+{
+  "slug": "mae-sim-ferias",
+  "title": "E se sua MÃE dissesse SIM pra tudo nas FÉRIAS? ☀️",
+  "hook": "Mãe, posso sorvete de café da manhã?",
+  "ctaComment": "SIM/NÃO",
+  "loop": {
+    "firstSceneId": "s0",
+    "lastSceneId": "s7"
+  },
+  "characters": [
+    {
+      "id": "narrador",
+      "name": "Narrador",
+      "voiceId": "$NARRATOR",
+      "narrator": true
+    },
+    {
+      "id": "leo",
+      "name": "Léo",
+      "voiceId": "36rVQA1AOIPwpA3Hg1tC",
+      "look": {
+        "build": "kid",
+        "height": 0.95,
+        "skinColor": "#F2C38B",
+        "skinSide": "#D9A66E",
+        "hairColor": "#4A2E1A",
+        "hairStyle": "short",
+        "browColor": "#151515",
+        "accessory": "cap",
+        "capColor": "#2F7FE0",
+        "capBrimColor": "#2459A8",
+        "shirtColor": "#2F7FE0",
+        "pantsColor": "#1F2A44",
+        "shoeColor": "#F5F5F5"
+      }
+    },
+    {
+      "id": "mae",
+      "name": "Dona Neide",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "look": {
+        "build": "adult",
+        "height": 1,
+        "skinColor": "#C68642",
+        "skinSide": "#A86E33",
+        "hairColor": "#2B1B12",
+        "hairStyle": "volume",
+        "accessory": "glasses",
+        "glassesColor": "#1A1A1A",
+        "blushColor": "#F08A8A",
+        "shirtColor": "#E85A5A",
+        "pantsColor": "#4B3A6B",
+        "item": "phone",
+        "itemColor": "#7AD7F0"
+      }
+    },
+    {
+      "id": "pai",
+      "name": "Seu Carlos",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "look": {
+        "build": "adult",
+        "height": 1.02,
+        "skinColor": "#E0AC69",
+        "skinSide": "#C4914F",
+        "hairColor": "#5A3A22",
+        "hairStyle": "bald-sides",
+        "accessory": "none",
+        "mustache": true,
+        "belly": true,
+        "sleeveless": true,
+        "shirtColor": "#F5F5F5",
+        "pantsColor": "#6B7A3A",
+        "shorts": true,
+        "shoeColor": "#2459A8",
+        "item": "remote"
+      }
+    },
+    {
+      "id": "ze",
+      "name": "Vô Zé",
+      "voiceId": "RGbeQtiShYRDVCrd9b9w",
+      "look": {
+        "build": "adult",
+        "height": 0.97,
+        "skinColor": "#D9A066",
+        "skinSide": "#BD8650",
+        "hairColor": "#C9C9C9",
+        "hairStyle": "bald-sides",
+        "browColor": "#EDEDED",
+        "accessory": "round-glasses",
+        "glassesColor": "#D4AF37",
+        "shirtColor": "#8B5A2B",
+        "shirtLineColor": "#5C3A1A",
+        "pantsColor": "#C8B48A",
+        "shoeColor": "#4A2E1A",
+        "stoop": true,
+        "missingTooth": true,
+        "item": "cane",
+        "itemColor": "#8B5A2B"
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "setting": "cozinha",
+      "props": [
+        "airfryer"
+      ],
+      "cast": [
+        "leo",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "a01",
+          "characterId": "leo",
+          "text": "Mãe, posso sorvete de café da manhã?",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "posso",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "de",
+              "type": "expression",
+              "value": "happy"
+            },
+            {
+              "atWord": "café",
+              "type": "cut",
+              "value": "medium"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "de",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "a02",
+          "characterId": "mae",
+          "text": "Pode, filho! É férias, tudo pode!",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "filho",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "férias",
+              "type": "expression",
+              "value": "happy"
+            },
+            {
+              "atWord": "tudo",
+              "type": "cut",
+              "value": "medium"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "férias",
+              "file": "ding"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "pai",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "b01",
+          "characterId": "pai",
+          "text": "Neide, o menino quer videogame até meia noite!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "o",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "videogame",
+              "type": "shake"
+            },
+            {
+              "atWord": "até",
+              "type": "cut",
+              "value": "medium"
+            }
+          ]
+        },
+        {
+          "id": "b02",
+          "characterId": "mae",
+          "text": "Pode! Férias é férias!",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Férias",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "é",
+              "type": "expression",
+              "value": "happy"
+            },
+            {
+              "atWord": "é",
+              "type": "cut",
+              "value": "medium"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "setting": "quintal",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "ze",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "c01",
+          "characterId": "ze",
+          "text": "Neide, posso tomar guaraná no lugar do remédio?",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "posso",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "no",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "lugar",
+              "type": "cut",
+              "value": "medium"
+            }
+          ]
+        },
+        {
+          "id": "c02",
+          "characterId": "mae",
+          "text": "Pode, seu Zé! O médico tá de férias!",
+          "expression": "laughing",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "seu",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "médico",
+              "type": "expression",
+              "value": "laughing"
+            },
+            {
+              "atWord": "tá",
+              "type": "cut",
+              "value": "medium"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "setting": "quarto-leo",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "d01",
+          "characterId": "leo",
+          "text": "Mãe, posso trazer quatro cachorros pra casa?",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "posso",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "quatro",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "cachorros",
+              "type": "cut",
+              "value": "medium"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "quatro",
+              "file": "riser"
+            }
+          ]
+        },
+        {
+          "id": "d02",
+          "characterId": "mae",
+          "text": "Pode! Quanto mais, melhor!",
+          "expression": "laughing",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Quanto",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "mais",
+              "type": "expression",
+              "value": "laughing"
+            },
+            {
+              "atWord": "mais",
+              "type": "cut",
+              "value": "medium"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "pai",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "e01",
+          "characterId": "pai",
+          "text": "Neide, tem cachorro no sofá e sorvete no tapete!",
+          "expression": "angry",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "tem",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "sofá",
+              "type": "shake"
+            },
+            {
+              "atWord": "sorvete",
+              "type": "cut",
+              "value": "medium"
+            }
+          ]
+        },
+        {
+          "id": "e02",
+          "characterId": "mae",
+          "text": "Pode! Casa de férias é assim!",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Casa",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "férias",
+              "type": "expression",
+              "value": "happy"
+            },
+            {
+              "atWord": "é",
+              "type": "cut",
+              "value": "medium"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "setting": "cozinha",
+      "props": [
+        "airfryer"
+      ],
+      "cast": [
+        "pai",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "f01",
+          "characterId": "pai",
+          "text": "Neide, chegou a fatura do cartão!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "chegou",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "fatura",
+              "type": "shake"
+            },
+            {
+              "atWord": "do",
+              "type": "cut",
+              "value": "medium"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "fatura",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "f02",
+          "characterId": "mae",
+          "text": "Pode... mas só até hoje.",
+          "expression": "crying",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "mas",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "só",
+              "type": "expression",
+              "value": "crying"
+            },
+            {
+              "atWord": "até",
+              "type": "cut",
+              "value": "medium"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "mae",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "g01",
+          "characterId": "narrador",
+          "text": "No dia seguinte, a mãe voltou ao normal.",
+          "expression": "suspicious",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "dia",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "mãe",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "voltou",
+              "type": "cut",
+              "value": "close"
+            }
+          ],
+          "focusCharacterId": "mae",
+          "voiceOver": true
+        },
+        {
+          "id": "g02",
+          "characterId": "leo",
+          "text": "Mãe, posso mais um sorvete?",
+          "expression": "crying",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "posso",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "mais",
+              "type": "expression",
+              "value": "crying"
+            },
+            {
+              "atWord": "um",
+              "type": "cut",
+              "value": "medium"
+            }
+          ]
+        },
+        {
+          "id": "g03",
+          "characterId": "mae",
+          "text": "Não!",
+          "expression": "angry",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Não",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Não",
+              "type": "shake"
+            },
+            {
+              "atWord": "Não",
+              "type": "cut",
+              "value": "medium"
+            }
+          ]
+        },
+        {
+          "id": "g04",
+          "characterId": "ze",
+          "text": "Sorvete só nas férias, menino.",
+          "expression": "laughing",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "só",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "nas",
+              "type": "expression",
+              "value": "laughing"
+            },
+            {
+              "atWord": "férias",
+              "type": "cut",
+              "value": "medium"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "none",
+        "transition": "stop"
+      }
+    },
+    {
+      "id": "s7",
+      "setting": "cozinha",
+      "props": [
+        "airfryer"
+      ],
+      "cast": [
+        "leo",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "h01",
+          "characterId": "leo",
+          "text": "Sua mãe diria sim pra tudo nas férias?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "mãe",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "pra",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "tudo",
+              "type": "cut",
+              "value": "medium"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

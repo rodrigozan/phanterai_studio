@@ -1,0 +1,625 @@
+{
+  "slug": "vo-pescaria-roblox",
+  "title": "O VOVÔ voltou pra pescaria do Roblox... e roubaram o peixe lendário 🎣",
+  "hook": "Roubaram o peixe lendário do meu avô",
+  "ctaComment": "BRIGA",
+  "loop": {
+    "firstSceneId": "s0",
+    "lastSceneId": "s7"
+  },
+  "characters": [
+    {
+      "id": "narrador",
+      "name": "Narrador",
+      "voiceId": "$NARRATOR",
+      "narrator": true
+    },
+    {
+      "id": "leo",
+      "name": "Léo",
+      "voiceId": "36rVQA1AOIPwpA3Hg1tC",
+      "look": {
+        "build": "kid",
+        "height": 0.95,
+        "skinColor": "#F2C38B",
+        "skinSide": "#D9A66E",
+        "hairColor": "#4A2E1A",
+        "hairStyle": "short",
+        "browColor": "#151515",
+        "accessory": "cap",
+        "capColor": "#2F7FE0",
+        "capBrimColor": "#2459A8",
+        "shirtColor": "#2F7FE0",
+        "pantsColor": "#1F2A44",
+        "shoeColor": "#F5F5F5"
+      }
+    },
+    {
+      "id": "mae",
+      "name": "Dona Neide",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "look": {
+        "build": "adult",
+        "height": 1,
+        "skinColor": "#C68642",
+        "skinSide": "#A86E33",
+        "hairColor": "#2B1B12",
+        "hairStyle": "volume",
+        "accessory": "glasses",
+        "glassesColor": "#1A1A1A",
+        "blushColor": "#F08A8A",
+        "shirtColor": "#E85A5A",
+        "pantsColor": "#4B3A6B",
+        "item": "phone",
+        "itemColor": "#7AD7F0"
+      }
+    },
+    {
+      "id": "pai",
+      "name": "Seu Carlos",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "look": {
+        "build": "adult",
+        "height": 1.02,
+        "skinColor": "#E0AC69",
+        "skinSide": "#C4914F",
+        "hairColor": "#5A3A22",
+        "hairStyle": "bald-sides",
+        "accessory": "none",
+        "mustache": true,
+        "belly": true,
+        "sleeveless": true,
+        "shirtColor": "#F5F5F5",
+        "pantsColor": "#6B7A3A",
+        "shorts": true,
+        "shoeColor": "#2459A8",
+        "item": "remote"
+      }
+    },
+    {
+      "id": "ze",
+      "name": "Vô Zé",
+      "voiceId": "RGbeQtiShYRDVCrd9b9w",
+      "look": {
+        "build": "adult",
+        "height": 0.97,
+        "skinColor": "#D9A066",
+        "skinSide": "#BD8650",
+        "hairColor": "#C9C9C9",
+        "hairStyle": "bald-sides",
+        "browColor": "#EDEDED",
+        "accessory": "round-glasses",
+        "glassesColor": "#D4AF37",
+        "shirtColor": "#8B5A2B",
+        "shirtLineColor": "#5C3A1A",
+        "pantsColor": "#C8B48A",
+        "shoeColor": "#4A2E1A",
+        "stoop": true,
+        "missingTooth": true,
+        "item": "cane",
+        "itemColor": "#8B5A2B"
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "setting": "quintal",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "a01",
+          "characterId": "leo",
+          "text": "Roubaram o peixe lendário do meu avô!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "o",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "lendário",
+              "type": "shake"
+            },
+            {
+              "atWord": "do",
+              "type": "cut",
+              "value": "medium"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "lendário",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "a02",
+          "characterId": "ze",
+          "text": "Quem foi? Eu vou falar com a mãe dele!",
+          "expression": "angry",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "foi",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "falar",
+              "type": "shake"
+            },
+            {
+              "atWord": "a",
+              "type": "cut",
+              "value": "medium"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "setting": "quarto-leo",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "b01",
+          "characterId": "leo",
+          "text": "Vô, é só um jogo. Ele nem tem mãe aqui.",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "é",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Ele",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "nem",
+              "type": "cut",
+              "value": "medium"
+            }
+          ]
+        },
+        {
+          "id": "b02",
+          "characterId": "ze",
+          "text": "Todo ladrão tem mãe, menino. Cadê o endereço?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "ladrão",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "menino",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "Cadê",
+              "type": "cut",
+              "value": "medium"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "setting": "quintal",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "pai",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "c01",
+          "characterId": "pai",
+          "text": "Seu Zé, pesca outro. Eu seguro a vara.",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Zé",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Eu",
+              "type": "expression",
+              "value": "happy"
+            },
+            {
+              "atWord": "seguro",
+              "type": "cut",
+              "value": "medium"
+            }
+          ]
+        },
+        {
+          "id": "c02",
+          "characterId": "ze",
+          "text": "Esse brilhava, Carlos! Valia mais que minha aposentadoria!",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "brilhava",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "mais",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "que",
+              "type": "cut",
+              "value": "medium"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "mais",
+              "file": "coin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "setting": "cozinha",
+      "props": [],
+      "cast": [
+        "mae",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "d01",
+          "characterId": "mae",
+          "text": "Zé, o lendário era dourado, né?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "o",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "era",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "dourado",
+              "type": "cut",
+              "value": "medium"
+            }
+          ]
+        },
+        {
+          "id": "d02",
+          "characterId": "ze",
+          "text": "Dourado e cheio de raridade! Eu quase chorei.",
+          "expression": "crying",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "e",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "raridade",
+              "type": "expression",
+              "value": "crying"
+            },
+            {
+              "atWord": "Eu",
+              "type": "cut",
+              "value": "medium"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "setting": "quarto-leo",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "e01",
+          "characterId": "leo",
+          "text": "Vô, o ladrão tá pescando bem do lado!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "o",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "pescando",
+              "type": "shake"
+            },
+            {
+              "atWord": "bem",
+              "type": "cut",
+              "value": "medium"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "pescando",
+              "file": "riser"
+            }
+          ]
+        },
+        {
+          "id": "e02",
+          "characterId": "ze",
+          "text": "Devolve o peixe, moço! Eu vi primeiro!",
+          "expression": "angry",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "o",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "moço",
+              "type": "shake"
+            },
+            {
+              "atWord": "Eu",
+              "type": "cut",
+              "value": "medium"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "setting": "quintal",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "pai",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "f01",
+          "characterId": "pai",
+          "text": "Seu Zé, o moço devolveu o peixe!",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Zé",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "moço",
+              "type": "expression",
+              "value": "happy"
+            },
+            {
+              "atWord": "devolveu",
+              "type": "cut",
+              "value": "medium"
+            }
+          ]
+        },
+        {
+          "id": "f02",
+          "characterId": "ze",
+          "text": "Viu? Educação resolve tudo.",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Educação",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "resolve",
+              "type": "expression",
+              "value": "happy"
+            },
+            {
+              "atWord": "resolve",
+              "type": "cut",
+              "value": "medium"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "resolve",
+              "file": "ding"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "setting": "quintal",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "mae",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "g01",
+          "characterId": "narrador",
+          "text": "Só que o peixe tinha fugido sozinho.",
+          "expression": "suspicious",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "que",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "peixe",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "tinha",
+              "type": "cut",
+              "value": "close"
+            }
+          ],
+          "focusCharacterId": "ze",
+          "voiceOver": true
+        },
+        {
+          "id": "g02",
+          "characterId": "leo",
+          "text": "Vô, ele escapou quando o senhor puxou.",
+          "expression": "embarrassed",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "ele",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "quando",
+              "type": "expression",
+              "value": "embarrassed"
+            },
+            {
+              "atWord": "o",
+              "type": "cut",
+              "value": "medium"
+            }
+          ]
+        },
+        {
+          "id": "g03",
+          "characterId": "ze",
+          "text": "Foi o peixe que fugiu ou eu que soltei?",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "o",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "fugiu",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "eu",
+              "type": "cut",
+              "value": "medium"
+            }
+          ]
+        },
+        {
+          "id": "g04",
+          "characterId": "mae",
+          "text": "Meu Deus, Zé, foi você!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Deus",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Zé",
+              "type": "shake"
+            },
+            {
+              "atWord": "foi",
+              "type": "cut",
+              "value": "medium"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "none",
+        "transition": "stop"
+      }
+    },
+    {
+      "id": "s7",
+      "setting": "quintal",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "h01",
+          "characterId": "leo",
+          "text": "Seu avô brigaria pelo peixe ou deixaria pra lá?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "avô",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "peixe",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "deixaria",
+              "type": "cut",
+              "value": "medium"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
