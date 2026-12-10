@@ -1,0 +1,125 @@
+{
+  "slug": "ep06",
+  "titulo": "Como a bomba do posto sabe que o tanque encheu?",
+  "vozes": {
+    "narrador": "xHUwLsLfyqiYOIVTzLRW",
+    "davi": "7lu3ze7orhWaNeSPowWx"
+  },
+  "batidas": [
+    {
+      "id": "b01",
+      "inicio": 0,
+      "tela": "COMO ELA SABE?",
+      "som": "whoosh",
+      "falas": [
+        [
+          "davi",
+          "Clique! Parou sozinha. Como ela sabe?",
+          {
+            "stability": 0.6,
+            "style": 0.25,
+            "speed": 1.0
+          }
+        ]
+      ]
+    },
+    {
+      "id": "b02",
+      "inicio": 2,
+      "tela": "SÓ UM FURINHO",
+      "som": "riser",
+      "falas": [
+        [
+          "narrador",
+          "Não tem computador nenhum. Só um furinho. Em raio-X."
+        ]
+      ]
+    },
+    {
+      "id": "b03",
+      "inicio": 5,
+      "tela": "1. UM FURO NA PONTA",
+      "som": "pop",
+      "falas": [
+        [
+          "narrador",
+          "Na ponta do bico tem um furo minúsculo. Enquanto o combustível sai, o ar entra por ele."
+        ]
+      ]
+    },
+    {
+      "id": "b04",
+      "inicio": 10,
+      "tela": "2. O COMBUSTÍVEL SUGA O AR",
+      "som": "pop",
+      "falas": [
+        [
+          "narrador",
+          "Dentro do cabo, ele passa por um trecho estreito e vira sucção: o efeito Venturi. Ela puxa o ar."
+        ]
+      ]
+    },
+    {
+      "id": "b05",
+      "inicio": 16,
+      "tela": "3. O TANQUE ENCHE",
+      "som": "whoosh",
+      "falas": [
+        [
+          "narrador",
+          "Quando o combustível sobe e tampa o furo, o ar para de entrar."
+        ]
+      ]
+    },
+    {
+      "id": "b06",
+      "inicio": 21,
+      "tela": "4. A MOLA FECHA",
+      "som": "pop",
+      "falas": [
+        [
+          "narrador",
+          "Sem ar, a sucção puxa uma membrana, que solta a trava. Uma mola fecha a válvula. Clique."
+        ],
+        [
+          "davi",
+          "Só um furinho?!",
+          {
+            "stability": 0.55,
+            "style": 0.3,
+            "speed": 1.0
+          }
+        ]
+      ]
+    },
+    {
+      "id": "b07",
+      "inicio": 30,
+      "tela": "E SE CLICAR CEDO?",
+      "som": "error",
+      "falas": [
+        [
+          "narrador",
+          "Respingo ou espuma tapando o furo? Ela fecha antes da hora."
+        ]
+      ]
+    },
+    {
+      "id": "b08",
+      "inicio": 34,
+      "tela": "",
+      "som": "pop",
+      "falas": [
+        [
+          "davi",
+          "E eu xingando a bomba esse tempo todo.",
+          {
+            "stability": 0.55,
+            "style": 0.3,
+            "speed": 1.0
+          }
+        ]
+      ]
+    }
+  ]
+}

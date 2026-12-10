@@ -1,0 +1,10 @@
+{
+  "positive_global_styles": ["instrumental","curious science explainer score","playful pizzicato and plucky synth","light cinematic percussion","clean mix for narration underscore","modern animated short"],
+  "negative_global_styles": ["vocals","singing","lyrics","spoken word","heavy distortion","horror","long reverb tails"],
+  "sections": [
+    {"section_name":"Click","positive_local_styles":["quick plucky hit","curious tension","100 bpm"],"negative_local_styles":["heavy drums"],"duration_ms":6500,"lines":[]},
+    {"section_name":"Inside the nozzle","positive_local_styles":["light curious groove","105 bpm","pizzicato strings","soft ticking percussion","sparse under narration","gradually building"],"negative_local_styles":["loud leads","big drops"],"duration_ms":17000,"lines":[]},
+    {"section_name":"Snap shut","positive_local_styles":["mechanical rhythmic groove","110 bpm","clicks and plucks","building then sudden stop","playful"],"negative_local_styles":["loud leads"],"duration_ms":10000,"lines":[]},
+    {"section_name":"Punchline","positive_local_styles":["light comedic resolve","pizzicato","100 bpm","short ending that can loop"],"negative_local_styles":["big drops"],"duration_ms":10000,"lines":[]}
+  ]
+}
