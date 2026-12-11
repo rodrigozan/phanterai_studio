@@ -1,0 +1,674 @@
+{
+  "slug": "pai-presentes",
+  "title": "Meu pai escondeu os presentes e esqueceu onde 🎁",
+  "hook": "MEU PAI PERDEU OS PRESENTES",
+  "ctaComment": "PAI/EU",
+  "loop": {
+    "firstSceneId": "s0",
+    "lastSceneId": "s6"
+  },
+  "characters": [
+    {
+      "id": "narrador",
+      "name": "Narrador",
+      "voiceId": "$NARRATOR",
+      "narrator": true
+    },
+    {
+      "id": "leo",
+      "name": "Léo",
+      "voiceId": "36rVQA1AOIPwpA3Hg1tC",
+      "look": {
+        "build": "kid",
+        "height": 0.95,
+        "skinColor": "#F2C38B",
+        "skinSide": "#D9A66E",
+        "hairColor": "#4A2E1A",
+        "hairStyle": "short",
+        "browColor": "#151515",
+        "accessory": "cap",
+        "capColor": "#2F7FE0",
+        "capBrimColor": "#2459A8",
+        "shirtColor": "#2F7FE0",
+        "pantsColor": "#1F2A44",
+        "shoeColor": "#F5F5F5"
+      }
+    },
+    {
+      "id": "mae",
+      "name": "Dona Neide",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "look": {
+        "build": "adult",
+        "height": 1,
+        "skinColor": "#C68642",
+        "skinSide": "#A86E33",
+        "hairColor": "#2B1B12",
+        "hairStyle": "volume",
+        "accessory": "glasses",
+        "glassesColor": "#1A1A1A",
+        "blushColor": "#F08A8A",
+        "shirtColor": "#E85A5A",
+        "pantsColor": "#4B3A6B",
+        "item": "phone",
+        "itemColor": "#7AD7F0"
+      }
+    },
+    {
+      "id": "pai",
+      "name": "Seu Carlos",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "look": {
+        "build": "adult",
+        "height": 1.02,
+        "skinColor": "#E0AC69",
+        "skinSide": "#C4914F",
+        "hairColor": "#5A3A22",
+        "hairStyle": "bald-sides",
+        "accessory": "none",
+        "mustache": true,
+        "belly": true,
+        "sleeveless": true,
+        "shirtColor": "#F5F5F5",
+        "pantsColor": "#6B7A3A",
+        "shorts": true,
+        "shoeColor": "#2459A8",
+        "item": "remote"
+      }
+    },
+    {
+      "id": "ze",
+      "name": "Vô Zé",
+      "voiceId": "RGbeQtiShYRDVCrd9b9w",
+      "look": {
+        "build": "adult",
+        "height": 0.97,
+        "skinColor": "#D9A066",
+        "skinSide": "#BD8650",
+        "hairColor": "#C9C9C9",
+        "hairStyle": "bald-sides",
+        "browColor": "#EDEDED",
+        "accessory": "round-glasses",
+        "glassesColor": "#D4AF37",
+        "shirtColor": "#8B5A2B",
+        "shirtLineColor": "#5C3A1A",
+        "pantsColor": "#C8B48A",
+        "shoeColor": "#4A2E1A",
+        "stoop": true,
+        "missingTooth": true,
+        "item": "cane",
+        "itemColor": "#8B5A2B"
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "pai"
+      ],
+      "lines": [
+        {
+          "id": "a01",
+          "characterId": "leo",
+          "text": "Pai, você escondeu os presentes e agora ninguém acha nada?",
+          "expression": "angry",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "você",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "escondeu",
+              "type": "expression",
+              "value": "angry"
+            },
+            {
+              "atWord": "os",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "nada",
+              "type": "pan",
+              "value": "pai"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "presentes",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "a02",
+          "characterId": "pai",
+          "text": "Escondi tão bem que nem eu sei onde! Isso é talento!",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "tão",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "bem",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "que",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "talento",
+              "type": "pan",
+              "value": "leo"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "talento",
+              "file": "ding"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "cut"
+      }
+    },
+    {
+      "id": "s1",
+      "setting": "cozinha",
+      "props": [
+        "airfryer"
+      ],
+      "cast": [
+        "pai",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "b01",
+          "characterId": "mae",
+          "text": "Carlos, por que tem um embrulho dentro da airfryer?",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "por",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "que",
+              "type": "shake"
+            },
+            {
+              "atWord": "tem",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "airfryer",
+              "type": "pan",
+              "value": "pai"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "embrulho",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "b02",
+          "characterId": "pai",
+          "text": "Não liga ela! Era o esconderijo número um!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "liga",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "ela",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "Era",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "um",
+              "type": "pan",
+              "value": "mae"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s2",
+      "setting": "quintal",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "ze",
+        "pai"
+      ],
+      "lines": [
+        {
+          "id": "c01",
+          "characterId": "ze",
+          "text": "Carlos, tem uma caixa enterrada no meu canteiro de alface!",
+          "expression": "angry",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "tem",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "uma",
+              "type": "shake"
+            },
+            {
+              "atWord": "caixa",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "alface",
+              "type": "pan",
+              "value": "pai"
+            }
+          ]
+        },
+        {
+          "id": "c02",
+          "characterId": "pai",
+          "text": "Faz parte do mapa do tesouro, seu Zé!",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "parte",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "do",
+              "type": "expression",
+              "value": "happy"
+            },
+            {
+              "atWord": "mapa",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "Zé",
+              "type": "pan",
+              "value": "ze"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "tesouro",
+              "file": "coin"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "travessura",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s3",
+      "setting": "quarto-leo",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "pai"
+      ],
+      "lines": [
+        {
+          "id": "d01",
+          "characterId": "leo",
+          "text": "Pai, cadê o mapa do tesouro?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "cadê",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "o",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "mapa",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "tesouro",
+              "type": "pan",
+              "value": "pai"
+            }
+          ]
+        },
+        {
+          "id": "d02",
+          "characterId": "pai",
+          "text": "Escondi também. Segurança em primeiro lugar, filho!",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "também",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Segurança",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "em",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "filho",
+              "type": "pan",
+              "value": "leo"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "Segurança",
+              "file": "riser"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "travessura",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s4",
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "pai",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "e01",
+          "characterId": "mae",
+          "text": "Carlos, faltam duas horas pra ceia de Natal!",
+          "expression": "angry",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "faltam",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "duas",
+              "type": "expression",
+              "value": "angry"
+            },
+            {
+              "atWord": "horas",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "Natal",
+              "type": "pan",
+              "value": "pai"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "horas",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "e02",
+          "characterId": "pai",
+          "text": "Calma! Eu lembro de uma pista: era frio e escuro.",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Eu",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "lembro",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "de",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "escuro",
+              "type": "pan",
+              "value": "mae"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "brasil",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s5",
+      "setting": "quarto",
+      "props": [],
+      "cast": [
+        "pai",
+        "mae",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "f01",
+          "characterId": "narrador",
+          "text": "Os presentes estavam no armário do próprio Carlos.",
+          "expression": "suspicious",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "presentes",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "estavam",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "no",
+              "type": "cut",
+              "value": "close"
+            }
+          ],
+          "voiceOver": true,
+          "focusCharacterId": "pai"
+        },
+        {
+          "id": "f02",
+          "characterId": "ze",
+          "text": "Carlos, aqui tem presente do Natal passado também!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "aqui",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "tem",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "presente",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "também",
+              "type": "pan",
+              "value": "pai"
+            }
+          ]
+        },
+        {
+          "id": "f03",
+          "characterId": "pai",
+          "text": "E do retrasado... Feliz Natal atrasado, família!",
+          "expression": "embarrassed",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "do",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "retrasado",
+              "type": "shake"
+            },
+            {
+              "atWord": "Feliz",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "família",
+              "type": "pan",
+              "value": "mae"
+            }
+          ]
+        },
+        {
+          "id": "f04",
+          "characterId": "mae",
+          "text": "Então o mapa tá aqui também, né, Carlos?",
+          "expression": "laughing",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "o",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "mapa",
+              "type": "expression",
+              "value": "laughing"
+            },
+            {
+              "atWord": "tá",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "Carlos",
+              "type": "pan",
+              "value": "pai"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "none",
+        "transition": "stop"
+      }
+    },
+    {
+      "id": "s6",
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "pai"
+      ],
+      "lines": [
+        {
+          "id": "g01",
+          "characterId": "leo",
+          "text": "Na sua casa, quem esconde e esquece: o pai ou você?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "sua",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "casa",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "quem",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "você",
+              "type": "pan",
+              "value": "pai"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      }
+    }
+  ]
+}

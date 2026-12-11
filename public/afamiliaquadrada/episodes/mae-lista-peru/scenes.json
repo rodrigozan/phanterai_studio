@@ -1,0 +1,683 @@
+{
+  "slug": "mae-lista-peru",
+  "title": "Minha mãe esqueceu o peru de Natal (lista de 87 itens) 🦃",
+  "hook": "MINHA MÃE ESQUECEU O PERU",
+  "ctaComment": "MÃE/TIA",
+  "loop": {
+    "firstSceneId": "s0",
+    "lastSceneId": "s6"
+  },
+  "characters": [
+    {
+      "id": "narrador",
+      "name": "Narrador",
+      "voiceId": "$NARRATOR",
+      "narrator": true
+    },
+    {
+      "id": "leo",
+      "name": "Léo",
+      "voiceId": "36rVQA1AOIPwpA3Hg1tC",
+      "look": {
+        "build": "kid",
+        "height": 0.95,
+        "skinColor": "#F2C38B",
+        "skinSide": "#D9A66E",
+        "hairColor": "#4A2E1A",
+        "hairStyle": "short",
+        "browColor": "#151515",
+        "accessory": "cap",
+        "capColor": "#2F7FE0",
+        "capBrimColor": "#2459A8",
+        "shirtColor": "#2F7FE0",
+        "pantsColor": "#1F2A44",
+        "shoeColor": "#F5F5F5"
+      }
+    },
+    {
+      "id": "mae",
+      "name": "Dona Neide",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "look": {
+        "build": "adult",
+        "height": 1,
+        "skinColor": "#C68642",
+        "skinSide": "#A86E33",
+        "hairColor": "#2B1B12",
+        "hairStyle": "volume",
+        "accessory": "glasses",
+        "glassesColor": "#1A1A1A",
+        "blushColor": "#F08A8A",
+        "shirtColor": "#E85A5A",
+        "pantsColor": "#4B3A6B",
+        "item": "phone",
+        "itemColor": "#7AD7F0"
+      }
+    },
+    {
+      "id": "pai",
+      "name": "Seu Carlos",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "look": {
+        "build": "adult",
+        "height": 1.02,
+        "skinColor": "#E0AC69",
+        "skinSide": "#C4914F",
+        "hairColor": "#5A3A22",
+        "hairStyle": "bald-sides",
+        "accessory": "none",
+        "mustache": true,
+        "belly": true,
+        "sleeveless": true,
+        "shirtColor": "#F5F5F5",
+        "pantsColor": "#6B7A3A",
+        "shorts": true,
+        "shoeColor": "#2459A8",
+        "item": "remote"
+      }
+    },
+    {
+      "id": "ze",
+      "name": "Vô Zé",
+      "voiceId": "RGbeQtiShYRDVCrd9b9w",
+      "look": {
+        "build": "adult",
+        "height": 0.97,
+        "skinColor": "#D9A066",
+        "skinSide": "#BD8650",
+        "hairColor": "#C9C9C9",
+        "hairStyle": "bald-sides",
+        "browColor": "#EDEDED",
+        "accessory": "round-glasses",
+        "glassesColor": "#D4AF37",
+        "shirtColor": "#8B5A2B",
+        "shirtLineColor": "#5C3A1A",
+        "pantsColor": "#C8B48A",
+        "shoeColor": "#4A2E1A",
+        "stoop": true,
+        "missingTooth": true,
+        "item": "cane",
+        "itemColor": "#8B5A2B"
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "setting": "cozinha",
+      "props": [
+        "airfryer"
+      ],
+      "cast": [
+        "leo",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "a01",
+          "characterId": "leo",
+          "text": "Mãe, cadê o peru? Não tá nos 87 itens!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "cadê",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "o",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "peru",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "itens",
+              "type": "pan",
+              "value": "mae"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "peru",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "a02",
+          "characterId": "mae",
+          "text": "Impossível! Eu revisei essa lista sete vezes!",
+          "expression": "angry",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Eu",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "revisei",
+              "type": "shake"
+            },
+            {
+              "atWord": "essa",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "vezes",
+              "type": "pan",
+              "value": "leo"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "sete",
+              "file": "error"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "cut"
+      }
+    },
+    {
+      "id": "s1",
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "pai",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "b01",
+          "characterId": "pai",
+          "text": "Neide, item doze: guardanapo com nome?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "item",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "doze",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "guardanapo",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "nome",
+              "type": "pan",
+              "value": "mae"
+            }
+          ]
+        },
+        {
+          "id": "b02",
+          "characterId": "mae",
+          "text": "Até do cachorro! Isso se chama organização, Carlos!",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "do",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "cachorro",
+              "type": "expression",
+              "value": "happy"
+            },
+            {
+              "atWord": "Isso",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "Carlos",
+              "type": "pan",
+              "value": "pai"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "cachorro",
+              "file": "ding"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s2",
+      "setting": "quintal",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "ze",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "c01",
+          "characterId": "ze",
+          "text": "Neide, item quarenta: farofa de três cores?",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "item",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "quarenta",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "farofa",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "cores",
+              "type": "pan",
+              "value": "mae"
+            }
+          ]
+        },
+        {
+          "id": "c02",
+          "characterId": "mae",
+          "text": "Verde, amarela e azul! Natal brasileiro, seu Zé!",
+          "expression": "laughing",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "amarela",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "e",
+              "type": "expression",
+              "value": "laughing"
+            },
+            {
+              "atWord": "azul",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "Zé",
+              "type": "pan",
+              "value": "ze"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "amarela",
+              "file": "pop"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "travessura",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s3",
+      "setting": "quarto-leo",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "d01",
+          "characterId": "leo",
+          "text": "Mãe, item setenta e um: roupa igual pra família toda?",
+          "expression": "embarrassed",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "item",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "setenta",
+              "type": "expression",
+              "value": "embarrassed"
+            },
+            {
+              "atWord": "e",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "toda",
+              "type": "pan",
+              "value": "mae"
+            }
+          ]
+        },
+        {
+          "id": "d02",
+          "characterId": "mae",
+          "text": "Até o seu avô! Ele vai fantasiado de rena!",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "o",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "seu",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "avô",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "rena",
+              "type": "pan",
+              "value": "leo"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "rena",
+              "file": "riser"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "travessura",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s4",
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "pai",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "e01",
+          "characterId": "pai",
+          "text": "Item oitenta e sete: foto da ceia.",
+          "expression": "neutral",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "oitenta",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "e",
+              "type": "expression",
+              "value": "neutral"
+            },
+            {
+              "atWord": "sete",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "ceia",
+              "type": "pan",
+              "value": "mae"
+            }
+          ]
+        },
+        {
+          "id": "e02",
+          "characterId": "mae",
+          "text": "Pronto! Lista completa! Vai ser a ceia perfeita!",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Lista",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "completa",
+              "type": "expression",
+              "value": "happy"
+            },
+            {
+              "atWord": "Vai",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "perfeita",
+              "type": "pan",
+              "value": "pai"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "completa",
+              "file": "ding"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "brasil",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s5",
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "pai",
+        "mae",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "f01",
+          "characterId": "narrador",
+          "text": "Na hora da ceia, a mesa tinha de tudo. Menos o peru.",
+          "expression": "suspicious",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "hora",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "da",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "ceia",
+              "type": "cut",
+              "value": "close"
+            }
+          ],
+          "voiceOver": true,
+          "focusCharacterId": "mae"
+        },
+        {
+          "id": "f02",
+          "characterId": "ze",
+          "text": "Então a gente posta a farofa?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "a",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "gente",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "posta",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "farofa",
+              "type": "pan",
+              "value": "pai"
+            }
+          ]
+        },
+        {
+          "id": "f03",
+          "characterId": "mae",
+          "text": "O peru era tão óbvio que eu nem escrevi!",
+          "expression": "crying",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "peru",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "era",
+              "type": "shake"
+            },
+            {
+              "atWord": "tão",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "escrevi",
+              "type": "pan",
+              "value": "pai"
+            }
+          ]
+        },
+        {
+          "id": "f04",
+          "characterId": "pai",
+          "text": "Calma, Neide. Item oitenta e oito: pizza.",
+          "expression": "laughing",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Neide",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Item",
+              "type": "expression",
+              "value": "laughing"
+            },
+            {
+              "atWord": "oitenta",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "pizza",
+              "type": "pan",
+              "value": "mae"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "pizza",
+              "file": "coin"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "none",
+        "transition": "stop"
+      }
+    },
+    {
+      "id": "s6",
+      "setting": "cozinha",
+      "props": [
+        "airfryer"
+      ],
+      "cast": [
+        "leo",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "g01",
+          "characterId": "leo",
+          "text": "Na sua casa, quem esquece o principal: a mãe ou a tia?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "sua",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "casa",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "quem",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "tia",
+              "type": "pan",
+              "value": "mae"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      }
+    }
+  ]
+}
