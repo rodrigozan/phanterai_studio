@@ -1,0 +1,125 @@
+{
+  "slug": "ep08",
+  "titulo": "Como o airbag abre tão rápido?",
+  "vozes": {
+    "narrador": "xHUwLsLfyqiYOIVTzLRW",
+    "davi": "7lu3ze7orhWaNeSPowWx"
+  },
+  "batidas": [
+    {
+      "id": "b01",
+      "inicio": 0,
+      "tela": "COMO ABRIU TÃO RÁPIDO?",
+      "som": "whoosh",
+      "falas": [
+        [
+          "davi",
+          "Pou! Abriu antes de eu piscar. Como?",
+          {
+            "stability": 0.6,
+            "style": 0.25,
+            "speed": 1.0
+          }
+        ]
+      ]
+    },
+    {
+      "id": "b02",
+      "inicio": 2,
+      "tela": "NÃO É AR",
+      "som": "riser",
+      "falas": [
+        [
+          "narrador",
+          "Não é bomba de ar. É uma pastilha química. Em raio-X."
+        ]
+      ]
+    },
+    {
+      "id": "b03",
+      "inicio": 5,
+      "tela": "1. O SENSOR SENTE",
+      "som": "pop",
+      "falas": [
+        [
+          "narrador",
+          "Na batida, o carro para de repente. Um sensor sente o tranco e manda um sinal elétrico."
+        ]
+      ]
+    },
+    {
+      "id": "b04",
+      "inicio": 10,
+      "tela": "2. A FAÍSCA",
+      "som": "pop",
+      "falas": [
+        [
+          "narrador",
+          "O sinal acende uma espoleta no volante. Ela queima a pastilha, que vira gás nitrogênio."
+        ]
+      ]
+    },
+    {
+      "id": "b05",
+      "inicio": 16,
+      "tela": "3. ENCHE EM 30 MILÉSIMOS",
+      "som": "whoosh",
+      "falas": [
+        [
+          "narrador",
+          "O gás enche a bolsa em trinta milésimos de segundo. Piscar demora mais que o triplo."
+        ]
+      ]
+    },
+    {
+      "id": "b06",
+      "inicio": 21,
+      "tela": "4. E JÁ ESVAZIA",
+      "som": "pop",
+      "falas": [
+        [
+          "narrador",
+          "E já esvazia por furinhos atrás. Você afunda num travesseiro, não num muro."
+        ],
+        [
+          "davi",
+          "Trinta milésimos?!",
+          {
+            "stability": 0.55,
+            "style": 0.3,
+            "speed": 1.0
+          }
+        ]
+      ]
+    },
+    {
+      "id": "b07",
+      "inicio": 30,
+      "tela": "E A FUMAÇA?",
+      "som": "error",
+      "falas": [
+        [
+          "narrador",
+          "E aquela fumaça branca? É pó, tipo talco, que deixa a bolsa dobrada soltinha."
+        ]
+      ]
+    },
+    {
+      "id": "b08",
+      "inicio": 34,
+      "tela": "",
+      "som": "pop",
+      "falas": [
+        [
+          "davi",
+          "Ou seja: quem segura mesmo é o cinto.",
+          {
+            "stability": 0.55,
+            "style": 0.3,
+            "speed": 1.0
+          }
+        ]
+      ]
+    }
+  ]
+}

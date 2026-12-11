@@ -1,0 +1,10 @@
+{
+  "positive_global_styles": ["instrumental","curious science explainer score","playful pizzicato and plucky synth","light cinematic percussion","clean mix for narration underscore","modern animated short"],
+  "negative_global_styles": ["vocals","singing","lyrics","spoken word","heavy distortion","horror","long reverb tails","sirens"],
+  "sections": [
+    {"section_name":"Bang","positive_local_styles":["sudden punchy hit then curious tension","100 bpm","plucky"],"negative_local_styles":["heavy drums"],"duration_ms":7000,"lines":[]},
+    {"section_name":"Inside the wheel","positive_local_styles":["light curious groove","108 bpm","pizzicato strings","soft ticking percussion","sparse under narration","gradually building"],"negative_local_styles":["loud leads","big drops"],"duration_ms":14000,"lines":[]},
+    {"section_name":"Inflate","positive_local_styles":["fast energetic build","112 bpm","plucks and claps","quick whoosh energy","then a soft release"],"negative_local_styles":["loud leads"],"duration_ms":12000,"lines":[]},
+    {"section_name":"Punchline","positive_local_styles":["light comedic resolve","pizzicato","100 bpm","short ending that can loop"],"negative_local_styles":["big drops"],"duration_ms":9000,"lines":[]}
+  ]
+}
