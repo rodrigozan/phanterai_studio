@@ -1,0 +1,81 @@
+{
+  "positive_global_styles": [
+    "instrumental",
+    "curious science explainer score",
+    "playful pizzicato and plucky synth",
+    "light cinematic percussion",
+    "subtle nautical feel",
+    "clean mix for narration underscore",
+    "modern animated short"
+  ],
+  "negative_global_styles": [
+    "vocals",
+    "singing",
+    "lyrics",
+    "spoken word",
+    "heavy distortion",
+    "horror",
+    "long reverb tails",
+    "sirens"
+  ],
+  "sections": [
+    {
+      "section_name": "Splash",
+      "positive_local_styles": [
+        "sudden punchy hit then rolling wave tension",
+        "104 bpm",
+        "plucky low strings"
+      ],
+      "negative_local_styles": [
+        "heavy drums"
+      ],
+      "duration_ms": 9000,
+      "lines": []
+    },
+    {
+      "section_name": "Adrift",
+      "positive_local_styles": [
+        "light curious floating groove",
+        "108 bpm",
+        "pizzicato strings",
+        "marimba",
+        "sparse under narration"
+      ],
+      "negative_local_styles": [
+        "loud leads",
+        "big drops"
+      ],
+      "duration_ms": 13000,
+      "lines": []
+    },
+    {
+      "section_name": "Deep",
+      "positive_local_styles": [
+        "soft mysterious underwater shimmer",
+        "104 bpm",
+        "warm pads",
+        "gentle plucks"
+      ],
+      "negative_local_styles": [
+        "loud leads",
+        "scary"
+      ],
+      "duration_ms": 9000,
+      "lines": []
+    },
+    {
+      "section_name": "Ducks",
+      "positive_local_styles": [
+        "cheerful bouncy comedic resolve",
+        "112 bpm",
+        "pizzicato and claps",
+        "short ending that can loop"
+      ],
+      "negative_local_styles": [
+        "big drops"
+      ],
+      "duration_ms": 14000,
+      "lines": []
+    }
+  ]
+}

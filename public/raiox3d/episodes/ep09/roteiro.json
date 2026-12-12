@@ -1,0 +1,125 @@
+{
+  "slug": "ep09",
+  "titulo": "E quando um container cai do navio? O que acontece?",
+  "vozes": {
+    "narrador": "xHUwLsLfyqiYOIVTzLRW",
+    "davi": "7lu3ze7orhWaNeSPowWx"
+  },
+  "batidas": [
+    {
+      "id": "b01",
+      "inicio": 0,
+      "tela": "CAIU DO NAVIO! E AGORA?",
+      "som": "whoosh",
+      "falas": [
+        [
+          "davi",
+          "O container do meu pacote caiu do navio! E agora?",
+          {
+            "stability": 0.6,
+            "style": 0.25,
+            "speed": 1.0
+          }
+        ]
+      ]
+    },
+    {
+      "id": "b02",
+      "inicio": 2,
+      "tela": "1. AS TRAVAS CEDEM",
+      "som": "pop",
+      "falas": [
+        [
+          "narrador",
+          "Em 2021, um navio inclinou trinta e seis graus. As travas cederam, e cento e nove caíram."
+        ]
+      ]
+    },
+    {
+      "id": "b03",
+      "inicio": 8,
+      "tela": "2. COM AR, ELE BOIA",
+      "som": "pop",
+      "falas": [
+        [
+          "narrador",
+          "A maioria afunda logo. Com ar dentro, ele boia por dias, até semanas."
+        ]
+      ]
+    },
+    {
+      "id": "b04",
+      "inicio": 13,
+      "tela": "3. ALERTA NO RÁDIO",
+      "som": "error",
+      "falas": [
+        [
+          "davi",
+          "E quem vem de barco?",
+          {
+            "stability": 0.6,
+            "style": 0.25,
+            "speed": 1.0
+          }
+        ],
+        [
+          "narrador",
+          "Perigo! O capitão tem que avisar os navios em volta."
+        ]
+      ]
+    },
+    {
+      "id": "b05",
+      "inicio": 19,
+      "tela": "4. A ÁGUA ENTRA",
+      "som": "pop",
+      "falas": [
+        [
+          "narrador",
+          "Aí a água entra pelas frestas, e ele desce."
+        ]
+      ]
+    },
+    {
+      "id": "b06",
+      "inicio": 22,
+      "tela": "5. VIRA CASA",
+      "som": "whoosh",
+      "falas": [
+        [
+          "narrador",
+          "Um foi achado a quase mil e trezentos metros. Sete anos depois, virou casa de bicho."
+        ]
+      ]
+    },
+    {
+      "id": "b07",
+      "inicio": 28,
+      "tela": "E A CARGA?",
+      "som": "pop",
+      "falas": [
+        [
+          "narrador",
+          "Em noventa e dois, outro soltou quase vinte e nove mil brinquedos de banho. Dez meses depois, chegaram ao Alasca."
+        ]
+      ]
+    },
+    {
+      "id": "b08",
+      "inicio": 36,
+      "tela": "",
+      "som": "pop",
+      "falas": [
+        [
+          "davi",
+          "Meu pacote não atrasou... foi nadar!",
+          {
+            "stability": 0.6,
+            "style": 0.25,
+            "speed": 1.0
+          }
+        ]
+      ]
+    }
+  ]
+}
