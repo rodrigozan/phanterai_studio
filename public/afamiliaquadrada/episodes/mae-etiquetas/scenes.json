@@ -1,0 +1,689 @@
+{
+  "slug": "mae-etiquetas",
+  "title": "Minha mãe embrulhou 23 presentes e trocou as etiquetas 🎁",
+  "hook": "TROCOU TODOS OS PRESENTES",
+  "ctaComment": "SIM/NÃO",
+  "loop": {
+    "firstSceneId": "s0",
+    "lastSceneId": "s6"
+  },
+  "characters": [
+    {
+      "id": "narrador",
+      "name": "Narrador",
+      "voiceId": "$NARRATOR",
+      "narrator": true
+    },
+    {
+      "id": "leo",
+      "name": "Léo",
+      "voiceId": "36rVQA1AOIPwpA3Hg1tC",
+      "look": {
+        "build": "kid",
+        "height": 0.95,
+        "skinColor": "#F2C38B",
+        "skinSide": "#D9A66E",
+        "hairColor": "#4A2E1A",
+        "hairStyle": "short",
+        "browColor": "#151515",
+        "accessory": "cap",
+        "capColor": "#2F7FE0",
+        "capBrimColor": "#2459A8",
+        "shirtColor": "#2F7FE0",
+        "pantsColor": "#1F2A44",
+        "shoeColor": "#F5F5F5"
+      }
+    },
+    {
+      "id": "mae",
+      "name": "Dona Neide",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "look": {
+        "build": "adult",
+        "height": 1,
+        "skinColor": "#C68642",
+        "skinSide": "#A86E33",
+        "hairColor": "#2B1B12",
+        "hairStyle": "volume",
+        "accessory": "glasses",
+        "glassesColor": "#1A1A1A",
+        "blushColor": "#F08A8A",
+        "shirtColor": "#E85A5A",
+        "pantsColor": "#4B3A6B",
+        "item": "phone",
+        "itemColor": "#7AD7F0"
+      }
+    },
+    {
+      "id": "pai",
+      "name": "Seu Carlos",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "look": {
+        "build": "adult",
+        "height": 1.02,
+        "skinColor": "#E0AC69",
+        "skinSide": "#C4914F",
+        "hairColor": "#5A3A22",
+        "hairStyle": "bald-sides",
+        "accessory": "none",
+        "mustache": true,
+        "belly": true,
+        "sleeveless": true,
+        "shirtColor": "#F5F5F5",
+        "pantsColor": "#6B7A3A",
+        "shorts": true,
+        "shoeColor": "#2459A8",
+        "item": "remote"
+      }
+    },
+    {
+      "id": "ze",
+      "name": "Vô Zé",
+      "voiceId": "RGbeQtiShYRDVCrd9b9w",
+      "look": {
+        "build": "adult",
+        "height": 0.97,
+        "skinColor": "#D9A066",
+        "skinSide": "#BD8650",
+        "hairColor": "#C9C9C9",
+        "hairStyle": "bald-sides",
+        "browColor": "#EDEDED",
+        "accessory": "round-glasses",
+        "glassesColor": "#D4AF37",
+        "shirtColor": "#8B5A2B",
+        "shirtLineColor": "#5C3A1A",
+        "pantsColor": "#C8B48A",
+        "shoeColor": "#4A2E1A",
+        "stoop": true,
+        "missingTooth": true,
+        "item": "cane",
+        "itemColor": "#8B5A2B"
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "a01",
+          "characterId": "leo",
+          "text": "Mãe, você trocou as 23 etiquetas. Quem ganha o quê?",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "você",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "trocou",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "etiquetas",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "quê",
+              "type": "pan",
+              "value": "mae"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "trocou",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "a02",
+          "characterId": "mae",
+          "text": "Trocou nada! Eu conferi cada laço duas vezes!",
+          "expression": "angry",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "nada",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Eu",
+              "type": "shake"
+            },
+            {
+              "atWord": "cada",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "vezes",
+              "type": "pan",
+              "value": "leo"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "nada",
+              "file": "error"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "cut"
+      }
+    },
+    {
+      "id": "s1",
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "pai",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "b01",
+          "characterId": "pai",
+          "text": "Neide, por que eu ganhei um batom vermelho?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "por",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "ganhei",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "batom",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "vermelho",
+              "type": "pan",
+              "value": "mae"
+            }
+          ]
+        },
+        {
+          "id": "b02",
+          "characterId": "mae",
+          "text": "Combina com você, Carlos! Usa na ceia!",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "com",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "você",
+              "type": "expression",
+              "value": "happy"
+            },
+            {
+              "atWord": "Carlos",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "ceia",
+              "type": "pan",
+              "value": "pai"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "Carlos",
+              "file": "ding"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s2",
+      "setting": "quintal",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "ze",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "c01",
+          "characterId": "ze",
+          "text": "Neide, o que um velho faz com um patinete?",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "o",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "velho",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "faz",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "patinete",
+              "type": "pan",
+              "value": "mae"
+            }
+          ]
+        },
+        {
+          "id": "c02",
+          "characterId": "mae",
+          "text": "Exercício, seu Zé! Vai de bengala e patinete!",
+          "expression": "laughing",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "seu",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Zé",
+              "type": "expression",
+              "value": "laughing"
+            },
+            {
+              "atWord": "Vai",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "patinete",
+              "type": "pan",
+              "value": "ze"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "Vai",
+              "file": "whoosh"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "travessura",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s3",
+      "setting": "quarto-leo",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "d01",
+          "characterId": "leo",
+          "text": "Mãe, eu ganhei uma dentadura nova?",
+          "expression": "embarrassed",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "eu",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "ganhei",
+              "type": "expression",
+              "value": "embarrassed"
+            },
+            {
+              "atWord": "dentadura",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "nova",
+              "type": "pan",
+              "value": "mae"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "dentadura",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "d02",
+          "characterId": "mae",
+          "text": "Sorte sua! Seu avô pediu essa o ano inteiro!",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "sua",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Seu",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "avô",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "inteiro",
+              "type": "pan",
+              "value": "leo"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "inteiro",
+              "file": "riser"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "travessura",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s4",
+      "setting": "cozinha",
+      "props": [
+        "airfryer"
+      ],
+      "cast": [
+        "pai",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "e01",
+          "characterId": "pai",
+          "text": "E o seu presente, Neide? Esse você acertou?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "seu",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "presente",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "Neide",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "acertou",
+              "type": "pan",
+              "value": "mae"
+            }
+          ]
+        },
+        {
+          "id": "e02",
+          "characterId": "mae",
+          "text": "Claro! O meu eu embrulhei por último, com calma!",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "O",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "meu",
+              "type": "expression",
+              "value": "happy"
+            },
+            {
+              "atWord": "embrulhei",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "calma",
+              "type": "pan",
+              "value": "pai"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "Claro",
+              "file": "ding"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "brasil",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s5",
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "pai",
+        "mae",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "f01",
+          "characterId": "narrador",
+          "text": "Dentro do presente da Neide estavam as vinte e três etiquetas certas.",
+          "expression": "suspicious",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "presente",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Neide",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "etiquetas",
+              "type": "cut",
+              "value": "close"
+            }
+          ],
+          "voiceOver": true,
+          "focusCharacterId": "mae"
+        },
+        {
+          "id": "f02",
+          "characterId": "ze",
+          "text": "Então o patinete é de quem?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "o",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "patinete",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "é",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "quem",
+              "type": "pan",
+              "value": "mae"
+            }
+          ]
+        },
+        {
+          "id": "f03",
+          "characterId": "mae",
+          "text": "Do cachorro! Feliz Natal, família!",
+          "expression": "crying",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "cachorro",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Feliz",
+              "type": "shake"
+            },
+            {
+              "atWord": "Natal",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "família",
+              "type": "pan",
+              "value": "pai"
+            }
+          ]
+        },
+        {
+          "id": "f04",
+          "characterId": "pai",
+          "text": "Eu fico com o batom. Já me acostumei.",
+          "expression": "laughing",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "fico",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "batom",
+              "type": "expression",
+              "value": "laughing"
+            },
+            {
+              "atWord": "Já",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "acostumei",
+              "type": "pan",
+              "value": "mae"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "batom",
+              "file": "coin"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "none",
+        "transition": "stop"
+      }
+    },
+    {
+      "id": "s6",
+      "setting": "cozinha",
+      "props": [
+        "airfryer"
+      ],
+      "cast": [
+        "leo",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "g01",
+          "characterId": "leo",
+          "text": "Na sua casa, a mãe também troca os presentes? Sim ou não?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "sua",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "casa",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "também",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "não",
+              "type": "pan",
+              "value": "mae"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      }
+    }
+  ]
+}
