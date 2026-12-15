@@ -1,0 +1,653 @@
+{
+  "slug": "vo-chamada",
+  "title": "Meu avô aprendeu a fazer chamada de vídeo no Natal 📱",
+  "hook": "MEU AVÔ ENTROU NA CHAMADA",
+  "ctaComment": "LÉO/VÔ",
+  "loop": {
+    "firstSceneId": "s0",
+    "lastSceneId": "s6"
+  },
+  "characters": [
+    {
+      "id": "narrador",
+      "name": "Narrador",
+      "voiceId": "$NARRATOR",
+      "narrator": true
+    },
+    {
+      "id": "leo",
+      "name": "Léo",
+      "voiceId": "36rVQA1AOIPwpA3Hg1tC",
+      "look": {
+        "build": "kid",
+        "height": 0.95,
+        "skinColor": "#F2C38B",
+        "skinSide": "#D9A66E",
+        "hairColor": "#4A2E1A",
+        "hairStyle": "short",
+        "browColor": "#151515",
+        "accessory": "cap",
+        "capColor": "#2F7FE0",
+        "capBrimColor": "#2459A8",
+        "shirtColor": "#2F7FE0",
+        "pantsColor": "#1F2A44",
+        "shoeColor": "#F5F5F5"
+      }
+    },
+    {
+      "id": "mae",
+      "name": "Dona Neide",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "look": {
+        "build": "adult",
+        "height": 1,
+        "skinColor": "#C68642",
+        "skinSide": "#A86E33",
+        "hairColor": "#2B1B12",
+        "hairStyle": "volume",
+        "accessory": "glasses",
+        "glassesColor": "#1A1A1A",
+        "blushColor": "#F08A8A",
+        "shirtColor": "#E85A5A",
+        "pantsColor": "#4B3A6B",
+        "item": "phone",
+        "itemColor": "#7AD7F0"
+      }
+    },
+    {
+      "id": "pai",
+      "name": "Seu Carlos",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "look": {
+        "build": "adult",
+        "height": 1.02,
+        "skinColor": "#E0AC69",
+        "skinSide": "#C4914F",
+        "hairColor": "#5A3A22",
+        "hairStyle": "bald-sides",
+        "accessory": "none",
+        "mustache": true,
+        "belly": true,
+        "sleeveless": true,
+        "shirtColor": "#F5F5F5",
+        "pantsColor": "#6B7A3A",
+        "shorts": true,
+        "shoeColor": "#2459A8",
+        "item": "remote"
+      }
+    },
+    {
+      "id": "ze",
+      "name": "Vô Zé",
+      "voiceId": "RGbeQtiShYRDVCrd9b9w",
+      "look": {
+        "build": "adult",
+        "height": 0.97,
+        "skinColor": "#D9A066",
+        "skinSide": "#BD8650",
+        "hairColor": "#C9C9C9",
+        "hairStyle": "bald-sides",
+        "browColor": "#EDEDED",
+        "accessory": "round-glasses",
+        "glassesColor": "#D4AF37",
+        "shirtColor": "#8B5A2B",
+        "shirtLineColor": "#5C3A1A",
+        "pantsColor": "#C8B48A",
+        "shoeColor": "#4A2E1A",
+        "stoop": true,
+        "missingTooth": true,
+        "item": "cane",
+        "itemColor": "#8B5A2B"
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "setting": "sala",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "leo",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "a01",
+          "characterId": "leo",
+          "text": "Vô, desliga! Você tá ao vivo pra família inteira!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "desliga",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "vivo",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "família",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "inteira",
+              "type": "pan",
+              "value": "ze"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "desliga",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "a02",
+          "characterId": "ze",
+          "text": "Ao vivo? Eu só queria mostrar o peru!",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "vivo",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "mostrar",
+              "type": "expression",
+              "value": "happy"
+            },
+            {
+              "atWord": "peru",
+              "type": "shake"
+            }
+          ],
+          "item": "phone",
+          "pose": "phone"
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "cut"
+      }
+    },
+    {
+      "id": "s1",
+      "setting": "quintal",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "ze",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "b01",
+          "characterId": "ze",
+          "text": "Neide, por que tem uma orelha na tela?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Neide",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "orelha",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "tela",
+              "type": "pan",
+              "value": "mae"
+            }
+          ],
+          "item": "phone",
+          "pose": "phone"
+        },
+        {
+          "id": "b02",
+          "characterId": "mae",
+          "text": "O celular tá no seu ouvido, seu Zé!",
+          "expression": "laughing",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "celular",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "ouvido",
+              "type": "expression",
+              "value": "laughing"
+            },
+            {
+              "atWord": "Zé",
+              "type": "pan",
+              "value": "ze"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "ouvido",
+              "file": "ding"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s2",
+      "setting": "cozinha",
+      "props": [
+        "airfryer"
+      ],
+      "cast": [
+        "ze",
+        "pai"
+      ],
+      "lines": [
+        {
+          "id": "c01",
+          "characterId": "pai",
+          "text": "Seu Zé, o senhor ligou pra família às três da manhã!",
+          "expression": "angry",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "ligou",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "família",
+              "type": "expression",
+              "value": "angry"
+            },
+            {
+              "atWord": "três",
+              "type": "shake"
+            },
+            {
+              "atWord": "manhã",
+              "type": "pan",
+              "value": "ze"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "três",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "c02",
+          "characterId": "ze",
+          "text": "Ué, eu queria dar bom dia primeiro!",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Ué",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "bom",
+              "type": "expression",
+              "value": "happy"
+            },
+            {
+              "atWord": "primeiro",
+              "type": "cut",
+              "value": "medium"
+            }
+          ],
+          "item": "phone"
+        }
+      ],
+      "music": {
+        "track": "travessura",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s3",
+      "setting": "quarto-leo",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "d01",
+          "characterId": "leo",
+          "text": "Vô, você entrou na missa com orelha de gatinho?",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "entrou",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "missa",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "gatinho",
+              "type": "pan",
+              "value": "ze"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "gatinho",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "d02",
+          "characterId": "ze",
+          "text": "O padre adorou! Fiquei dez anos mais novo!",
+          "expression": "laughing",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "padre",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "adorou",
+              "type": "expression",
+              "value": "laughing"
+            },
+            {
+              "atWord": "dez",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "novo",
+              "type": "shake"
+            }
+          ],
+          "item": "phone"
+        }
+      ],
+      "music": {
+        "track": "travessura",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s4",
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "ze",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "e01",
+          "characterId": "mae",
+          "text": "Seu Zé, o bairro inteiro tá vendo a ceia!",
+          "expression": "angry",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "bairro",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "inteiro",
+              "type": "shake"
+            },
+            {
+              "atWord": "vendo",
+              "type": "expression",
+              "value": "angry"
+            },
+            {
+              "atWord": "ceia",
+              "type": "pan",
+              "value": "ze"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "bairro",
+              "file": "whoosh"
+            }
+          ]
+        },
+        {
+          "id": "e02",
+          "characterId": "ze",
+          "text": "Tem que ver que o peru apareceu, Neide!",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "ver",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "peru",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "apareceu",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "Neide",
+              "type": "pan",
+              "value": "mae"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "peru",
+              "file": "coin"
+            }
+          ],
+          "item": "phone"
+        }
+      ],
+      "music": {
+        "track": "brasil",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s5",
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "ze",
+        "pai"
+      ],
+      "lines": [
+        {
+          "id": "f01",
+          "characterId": "narrador",
+          "text": "A ceia do Vô Zé teve quarenta e dois parentes assistindo.",
+          "expression": "suspicious",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "ceia",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Zé",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "parentes",
+              "type": "cut",
+              "value": "close"
+            }
+          ],
+          "voiceOver": true,
+          "focusCharacterId": "ze"
+        },
+        {
+          "id": "f02",
+          "characterId": "pai",
+          "text": "A tia de Portugal quer o senhor toda semana!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "tia",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Portugal",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "semana",
+              "type": "pan",
+              "value": "ze"
+            }
+          ]
+        },
+        {
+          "id": "f03",
+          "characterId": "ze",
+          "text": "Agora eu cobro ingresso. Dez reais por parente!",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "cobro",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "ingresso",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "reais",
+              "type": "shake"
+            },
+            {
+              "atWord": "parente",
+              "type": "cut",
+              "value": "medium"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "ingresso",
+              "file": "coin"
+            }
+          ],
+          "item": "phone"
+        },
+        {
+          "id": "f04",
+          "characterId": "leo",
+          "text": "E eu? Ninguém nunca me ligou!",
+          "expression": "crying",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "eu",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Ninguém",
+              "type": "expression",
+              "value": "crying"
+            },
+            {
+              "atWord": "ligou",
+              "type": "pan",
+              "value": "ze"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "none",
+        "transition": "stop"
+      }
+    },
+    {
+      "id": "s6",
+      "setting": "sala",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "leo",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "g01",
+          "characterId": "leo",
+          "text": "Quem é melhor de chamada de vídeo? Eu ou o vô?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Quem",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "chamada",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "vídeo",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "vô",
+              "type": "pan",
+              "value": "ze"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      }
+    }
+  ]
+}
