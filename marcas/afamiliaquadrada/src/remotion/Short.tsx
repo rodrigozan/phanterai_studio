@@ -39,7 +39,7 @@ const Captions: React.FC<{ words: { word: string; start: number; end: number }[]
   return (
     <div style={{ position: "absolute", bottom: 330, left: 40, right: 40, textAlign: "center", fontFamily, fontSize: 92, lineHeight: 1.1, textTransform: "uppercase", textShadow: stroke }}>
       {chunk.map((w, i) => (
-        <span key={i} style={{ color: g + i === idx ? "#ffd23f" : "#ffffff", margin: "0 12px", display: "inline-block", transform: g + i === idx ? "scale(1.08)" : undefined }}>
+        <span key={i} style={{ color: g + i === idx ? "#ffd23f" : "#ffffff", margin: "0 0.34em", display: "inline-block", transform: g + i === idx ? "scale(1.08)" : undefined }}>{/* 0.34em por lado: o scale(1.08) cresce ~4% da largura para cada lado e comia o espaço de 12px */}
           {w.word}
         </span>
       ))}

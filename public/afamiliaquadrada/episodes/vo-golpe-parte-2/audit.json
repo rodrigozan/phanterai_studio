@@ -1,0 +1,82 @@
+{
+  "slug": "vo-golpe-parte-2",
+  "approved": true,
+  "warnings": [],
+  "generatedAt": "2026-12-15T21:19:59.198Z",
+  "video": "/var/lib/openbot/OpenBot/Shared/repos/phanterai_studio/out/afamiliaquadrada/vo-golpe-parte-2.mp4",
+  "metrics": {
+    "visualChangesPer10s": {
+      "value": 18.12,
+      "meta": ">= 13",
+      "pass": true,
+      "detail": {
+        "changes": 72,
+        "seconds": 39.73
+      }
+    },
+    "closeShare": {
+      "value": 0.746,
+      "meta": ">= 0.33",
+      "pass": true
+    },
+    "firstFrameFace": {
+      "value": 0.464,
+      "meta": "0.40-0.50 da altura",
+      "pass": true,
+      "detail": {
+        "shot": "close",
+        "focus": "leo"
+      }
+    },
+    "volumeDrops": {
+      "value": 0,
+      "meta": "nenhuma janela 10 dB abaixo da média (fora da travessura e do silêncio da reviravolta)",
+      "pass": true,
+      "detail": {
+        "meanDb": -24.9,
+        "minDb": -40.7,
+        "drops": []
+      }
+    },
+    "loop": {
+      "value": 0.0003,
+      "meta": "< 0.02",
+      "pass": true
+    },
+    "duration": {
+      "value": 39.74,
+      "meta": "<= 60s",
+      "pass": true
+    },
+    "music": {
+      "value": 0,
+      "meta": "só as 4 faixas, no máximo 3, silêncio só na reviravolta, final em tema",
+      "pass": true,
+      "detail": {
+        "errors": [],
+        "scenes": [
+          "s0:tema",
+          "s1:tema",
+          "s2:travessura",
+          "s3:travessura",
+          "s4:brasil",
+          "s5:none",
+          "s6:tema"
+        ],
+        "segments": [
+          "tema 0-694",
+          "travessura 686-1343",
+          "brasil 1335-1616",
+          "brasil 1646-2266",
+          "tema 2258-2384"
+        ]
+      }
+    },
+    "subscribeCtaMidVideo": {
+      "value": 0,
+      "meta": "proibido",
+      "pass": true,
+      "detail": []
+    }
+  }
+}

@@ -1,0 +1,685 @@
+{
+  "slug": "vo-golpe-parte-2",
+  "title": "O golpista ligou de novo pro meu avô: parte 2 📲",
+  "hook": "O GOLPISTA VOLTOU",
+  "ctaComment": "SIM/NÃO",
+  "loop": {
+    "firstSceneId": "s0",
+    "lastSceneId": "s6"
+  },
+  "characters": [
+    {
+      "id": "narrador",
+      "name": "Narrador",
+      "voiceId": "$NARRATOR",
+      "narrator": true
+    },
+    {
+      "id": "leo",
+      "name": "Léo",
+      "voiceId": "36rVQA1AOIPwpA3Hg1tC",
+      "look": {
+        "build": "kid",
+        "height": 0.95,
+        "skinColor": "#F2C38B",
+        "skinSide": "#D9A66E",
+        "hairColor": "#4A2E1A",
+        "hairStyle": "short",
+        "browColor": "#151515",
+        "accessory": "cap",
+        "capColor": "#2F7FE0",
+        "capBrimColor": "#2459A8",
+        "shirtColor": "#2F7FE0",
+        "pantsColor": "#1F2A44",
+        "shoeColor": "#F5F5F5"
+      }
+    },
+    {
+      "id": "mae",
+      "name": "Dona Neide",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "look": {
+        "build": "adult",
+        "height": 1,
+        "skinColor": "#C68642",
+        "skinSide": "#A86E33",
+        "hairColor": "#2B1B12",
+        "hairStyle": "volume",
+        "accessory": "glasses",
+        "glassesColor": "#1A1A1A",
+        "blushColor": "#F08A8A",
+        "shirtColor": "#E85A5A",
+        "pantsColor": "#4B3A6B",
+        "item": "phone",
+        "itemColor": "#7AD7F0"
+      }
+    },
+    {
+      "id": "pai",
+      "name": "Seu Carlos",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "look": {
+        "build": "adult",
+        "height": 1.02,
+        "skinColor": "#E0AC69",
+        "skinSide": "#C4914F",
+        "hairColor": "#5A3A22",
+        "hairStyle": "bald-sides",
+        "accessory": "none",
+        "mustache": true,
+        "belly": true,
+        "sleeveless": true,
+        "shirtColor": "#F5F5F5",
+        "pantsColor": "#6B7A3A",
+        "shorts": true,
+        "shoeColor": "#2459A8",
+        "item": "remote"
+      }
+    },
+    {
+      "id": "ze",
+      "name": "Vô Zé",
+      "voiceId": "RGbeQtiShYRDVCrd9b9w",
+      "look": {
+        "build": "adult",
+        "height": 0.97,
+        "skinColor": "#D9A066",
+        "skinSide": "#BD8650",
+        "hairColor": "#C9C9C9",
+        "hairStyle": "bald-sides",
+        "browColor": "#EDEDED",
+        "accessory": "round-glasses",
+        "glassesColor": "#D4AF37",
+        "shirtColor": "#8B5A2B",
+        "shirtLineColor": "#5C3A1A",
+        "pantsColor": "#C8B48A",
+        "shoeColor": "#4A2E1A",
+        "stoop": true,
+        "missingTooth": true,
+        "item": "cane",
+        "itemColor": "#8B5A2B"
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "setting": "sala",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "leo",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "a01",
+          "characterId": "leo",
+          "text": "Vô, o golpista voltou e disse que você deve dinheiro!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "golpista",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "voltou",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "deve",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "dinheiro",
+              "type": "pan",
+              "value": "ze"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "voltou",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "a02",
+          "characterId": "ze",
+          "text": "Devo mesmo! Ele pagou o pão daquele dia!",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Devo",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "pagou",
+              "type": "expression",
+              "value": "happy"
+            },
+            {
+              "atWord": "pão",
+              "type": "shake"
+            },
+            {
+              "atWord": "dia",
+              "type": "cut",
+              "value": "medium"
+            }
+          ],
+          "item": "phone",
+          "pose": "phone"
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "cut"
+      }
+    },
+    {
+      "id": "s1",
+      "setting": "cozinha",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "mae",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "b01",
+          "characterId": "mae",
+          "text": "Seu Zé, o golpista tá pedindo Pix de Natal!",
+          "expression": "angry",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "golpista",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "pedindo",
+              "type": "expression",
+              "value": "angry"
+            },
+            {
+              "atWord": "Pix",
+              "type": "shake"
+            },
+            {
+              "atWord": "Natal",
+              "type": "pan",
+              "value": "ze"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "Pix",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "b02",
+          "characterId": "ze",
+          "text": "Manda um panetone pra ele, Neide. Tá magrinho!",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Manda",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "panetone",
+              "type": "expression",
+              "value": "happy"
+            },
+            {
+              "atWord": "Neide",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "magrinho",
+              "type": "pan",
+              "value": "mae"
+            }
+          ],
+          "item": "phone"
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s2",
+      "setting": "quintal",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "pai",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "c01",
+          "characterId": "pai",
+          "text": "Seu Zé, ele pediu a senha do banco de novo!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "pediu",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "senha",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "banco",
+              "type": "shake"
+            },
+            {
+              "atWord": "novo",
+              "type": "pan",
+              "value": "ze"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "senha",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "c02",
+          "characterId": "ze",
+          "text": "Dei a senha do Wi-Fi. Ele ficou feliz!",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Dei",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "senha",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "ficou",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "feliz",
+              "type": "pan",
+              "value": "pai"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "feliz",
+              "file": "ding"
+            }
+          ],
+          "item": "phone"
+        }
+      ],
+      "music": {
+        "track": "travessura",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s3",
+      "setting": "quarto-leo",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "d01",
+          "characterId": "leo",
+          "text": "Vô, você tá dando aula pro golpista?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "dando",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "aula",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "golpista",
+              "type": "pan",
+              "value": "ze"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "aula",
+              "file": "whoosh"
+            }
+          ]
+        },
+        {
+          "id": "d02",
+          "characterId": "ze",
+          "text": "Tô ensinando ele a trabalhar honesto, menino!",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "ensinando",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "trabalhar",
+              "type": "expression",
+              "value": "happy"
+            },
+            {
+              "atWord": "honesto",
+              "type": "shake"
+            },
+            {
+              "atWord": "menino",
+              "type": "cut",
+              "value": "medium"
+            }
+          ],
+          "item": "cane",
+          "pose": "point"
+        }
+      ],
+      "music": {
+        "track": "travessura",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s4",
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "mae",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "e01",
+          "characterId": "mae",
+          "text": "Seu Zé, o golpista quer passar o Natal aqui!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "golpista",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "quer",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "Natal",
+              "type": "shake"
+            },
+            {
+              "atWord": "aqui",
+              "type": "pan",
+              "value": "ze"
+            }
+          ]
+        },
+        {
+          "id": "e02",
+          "characterId": "ze",
+          "text": "Põe mais um prato! Ele traz a farofa!",
+          "expression": "laughing",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Põe",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "prato",
+              "type": "expression",
+              "value": "laughing"
+            },
+            {
+              "atWord": "traz",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "farofa",
+              "type": "pan",
+              "value": "mae"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "farofa",
+              "file": "coin"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "brasil",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s5",
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "ze",
+        "pai"
+      ],
+      "lines": [
+        {
+          "id": "f01",
+          "characterId": "narrador",
+          "text": "Na ceia, o golpista confessou tudo.",
+          "expression": "suspicious",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "ceia",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "golpista",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "confessou",
+              "type": "cut",
+              "value": "close"
+            }
+          ],
+          "voiceOver": true,
+          "focusCharacterId": "ze"
+        },
+        {
+          "id": "f02",
+          "characterId": "pai",
+          "text": "Ele devolveu o dinheiro de todo mundo do bairro!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "devolveu",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "dinheiro",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "todo",
+              "type": "shake"
+            },
+            {
+              "atWord": "bairro",
+              "type": "pan",
+              "value": "ze"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "devolveu",
+              "file": "coin"
+            }
+          ]
+        },
+        {
+          "id": "f03",
+          "characterId": "ze",
+          "text": "E agora ele vende panetone comigo. Sócio!",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "agora",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "vende",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "panetone",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "Sócio",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "Sócio",
+              "file": "coin"
+            }
+          ],
+          "item": "phone"
+        },
+        {
+          "id": "f04",
+          "characterId": "leo",
+          "text": "Ele ganhou um neto novo e eu fiquei sem presente!",
+          "expression": "crying",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "ganhou",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "neto",
+              "type": "expression",
+              "value": "crying"
+            },
+            {
+              "atWord": "fiquei",
+              "type": "shake"
+            },
+            {
+              "atWord": "presente",
+              "type": "pan",
+              "value": "ze"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "none",
+        "transition": "stop"
+      }
+    },
+    {
+      "id": "s6",
+      "setting": "sala",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "leo",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "g01",
+          "characterId": "leo",
+          "text": "Seu avô ia cair nesse golpe de novo?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "avô",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "cair",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "golpe",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "novo",
+              "type": "pan",
+              "value": "ze"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      }
+    }
+  ]
+}

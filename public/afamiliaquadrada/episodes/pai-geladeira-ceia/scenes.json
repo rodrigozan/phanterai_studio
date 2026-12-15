@@ -1,0 +1,672 @@
+{
+  "slug": "pai-geladeira-ceia",
+  "title": "Meu pai virou o segurança da geladeira da ceia 🎄",
+  "hook": "NINGUÉM TOCA NA CEIA",
+  "ctaComment": "LÉO/PAI",
+  "loop": {
+    "firstSceneId": "s0",
+    "lastSceneId": "s6"
+  },
+  "characters": [
+    {
+      "id": "narrador",
+      "name": "Narrador",
+      "voiceId": "$NARRATOR",
+      "narrator": true
+    },
+    {
+      "id": "leo",
+      "name": "Léo",
+      "voiceId": "36rVQA1AOIPwpA3Hg1tC",
+      "look": {
+        "build": "kid",
+        "height": 0.95,
+        "skinColor": "#F2C38B",
+        "skinSide": "#D9A66E",
+        "hairColor": "#4A2E1A",
+        "hairStyle": "short",
+        "browColor": "#151515",
+        "accessory": "cap",
+        "capColor": "#2F7FE0",
+        "capBrimColor": "#2459A8",
+        "shirtColor": "#2F7FE0",
+        "pantsColor": "#1F2A44",
+        "shoeColor": "#F5F5F5"
+      }
+    },
+    {
+      "id": "mae",
+      "name": "Dona Neide",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "look": {
+        "build": "adult",
+        "height": 1,
+        "skinColor": "#C68642",
+        "skinSide": "#A86E33",
+        "hairColor": "#2B1B12",
+        "hairStyle": "volume",
+        "accessory": "glasses",
+        "glassesColor": "#1A1A1A",
+        "blushColor": "#F08A8A",
+        "shirtColor": "#E85A5A",
+        "pantsColor": "#4B3A6B",
+        "item": "phone",
+        "itemColor": "#7AD7F0"
+      }
+    },
+    {
+      "id": "pai",
+      "name": "Seu Carlos",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "look": {
+        "build": "adult",
+        "height": 1.02,
+        "skinColor": "#E0AC69",
+        "skinSide": "#C4914F",
+        "hairColor": "#5A3A22",
+        "hairStyle": "bald-sides",
+        "accessory": "none",
+        "mustache": true,
+        "belly": true,
+        "sleeveless": true,
+        "shirtColor": "#F5F5F5",
+        "pantsColor": "#6B7A3A",
+        "shorts": true,
+        "shoeColor": "#2459A8",
+        "item": "remote"
+      }
+    },
+    {
+      "id": "ze",
+      "name": "Vô Zé",
+      "voiceId": "RGbeQtiShYRDVCrd9b9w",
+      "look": {
+        "build": "adult",
+        "height": 0.97,
+        "skinColor": "#D9A066",
+        "skinSide": "#BD8650",
+        "hairColor": "#C9C9C9",
+        "hairStyle": "bald-sides",
+        "browColor": "#EDEDED",
+        "accessory": "round-glasses",
+        "glassesColor": "#D4AF37",
+        "shirtColor": "#8B5A2B",
+        "shirtLineColor": "#5C3A1A",
+        "pantsColor": "#C8B48A",
+        "shoeColor": "#4A2E1A",
+        "stoop": true,
+        "missingTooth": true,
+        "item": "cane",
+        "itemColor": "#8B5A2B"
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "setting": "cozinha",
+      "props": [
+        "airfryer"
+      ],
+      "cast": [
+        "leo",
+        "pai"
+      ],
+      "lines": [
+        {
+          "id": "a01",
+          "characterId": "leo",
+          "text": "Pai, para! Ninguém toca na ceia até o Natal?",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "para",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Ninguém",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "ceia",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "Natal",
+              "type": "pan",
+              "value": "pai"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "para",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "a02",
+          "characterId": "pai",
+          "text": "Ninguém! Essa geladeira agora tem segurança!",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Ninguém",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "geladeira",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "segurança",
+              "type": "shake"
+            }
+          ],
+          "pose": "crossed"
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "cut"
+      }
+    },
+    {
+      "id": "s1",
+      "setting": "cozinha",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "mae",
+        "pai"
+      ],
+      "lines": [
+        {
+          "id": "b01",
+          "characterId": "mae",
+          "text": "Carlos, você dormiu abraçado na geladeira?",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Carlos",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "dormiu",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "abraçado",
+              "type": "shake"
+            },
+            {
+              "atWord": "geladeira",
+              "type": "pan",
+              "value": "pai"
+            }
+          ]
+        },
+        {
+          "id": "b02",
+          "characterId": "pai",
+          "text": "Alguém tentou pegar o pavê às três da manhã!",
+          "expression": "angry",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Alguém",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "pavê",
+              "type": "expression",
+              "value": "angry"
+            },
+            {
+              "atWord": "três",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "manhã",
+              "type": "pan",
+              "value": "mae"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "pavê",
+              "file": "error"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s2",
+      "setting": "quintal",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "ze",
+        "pai"
+      ],
+      "lines": [
+        {
+          "id": "c01",
+          "characterId": "ze",
+          "text": "Carlos, por que eu preciso de crachá pra beber água?",
+          "expression": "angry",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Carlos",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "crachá",
+              "type": "expression",
+              "value": "angry"
+            },
+            {
+              "atWord": "beber",
+              "type": "shake"
+            },
+            {
+              "atWord": "água",
+              "type": "pan",
+              "value": "pai"
+            }
+          ],
+          "item": "cane"
+        },
+        {
+          "id": "c02",
+          "characterId": "pai",
+          "text": "Regra nova, seu Zé. Sem crachá, só torneira!",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Regra",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Zé",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "crachá",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "torneira",
+              "type": "pan",
+              "value": "ze"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "torneira",
+              "file": "ding"
+            }
+          ],
+          "item": "paper"
+        }
+      ],
+      "music": {
+        "track": "travessura",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s3",
+      "setting": "quarto-leo",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "pai"
+      ],
+      "lines": [
+        {
+          "id": "d01",
+          "characterId": "leo",
+          "text": "Pai, você pôs câmera no meu quarto?",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "pôs",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "câmera",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "quarto",
+              "type": "pan",
+              "value": "pai"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "câmera",
+              "file": "whoosh"
+            }
+          ]
+        },
+        {
+          "id": "d02",
+          "characterId": "pai",
+          "text": "Você olhou pro pudim com cara de fome!",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "olhou",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "pudim",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "cara",
+              "type": "shake"
+            },
+            {
+              "atWord": "fome",
+              "type": "cut",
+              "value": "medium"
+            }
+          ],
+          "pose": "point"
+        }
+      ],
+      "music": {
+        "track": "travessura",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s4",
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "mae",
+        "pai"
+      ],
+      "lines": [
+        {
+          "id": "e01",
+          "characterId": "mae",
+          "text": "Carlos, você revistou a tia na entrada?",
+          "expression": "angry",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Carlos",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "revistou",
+              "type": "expression",
+              "value": "angry"
+            },
+            {
+              "atWord": "tia",
+              "type": "shake"
+            },
+            {
+              "atWord": "entrada",
+              "type": "pan",
+              "value": "pai"
+            }
+          ]
+        },
+        {
+          "id": "e02",
+          "characterId": "pai",
+          "text": "Ela tava com uma colher na bolsa, Neide!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "tava",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "colher",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "bolsa",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "Neide",
+              "type": "pan",
+              "value": "mae"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "colher",
+              "file": "coin"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "brasil",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s5",
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "mae",
+        "pai"
+      ],
+      "lines": [
+        {
+          "id": "f01",
+          "characterId": "narrador",
+          "text": "No Natal, a ceia chegou quase inteira na mesa.",
+          "expression": "suspicious",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "Natal",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "ceia",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "quase",
+              "type": "cut",
+              "value": "close"
+            }
+          ],
+          "voiceOver": true,
+          "focusCharacterId": "pai"
+        },
+        {
+          "id": "f02",
+          "characterId": "mae",
+          "text": "Carlos, cadê o pernil? Tá faltando metade!",
+          "expression": "angry",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "cadê",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "pernil",
+              "type": "expression",
+              "value": "angry"
+            },
+            {
+              "atWord": "faltando",
+              "type": "shake"
+            },
+            {
+              "atWord": "metade",
+              "type": "pan",
+              "value": "pai"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "metade",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "f03",
+          "characterId": "pai",
+          "text": "O segurança tem direito a lanche, Neide!",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "segurança",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "direito",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "lanche",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "Neide",
+              "type": "pan",
+              "value": "mae"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "lanche",
+              "file": "coin"
+            }
+          ]
+        },
+        {
+          "id": "f04",
+          "characterId": "leo",
+          "text": "Ele vigiou a ceia pra comer sozinho!",
+          "expression": "crying",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "vigiou",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "ceia",
+              "type": "expression",
+              "value": "crying"
+            },
+            {
+              "atWord": "comer",
+              "type": "shake"
+            },
+            {
+              "atWord": "sozinho",
+              "type": "pan",
+              "value": "pai"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "none",
+        "transition": "stop"
+      }
+    },
+    {
+      "id": "s6",
+      "setting": "cozinha",
+      "props": [
+        "airfryer"
+      ],
+      "cast": [
+        "leo",
+        "pai"
+      ],
+      "lines": [
+        {
+          "id": "g01",
+          "characterId": "leo",
+          "text": "Quem você deixava vigiar a ceia? Eu ou o pai?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Quem",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "vigiar",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "ceia",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "pai",
+              "type": "pan",
+              "value": "pai"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      }
+    }
+  ]
+}

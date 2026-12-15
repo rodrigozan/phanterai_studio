@@ -1,0 +1,89 @@
+{
+  "slug": "mae-panetone",
+  "approved": true,
+  "warnings": [
+    "volumeDrops"
+  ],
+  "generatedAt": "2026-12-15T19:47:16.662Z",
+  "video": "/var/lib/openbot/OpenBot/Shared/repos/phanterai_studio/out/afamiliaquadrada/mae-panetone.mp4",
+  "metrics": {
+    "visualChangesPer10s": {
+      "value": 17.84,
+      "meta": ">= 13",
+      "pass": true,
+      "detail": {
+        "changes": 69,
+        "seconds": 38.67
+      }
+    },
+    "closeShare": {
+      "value": 0.739,
+      "meta": ">= 0.33",
+      "pass": true
+    },
+    "firstFrameFace": {
+      "value": 0.464,
+      "meta": "0.40-0.50 da altura",
+      "pass": true,
+      "detail": {
+        "shot": "close",
+        "focus": "leo"
+      }
+    },
+    "volumeDrops": {
+      "value": 1,
+      "meta": "nenhuma janela 10 dB abaixo da média (fora da travessura e do silêncio da reviravolta)",
+      "pass": false,
+      "detail": {
+        "meanDb": -24.5,
+        "minDb": -39.8,
+        "drops": [
+          {
+            "t": 29,
+            "db": -34.9
+          }
+        ]
+      }
+    },
+    "loop": {
+      "value": 0.0003,
+      "meta": "< 0.02",
+      "pass": true
+    },
+    "duration": {
+      "value": 38.68,
+      "meta": "<= 60s",
+      "pass": true
+    },
+    "music": {
+      "value": 0,
+      "meta": "só as 4 faixas, no máximo 3, silêncio só na reviravolta, final em tema",
+      "pass": true,
+      "detail": {
+        "errors": [],
+        "scenes": [
+          "s0:tema",
+          "s1:tema",
+          "s2:travessura",
+          "s3:travessura",
+          "s4:brasil",
+          "s5:none",
+          "s6:tema"
+        ],
+        "segments": [
+          "tema 0-705",
+          "travessura 697-1326",
+          "brasil 1318-1589",
+          "brasil 1619-2200",
+          "tema 2192-2320"
+        ]
+      }
+    },
+    "subscribeCtaMidVideo": {
+      "value": 0,
+      "meta": "proibido",
+      "pass": true,
+      "detail": []
+    }
+  }
+}

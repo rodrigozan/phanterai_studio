@@ -1,0 +1,82 @@
+{
+  "slug": "pai-geladeira-ceia",
+  "approved": true,
+  "warnings": [],
+  "generatedAt": "2026-12-15T19:35:56.341Z",
+  "video": "/var/lib/openbot/OpenBot/Shared/repos/phanterai_studio/out/afamiliaquadrada/pai-geladeira-ceia.mp4",
+  "metrics": {
+    "visualChangesPer10s": {
+      "value": 18.28,
+      "meta": ">= 13",
+      "pass": true,
+      "detail": {
+        "changes": 71,
+        "seconds": 38.85
+      }
+    },
+    "closeShare": {
+      "value": 0.764,
+      "meta": ">= 0.33",
+      "pass": true
+    },
+    "firstFrameFace": {
+      "value": 0.464,
+      "meta": "0.40-0.50 da altura",
+      "pass": true,
+      "detail": {
+        "shot": "close",
+        "focus": "leo"
+      }
+    },
+    "volumeDrops": {
+      "value": 0,
+      "meta": "nenhuma janela 10 dB abaixo da média (fora da travessura e do silêncio da reviravolta)",
+      "pass": true,
+      "detail": {
+        "meanDb": -24.8,
+        "minDb": -38.5,
+        "drops": []
+      }
+    },
+    "loop": {
+      "value": 0.0003,
+      "meta": "< 0.02",
+      "pass": true
+    },
+    "duration": {
+      "value": 38.87,
+      "meta": "<= 60s",
+      "pass": true
+    },
+    "music": {
+      "value": 0,
+      "meta": "só as 4 faixas, no máximo 3, silêncio só na reviravolta, final em tema",
+      "pass": true,
+      "detail": {
+        "errors": [],
+        "scenes": [
+          "s0:tema",
+          "s1:tema",
+          "s2:travessura",
+          "s3:travessura",
+          "s4:brasil",
+          "s5:none",
+          "s6:tema"
+        ],
+        "segments": [
+          "tema 0-685",
+          "travessura 677-1319",
+          "brasil 1311-1572",
+          "brasil 1602-2185",
+          "tema 2177-2331"
+        ]
+      }
+    },
+    "subscribeCtaMidVideo": {
+      "value": 0,
+      "meta": "proibido",
+      "pass": true,
+      "detail": []
+    }
+  }
+}

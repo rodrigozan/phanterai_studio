@@ -1,0 +1,667 @@
+{
+  "slug": "mae-panetone",
+  "title": "Minha mãe escondeu o panetone de todo mundo 🎄",
+  "hook": "SUMIU O PANETONE",
+  "ctaComment": "EU/MÃE",
+  "loop": {
+    "firstSceneId": "s0",
+    "lastSceneId": "s6"
+  },
+  "characters": [
+    {
+      "id": "narrador",
+      "name": "Narrador",
+      "voiceId": "$NARRATOR",
+      "narrator": true
+    },
+    {
+      "id": "leo",
+      "name": "Léo",
+      "voiceId": "36rVQA1AOIPwpA3Hg1tC",
+      "look": {
+        "build": "kid",
+        "height": 0.95,
+        "skinColor": "#F2C38B",
+        "skinSide": "#D9A66E",
+        "hairColor": "#4A2E1A",
+        "hairStyle": "short",
+        "browColor": "#151515",
+        "accessory": "cap",
+        "capColor": "#2F7FE0",
+        "capBrimColor": "#2459A8",
+        "shirtColor": "#2F7FE0",
+        "pantsColor": "#1F2A44",
+        "shoeColor": "#F5F5F5"
+      }
+    },
+    {
+      "id": "mae",
+      "name": "Dona Neide",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "look": {
+        "build": "adult",
+        "height": 1,
+        "skinColor": "#C68642",
+        "skinSide": "#A86E33",
+        "hairColor": "#2B1B12",
+        "hairStyle": "volume",
+        "accessory": "glasses",
+        "glassesColor": "#1A1A1A",
+        "blushColor": "#F08A8A",
+        "shirtColor": "#E85A5A",
+        "pantsColor": "#4B3A6B",
+        "item": "phone",
+        "itemColor": "#7AD7F0"
+      }
+    },
+    {
+      "id": "pai",
+      "name": "Seu Carlos",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "look": {
+        "build": "adult",
+        "height": 1.02,
+        "skinColor": "#E0AC69",
+        "skinSide": "#C4914F",
+        "hairColor": "#5A3A22",
+        "hairStyle": "bald-sides",
+        "accessory": "none",
+        "mustache": true,
+        "belly": true,
+        "sleeveless": true,
+        "shirtColor": "#F5F5F5",
+        "pantsColor": "#6B7A3A",
+        "shorts": true,
+        "shoeColor": "#2459A8",
+        "item": "remote"
+      }
+    },
+    {
+      "id": "ze",
+      "name": "Vô Zé",
+      "voiceId": "RGbeQtiShYRDVCrd9b9w",
+      "look": {
+        "build": "adult",
+        "height": 0.97,
+        "skinColor": "#D9A066",
+        "skinSide": "#BD8650",
+        "hairColor": "#C9C9C9",
+        "hairStyle": "bald-sides",
+        "browColor": "#EDEDED",
+        "accessory": "round-glasses",
+        "glassesColor": "#D4AF37",
+        "shirtColor": "#8B5A2B",
+        "shirtLineColor": "#5C3A1A",
+        "pantsColor": "#C8B48A",
+        "shoeColor": "#4A2E1A",
+        "stoop": true,
+        "missingTooth": true,
+        "item": "cane",
+        "itemColor": "#8B5A2B"
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "setting": "cozinha",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "a01",
+          "characterId": "leo",
+          "text": "Mãe, cadê o panetone? Ninguém comeu e ninguém viu!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "cadê",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "panetone",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "comeu",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "viu",
+              "type": "pan",
+              "value": "mae"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "panetone",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "a02",
+          "characterId": "mae",
+          "text": "Que panetone? Nessa casa nunca existiu panetone!",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Que",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "casa",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "nunca",
+              "type": "shake"
+            },
+            {
+              "atWord": "existiu",
+              "type": "cut",
+              "value": "medium"
+            }
+          ],
+          "item": "phone"
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "cut"
+      }
+    },
+    {
+      "id": "s1",
+      "setting": "sala",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "pai",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "b01",
+          "characterId": "pai",
+          "text": "Neide, por que o sofá tá fazendo barulho de plástico?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Neide",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "sofá",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "barulho",
+              "type": "shake"
+            },
+            {
+              "atWord": "plástico",
+              "type": "pan",
+              "value": "mae"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "barulho",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "b02",
+          "characterId": "mae",
+          "text": "É o sofá novo, Carlos. Senta e não pergunta!",
+          "expression": "angry",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "sofá",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Carlos",
+              "type": "expression",
+              "value": "angry"
+            },
+            {
+              "atWord": "Senta",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "pergunta",
+              "type": "pan",
+              "value": "pai"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s2",
+      "setting": "quintal",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "ze",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "c01",
+          "characterId": "ze",
+          "text": "Neide, por que você tá cavando buraco de madrugada?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Neide",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "cavando",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "buraco",
+              "type": "shake"
+            },
+            {
+              "atWord": "madrugada",
+              "type": "pan",
+              "value": "mae"
+            }
+          ],
+          "item": "cane"
+        },
+        {
+          "id": "c02",
+          "characterId": "mae",
+          "text": "É horta de Natal, seu Zé! Volta pra cama!",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "horta",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Natal",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "Volta",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "cama",
+              "type": "pan",
+              "value": "ze"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "horta",
+              "file": "pop"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "travessura",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s3",
+      "setting": "quarto-leo",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "d01",
+          "characterId": "leo",
+          "text": "Mãe, por que tem um cadeado no meu guarda-roupa?",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "cadeado",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "meu",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "guarda-roupa",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "cadeado",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "d02",
+          "characterId": "mae",
+          "text": "Não tem nada aí dentro. E não encosta!",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "nada",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "dentro",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "encosta",
+              "type": "cut",
+              "value": "medium"
+            }
+          ],
+          "pose": "point"
+        }
+      ],
+      "music": {
+        "track": "travessura",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s4",
+      "setting": "cozinha",
+      "props": [
+        "airfryer"
+      ],
+      "cast": [
+        "pai",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "e01",
+          "characterId": "pai",
+          "text": "Neide, você pôs alarme na despensa?",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "pôs",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "alarme",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "despensa",
+              "type": "pan",
+              "value": "mae"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "alarme",
+              "file": "riser"
+            }
+          ]
+        },
+        {
+          "id": "e02",
+          "characterId": "mae",
+          "text": "Toca alto se abrir. Até o bairro acorda!",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Toca",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "abrir",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "bairro",
+              "type": "shake"
+            },
+            {
+              "atWord": "acorda",
+              "type": "cut",
+              "value": "medium"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "bairro",
+              "file": "ding"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "brasil",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s5",
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "mae",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "f01",
+          "characterId": "narrador",
+          "text": "Na ceia, a mãe abriu o último esconderijo.",
+          "expression": "suspicious",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "ceia",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "mãe",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "esconderijo",
+              "type": "cut",
+              "value": "close"
+            }
+          ],
+          "voiceOver": true,
+          "focusCharacterId": "mae"
+        },
+        {
+          "id": "f02",
+          "characterId": "mae",
+          "text": "Gente, olha isso! O meu panetone sumiu!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Gente",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "olha",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "panetone",
+              "type": "shake"
+            },
+            {
+              "atWord": "sumiu",
+              "type": "pan",
+              "value": "leo"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "sumiu",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "f03",
+          "characterId": "leo",
+          "text": "Mãe... eu achei ele no primeiro dia.",
+          "expression": "embarrassed",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "eu",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "achei",
+              "type": "expression",
+              "value": "embarrassed"
+            },
+            {
+              "atWord": "primeiro",
+              "type": "cut",
+              "value": "medium"
+            }
+          ]
+        },
+        {
+          "id": "f04",
+          "characterId": "mae",
+          "text": "Comeu sozinho? Em casa a gente conversa!",
+          "expression": "angry",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Comeu",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "sozinho",
+              "type": "expression",
+              "value": "angry"
+            },
+            {
+              "atWord": "casa",
+              "type": "shake"
+            },
+            {
+              "atWord": "conversa",
+              "type": "pan",
+              "value": "leo"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "casa",
+              "file": "pop"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "none",
+        "transition": "stop"
+      }
+    },
+    {
+      "id": "s6",
+      "setting": "cozinha",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "g01",
+          "characterId": "leo",
+          "text": "Quem esconde melhor panetone? Eu ou a mãe?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Quem",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "esconde",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "panetone",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "mãe",
+              "type": "pan",
+              "value": "mae"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      }
+    }
+  ]
+}
