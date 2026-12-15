@@ -1,0 +1,75 @@
+{
+  "slug": "ep26",
+  "titulo": "Como a panela de pressão não explode?",
+  "vozes": {
+    "narrador": "xHUwLsLfyqiYOIVTzLRW",
+    "davi": "7lu3ze7orhWaNeSPowWx"
+  },
+  "batidas": [
+    {
+      "id": "b01",
+      "inicio": 0,
+      "tela": "VAI EXPLODIR?",
+      "som": "whoosh",
+      "falas": [
+        ["davi", "A panela tá chiando! Ela vai explodir?", { "stability": 0.6, "style": 0.25, "speed": 1.0 }]
+      ]
+    },
+    {
+      "id": "b02",
+      "inicio": 2,
+      "tela": "1. O VAPOR FICA PRESO",
+      "som": "pop",
+      "falas": [
+        ["narrador", "Calma. A tampa prende o vapor, a pressão sobe, e a água ferve a uns cento e vinte graus."]
+      ]
+    },
+    {
+      "id": "b03",
+      "inicio": 8,
+      "tela": "2. O PESO SEGURA",
+      "som": "pop",
+      "falas": [
+        ["narrador", "Em cima, o pino é um peso sobre um furinho. Passou do limite, o vapor levanta o peso, escapa, e ele desce."]
+      ]
+    },
+    {
+      "id": "b04",
+      "inicio": 15,
+      "tela": "3. E SE ENTUPIR?",
+      "som": "error",
+      "falas": [
+        ["davi", "E se o furinho entupir?", { "stability": 0.6, "style": 0.25, "speed": 1.0 }],
+        ["narrador", "Aí a válvula de segurança, um tampão de borracha, pula fora e solta o vapor."]
+      ]
+    },
+    {
+      "id": "b05",
+      "inicio": 22,
+      "tela": "4. A TAMPA TRAVA",
+      "som": "pop",
+      "falas": [
+        ["narrador", "E com pressão lá dentro, a tampa fica travada."]
+      ]
+    },
+    {
+      "id": "b06",
+      "inicio": 26,
+      "tela": "O PERIGO DE VERDADE",
+      "som": "error",
+      "falas": [
+        ["narrador", "O perigo é pino sujo, panela cheia demais ou sem selo do Inmetro."]
+      ]
+    },
+    {
+      "id": "b07",
+      "inicio": 31,
+      "tela": "SEM MEDO",
+      "som": "pop",
+      "falas": [
+        ["davi", "Então é limpar o pino e não encher!", { "stability": 0.6, "style": 0.25, "speed": 1.0 }],
+        ["narrador", "No máximo dois terços. E chiou, abaixa o fogo."]
+      ]
+    }
+  ]
+}

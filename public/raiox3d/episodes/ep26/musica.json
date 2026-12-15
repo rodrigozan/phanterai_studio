@@ -1,0 +1,10 @@
+{
+  "positive_global_styles": ["instrumental", "curious science explainer score", "playful pizzicato and plucky synth", "light kitchen percussion, wooden spoons and soft shaker", "clean mix for narration underscore", "modern animated short"],
+  "negative_global_styles": ["vocals", "singing", "lyrics", "spoken word", "heavy distortion", "horror", "long reverb tails", "sirens"],
+  "sections": [
+    {"section_name": "Hiss", "positive_local_styles": ["nervous ticking tension that builds", "110 bpm", "staccato plucks"], "negative_local_styles": ["heavy drums"], "duration_ms": 10000, "lines": []},
+    {"section_name": "Inside", "positive_local_styles": ["light curious bubbling groove", "110 bpm", "marimba and pizzicato", "sparse under narration"], "negative_local_styles": ["loud leads", "big drops"], "duration_ms": 16000, "lines": []},
+    {"section_name": "Warning", "positive_local_styles": ["playful suspense", "110 bpm", "low plucks", "short stab hits"], "negative_local_styles": ["scary", "loud leads"], "duration_ms": 8000, "lines": []},
+    {"section_name": "Calm", "positive_local_styles": ["cheerful relaxed resolve", "112 bpm", "pizzicato and claps", "short ending that can loop"], "negative_local_styles": ["big drops"], "duration_ms": 8000, "lines": []}
+  ]
+}
