@@ -1,0 +1,120 @@
+{
+  "slug": "ep31",
+  "titulo": "Como o caminhão de lixo guarda tanto lixo?",
+  "vozes": {
+    "narrador": "xHUwLsLfyqiYOIVTzLRW",
+    "davi": "7lu3ze7orhWaNeSPowWx"
+  },
+  "batidas": [
+    {
+      "id": "b01",
+      "inicio": 0,
+      "tela": "COMO AINDA CABE?",
+      "som": "whoosh",
+      "falas": [
+        [
+          "davi",
+          "O caminhão já pegou o lixo da rua inteira! Como ainda cabe?",
+          {
+            "stability": 0.6,
+            "style": 0.25,
+            "speed": 1.0
+          }
+        ]
+      ]
+    },
+    {
+      "id": "b02",
+      "inicio": 3,
+      "tela": "1. CAI SOLTO",
+      "som": "pop",
+      "falas": [
+        [
+          "narrador",
+          "O lixo cai solto na bacia de trás, cheio de ar."
+        ]
+      ]
+    },
+    {
+      "id": "b03",
+      "inicio": 6,
+      "tela": "2. AS PLACAS ESMAGAM",
+      "som": "pop",
+      "falas": [
+        [
+          "narrador",
+          "Aí duas placas hidráulicas raspam a bacia e esmagam tudo pra dentro, com umas dezoito toneladas de força."
+        ]
+      ]
+    },
+    {
+      "id": "b04",
+      "inicio": 14,
+      "tela": "3. A PAREDE RECUA",
+      "som": "error",
+      "falas": [
+        [
+          "davi",
+          "E não estoura?",
+          {
+            "stability": 0.6,
+            "style": 0.25,
+            "speed": 1.0
+          }
+        ],
+        [
+          "narrador",
+          "Lá dentro, uma parede móvel segura o lixo contra a prensa e vai recuando conforme enche."
+        ]
+      ]
+    },
+    {
+      "id": "b05",
+      "inicio": 22,
+      "tela": "UM TERÇO DO TAMANHO",
+      "som": "pop",
+      "falas": [
+        [
+          "narrador",
+          "Assim o lixo fica com um terço do tamanho. Cabem umas onze toneladas."
+        ]
+      ]
+    },
+    {
+      "id": "b06",
+      "inicio": 27,
+      "tela": "E O CALDO?",
+      "som": "pop",
+      "falas": [
+        [
+          "narrador",
+          "E o chorume, o caldo do lixo, escorre pra uma calha embaixo.",
+          {
+            "pronuncia": "E o xorúme, o caldo do lixo, escorre pra uma calha embaixo."
+          }
+        ]
+      ]
+    },
+    {
+      "id": "b07",
+      "inicio": 31,
+      "tela": "NO ATERRO",
+      "som": "pop",
+      "falas": [
+        [
+          "davi",
+          "E pra esvaziar?",
+          {
+            "stability": 0.6,
+            "style": 0.25,
+            "speed": 1.0
+          }
+        ],
+        [
+          "narrador",
+          "No aterro, a porta abre e a mesma parede empurra tudo pra fora."
+        ]
+      ]
+    }
+  ]
+}

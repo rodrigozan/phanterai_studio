@@ -49,12 +49,15 @@ for (const b of roteiro.batidas) {
   for (const [i, [quem, texto, extra]] of b.falas.entries()) {
     const vozId = roteiro.vozes[quem];
     // extra (opcional): ajustes de voz só desta fala, ex. { stability: 0.6, speed: 1 } para fala mais clara
-    const ajustes = extra ? { ...AJUSTES[quem], ...extra } : AJUSTES[quem];
-    const hash = crypto.createHash("sha1").update(JSON.stringify([MODELO, vozId, ajustes, texto])).digest("hex").slice(0, 12);
+    // extra.pronuncia (opcional): grafia só para a voz (ex. "xorume"); a legenda continua com o texto
+    const { pronuncia, ...extraVoz } = extra || {};
+    const ajustes = extra ? { ...AJUSTES[quem], ...extraVoz } : AJUSTES[quem];
+    const textoVoz = pronuncia || texto;
+    const hash = crypto.createHash("sha1").update(JSON.stringify([MODELO, vozId, ajustes, textoVoz])).digest("hex").slice(0, 12);
     const nome = `${b.id}-${i + 1}-${quem}-${hash}.mp3`;
     const arquivo = path.join(dir, "voz", nome);
     if (!fs.existsSync(arquivo)) {
-      fs.writeFileSync(arquivo, await sintetiza(vozId, texto, ajustes));
+      fs.writeFileSync(arquivo, await sintetiza(vozId, textoVoz, ajustes));
       console.log("gerado", nome);
     }
     const d = duracao(arquivo);

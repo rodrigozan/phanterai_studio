@@ -1,0 +1,94 @@
+{
+  "arquivo": "public/raiox3d/music/ep31.mp3",
+  "fonte": "ElevenLabs Music API (music_v1), conta paga",
+  "gerado_em": "Tue, 15 Dec 2026 11:03:02 GMT",
+  "request_id": null,
+  "cabecalhos": {
+    "date": "Tue, 15 Dec 2026 11:03:02 GMT",
+    "song-id": "HQ0YXpVbK6yKLTu8EBij"
+  },
+  "pedido": {
+    "model_id": "music_v1",
+    "respect_sections_durations": true,
+    "composition_plan": {
+      "positive_global_styles": [
+        "instrumental",
+        "curious science explainer score",
+        "playful pizzicato and plucky synth",
+        "light mechanical percussion, metal clanks and soft hydraulic hiss textures",
+        "clean mix for narration underscore",
+        "modern animated short"
+      ],
+      "negative_global_styles": [
+        "vocals",
+        "singing",
+        "lyrics",
+        "spoken word",
+        "heavy distortion",
+        "horror",
+        "long reverb tails",
+        "sirens"
+      ],
+      "sections": [
+        {
+          "section_name": "Street",
+          "positive_local_styles": [
+            "busy curious street groove",
+            "112 bpm",
+            "staccato plucks",
+            "light tension"
+          ],
+          "negative_local_styles": [
+            "heavy drums"
+          ],
+          "duration_ms": 7000,
+          "lines": []
+        },
+        {
+          "section_name": "Press",
+          "positive_local_styles": [
+            "chunky mechanical groove",
+            "112 bpm",
+            "low plucks and marimba",
+            "sparse under narration"
+          ],
+          "negative_local_styles": [
+            "loud leads",
+            "big drops"
+          ],
+          "duration_ms": 15000,
+          "lines": []
+        },
+        {
+          "section_name": "Inside",
+          "positive_local_styles": [
+            "light curious bounce",
+            "112 bpm",
+            "pizzicato and soft claps",
+            "sparse under narration"
+          ],
+          "negative_local_styles": [
+            "scary",
+            "loud leads"
+          ],
+          "duration_ms": 10000,
+          "lines": []
+        },
+        {
+          "section_name": "Dump",
+          "positive_local_styles": [
+            "cheerful resolve",
+            "114 bpm",
+            "pizzicato and claps",
+            "short ending that can loop"
+          ],
+          "negative_local_styles": [
+            "big drops"
+          ],
+          "duration_ms": 10000,
+          "lines": []
+        }
+      ]
+    }
+  }
+}

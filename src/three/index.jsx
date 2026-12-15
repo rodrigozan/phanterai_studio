@@ -12,6 +12,7 @@ import { RaioXEp06, RAIOX_EP06_FPS, RAIOX_EP06_FRAMES } from "../../marcas/raiox
 import { RaioXEp08, RAIOX_EP08_FPS, RAIOX_EP08_FRAMES } from "../../marcas/raiox3d/src/episodios/Ep08";
 import { RaioXEp09, RAIOX_EP09_FPS, RAIOX_EP09_FRAMES } from "../../marcas/raiox3d/src/episodios/Ep09";
 import { RaioXEp26, RAIOX_EP26_FPS, RAIOX_EP26_FRAMES } from "../../marcas/raiox3d/src/episodios/Ep26";
+import { RaioXEp31, RAIOX_EP31_FPS, RAIOX_EP31_FRAMES } from "../../marcas/raiox3d/src/episodios/Ep31";
 
 const Root3D = () => (
   <>
@@ -88,6 +89,14 @@ const Root3D = () => (
       height={1920}
       fps={RAIOX_EP26_FPS}
       durationInFrames={RAIOX_EP26_FRAMES}
+    />
+    <Composition
+      id="RaioXEp31"
+      component={RaioXEp31}
+      width={1080}
+      height={1920}
+      fps={RAIOX_EP31_FPS}
+      durationInFrames={RAIOX_EP31_FRAMES}
     />
   </>
 );
