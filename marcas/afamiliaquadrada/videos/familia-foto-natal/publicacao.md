@@ -5,7 +5,7 @@
 **Descrição:**
 30 fotos de Natal e minha família estragou todas 📸
 
-Episódio anterior: Amigo secreto com 4 pessoas e meu avô se tirou 🎁: LINK_PENDENTE (YouTube do episódio anterior, após o upload)
+Episódio anterior: Amigo secreto com 4 pessoas e meu avô se tirou 🎁: https://youtube.com/shorts/AvoyK8Hg1fE
 
 Família Quadrada: a família brasileira mais normal do mundo, só que feita de blocos. História nova todo dia. Playlist: Família Quadrada.
 
