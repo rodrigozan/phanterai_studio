@@ -1,0 +1,709 @@
+{
+  "slug": "pai-praia",
+  "title": "3 toneladas de areia: a praia do meu pai 🏖️",
+  "hook": "PRAIA NO QUINTAL!",
+  "ctaComment": "PAI/MÃE",
+  "loop": {
+    "firstSceneId": "s0",
+    "lastSceneId": "s6"
+  },
+  "characters": [
+    {
+      "id": "narrador",
+      "name": "Narrador",
+      "voiceId": "$NARRATOR",
+      "narrator": true
+    },
+    {
+      "id": "leo",
+      "name": "Léo",
+      "voiceId": "36rVQA1AOIPwpA3Hg1tC",
+      "look": {
+        "build": "kid",
+        "height": 0.95,
+        "skinColor": "#F2C38B",
+        "skinSide": "#D9A66E",
+        "hairColor": "#4A2E1A",
+        "hairStyle": "short",
+        "browColor": "#151515",
+        "accessory": "cap",
+        "capColor": "#2F7FE0",
+        "capBrimColor": "#2459A8",
+        "shirtColor": "#2F7FE0",
+        "pantsColor": "#1F2A44",
+        "shoeColor": "#F5F5F5"
+      }
+    },
+    {
+      "id": "mae",
+      "name": "Dona Neide",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "look": {
+        "build": "adult",
+        "height": 1,
+        "skinColor": "#C68642",
+        "skinSide": "#A86E33",
+        "hairColor": "#2B1B12",
+        "hairStyle": "volume",
+        "accessory": "glasses",
+        "glassesColor": "#1A1A1A",
+        "blushColor": "#F08A8A",
+        "shirtColor": "#E85A5A",
+        "pantsColor": "#4B3A6B",
+        "item": "phone",
+        "itemColor": "#7AD7F0"
+      }
+    },
+    {
+      "id": "pai",
+      "name": "Seu Carlos",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "look": {
+        "build": "adult",
+        "height": 1.02,
+        "skinColor": "#E0AC69",
+        "skinSide": "#C4914F",
+        "hairColor": "#5A3A22",
+        "hairStyle": "bald-sides",
+        "accessory": "none",
+        "mustache": true,
+        "belly": true,
+        "sleeveless": true,
+        "shirtColor": "#F5F5F5",
+        "pantsColor": "#6B7A3A",
+        "shorts": true,
+        "shoeColor": "#2459A8",
+        "item": "remote"
+      }
+    },
+    {
+      "id": "ze",
+      "name": "Vô Zé",
+      "voiceId": "RGbeQtiShYRDVCrd9b9w",
+      "look": {
+        "build": "adult",
+        "height": 0.97,
+        "skinColor": "#D9A066",
+        "skinSide": "#BD8650",
+        "hairColor": "#C9C9C9",
+        "hairStyle": "bald-sides",
+        "browColor": "#EDEDED",
+        "accessory": "round-glasses",
+        "glassesColor": "#D4AF37",
+        "shirtColor": "#8B5A2B",
+        "shirtLineColor": "#5C3A1A",
+        "pantsColor": "#C8B48A",
+        "shoeColor": "#4A2E1A",
+        "stoop": true,
+        "missingTooth": true,
+        "item": "cane",
+        "itemColor": "#8B5A2B"
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "setting": "quintal",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "leo",
+        "pai"
+      ],
+      "lines": [
+        {
+          "id": "a01",
+          "characterId": "leo",
+          "text": "Socorro! Meu pai encheu o quintal de areia!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Socorro",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "pai",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "quintal",
+              "type": "pan",
+              "value": "pai"
+            },
+            {
+              "atWord": "areia",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "Socorro",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "a02",
+          "characterId": "pai",
+          "text": "Três toneladas de praia, filho! Sou um gênio!",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Três",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "de",
+              "type": "expression",
+              "value": "happy"
+            },
+            {
+              "atWord": "Sou",
+              "type": "pan",
+              "value": "leo"
+            },
+            {
+              "atWord": "gênio",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "gênio",
+              "file": "ding"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "cut"
+      }
+    },
+    {
+      "id": "s1",
+      "day": 1,
+      "setting": "cozinha",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "mae",
+        "pai"
+      ],
+      "lines": [
+        {
+          "id": "b01",
+          "characterId": "mae",
+          "text": "Carlos, cadê o piso do quintal?",
+          "expression": "angry",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Carlos",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "o",
+              "type": "expression",
+              "value": "angry"
+            },
+            {
+              "atWord": "do",
+              "type": "pan",
+              "value": "pai"
+            },
+            {
+              "atWord": "quintal",
+              "type": "shake"
+            }
+          ]
+        },
+        {
+          "id": "b02",
+          "characterId": "pai",
+          "text": "Embaixo da praia, Neide. Relaxa.",
+          "expression": "sleepy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Embaixo",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "da",
+              "type": "expression",
+              "value": "sleepy"
+            },
+            {
+              "atWord": "Neide",
+              "type": "pan",
+              "value": "mae"
+            },
+            {
+              "atWord": "Relaxa",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "Relaxa",
+              "file": "pop"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s2",
+      "day": 2,
+      "setting": "sala",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "leo",
+        "pai"
+      ],
+      "lines": [
+        {
+          "id": "c01",
+          "characterId": "leo",
+          "text": "Pai, esse mar é a caixa d'água!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Pai",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "mar",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "a",
+              "type": "pan",
+              "value": "pai"
+            },
+            {
+              "atWord": "d'água",
+              "type": "shake"
+            }
+          ]
+        },
+        {
+          "id": "c02",
+          "characterId": "pai",
+          "text": "Então mergulha rápido, antes que acabe.",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Então",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "rápido",
+              "type": "expression",
+              "value": "happy"
+            },
+            {
+              "atWord": "que",
+              "type": "pan",
+              "value": "leo"
+            },
+            {
+              "atWord": "acabe",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "acabe",
+              "file": "pop"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s3",
+      "day": 3,
+      "setting": "quintal",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "ze",
+        "pai"
+      ],
+      "lines": [
+        {
+          "id": "d01",
+          "characterId": "ze",
+          "text": "Ô, menino! Tem areia na minha dentadura!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Ô",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Tem",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "na",
+              "type": "pan",
+              "value": "pai"
+            },
+            {
+              "atWord": "dentadura",
+              "type": "shake"
+            }
+          ],
+          "item": "cane"
+        },
+        {
+          "id": "d02",
+          "characterId": "pai",
+          "text": "Isso é praia de verdade, Seu Zé.",
+          "expression": "laughing",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Isso",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "praia",
+              "type": "expression",
+              "value": "laughing"
+            },
+            {
+              "atWord": "verdade",
+              "type": "pan",
+              "value": "ze"
+            },
+            {
+              "atWord": "Zé",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "Zé",
+              "file": "pop"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "travessura",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s4",
+      "day": 4,
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "mae",
+        "pai"
+      ],
+      "lines": [
+        {
+          "id": "e01",
+          "characterId": "mae",
+          "text": "Tem vizinho de sunga na minha cozinha!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Tem",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "de",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "na",
+              "type": "pan",
+              "value": "pai"
+            },
+            {
+              "atWord": "cozinha",
+              "type": "shake"
+            }
+          ]
+        },
+        {
+          "id": "e02",
+          "characterId": "pai",
+          "text": "Guarda-sol é quinze reais, Neide.",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Guarda-sol",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "é",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "reais",
+              "type": "pan",
+              "value": "mae"
+            },
+            {
+              "atWord": "Neide",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "Neide",
+              "file": "pop"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "brasil",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s5",
+      "setting": "quintal",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "pai",
+        "mae",
+        "leo",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "f01",
+          "characterId": "narrador",
+          "text": "Aí veio a chuva de verão.",
+          "expression": "neutral",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "Aí",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "a",
+              "type": "expression",
+              "value": "neutral"
+            },
+            {
+              "atWord": "de",
+              "type": "pan",
+              "value": "pai"
+            },
+            {
+              "atWord": "verão",
+              "type": "shake"
+            }
+          ],
+          "voiceOver": true,
+          "focusCharacterId": "mae"
+        },
+        {
+          "id": "f02",
+          "characterId": "pai",
+          "text": "Neide, a praia tá entrando em casa!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Neide",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "praia",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "entrando",
+              "type": "pan",
+              "value": "leo"
+            },
+            {
+              "atWord": "casa",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "casa",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "f03",
+          "characterId": "mae",
+          "text": "O gênio agora pega o rodo.",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "O",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "agora",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "o",
+              "type": "pan",
+              "value": "ze"
+            },
+            {
+              "atWord": "rodo",
+              "type": "shake"
+            }
+          ]
+        },
+        {
+          "id": "f04",
+          "characterId": "leo",
+          "text": "Pai, o sofá virou barco!",
+          "expression": "crying",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Pai",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "o",
+              "type": "expression",
+              "value": "crying"
+            },
+            {
+              "atWord": "virou",
+              "type": "pan",
+              "value": "pai"
+            },
+            {
+              "atWord": "barco",
+              "type": "shake"
+            }
+          ]
+        },
+        {
+          "id": "f05",
+          "characterId": "ze",
+          "text": "Vendo balde! Cinco reais, menino!",
+          "expression": "laughing",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Vendo",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "balde",
+              "type": "expression",
+              "value": "laughing"
+            },
+            {
+              "atWord": "reais",
+              "type": "pan",
+              "value": "mae"
+            },
+            {
+              "atWord": "menino",
+              "type": "shake"
+            }
+          ],
+          "item": "cane"
+        }
+      ],
+      "music": {
+        "track": "none",
+        "transition": "stop"
+      }
+    },
+    {
+      "id": "s6",
+      "setting": "quintal",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "leo",
+        "pai"
+      ],
+      "lines": [
+        {
+          "id": "g01",
+          "characterId": "leo",
+          "text": "Quem inventa moda nas férias da sua casa: o pai ou a mãe?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Quem",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "férias",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "o",
+              "type": "pan",
+              "value": "pai"
+            },
+            {
+              "atWord": "mãe",
+              "type": "shake"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      }
+    }
+  ]
+}

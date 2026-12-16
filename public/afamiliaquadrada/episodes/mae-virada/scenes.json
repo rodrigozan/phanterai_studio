@@ -1,0 +1,708 @@
+{
+  "slug": "mae-virada",
+  "title": "E se sua mãe mandasse comer 12 uvas na virada? 🎆",
+  "hook": "TODOS DE AMARELO!",
+  "ctaComment": "MÃE/EU",
+  "loop": {
+    "firstSceneId": "s0",
+    "lastSceneId": "s6"
+  },
+  "characters": [
+    {
+      "id": "narrador",
+      "name": "Narrador",
+      "voiceId": "$NARRATOR",
+      "narrator": true
+    },
+    {
+      "id": "leo",
+      "name": "Léo",
+      "voiceId": "36rVQA1AOIPwpA3Hg1tC",
+      "look": {
+        "build": "kid",
+        "height": 0.95,
+        "skinColor": "#F2C38B",
+        "skinSide": "#D9A66E",
+        "hairColor": "#4A2E1A",
+        "hairStyle": "short",
+        "browColor": "#151515",
+        "accessory": "cap",
+        "capColor": "#2F7FE0",
+        "capBrimColor": "#2459A8",
+        "shirtColor": "#2F7FE0",
+        "pantsColor": "#1F2A44",
+        "shoeColor": "#F5F5F5"
+      }
+    },
+    {
+      "id": "mae",
+      "name": "Dona Neide",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "look": {
+        "build": "adult",
+        "height": 1,
+        "skinColor": "#C68642",
+        "skinSide": "#A86E33",
+        "hairColor": "#2B1B12",
+        "hairStyle": "volume",
+        "accessory": "glasses",
+        "glassesColor": "#1A1A1A",
+        "blushColor": "#F08A8A",
+        "shirtColor": "#E85A5A",
+        "pantsColor": "#4B3A6B",
+        "item": "phone",
+        "itemColor": "#7AD7F0"
+      }
+    },
+    {
+      "id": "pai",
+      "name": "Seu Carlos",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "look": {
+        "build": "adult",
+        "height": 1.02,
+        "skinColor": "#E0AC69",
+        "skinSide": "#C4914F",
+        "hairColor": "#5A3A22",
+        "hairStyle": "bald-sides",
+        "accessory": "none",
+        "mustache": true,
+        "belly": true,
+        "sleeveless": true,
+        "shirtColor": "#F5F5F5",
+        "pantsColor": "#6B7A3A",
+        "shorts": true,
+        "shoeColor": "#2459A8",
+        "item": "remote"
+      }
+    },
+    {
+      "id": "ze",
+      "name": "Vô Zé",
+      "voiceId": "RGbeQtiShYRDVCrd9b9w",
+      "look": {
+        "build": "adult",
+        "height": 0.97,
+        "skinColor": "#D9A066",
+        "skinSide": "#BD8650",
+        "hairColor": "#C9C9C9",
+        "hairStyle": "bald-sides",
+        "browColor": "#EDEDED",
+        "accessory": "round-glasses",
+        "glassesColor": "#D4AF37",
+        "shirtColor": "#8B5A2B",
+        "shirtLineColor": "#5C3A1A",
+        "pantsColor": "#C8B48A",
+        "shoeColor": "#4A2E1A",
+        "stoop": true,
+        "missingTooth": true,
+        "item": "cane",
+        "itemColor": "#8B5A2B"
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "setting": "sala",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "leo",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "a01",
+          "characterId": "leo",
+          "text": "E se sua mãe mandasse na virada?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "E",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "sua",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "mandasse",
+              "type": "pan",
+              "value": "mae"
+            },
+            {
+              "atWord": "virada",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "E",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "a02",
+          "characterId": "mae",
+          "text": "Todo mundo de amarelo! Até a cueca!",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Todo",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "de",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "Até",
+              "type": "pan",
+              "value": "leo"
+            },
+            {
+              "atWord": "cueca",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "cueca",
+              "file": "ding"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "cut"
+      }
+    },
+    {
+      "id": "s1",
+      "day": 1,
+      "setting": "cozinha",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "pai",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "b01",
+          "characterId": "pai",
+          "text": "Neide, meu calção é azul.",
+          "expression": "neutral",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Neide",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "meu",
+              "type": "expression",
+              "value": "neutral"
+            },
+            {
+              "atWord": "é",
+              "type": "pan",
+              "value": "mae"
+            },
+            {
+              "atWord": "azul",
+              "type": "shake"
+            }
+          ]
+        },
+        {
+          "id": "b02",
+          "characterId": "mae",
+          "text": "Azul é paz. Você precisa é de dinheiro.",
+          "expression": "angry",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Azul",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "paz",
+              "type": "expression",
+              "value": "angry"
+            },
+            {
+              "atWord": "é",
+              "type": "pan",
+              "value": "pai"
+            },
+            {
+              "atWord": "dinheiro",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "dinheiro",
+              "file": "pop"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s2",
+      "day": 2,
+      "setting": "sala",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "leo",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "c01",
+          "characterId": "leo",
+          "text": "Mãe, são doze uvas ou doze quilos?",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Mãe",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "doze",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "ou",
+              "type": "pan",
+              "value": "mae"
+            },
+            {
+              "atWord": "quilos",
+              "type": "shake"
+            }
+          ]
+        },
+        {
+          "id": "c02",
+          "characterId": "mae",
+          "text": "Quanto mais uva, mais sorte, filho!",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Quanto",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "uva",
+              "type": "expression",
+              "value": "happy"
+            },
+            {
+              "atWord": "sorte",
+              "type": "pan",
+              "value": "leo"
+            },
+            {
+              "atWord": "filho",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "filho",
+              "file": "pop"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s3",
+      "day": 3,
+      "setting": "quintal",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "ze",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "d01",
+          "characterId": "ze",
+          "text": "Ô, menino! Por que tem lentilha no meu sapato?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Ô",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "que",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "no",
+              "type": "pan",
+              "value": "mae"
+            },
+            {
+              "atWord": "sapato",
+              "type": "shake"
+            }
+          ],
+          "item": "cane"
+        },
+        {
+          "id": "d02",
+          "characterId": "mae",
+          "text": "Pra andar com prosperidade, Seu Zé.",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Pra",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "com",
+              "type": "expression",
+              "value": "happy"
+            },
+            {
+              "atWord": "Seu",
+              "type": "pan",
+              "value": "ze"
+            },
+            {
+              "atWord": "Zé",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "Zé",
+              "file": "pop"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "travessura",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s4",
+      "day": 4,
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "mae",
+        "pai"
+      ],
+      "lines": [
+        {
+          "id": "e01",
+          "characterId": "mae",
+          "text": "Treino das sete ondas, agora, no tanque!",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Treino",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "sete",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "agora",
+              "type": "pan",
+              "value": "pai"
+            },
+            {
+              "atWord": "tanque",
+              "type": "shake"
+            }
+          ]
+        },
+        {
+          "id": "e02",
+          "characterId": "pai",
+          "text": "Já pulei quarenta, Neide. Cadê a sorte?",
+          "expression": "crying",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Já",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "quarenta",
+              "type": "expression",
+              "value": "crying"
+            },
+            {
+              "atWord": "Cadê",
+              "type": "pan",
+              "value": "mae"
+            },
+            {
+              "atWord": "sorte",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "sorte",
+              "file": "pop"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "brasil",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s5",
+      "setting": "sala",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "mae",
+        "leo",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "f01",
+          "characterId": "narrador",
+          "text": "Aí chegou a meia-noite.",
+          "expression": "neutral",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "Aí",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "chegou",
+              "type": "expression",
+              "value": "neutral"
+            },
+            {
+              "atWord": "a",
+              "type": "pan",
+              "value": "leo"
+            },
+            {
+              "atWord": "meia-noite",
+              "type": "shake"
+            }
+          ],
+          "voiceOver": true,
+          "focusCharacterId": "mae"
+        },
+        {
+          "id": "f02",
+          "characterId": "mae",
+          "text": "Três, dois, um... cadê todo mundo?",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Três",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "um",
+              "type": "expression",
+              "value": "happy"
+            },
+            {
+              "atWord": "todo",
+              "type": "pan",
+              "value": "ze"
+            },
+            {
+              "atWord": "mundo",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "mundo",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "f03",
+          "characterId": "leo",
+          "text": "Dormindo, mãe. Você cansou a gente.",
+          "expression": "sleepy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Dormindo",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Você",
+              "type": "expression",
+              "value": "sleepy"
+            },
+            {
+              "atWord": "a",
+              "type": "pan",
+              "value": "mae"
+            },
+            {
+              "atWord": "gente",
+              "type": "shake"
+            }
+          ]
+        },
+        {
+          "id": "f04",
+          "characterId": "mae",
+          "text": "Então a sorte é toda minha!",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Então",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "sorte",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "toda",
+              "type": "pan",
+              "value": "ze"
+            },
+            {
+              "atWord": "minha",
+              "type": "shake"
+            }
+          ]
+        },
+        {
+          "id": "f05",
+          "characterId": "ze",
+          "text": "Feliz ano novo. Me acorda no outro.",
+          "expression": "sleepy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Feliz",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "novo",
+              "type": "expression",
+              "value": "sleepy"
+            },
+            {
+              "atWord": "acorda",
+              "type": "pan",
+              "value": "mae"
+            },
+            {
+              "atWord": "outro",
+              "type": "shake"
+            }
+          ],
+          "item": "cane"
+        }
+      ],
+      "music": {
+        "track": "none",
+        "transition": "stop"
+      }
+    },
+    {
+      "id": "s6",
+      "setting": "sala",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "leo",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "g01",
+          "characterId": "leo",
+          "text": "Quem manda na virada da sua casa? A sua mãe ou você?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Quem",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "da",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "sua",
+              "type": "pan",
+              "value": "mae"
+            },
+            {
+              "atWord": "você",
+              "type": "shake"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      }
+    }
+  ]
+}

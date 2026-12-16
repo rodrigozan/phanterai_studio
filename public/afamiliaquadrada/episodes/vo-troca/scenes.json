@@ -1,0 +1,713 @@
+{
+  "slug": "vo-troca",
+  "title": "E se seu avô trocasse 9 presentes? 🎁",
+  "hook": "DEVOLVE, VÔ!",
+  "ctaComment": "MÃE/VÔ",
+  "loop": {
+    "firstSceneId": "s0",
+    "lastSceneId": "s6"
+  },
+  "characters": [
+    {
+      "id": "narrador",
+      "name": "Narrador",
+      "voiceId": "$NARRATOR",
+      "narrator": true
+    },
+    {
+      "id": "leo",
+      "name": "Léo",
+      "voiceId": "36rVQA1AOIPwpA3Hg1tC",
+      "look": {
+        "build": "kid",
+        "height": 0.95,
+        "skinColor": "#F2C38B",
+        "skinSide": "#D9A66E",
+        "hairColor": "#4A2E1A",
+        "hairStyle": "short",
+        "browColor": "#151515",
+        "accessory": "cap",
+        "capColor": "#2F7FE0",
+        "capBrimColor": "#2459A8",
+        "shirtColor": "#2F7FE0",
+        "pantsColor": "#1F2A44",
+        "shoeColor": "#F5F5F5"
+      }
+    },
+    {
+      "id": "mae",
+      "name": "Dona Neide",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "look": {
+        "build": "adult",
+        "height": 1,
+        "skinColor": "#C68642",
+        "skinSide": "#A86E33",
+        "hairColor": "#2B1B12",
+        "hairStyle": "volume",
+        "accessory": "glasses",
+        "glassesColor": "#1A1A1A",
+        "blushColor": "#F08A8A",
+        "shirtColor": "#E85A5A",
+        "pantsColor": "#4B3A6B",
+        "item": "phone",
+        "itemColor": "#7AD7F0"
+      }
+    },
+    {
+      "id": "pai",
+      "name": "Seu Carlos",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "look": {
+        "build": "adult",
+        "height": 1.02,
+        "skinColor": "#E0AC69",
+        "skinSide": "#C4914F",
+        "hairColor": "#5A3A22",
+        "hairStyle": "bald-sides",
+        "accessory": "none",
+        "mustache": true,
+        "belly": true,
+        "sleeveless": true,
+        "shirtColor": "#F5F5F5",
+        "pantsColor": "#6B7A3A",
+        "shorts": true,
+        "shoeColor": "#2459A8",
+        "item": "remote"
+      }
+    },
+    {
+      "id": "ze",
+      "name": "Vô Zé",
+      "voiceId": "RGbeQtiShYRDVCrd9b9w",
+      "look": {
+        "build": "adult",
+        "height": 0.97,
+        "skinColor": "#D9A066",
+        "skinSide": "#BD8650",
+        "hairColor": "#C9C9C9",
+        "hairStyle": "bald-sides",
+        "browColor": "#EDEDED",
+        "accessory": "round-glasses",
+        "glassesColor": "#D4AF37",
+        "shirtColor": "#8B5A2B",
+        "shirtLineColor": "#5C3A1A",
+        "pantsColor": "#C8B48A",
+        "shoeColor": "#4A2E1A",
+        "stoop": true,
+        "missingTooth": true,
+        "item": "cane",
+        "itemColor": "#8B5A2B"
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "a01",
+          "characterId": "leo",
+          "text": "Vô, devolve! Esse presente era meu!",
+          "expression": "angry",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Vô",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Esse",
+              "type": "expression",
+              "value": "angry"
+            },
+            {
+              "atWord": "era",
+              "type": "pan",
+              "value": "ze"
+            },
+            {
+              "atWord": "meu",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "Vô",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "a02",
+          "characterId": "ze",
+          "text": "Ô, menino! Eu só fui trocar uma meia!",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Ô",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Eu",
+              "type": "expression",
+              "value": "happy"
+            },
+            {
+              "atWord": "trocar",
+              "type": "pan",
+              "value": "leo"
+            },
+            {
+              "atWord": "meia",
+              "type": "shake"
+            }
+          ],
+          "item": "cane",
+          "sfx": [
+            {
+              "atWord": "meia",
+              "file": "ding"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "cut"
+      }
+    },
+    {
+      "id": "s1",
+      "day": 1,
+      "setting": "cozinha",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "mae",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "b01",
+          "characterId": "mae",
+          "text": "Seu Zé, cadê a nota da loja?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Seu",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "cadê",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "nota",
+              "type": "pan",
+              "value": "ze"
+            },
+            {
+              "atWord": "loja",
+              "type": "shake"
+            }
+          ]
+        },
+        {
+          "id": "b02",
+          "characterId": "ze",
+          "text": "Nota? Tirei dez em tabuada quando era menino!",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Nota",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "dez",
+              "type": "expression",
+              "value": "happy"
+            },
+            {
+              "atWord": "quando",
+              "type": "pan",
+              "value": "mae"
+            },
+            {
+              "atWord": "menino",
+              "type": "shake"
+            }
+          ],
+          "item": "cane",
+          "sfx": [
+            {
+              "atWord": "menino",
+              "file": "pop"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s2",
+      "day": 2,
+      "setting": "sala",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "leo",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "c01",
+          "characterId": "leo",
+          "text": "Vô, você trocou meu carrinho por um chinelo!",
+          "expression": "crying",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Vô",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "trocou",
+              "type": "expression",
+              "value": "crying"
+            },
+            {
+              "atWord": "por",
+              "type": "pan",
+              "value": "ze"
+            },
+            {
+              "atWord": "chinelo",
+              "type": "shake"
+            }
+          ]
+        },
+        {
+          "id": "c02",
+          "characterId": "ze",
+          "text": "Chinelo também anda. É só botar o pé.",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Chinelo",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "anda",
+              "type": "expression",
+              "value": "happy"
+            },
+            {
+              "atWord": "botar",
+              "type": "pan",
+              "value": "leo"
+            },
+            {
+              "atWord": "pé",
+              "type": "shake"
+            }
+          ],
+          "item": "cane",
+          "sfx": [
+            {
+              "atWord": "pé",
+              "file": "pop"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s3",
+      "day": 3,
+      "setting": "quintal",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "pai",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "d01",
+          "characterId": "pai",
+          "text": "Seu Zé, cadê o meu controle remoto?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Seu",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "cadê",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "meu",
+              "type": "pan",
+              "value": "ze"
+            },
+            {
+              "atWord": "remoto",
+              "type": "shake"
+            }
+          ]
+        },
+        {
+          "id": "d02",
+          "characterId": "ze",
+          "text": "Troquei por uma bengala com buzina!",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Troquei",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "uma",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "com",
+              "type": "pan",
+              "value": "pai"
+            },
+            {
+              "atWord": "buzina",
+              "type": "shake"
+            }
+          ],
+          "item": "cane",
+          "sfx": [
+            {
+              "atWord": "buzina",
+              "file": "pop"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "travessura",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s4",
+      "day": 4,
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "mae",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "e01",
+          "characterId": "mae",
+          "text": "O senhor trocou até o nosso sofá?!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "O",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "trocou",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "o",
+              "type": "pan",
+              "value": "ze"
+            },
+            {
+              "atWord": "sofá",
+              "type": "shake"
+            }
+          ]
+        },
+        {
+          "id": "e02",
+          "characterId": "ze",
+          "text": "A moça da loja não sabe dizer não!",
+          "expression": "laughing",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "A",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "da",
+              "type": "expression",
+              "value": "laughing"
+            },
+            {
+              "atWord": "sabe",
+              "type": "pan",
+              "value": "mae"
+            },
+            {
+              "atWord": "não",
+              "type": "shake"
+            }
+          ],
+          "item": "cane",
+          "sfx": [
+            {
+              "atWord": "não",
+              "file": "pop"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "escalada",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s5",
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "ze",
+        "mae",
+        "leo"
+      ],
+      "lines": [
+        {
+          "id": "f01",
+          "characterId": "narrador",
+          "text": "Nove trocas depois, a loja ligou.",
+          "expression": "neutral",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "Nove",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "depois",
+              "type": "expression",
+              "value": "neutral"
+            },
+            {
+              "atWord": "loja",
+              "type": "pan",
+              "value": "ze"
+            },
+            {
+              "atWord": "ligou",
+              "type": "shake"
+            }
+          ],
+          "voiceOver": true,
+          "focusCharacterId": "mae"
+        },
+        {
+          "id": "f02",
+          "characterId": "ze",
+          "text": "Troquei tanto que a loja tá me devendo!",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Troquei",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "que",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "tá",
+              "type": "pan",
+              "value": "leo"
+            },
+            {
+              "atWord": "devendo",
+              "type": "shake"
+            }
+          ],
+          "item": "cane",
+          "sfx": [
+            {
+              "atWord": "devendo",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "f03",
+          "characterId": "mae",
+          "text": "Devendo o quê, Seu Zé?",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Devendo",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "o",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "Seu",
+              "type": "pan",
+              "value": "ze"
+            },
+            {
+              "atWord": "Zé",
+              "type": "shake"
+            }
+          ]
+        },
+        {
+          "id": "f04",
+          "characterId": "ze",
+          "text": "Uma geladeira, duas meias e o gerente.",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Uma",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "duas",
+              "type": "expression",
+              "value": "happy"
+            },
+            {
+              "atWord": "e",
+              "type": "pan",
+              "value": "leo"
+            },
+            {
+              "atWord": "gerente",
+              "type": "shake"
+            }
+          ],
+          "item": "cane"
+        },
+        {
+          "id": "f05",
+          "characterId": "leo",
+          "text": "Vô, devolve o gerente!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Vô",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "devolve",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "o",
+              "type": "pan",
+              "value": "ze"
+            },
+            {
+              "atWord": "gerente",
+              "type": "shake"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "none",
+        "transition": "stop"
+      }
+    },
+    {
+      "id": "s6",
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "g01",
+          "characterId": "leo",
+          "text": "Quem na sua família troca todo presente: a mãe ou o vô?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Quem",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "troca",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "mãe",
+              "type": "pan",
+              "value": "ze"
+            },
+            {
+              "atWord": "vô",
+              "type": "shake"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      }
+    }
+  ]
+}

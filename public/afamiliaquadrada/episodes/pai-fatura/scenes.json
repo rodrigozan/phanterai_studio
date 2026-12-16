@@ -1,0 +1,708 @@
+{
+  "slug": "pai-fatura",
+  "title": "A fatura de 3 mil do Natal fez meu pai surtar 💸",
+  "hook": "A FATURA CHEGOU!",
+  "ctaComment": "MÃE/PAI",
+  "loop": {
+    "firstSceneId": "s0",
+    "lastSceneId": "s6"
+  },
+  "characters": [
+    {
+      "id": "narrador",
+      "name": "Narrador",
+      "voiceId": "$NARRATOR",
+      "narrator": true
+    },
+    {
+      "id": "leo",
+      "name": "Léo",
+      "voiceId": "36rVQA1AOIPwpA3Hg1tC",
+      "look": {
+        "build": "kid",
+        "height": 0.95,
+        "skinColor": "#F2C38B",
+        "skinSide": "#D9A66E",
+        "hairColor": "#4A2E1A",
+        "hairStyle": "short",
+        "browColor": "#151515",
+        "accessory": "cap",
+        "capColor": "#2F7FE0",
+        "capBrimColor": "#2459A8",
+        "shirtColor": "#2F7FE0",
+        "pantsColor": "#1F2A44",
+        "shoeColor": "#F5F5F5"
+      }
+    },
+    {
+      "id": "mae",
+      "name": "Dona Neide",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "look": {
+        "build": "adult",
+        "height": 1,
+        "skinColor": "#C68642",
+        "skinSide": "#A86E33",
+        "hairColor": "#2B1B12",
+        "hairStyle": "volume",
+        "accessory": "glasses",
+        "glassesColor": "#1A1A1A",
+        "blushColor": "#F08A8A",
+        "shirtColor": "#E85A5A",
+        "pantsColor": "#4B3A6B",
+        "item": "phone",
+        "itemColor": "#7AD7F0"
+      }
+    },
+    {
+      "id": "pai",
+      "name": "Seu Carlos",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "look": {
+        "build": "adult",
+        "height": 1.02,
+        "skinColor": "#E0AC69",
+        "skinSide": "#C4914F",
+        "hairColor": "#5A3A22",
+        "hairStyle": "bald-sides",
+        "accessory": "none",
+        "mustache": true,
+        "belly": true,
+        "sleeveless": true,
+        "shirtColor": "#F5F5F5",
+        "pantsColor": "#6B7A3A",
+        "shorts": true,
+        "shoeColor": "#2459A8",
+        "item": "remote"
+      }
+    },
+    {
+      "id": "ze",
+      "name": "Vô Zé",
+      "voiceId": "RGbeQtiShYRDVCrd9b9w",
+      "look": {
+        "build": "adult",
+        "height": 0.97,
+        "skinColor": "#D9A066",
+        "skinSide": "#BD8650",
+        "hairColor": "#C9C9C9",
+        "hairStyle": "bald-sides",
+        "browColor": "#EDEDED",
+        "accessory": "round-glasses",
+        "glassesColor": "#D4AF37",
+        "shirtColor": "#8B5A2B",
+        "shirtLineColor": "#5C3A1A",
+        "pantsColor": "#C8B48A",
+        "shoeColor": "#4A2E1A",
+        "stoop": true,
+        "missingTooth": true,
+        "item": "cane",
+        "itemColor": "#8B5A2B"
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "pai"
+      ],
+      "lines": [
+        {
+          "id": "a01",
+          "characterId": "leo",
+          "text": "Segura o pai! A fatura do Natal chegou!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Segura",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "pai",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "do",
+              "type": "pan",
+              "value": "pai"
+            },
+            {
+              "atWord": "chegou",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "Segura",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "a02",
+          "characterId": "pai",
+          "text": "Três mil reais?! Quem comeu esse dinheiro?!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Três",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "reais",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "comeu",
+              "type": "pan",
+              "value": "leo"
+            },
+            {
+              "atWord": "dinheiro",
+              "type": "shake"
+            }
+          ],
+          "item": "paper",
+          "sfx": [
+            {
+              "atWord": "dinheiro",
+              "file": "ding"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "cut"
+      }
+    },
+    {
+      "id": "s1",
+      "day": 1,
+      "setting": "cozinha",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "pai",
+        "leo"
+      ],
+      "lines": [
+        {
+          "id": "b01",
+          "characterId": "pai",
+          "text": "De hoje em diante, banho de um minuto!",
+          "expression": "angry",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "De",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "em",
+              "type": "expression",
+              "value": "angry"
+            },
+            {
+              "atWord": "de",
+              "type": "pan",
+              "value": "leo"
+            },
+            {
+              "atWord": "minuto",
+              "type": "shake"
+            }
+          ]
+        },
+        {
+          "id": "b02",
+          "characterId": "leo",
+          "text": "Pai, eu nem molhei o cabelo!",
+          "expression": "crying",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Pai",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "nem",
+              "type": "expression",
+              "value": "crying"
+            },
+            {
+              "atWord": "o",
+              "type": "pan",
+              "value": "pai"
+            },
+            {
+              "atWord": "cabelo",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "cabelo",
+              "file": "pop"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s2",
+      "day": 2,
+      "setting": "sala",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "mae",
+        "pai"
+      ],
+      "lines": [
+        {
+          "id": "c01",
+          "characterId": "mae",
+          "text": "Carlos, por que a casa tá no escuro?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Carlos",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "que",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "tá",
+              "type": "pan",
+              "value": "pai"
+            },
+            {
+              "atWord": "escuro",
+              "type": "shake"
+            }
+          ]
+        },
+        {
+          "id": "c02",
+          "characterId": "pai",
+          "text": "Vela de bolo, Neide. Sobrou do aniversário.",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Vela",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "bolo",
+              "type": "expression",
+              "value": "happy"
+            },
+            {
+              "atWord": "Sobrou",
+              "type": "pan",
+              "value": "mae"
+            },
+            {
+              "atWord": "aniversário",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "aniversário",
+              "file": "pop"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s3",
+      "day": 3,
+      "setting": "quintal",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "ze",
+        "pai"
+      ],
+      "lines": [
+        {
+          "id": "d01",
+          "characterId": "ze",
+          "text": "Ô, menino! Meu ventilador virou um leque!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Ô",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Meu",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "virou",
+              "type": "pan",
+              "value": "pai"
+            },
+            {
+              "atWord": "leque",
+              "type": "shake"
+            }
+          ],
+          "item": "cane"
+        },
+        {
+          "id": "d02",
+          "characterId": "pai",
+          "text": "Abana com força, Seu Zé. É exercício.",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Abana",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "força",
+              "type": "expression",
+              "value": "happy"
+            },
+            {
+              "atWord": "Zé",
+              "type": "pan",
+              "value": "ze"
+            },
+            {
+              "atWord": "exercício",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "exercício",
+              "file": "pop"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "travessura",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s4",
+      "day": 4,
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "pai",
+        "leo"
+      ],
+      "lines": [
+        {
+          "id": "e01",
+          "characterId": "pai",
+          "text": "Abriu a geladeira, paga cinco reais!",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Abriu",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "geladeira",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "cinco",
+              "type": "pan",
+              "value": "leo"
+            },
+            {
+              "atWord": "reais",
+              "type": "shake"
+            }
+          ]
+        },
+        {
+          "id": "e02",
+          "characterId": "leo",
+          "text": "Então você me deve trinta, pai!",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Então",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "me",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "trinta",
+              "type": "pan",
+              "value": "pai"
+            },
+            {
+              "atWord": "pai",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "pai",
+              "file": "pop"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "escalada",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s5",
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "mae",
+        "pai",
+        "leo"
+      ],
+      "lines": [
+        {
+          "id": "f01",
+          "characterId": "narrador",
+          "text": "Aí minha mãe leu a fatura.",
+          "expression": "neutral",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "Aí",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "mãe",
+              "type": "expression",
+              "value": "neutral"
+            },
+            {
+              "atWord": "a",
+              "type": "pan",
+              "value": "pai"
+            },
+            {
+              "atWord": "fatura",
+              "type": "shake"
+            }
+          ],
+          "voiceOver": true,
+          "focusCharacterId": "mae"
+        },
+        {
+          "id": "f02",
+          "characterId": "mae",
+          "text": "Carlos, lê o nome da compra mais cara.",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Carlos",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "o",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "compra",
+              "type": "pan",
+              "value": "leo"
+            },
+            {
+              "atWord": "cara",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "cara",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "f03",
+          "characterId": "pai",
+          "text": "Churrasqueira nova em doze vezes?",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Churrasqueira",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "nova",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "doze",
+              "type": "pan",
+              "value": "mae"
+            },
+            {
+              "atWord": "vezes",
+              "type": "shake"
+            }
+          ]
+        },
+        {
+          "id": "f04",
+          "characterId": "mae",
+          "text": "No seu cartão, meu amor.",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "No",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "seu",
+              "type": "expression",
+              "value": "happy"
+            },
+            {
+              "atWord": "meu",
+              "type": "pan",
+              "value": "leo"
+            },
+            {
+              "atWord": "amor",
+              "type": "shake"
+            }
+          ]
+        },
+        {
+          "id": "f05",
+          "characterId": "leo",
+          "text": "Apaga essa luz, pai!",
+          "expression": "laughing",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Apaga",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "essa",
+              "type": "expression",
+              "value": "laughing"
+            },
+            {
+              "atWord": "luz",
+              "type": "pan",
+              "value": "mae"
+            },
+            {
+              "atWord": "pai",
+              "type": "shake"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "none",
+        "transition": "stop"
+      }
+    },
+    {
+      "id": "s6",
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "pai"
+      ],
+      "lines": [
+        {
+          "id": "g01",
+          "characterId": "leo",
+          "text": "Quem estourou o cartão no Natal aí: a mãe ou o pai?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Quem",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "no",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "mãe",
+              "type": "pan",
+              "value": "pai"
+            },
+            {
+              "atWord": "pai",
+              "type": "shake"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      }
+    }
+  ]
+}

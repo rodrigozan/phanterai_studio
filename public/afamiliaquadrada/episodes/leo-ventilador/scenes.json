@@ -1,0 +1,706 @@
+{
+  "slug": "leo-ventilador",
+  "title": "E se o ventilador custasse 1 brigadeiro? 🥵",
+  "hook": "VENTO PAGO!",
+  "ctaComment": "EU/MANO",
+  "loop": {
+    "firstSceneId": "s0",
+    "lastSceneId": "s6"
+  },
+  "characters": [
+    {
+      "id": "narrador",
+      "name": "Narrador",
+      "voiceId": "$NARRATOR",
+      "narrator": true
+    },
+    {
+      "id": "leo",
+      "name": "Léo",
+      "voiceId": "36rVQA1AOIPwpA3Hg1tC",
+      "look": {
+        "build": "kid",
+        "height": 0.95,
+        "skinColor": "#F2C38B",
+        "skinSide": "#D9A66E",
+        "hairColor": "#4A2E1A",
+        "hairStyle": "short",
+        "browColor": "#151515",
+        "accessory": "cap",
+        "capColor": "#2F7FE0",
+        "capBrimColor": "#2459A8",
+        "shirtColor": "#2F7FE0",
+        "pantsColor": "#1F2A44",
+        "shoeColor": "#F5F5F5"
+      }
+    },
+    {
+      "id": "mae",
+      "name": "Dona Neide",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "look": {
+        "build": "adult",
+        "height": 1,
+        "skinColor": "#C68642",
+        "skinSide": "#A86E33",
+        "hairColor": "#2B1B12",
+        "hairStyle": "volume",
+        "accessory": "glasses",
+        "glassesColor": "#1A1A1A",
+        "blushColor": "#F08A8A",
+        "shirtColor": "#E85A5A",
+        "pantsColor": "#4B3A6B",
+        "item": "phone",
+        "itemColor": "#7AD7F0"
+      }
+    },
+    {
+      "id": "pai",
+      "name": "Seu Carlos",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "look": {
+        "build": "adult",
+        "height": 1.02,
+        "skinColor": "#E0AC69",
+        "skinSide": "#C4914F",
+        "hairColor": "#5A3A22",
+        "hairStyle": "bald-sides",
+        "accessory": "none",
+        "mustache": true,
+        "belly": true,
+        "sleeveless": true,
+        "shirtColor": "#F5F5F5",
+        "pantsColor": "#6B7A3A",
+        "shorts": true,
+        "shoeColor": "#2459A8",
+        "item": "remote"
+      }
+    },
+    {
+      "id": "ze",
+      "name": "Vô Zé",
+      "voiceId": "RGbeQtiShYRDVCrd9b9w",
+      "look": {
+        "build": "adult",
+        "height": 0.97,
+        "skinColor": "#D9A066",
+        "skinSide": "#BD8650",
+        "hairColor": "#C9C9C9",
+        "hairStyle": "bald-sides",
+        "browColor": "#EDEDED",
+        "accessory": "round-glasses",
+        "glassesColor": "#D4AF37",
+        "shirtColor": "#8B5A2B",
+        "shirtLineColor": "#5C3A1A",
+        "pantsColor": "#C8B48A",
+        "shoeColor": "#4A2E1A",
+        "stoop": true,
+        "missingTooth": true,
+        "item": "cane",
+        "itemColor": "#8B5A2B"
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "setting": "quarto-leo",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "a01",
+          "characterId": "leo",
+          "text": "E se eu cobrasse aluguel do ventilador?",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "E",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "eu",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "aluguel",
+              "type": "pan",
+              "value": "mae"
+            },
+            {
+              "atWord": "ventilador",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "E",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "a02",
+          "characterId": "mae",
+          "text": "Filho, com esse calor eu pago adiantado!",
+          "expression": "crying",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Filho",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "esse",
+              "type": "expression",
+              "value": "crying"
+            },
+            {
+              "atWord": "eu",
+              "type": "pan",
+              "value": "leo"
+            },
+            {
+              "atWord": "adiantado",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "adiantado",
+              "file": "ding"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "cut"
+      }
+    },
+    {
+      "id": "s1",
+      "day": 1,
+      "setting": "cozinha",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "leo",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "b01",
+          "characterId": "leo",
+          "text": "Cinco minutos de vento custam um brigadeiro.",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Cinco",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "de",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "custam",
+              "type": "pan",
+              "value": "mae"
+            },
+            {
+              "atWord": "brigadeiro",
+              "type": "shake"
+            }
+          ]
+        },
+        {
+          "id": "b02",
+          "characterId": "mae",
+          "text": "Um brigadeiro? Isso é assalto!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Um",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "brigadeiro",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "é",
+              "type": "pan",
+              "value": "leo"
+            },
+            {
+              "atWord": "assalto",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "assalto",
+              "file": "pop"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s2",
+      "day": 2,
+      "setting": "sala",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "pai",
+        "leo"
+      ],
+      "lines": [
+        {
+          "id": "c01",
+          "characterId": "pai",
+          "text": "Filho, me vende só um ventinho.",
+          "expression": "crying",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Filho",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "vende",
+              "type": "expression",
+              "value": "crying"
+            },
+            {
+              "atWord": "um",
+              "type": "pan",
+              "value": "leo"
+            },
+            {
+              "atWord": "ventinho",
+              "type": "shake"
+            }
+          ]
+        },
+        {
+          "id": "c02",
+          "characterId": "leo",
+          "text": "Só se você lavar a louça, pai.",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Só",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "você",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "a",
+              "type": "pan",
+              "value": "pai"
+            },
+            {
+              "atWord": "pai",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "pai",
+              "file": "pop"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s3",
+      "day": 3,
+      "setting": "quintal",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "ze",
+        "leo"
+      ],
+      "lines": [
+        {
+          "id": "d01",
+          "characterId": "ze",
+          "text": "Ô, menino! Aceita dentadura como pagamento?",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Ô",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Aceita",
+              "type": "expression",
+              "value": "happy"
+            },
+            {
+              "atWord": "como",
+              "type": "pan",
+              "value": "leo"
+            },
+            {
+              "atWord": "pagamento",
+              "type": "shake"
+            }
+          ],
+          "item": "cane"
+        },
+        {
+          "id": "d02",
+          "characterId": "leo",
+          "text": "Vô, guarda isso agora!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Vô",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "guarda",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "isso",
+              "type": "pan",
+              "value": "ze"
+            },
+            {
+              "atWord": "agora",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "agora",
+              "file": "pop"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "travessura",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s4",
+      "day": 4,
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "pai",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "e01",
+          "characterId": "pai",
+          "text": "Neide, a fila do quarto chegou na cozinha!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Neide",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "fila",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "chegou",
+              "type": "pan",
+              "value": "mae"
+            },
+            {
+              "atWord": "cozinha",
+              "type": "shake"
+            }
+          ]
+        },
+        {
+          "id": "e02",
+          "characterId": "mae",
+          "text": "Gente, olha isso! Ele abriu um clube do vento!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Gente",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Ele",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "clube",
+              "type": "pan",
+              "value": "pai"
+            },
+            {
+              "atWord": "vento",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "vento",
+              "file": "pop"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "brasil",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s5",
+      "setting": "quarto-leo",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "f01",
+          "characterId": "narrador",
+          "text": "Aí a luz do bairro acabou.",
+          "expression": "neutral",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "Aí",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "luz",
+              "type": "expression",
+              "value": "neutral"
+            },
+            {
+              "atWord": "bairro",
+              "type": "pan",
+              "value": "leo"
+            },
+            {
+              "atWord": "acabou",
+              "type": "shake"
+            }
+          ],
+          "voiceOver": true,
+          "focusCharacterId": "mae"
+        },
+        {
+          "id": "f02",
+          "characterId": "leo",
+          "text": "Calma, clientes! O vento já volta!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Calma",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "O",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "já",
+              "type": "pan",
+              "value": "mae"
+            },
+            {
+              "atWord": "volta",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "volta",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "f03",
+          "characterId": "mae",
+          "text": "Agora eu alugo o leque. Custa duas louças.",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Agora",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "alugo",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "Custa",
+              "type": "pan",
+              "value": "leo"
+            },
+            {
+              "atWord": "louças",
+              "type": "shake"
+            }
+          ]
+        },
+        {
+          "id": "f04",
+          "characterId": "leo",
+          "text": "Mãe, eu tô derretendo!",
+          "expression": "crying",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Mãe",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "eu",
+              "type": "expression",
+              "value": "crying"
+            },
+            {
+              "atWord": "tô",
+              "type": "pan",
+              "value": "mae"
+            },
+            {
+              "atWord": "derretendo",
+              "type": "shake"
+            }
+          ]
+        },
+        {
+          "id": "f05",
+          "characterId": "mae",
+          "text": "Em casa a gente conversa, filho.",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Em",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "a",
+              "type": "expression",
+              "value": "happy"
+            },
+            {
+              "atWord": "conversa",
+              "type": "pan",
+              "value": "leo"
+            },
+            {
+              "atWord": "filho",
+              "type": "shake"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "none",
+        "transition": "stop"
+      }
+    },
+    {
+      "id": "s6",
+      "setting": "quarto-leo",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "g01",
+          "characterId": "leo",
+          "text": "Quem rouba o ventilador na sua casa: você ou seu irmão?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Quem",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "ventilador",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "você",
+              "type": "pan",
+              "value": "mae"
+            },
+            {
+              "atWord": "irmão",
+              "type": "shake"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      }
+    }
+  ]
+}

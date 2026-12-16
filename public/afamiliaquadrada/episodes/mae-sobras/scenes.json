@@ -1,0 +1,679 @@
+{
+  "slug": "mae-sobras",
+  "title": "E se sua mãe servisse sobra por 7 dias? 🍗",
+  "hook": "SÓ SOBRA!",
+  "ctaComment": "MÃE/VÓ",
+  "loop": {
+    "firstSceneId": "s0",
+    "lastSceneId": "s6"
+  },
+  "characters": [
+    {
+      "id": "narrador",
+      "name": "Narrador",
+      "voiceId": "$NARRATOR",
+      "narrator": true
+    },
+    {
+      "id": "leo",
+      "name": "Léo",
+      "voiceId": "36rVQA1AOIPwpA3Hg1tC",
+      "look": {
+        "build": "kid",
+        "height": 0.95,
+        "skinColor": "#F2C38B",
+        "skinSide": "#D9A66E",
+        "hairColor": "#4A2E1A",
+        "hairStyle": "short",
+        "browColor": "#151515",
+        "accessory": "cap",
+        "capColor": "#2F7FE0",
+        "capBrimColor": "#2459A8",
+        "shirtColor": "#2F7FE0",
+        "pantsColor": "#1F2A44",
+        "shoeColor": "#F5F5F5"
+      }
+    },
+    {
+      "id": "mae",
+      "name": "Dona Neide",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "look": {
+        "build": "adult",
+        "height": 1,
+        "skinColor": "#C68642",
+        "skinSide": "#A86E33",
+        "hairColor": "#2B1B12",
+        "hairStyle": "volume",
+        "accessory": "glasses",
+        "glassesColor": "#1A1A1A",
+        "blushColor": "#F08A8A",
+        "shirtColor": "#E85A5A",
+        "pantsColor": "#4B3A6B",
+        "item": "phone",
+        "itemColor": "#7AD7F0"
+      }
+    },
+    {
+      "id": "pai",
+      "name": "Seu Carlos",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "look": {
+        "build": "adult",
+        "height": 1.02,
+        "skinColor": "#E0AC69",
+        "skinSide": "#C4914F",
+        "hairColor": "#5A3A22",
+        "hairStyle": "bald-sides",
+        "accessory": "none",
+        "mustache": true,
+        "belly": true,
+        "sleeveless": true,
+        "shirtColor": "#F5F5F5",
+        "pantsColor": "#6B7A3A",
+        "shorts": true,
+        "shoeColor": "#2459A8",
+        "item": "remote"
+      }
+    },
+    {
+      "id": "ze",
+      "name": "Vô Zé",
+      "voiceId": "RGbeQtiShYRDVCrd9b9w",
+      "look": {
+        "build": "adult",
+        "height": 0.97,
+        "skinColor": "#D9A066",
+        "skinSide": "#BD8650",
+        "hairColor": "#C9C9C9",
+        "hairStyle": "bald-sides",
+        "browColor": "#EDEDED",
+        "accessory": "round-glasses",
+        "glassesColor": "#D4AF37",
+        "shirtColor": "#8B5A2B",
+        "shirtLineColor": "#5C3A1A",
+        "pantsColor": "#C8B48A",
+        "shoeColor": "#4A2E1A",
+        "stoop": true,
+        "missingTooth": true,
+        "item": "cane",
+        "itemColor": "#8B5A2B"
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "setting": "cozinha",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "leo",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "a01",
+          "characterId": "leo",
+          "text": "E se sua mãe servisse sobra por sete dias?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "E",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "mãe",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "por",
+              "type": "pan",
+              "value": "mae"
+            },
+            {
+              "atWord": "dias",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "E",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "a02",
+          "characterId": "mae",
+          "text": "Tem comida em casa! A ceia ainda tá viva!",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Tem",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "casa",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "ainda",
+              "type": "pan",
+              "value": "leo"
+            },
+            {
+              "atWord": "viva",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "viva",
+              "file": "ding"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "cut"
+      }
+    },
+    {
+      "id": "s1",
+      "day": 1,
+      "setting": "cozinha",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "pai",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "b01",
+          "characterId": "pai",
+          "text": "Peru no café da manhã, Neide?",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Peru",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "café",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "manhã",
+              "type": "pan",
+              "value": "mae"
+            },
+            {
+              "atWord": "Neide",
+              "type": "shake"
+            }
+          ]
+        },
+        {
+          "id": "b02",
+          "characterId": "mae",
+          "text": "Café com peru é chique, Carlos.",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Café",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "peru",
+              "type": "expression",
+              "value": "happy"
+            },
+            {
+              "atWord": "chique",
+              "type": "pan",
+              "value": "pai"
+            },
+            {
+              "atWord": "Carlos",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "Carlos",
+              "file": "pop"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s2",
+      "day": 2,
+      "setting": "sala",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "ze",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "c01",
+          "characterId": "ze",
+          "text": "Ô, menino! Tem uva passa no meu café!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Ô",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Tem",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "no",
+              "type": "pan",
+              "value": "mae"
+            },
+            {
+              "atWord": "café",
+              "type": "shake"
+            }
+          ],
+          "item": "cane"
+        },
+        {
+          "id": "c02",
+          "characterId": "mae",
+          "text": "Sobrou passa, Seu Zé. Bebe e não reclama.",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Sobrou",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Seu",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "e",
+              "type": "pan",
+              "value": "ze"
+            },
+            {
+              "atWord": "reclama",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "reclama",
+              "file": "pop"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s3",
+      "day": 3,
+      "setting": "quintal",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "leo",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "d01",
+          "characterId": "leo",
+          "text": "Mãe, esse sorvete é de farofa!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Mãe",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "sorvete",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "de",
+              "type": "pan",
+              "value": "mae"
+            },
+            {
+              "atWord": "farofa",
+              "type": "shake"
+            }
+          ]
+        },
+        {
+          "id": "d02",
+          "characterId": "mae",
+          "text": "Sobremesa nova, filho. Você vai amar!",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Sobremesa",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "filho",
+              "type": "expression",
+              "value": "happy"
+            },
+            {
+              "atWord": "vai",
+              "type": "pan",
+              "value": "leo"
+            },
+            {
+              "atWord": "amar",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "amar",
+              "file": "pop"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "travessura",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s4",
+      "day": 4,
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "pai",
+        "leo"
+      ],
+      "lines": [
+        {
+          "id": "e01",
+          "characterId": "pai",
+          "text": "Filho, eu pedi pizza escondido.",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Filho",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "eu",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "pizza",
+              "type": "pan",
+              "value": "leo"
+            },
+            {
+              "atWord": "escondido",
+              "type": "shake"
+            }
+          ]
+        },
+        {
+          "id": "e02",
+          "characterId": "leo",
+          "text": "Pai, divide, senão eu conto tudo!",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Pai",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "senão",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "conto",
+              "type": "pan",
+              "value": "pai"
+            },
+            {
+              "atWord": "tudo",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "tudo",
+              "file": "pop"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "escalada",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s5",
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "mae",
+        "pai"
+      ],
+      "lines": [
+        {
+          "id": "f01",
+          "characterId": "narrador",
+          "text": "Aí a campainha tocou.",
+          "expression": "neutral",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "Aí",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "a",
+              "type": "expression",
+              "value": "neutral"
+            },
+            {
+              "atWord": "campainha",
+              "type": "pan",
+              "value": "pai"
+            },
+            {
+              "atWord": "tocou",
+              "type": "shake"
+            }
+          ],
+          "voiceOver": true,
+          "focusCharacterId": "mae"
+        },
+        {
+          "id": "f02",
+          "characterId": "mae",
+          "text": "Pizza? Ótimo! Ainda cabe na geladeira.",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Pizza",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Ainda",
+              "type": "expression",
+              "value": "happy"
+            },
+            {
+              "atWord": "na",
+              "type": "pan",
+              "value": "pai"
+            },
+            {
+              "atWord": "geladeira",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "geladeira",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "f03",
+          "characterId": "pai",
+          "text": "Neide, não! Essa pizza é minha!",
+          "expression": "crying",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Neide",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Essa",
+              "type": "expression",
+              "value": "crying"
+            },
+            {
+              "atWord": "é",
+              "type": "pan",
+              "value": "mae"
+            },
+            {
+              "atWord": "minha",
+              "type": "shake"
+            }
+          ]
+        },
+        {
+          "id": "f04",
+          "characterId": "mae",
+          "text": "Era. Agora é a sobra do sétimo dia.",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Era",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "é",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "do",
+              "type": "pan",
+              "value": "pai"
+            },
+            {
+              "atWord": "dia",
+              "type": "shake"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "none",
+        "transition": "stop"
+      }
+    },
+    {
+      "id": "s6",
+      "setting": "cozinha",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "leo",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "g01",
+          "characterId": "leo",
+          "text": "Quem guarda sobra até o ano novo na sua casa: mãe ou vó?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Quem",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "o",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "sua",
+              "type": "pan",
+              "value": "mae"
+            },
+            {
+              "atWord": "vó",
+              "type": "shake"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      }
+    }
+  ]
+}
