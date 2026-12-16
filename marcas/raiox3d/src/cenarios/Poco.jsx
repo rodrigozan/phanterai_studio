@@ -117,18 +117,19 @@ const Maquina = ({ angulo }) => (
 );
 
 // cabos de tração: os que arrebentam viram pontas soltas balançando
-const Cabos = ({ yCabine, rompidos, t, destaque }) => {
+// destaque: true/false para todos, ou lista de índices acesos (ex. [2])
+const Cabos = ({ yCabine, rompidos, t, tCabos, destaque }) => {
   const baixo = yCabine + POCO.tetoCabine;
   return CABOS_X.map((x, i) => {
     const r = rompidos[i];
     if (r == null) {
       return (
         <Cilindro key={i} de={baixo} ate={POCO.polia} x={x} z={0} r={0.03}>
-          <Destaque ativo={destaque} t={t} />
+          <Destaque ativo={Array.isArray(destaque) ? destaque.includes(i) : destaque} t={t} />
         </Cilindro>
       );
     }
-    const desde = Math.max(0, t - r);
+    const desde = Math.max(0, (tCabos ?? t) - r);
     const balanco = Math.sin(desde * 9 + i) * 0.35 * Math.exp(-desde * 0.8);
     const yRompe = 10.6 + i * 0.37;
     return (
@@ -319,12 +320,13 @@ const Faiscas = ({ y, t, forca }) => {
   );
 };
 
-export const Poco = ({ yCabine, rompidos, angMaquina, angGov, trava, cunhas, faiscas, destaque, raiox, luz, t, children }) => (
+// tCabos (opcional): relógio só das pontas soltas dos cabos (permite congelar o balanço); cabosAtivos: índices acesos
+export const Poco = ({ yCabine, rompidos, angMaquina, angGov, trava, cunhas, faiscas, destaque, raiox, luz, t, tCabos, cabosAtivos, children }) => (
   <group>
     <Paredes raiox={raiox} />
-    <Trilhos ativo={destaque === "cunhas"} t={t} />
+    <Trilhos ativo={destaque === "cunhas" || destaque === "trilho"} t={t} />
     <Maquina angulo={angMaquina} />
-    <Cabos yCabine={yCabine} rompidos={rompidos} t={t} destaque={destaque === "cabos"} />
+    <Cabos yCabine={yCabine} rompidos={rompidos} t={t} tCabos={tCabos} destaque={cabosAtivos || destaque === "cabos"} />
     <Limitador yCabine={yCabine} angulo={angGov} trava={trava} ativo={destaque === "gov"} t={t} />
     <Amortecedor ativo={destaque === "amortecedor"} t={t} />
     <Cabine y={yCabine} luz={luz} cunhas={cunhas} destaqueCunhas={destaque === "cunhas"} t={t}>

@@ -1,0 +1,10 @@
+{
+  "positive_global_styles": ["instrumental", "curious science explainer score", "playful pizzicato and plucky synth", "light mechanical ticking percussion, soft metallic hits", "clean mix for narration underscore", "modern animated short"],
+  "negative_global_styles": ["vocals", "singing", "lyrics", "spoken word", "heavy distortion", "horror", "long reverb tails", "sirens"],
+  "sections": [
+    {"section_name": "Suspense", "positive_local_styles": ["light tension", "108 bpm", "staccato plucks", "ticking clock feel"], "negative_local_styles": ["heavy drums"], "duration_ms": 7000, "lines": []},
+    {"section_name": "Rails", "positive_local_styles": ["curious mechanical groove", "108 bpm", "low plucks and marimba", "sparse under narration"], "negative_local_styles": ["loud leads", "big drops"], "duration_ms": 12000, "lines": []},
+    {"section_name": "Brake", "positive_local_styles": ["building tension then release", "108 bpm", "pizzicato and soft claps", "sparse under narration"], "negative_local_styles": ["scary", "loud leads"], "duration_ms": 10000, "lines": []},
+    {"section_name": "Relief", "positive_local_styles": ["cheerful resolve", "110 bpm", "pizzicato and claps", "short ending that can loop"], "negative_local_styles": ["big drops"], "duration_ms": 11000, "lines": []}
+  ]
+}

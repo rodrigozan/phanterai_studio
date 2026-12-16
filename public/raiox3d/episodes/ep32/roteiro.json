@@ -1,0 +1,134 @@
+{
+  "slug": "ep32",
+  "titulo": "Por que o elevador não despenca se o cabo arrebentar?",
+  "vozes": {
+    "narrador": "xHUwLsLfyqiYOIVTzLRW",
+    "davi": "7lu3ze7orhWaNeSPowWx"
+  },
+  "batidas": [
+    {
+      "id": "b01",
+      "inicio": 0,
+      "tela": "E SE O CABO ARREBENTAR?",
+      "som": "whoosh",
+      "falas": [
+        [
+          "davi",
+          "Se o cabo do elevador arrebentar agora, eu despenco?",
+          {
+            "stability": 0.6,
+            "style": 0.25,
+            "speed": 1.0
+          }
+        ]
+      ]
+    },
+    {
+      "id": "b02",
+      "inicio": 3,
+      "tela": "NÃO É O CABO",
+      "som": "riser",
+      "falas": [
+        [
+          "narrador",
+          "Não. Quem te segura numa queda não é o cabo. É o trilho."
+        ]
+      ]
+    },
+    {
+      "id": "b03",
+      "inicio": 7,
+      "tela": "1. O TRILHO",
+      "som": "pop",
+      "falas": [
+        [
+          "narrador",
+          "Dos dois lados da cabine tem um trilho de aço, preso no prédio inteiro."
+        ]
+      ]
+    },
+    {
+      "id": "b04",
+      "inicio": 11,
+      "tela": "2. O LIMITADOR",
+      "som": "whoosh",
+      "falas": [
+        [
+          "davi",
+          "E quem vê que eu tô caindo?",
+          {
+            "stability": 0.6,
+            "style": 0.25,
+            "speed": 1.0
+          }
+        ],
+        [
+          "narrador",
+          "Um limitador lá em cima, preso à cabine por outro cabo. Rápido demais, ele trava."
+        ]
+      ]
+    },
+    {
+      "id": "b05",
+      "inicio": 19.3,
+      "tela": "3. AS CUNHAS",
+      "som": "error",
+      "falas": [
+        [
+          "narrador",
+          "E puxa duas cunhas de aço embaixo da cabine, que mordem o trilho."
+        ]
+      ]
+    },
+    {
+      "id": "b06",
+      "inicio": 24.6,
+      "tela": "E SE ESCORREGAR?",
+      "som": "pop",
+      "falas": [
+        [
+          "davi",
+          "E se escorregar?",
+          {
+            "stability": 0.6,
+            "style": 0.25,
+            "speed": 1.0
+          }
+        ],
+        [
+          "narrador",
+          "A cunha é em rampa: quanto mais desce, mais aperta."
+        ]
+      ]
+    },
+    {
+      "id": "b07",
+      "inicio": 30.2,
+      "tela": "E OS CABOS?",
+      "som": "ding",
+      "falas": [
+        [
+          "narrador",
+          "E os cabos? São vários, e cada um sozinho aguenta a cabine lotada."
+        ]
+      ]
+    },
+    {
+      "id": "b08",
+      "inicio": 35.8,
+      "tela": "",
+      "som": "pop",
+      "falas": [
+        [
+          "davi",
+          "Então, se o cabo arrebentar agora...",
+          {
+            "stability": 0.6,
+            "style": 0.25,
+            "speed": 1.0
+          }
+        ]
+      ]
+    }
+  ]
+}
