@@ -1,6 +1,6 @@
 # O golpista ligou de novo pro meu avô: parte 2 📲
 
-Slug `vo-golpe-parte-2` · Sex 18/12 na grade; posta seg 21/12 18:00 BRT (grade de Natal) · 39.7 s · Comenta "SIM/NÃO" · gancho na tela: O GOLPISTA VOLTOU
+Slug `vo-golpe-parte-2` · Sex 18/12 na grade; posta seg 21/12 18:00 BRT (grade de Natal) · 40.5 s · Comenta "SIM/NÃO" · gancho na tela: O GOLPISTA VOLTOU
 
 | t (s) | Cena | Cenário | Quem | Fala | Plano |
 |---|---|---|---|---|---|

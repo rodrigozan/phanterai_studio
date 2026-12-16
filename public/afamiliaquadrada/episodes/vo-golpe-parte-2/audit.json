@@ -1,21 +1,23 @@
 {
   "slug": "vo-golpe-parte-2",
   "approved": true,
-  "warnings": [],
-  "generatedAt": "2026-12-15T21:19:59.198Z",
+  "warnings": [
+    "volumeDrops"
+  ],
+  "generatedAt": "2026-12-16T00:21:28.854Z",
   "video": "/var/lib/openbot/OpenBot/Shared/repos/phanterai_studio/out/afamiliaquadrada/vo-golpe-parte-2.mp4",
   "metrics": {
     "visualChangesPer10s": {
-      "value": 18.12,
+      "value": 17.76,
       "meta": ">= 13",
       "pass": true,
       "detail": {
         "changes": 72,
-        "seconds": 39.73
+        "seconds": 40.53
       }
     },
     "closeShare": {
-      "value": 0.746,
+      "value": 0.752,
       "meta": ">= 0.33",
       "pass": true
     },
@@ -29,22 +31,27 @@
       }
     },
     "volumeDrops": {
-      "value": 0,
+      "value": 1,
       "meta": "nenhuma janela 10 dB abaixo da média (fora da travessura e do silêncio da reviravolta)",
-      "pass": true,
+      "pass": false,
       "detail": {
         "meanDb": -24.9,
-        "minDb": -40.7,
-        "drops": []
+        "minDb": -37.7,
+        "drops": [
+          {
+            "t": 38.25,
+            "db": -35.3
+          }
+        ]
       }
     },
     "loop": {
-      "value": 0.0003,
+      "value": 0.0002,
       "meta": "< 0.02",
       "pass": true
     },
     "duration": {
-      "value": 39.74,
+      "value": 40.55,
       "meta": "<= 60s",
       "pass": true
     },
@@ -64,11 +71,11 @@
           "s6:tema"
         ],
         "segments": [
-          "tema 0-694",
-          "travessura 686-1343",
-          "brasil 1335-1616",
-          "brasil 1646-2266",
-          "tema 2258-2384"
+          "tema 0-742",
+          "travessura 734-1391",
+          "brasil 1383-1664",
+          "brasil 1694-2314",
+          "tema 2306-2432"
         ]
       }
     },

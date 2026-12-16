@@ -2,6 +2,8 @@
 
 **Título:** Meu pai virou o segurança da geladeira da ceia 🎄
 
+**Render corrigido:** legendas destacadas com espaçamento lateral revisado; pacote final conferido em 15/12/2026.
+
 **Descrição:**
 Meu pai virou o segurança da geladeira da ceia 🎄
 

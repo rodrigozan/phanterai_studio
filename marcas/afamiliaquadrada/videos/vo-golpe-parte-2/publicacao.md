@@ -2,6 +2,8 @@
 
 **Título:** O golpista ligou de novo pro meu avô: parte 2 📲
 
+**Capa corrigida:** `capa.jpg` com o texto `O GOLPISTA VOLTOU` (frame do render final).
+
 **Descrição:**
 O golpista ligou de novo pro meu avô: parte 2 📲
 
