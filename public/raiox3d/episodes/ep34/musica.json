@@ -1,0 +1,10 @@
+{
+  "positive_global_styles": ["instrumental", "curious science explainer score", "flowing water feel", "plucky synth, marimba and soft electric piano", "gentle pulsing bass like a spinning turbine", "clean mix for narration underscore", "modern animated short", "night city lights mood"],
+  "negative_global_styles": ["vocals", "singing", "lyrics", "spoken word", "heavy distortion", "horror", "long reverb tails", "thunder", "alarms"],
+  "sections": [
+    {"section_name": "River at night", "positive_local_styles": ["curious opening", "100 bpm", "flowing arpeggio", "staccato plucks"], "negative_local_styles": ["heavy drums"], "duration_ms": 7200, "lines": []},
+    {"section_name": "Falling water", "positive_local_styles": ["discovery", "100 bpm", "descending marimba runs", "low pulsing bass", "sparse under narration"], "negative_local_styles": ["loud leads", "big drops"], "duration_ms": 10000, "lines": []},
+    {"section_name": "Spinning power", "positive_local_styles": ["building energy", "102 bpm", "rhythmic electric hum pad", "soft claps", "sparse under narration"], "negative_local_styles": ["scary", "loud leads"], "duration_ms": 11300, "lines": []},
+    {"section_name": "City lights", "positive_local_styles": ["bright release", "104 bpm", "sparkling plucks and claps", "short ending that can loop"], "negative_local_styles": ["big drops"], "duration_ms": 13700, "lines": []}
+  ]
+}

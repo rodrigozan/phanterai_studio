@@ -1,0 +1,146 @@
+{
+  "slug": "ep34",
+  "titulo": "Como um rio acende uma cidade inteira?",
+  "vozes": {
+    "narrador": "xHUwLsLfyqiYOIVTzLRW",
+    "davi": "7lu3ze7orhWaNeSPowWx"
+  },
+  "batidas": [
+    {
+      "id": "b01",
+      "inicio": 0,
+      "tela": "COMO O RIO\nVIRA LUZ?",
+      "som": "whoosh",
+      "falas": [
+        [
+          "davi",
+          "Esse rio tá acendendo a minha casa agora. Como?",
+          {
+            "stability": 0.6,
+            "style": 0.25,
+            "speed": 1.0
+          }
+        ]
+      ]
+    },
+    {
+      "id": "b02",
+      "inicio": 0,
+      "tela": "O SEGREDO É A ALTURA",
+      "som": "riser",
+      "falas": [
+        [
+          "narrador",
+          "Uma barragem segura o rio e cria um degrau enorme de água."
+        ]
+      ]
+    },
+    {
+      "id": "b03",
+      "inicio": 0,
+      "tela": "1. O TUBO",
+      "som": "pop",
+      "falas": [
+        [
+          "narrador",
+          "A água despenca por um tubo gigante: o conduto forçado."
+        ]
+      ]
+    },
+    {
+      "id": "b04",
+      "inicio": 0,
+      "tela": "2. A TURBINA",
+      "som": "whoosh",
+      "falas": [
+        [
+          "davi",
+          "E essa água bate no quê?",
+          {
+            "stability": 0.6,
+            "style": 0.25,
+            "speed": 1.0
+          }
+        ],
+        [
+          "narrador",
+          "Numa roda de pás, a turbina. A água empurra e ela gira."
+        ]
+      ]
+    },
+    {
+      "id": "b05",
+      "inicio": 0,
+      "tela": "3. O GERADOR",
+      "som": "pop",
+      "falas": [
+        [
+          "narrador",
+          "No mesmo eixo, o gerador gira ímãs perto de bobinas e cria eletricidade."
+        ]
+      ]
+    },
+    {
+      "id": "b06",
+      "inicio": 0,
+      "tela": "4. A LINHA",
+      "som": "ding",
+      "falas": [
+        [
+          "narrador",
+          "Um transformador sobe a tensão, e as linhas levam tudo pra longe."
+        ]
+      ]
+    },
+    {
+      "id": "b07",
+      "inicio": 0,
+      "tela": "LUZ!",
+      "som": "coin",
+      "falas": [
+        [
+          "narrador",
+          "Perto da cidade, a tensão baixa, e a sua lâmpada acende."
+        ]
+      ]
+    },
+    {
+      "id": "b08",
+      "inicio": 0,
+      "tela": "SÓ UMA TURBINA?",
+      "som": "pop",
+      "falas": [
+        [
+          "davi",
+          "E uma turbina dá pra quanta gente?",
+          {
+            "stability": 0.6,
+            "style": 0.25,
+            "speed": 1.0
+          }
+        ],
+        [
+          "narrador",
+          "Em Itaipu, uma só abastece um milhão e meio de pessoas."
+        ]
+      ]
+    },
+    {
+      "id": "b09",
+      "inicio": 0,
+      "tela": "",
+      "som": "pop",
+      "falas": [
+        [
+          "davi",
+          "Então, toda vez que eu acendo a luz...",
+          {
+            "stability": 0.6,
+            "style": 0.25,
+            "speed": 1.0
+          }
+        ]
+      ]
+    }
+  ]
+}
