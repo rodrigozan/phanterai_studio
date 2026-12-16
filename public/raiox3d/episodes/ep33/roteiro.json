@@ -1,0 +1,34 @@
+{
+  "slug": "ep33",
+  "titulo": "Como o semáforo sabe que você está esperando?",
+  "vozes": {
+    "narrador": "xHUwLsLfyqiYOIVTzLRW",
+    "davi": "7lu3ze7orhWaNeSPowWx"
+  },
+  "batidas": [
+    { "id": "b01", "inicio": 0, "tela": "COMO ELE SABE?", "som": "whoosh",
+      "falas": [["davi", "Como esse semáforo sabe que eu tô aqui esperando?", { "stability": 0.6, "style": 0.25, "speed": 1.0 }]] },
+    { "id": "b02", "inicio": 0, "tela": "MUITOS NÃO SABEM", "som": "riser",
+      "falas": [["narrador", "Muitos nem sabem: só seguem um relógio. Mas esse aqui sente o seu carro."]] },
+    { "id": "b03", "inicio": 0, "tela": "1. O LAÇO", "som": "pop",
+      "falas": [["narrador", "Antes da faixa, tem um fio enrolado em retângulo, enterrado no asfalto."]] },
+    { "id": "b04", "inicio": 0, "tela": "2. O CAMPO", "som": "whoosh",
+      "falas": [
+        ["davi", "E fio enxerga carro?", { "stability": 0.6, "style": 0.25, "speed": 1.0 }],
+        ["narrador", "Uma corrente passa nele e cria um campo magnético em cima da pista."]
+      ] },
+    { "id": "b05", "inicio": 0, "tela": "3. O METAL", "som": "pop",
+      "falas": [["narrador", "Quando o carro para em cima, o metal dele mexe nesse campo."]] },
+    { "id": "b06", "inicio": 0, "tela": "4. O AVISO", "som": "ding",
+      "falas": [["narrador", "A caixa na esquina sente a mudança e avisa: tem carro esperando."]] },
+    { "id": "b07", "inicio": 0, "tela": "VERDE!", "som": "coin",
+      "falas": [["narrador", "Aí ela fecha a outra rua e te dá o verde."]] },
+    { "id": "b08", "inicio": 0, "tela": "E SE PARAR FORA?", "som": "pop",
+      "falas": [
+        ["davi", "E se eu parar fora do fio?", { "stability": 0.6, "style": 0.25, "speed": 1.0 }],
+        ["narrador", "Ele pode não te ver. Pare em cima dos riscos no asfalto."]
+      ] },
+    { "id": "b09", "inicio": 0, "tela": "", "som": "pop",
+      "falas": [["davi", "Então, toda vez que eu paro aqui...", { "stability": 0.6, "style": 0.25, "speed": 1.0 }]] }
+  ]
+}

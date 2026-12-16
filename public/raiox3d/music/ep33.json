@@ -1,0 +1,97 @@
+{
+  "arquivo": "public/raiox3d/music/ep33.mp3",
+  "fonte": "ElevenLabs Music API (music_v1), conta paga",
+  "gerado_em": "Wed, 16 Dec 2026 02:01:13 GMT",
+  "request_id": null,
+  "cabecalhos": {
+    "date": "Wed, 16 Dec 2026 02:01:13 GMT",
+    "song-id": "34dtUDGi4Sd4SDOOzyPO"
+  },
+  "pedido": {
+    "model_id": "music_v1",
+    "respect_sections_durations": true,
+    "composition_plan": {
+      "positive_global_styles": [
+        "instrumental",
+        "curious science explainer score",
+        "playful plucky synth and soft electric piano",
+        "light ticking percussion like a turn signal",
+        "clean mix for narration underscore",
+        "modern animated short",
+        "night city mood"
+      ],
+      "negative_global_styles": [
+        "vocals",
+        "singing",
+        "lyrics",
+        "spoken word",
+        "heavy distortion",
+        "horror",
+        "long reverb tails",
+        "sirens",
+        "car horns"
+      ],
+      "sections": [
+        {
+          "section_name": "Waiting",
+          "positive_local_styles": [
+            "patient waiting groove",
+            "104 bpm",
+            "ticking clock feel",
+            "staccato plucks"
+          ],
+          "negative_local_styles": [
+            "heavy drums"
+          ],
+          "duration_ms": 7000,
+          "lines": []
+        },
+        {
+          "section_name": "Hidden wire",
+          "positive_local_styles": [
+            "curious discovery",
+            "104 bpm",
+            "low plucks and marimba",
+            "subtle electric hum pad",
+            "sparse under narration"
+          ],
+          "negative_local_styles": [
+            "loud leads",
+            "big drops"
+          ],
+          "duration_ms": 11500,
+          "lines": []
+        },
+        {
+          "section_name": "Detection",
+          "positive_local_styles": [
+            "building anticipation",
+            "104 bpm",
+            "pizzicato and soft claps",
+            "sparse under narration"
+          ],
+          "negative_local_styles": [
+            "scary",
+            "loud leads"
+          ],
+          "duration_ms": 9300,
+          "lines": []
+        },
+        {
+          "section_name": "Green light",
+          "positive_local_styles": [
+            "cheerful release",
+            "106 bpm",
+            "bright plucks and claps",
+            "short ending that can loop"
+          ],
+          "negative_local_styles": [
+            "big drops"
+          ],
+          "duration_ms": 11200,
+          "lines": []
+        }
+      ]
+    }
+  }
+}
