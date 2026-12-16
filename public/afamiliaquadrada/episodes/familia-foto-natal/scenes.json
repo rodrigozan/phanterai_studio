@@ -1,0 +1,650 @@
+{
+  "slug": "familia-foto-natal",
+  "title": "30 fotos de Natal e minha família estragou todas 📸",
+  "hook": "NINGUÉM SE MEXE!",
+  "ctaComment": "PAI/VÔ",
+  "loop": {
+    "firstSceneId": "s0",
+    "lastSceneId": "s6"
+  },
+  "characters": [
+    {
+      "id": "narrador",
+      "name": "Narrador",
+      "voiceId": "$NARRATOR",
+      "narrator": true
+    },
+    {
+      "id": "leo",
+      "name": "Léo",
+      "voiceId": "36rVQA1AOIPwpA3Hg1tC",
+      "look": {
+        "build": "kid",
+        "height": 0.95,
+        "skinColor": "#F2C38B",
+        "skinSide": "#D9A66E",
+        "hairColor": "#4A2E1A",
+        "hairStyle": "short",
+        "browColor": "#151515",
+        "accessory": "cap",
+        "capColor": "#2F7FE0",
+        "capBrimColor": "#2459A8",
+        "shirtColor": "#2F7FE0",
+        "pantsColor": "#1F2A44",
+        "shoeColor": "#F5F5F5"
+      }
+    },
+    {
+      "id": "mae",
+      "name": "Dona Neide",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "look": {
+        "build": "adult",
+        "height": 1,
+        "skinColor": "#C68642",
+        "skinSide": "#A86E33",
+        "hairColor": "#2B1B12",
+        "hairStyle": "volume",
+        "accessory": "glasses",
+        "glassesColor": "#1A1A1A",
+        "blushColor": "#F08A8A",
+        "shirtColor": "#E85A5A",
+        "pantsColor": "#4B3A6B",
+        "item": "phone",
+        "itemColor": "#7AD7F0"
+      }
+    },
+    {
+      "id": "pai",
+      "name": "Seu Carlos",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "look": {
+        "build": "adult",
+        "height": 1.02,
+        "skinColor": "#E0AC69",
+        "skinSide": "#C4914F",
+        "hairColor": "#5A3A22",
+        "hairStyle": "bald-sides",
+        "accessory": "none",
+        "mustache": true,
+        "belly": true,
+        "sleeveless": true,
+        "shirtColor": "#F5F5F5",
+        "pantsColor": "#6B7A3A",
+        "shorts": true,
+        "shoeColor": "#2459A8",
+        "item": "remote"
+      }
+    },
+    {
+      "id": "ze",
+      "name": "Vô Zé",
+      "voiceId": "RGbeQtiShYRDVCrd9b9w",
+      "look": {
+        "build": "adult",
+        "height": 0.97,
+        "skinColor": "#D9A066",
+        "skinSide": "#BD8650",
+        "hairColor": "#C9C9C9",
+        "hairStyle": "bald-sides",
+        "browColor": "#EDEDED",
+        "accessory": "round-glasses",
+        "glassesColor": "#D4AF37",
+        "shirtColor": "#8B5A2B",
+        "shirtLineColor": "#5C3A1A",
+        "pantsColor": "#C8B48A",
+        "shoeColor": "#4A2E1A",
+        "stoop": true,
+        "missingTooth": true,
+        "item": "cane",
+        "itemColor": "#8B5A2B"
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "setting": "sala",
+      "props": [
+        "camera",
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "mae",
+        "pai",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "a01",
+          "characterId": "leo",
+          "text": "Ninguém se mexe! Foto de Natal em três, dois...",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "mexe",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Natal",
+              "type": "expression",
+              "value": "happy"
+            },
+            {
+              "atWord": "dois",
+              "type": "pan",
+              "value": "mae"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "mexe",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "a02",
+          "characterId": "mae",
+          "text": "Espera! Carlos, encolhe essa barriga!",
+          "expression": "angry",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Espera",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Carlos",
+              "type": "expression",
+              "value": "angry"
+            },
+            {
+              "atWord": "encolhe",
+              "type": "pan",
+              "value": "pai"
+            },
+            {
+              "atWord": "barriga",
+              "type": "shake"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "cut"
+      }
+    },
+    {
+      "id": "s1",
+      "setting": "quintal",
+      "props": [
+        "plantas",
+        "camera"
+      ],
+      "cast": [
+        "mae",
+        "pai"
+      ],
+      "lines": [
+        {
+          "id": "b01",
+          "characterId": "mae",
+          "text": "Carlos, você dormiu de pé na foto?",
+          "expression": "angry",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Carlos",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "dormiu",
+              "type": "expression",
+              "value": "angry"
+            },
+            {
+              "atWord": "pé",
+              "type": "shake"
+            },
+            {
+              "atWord": "foto",
+              "type": "pan",
+              "value": "pai"
+            }
+          ]
+        },
+        {
+          "id": "b02",
+          "characterId": "pai",
+          "text": "Foi o flash, Neide. Me deu um soninho!",
+          "expression": "sleepy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "flash",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Neide",
+              "type": "pan",
+              "value": "mae"
+            },
+            {
+              "atWord": "soninho",
+              "type": "expression",
+              "value": "sleepy"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "soninho",
+              "file": "pop"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s2",
+      "setting": "sala",
+      "props": [
+        "camera",
+        "plantas"
+      ],
+      "cast": [
+        "leo",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "c01",
+          "characterId": "leo",
+          "text": "Vô, a foto saiu só do seu dedo!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "foto",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "saiu",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "seu",
+              "type": "pan",
+              "value": "ze"
+            },
+            {
+              "atWord": "dedo",
+              "type": "shake"
+            }
+          ]
+        },
+        {
+          "id": "c02",
+          "characterId": "ze",
+          "text": "Ô, menino! Como é que vira essa câmera?",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "menino",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "vira",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "câmera",
+              "type": "cut",
+              "value": "medium"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "câmera",
+              "file": "error"
+            }
+          ],
+          "item": "cane"
+        }
+      ],
+      "music": {
+        "track": "travessura",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s3",
+      "setting": "cozinha",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "pai",
+        "mae"
+      ],
+      "lines": [
+        {
+          "id": "d01",
+          "characterId": "pai",
+          "text": "Neide, é a vigésima foto do seu lado bom!",
+          "expression": "angry",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "vigésima",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "lado",
+              "type": "expression",
+              "value": "angry"
+            },
+            {
+              "atWord": "bom",
+              "type": "pan",
+              "value": "mae"
+            }
+          ]
+        },
+        {
+          "id": "d02",
+          "characterId": "mae",
+          "text": "Eu não tenho lado ruim, Carlos!",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Eu",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "lado",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "ruim",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "ruim",
+              "file": "ding"
+            }
+          ],
+          "pose": "phone"
+        }
+      ],
+      "music": {
+        "track": "travessura",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s4",
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "mae",
+        "leo"
+      ],
+      "lines": [
+        {
+          "id": "e01",
+          "characterId": "mae",
+          "text": "Léo, você espirrou bem na hora do clique?",
+          "expression": "angry",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Léo",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "espirrou",
+              "type": "expression",
+              "value": "angry"
+            },
+            {
+              "atWord": "hora",
+              "type": "pan",
+              "value": "leo"
+            },
+            {
+              "atWord": "clique",
+              "type": "shake"
+            }
+          ]
+        },
+        {
+          "id": "e02",
+          "characterId": "leo",
+          "text": "É a trigésima foto, mãe! Meu nariz cansou!",
+          "expression": "crying",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "trigésima",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "foto",
+              "type": "expression",
+              "value": "crying"
+            },
+            {
+              "atWord": "nariz",
+              "type": "shake"
+            },
+            {
+              "atWord": "cansou",
+              "type": "cut",
+              "value": "medium"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "nariz",
+              "file": "whoosh"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "brasil",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s5",
+      "setting": "sala",
+      "props": [
+        "camera",
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "mae",
+        "pai",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "f01",
+          "characterId": "narrador",
+          "text": "No fim, a câmera disparou sozinha no meio da briga.",
+          "expression": "suspicious",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "câmera",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "disparou",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "briga",
+              "type": "cut",
+              "value": "close"
+            }
+          ],
+          "voiceOver": true,
+          "focusCharacterId": "mae"
+        },
+        {
+          "id": "f02",
+          "characterId": "mae",
+          "text": "Gente, olha isso! Todo mundo brigando!",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "olha",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Todo",
+              "type": "expression",
+              "value": "laughing"
+            },
+            {
+              "atWord": "brigando",
+              "type": "shake"
+            }
+          ],
+          "pose": "phone"
+        },
+        {
+          "id": "f03",
+          "characterId": "pai",
+          "text": "É a nossa cara, Neide. Vai pro porta-retrato!",
+          "expression": "laughing",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "cara",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Neide",
+              "type": "expression",
+              "value": "laughing"
+            },
+            {
+              "atWord": "Vai",
+              "type": "cut",
+              "value": "medium"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "Vai",
+              "file": "coin"
+            }
+          ]
+        },
+        {
+          "id": "f04",
+          "characterId": "ze",
+          "text": "Ô, menino! E eu saí de olho aberto!",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "menino",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "saí",
+              "type": "expression",
+              "value": "happy"
+            },
+            {
+              "atWord": "aberto",
+              "type": "shake"
+            },
+            {
+              "atWord": "olho",
+              "type": "pan",
+              "value": "pai"
+            }
+          ],
+          "item": "cane"
+        }
+      ],
+      "music": {
+        "track": "none",
+        "transition": "stop"
+      }
+    },
+    {
+      "id": "s6",
+      "setting": "sala",
+      "props": [
+        "camera",
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "mae",
+        "pai",
+        "ze"
+      ],
+      "lines": [
+        {
+          "id": "g01",
+          "characterId": "leo",
+          "text": "Na sua família, quem estraga a foto? O pai ou o vô?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "família",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "estraga",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "foto",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "vô",
+              "type": "pan",
+              "value": "ze"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      }
+    }
+  ]
+}

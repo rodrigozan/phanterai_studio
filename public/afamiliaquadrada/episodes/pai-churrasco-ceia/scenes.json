@@ -1,0 +1,640 @@
+{
+  "slug": "pai-churrasco-ceia",
+  "title": "Churrasco na ceia com 40 graus: ideia do meu pai 🔥",
+  "hook": "ADEUS, PERU",
+  "ctaComment": "MÃE/PAI",
+  "loop": {
+    "firstSceneId": "s0",
+    "lastSceneId": "s6"
+  },
+  "characters": [
+    {
+      "id": "narrador",
+      "name": "Narrador",
+      "voiceId": "$NARRATOR",
+      "narrator": true
+    },
+    {
+      "id": "leo",
+      "name": "Léo",
+      "voiceId": "36rVQA1AOIPwpA3Hg1tC",
+      "look": {
+        "build": "kid",
+        "height": 0.95,
+        "skinColor": "#F2C38B",
+        "skinSide": "#D9A66E",
+        "hairColor": "#4A2E1A",
+        "hairStyle": "short",
+        "browColor": "#151515",
+        "accessory": "cap",
+        "capColor": "#2F7FE0",
+        "capBrimColor": "#2459A8",
+        "shirtColor": "#2F7FE0",
+        "pantsColor": "#1F2A44",
+        "shoeColor": "#F5F5F5"
+      }
+    },
+    {
+      "id": "mae",
+      "name": "Dona Neide",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "look": {
+        "build": "adult",
+        "height": 1,
+        "skinColor": "#C68642",
+        "skinSide": "#A86E33",
+        "hairColor": "#2B1B12",
+        "hairStyle": "volume",
+        "accessory": "glasses",
+        "glassesColor": "#1A1A1A",
+        "blushColor": "#F08A8A",
+        "shirtColor": "#E85A5A",
+        "pantsColor": "#4B3A6B",
+        "item": "phone",
+        "itemColor": "#7AD7F0"
+      }
+    },
+    {
+      "id": "pai",
+      "name": "Seu Carlos",
+      "voiceId": "CstacWqMhJQlnfLPxRG4",
+      "look": {
+        "build": "adult",
+        "height": 1.02,
+        "skinColor": "#E0AC69",
+        "skinSide": "#C4914F",
+        "hairColor": "#5A3A22",
+        "hairStyle": "bald-sides",
+        "accessory": "none",
+        "mustache": true,
+        "belly": true,
+        "sleeveless": true,
+        "shirtColor": "#F5F5F5",
+        "pantsColor": "#6B7A3A",
+        "shorts": true,
+        "shoeColor": "#2459A8",
+        "item": "remote"
+      }
+    },
+    {
+      "id": "ze",
+      "name": "Vô Zé",
+      "voiceId": "RGbeQtiShYRDVCrd9b9w",
+      "look": {
+        "build": "adult",
+        "height": 0.97,
+        "skinColor": "#D9A066",
+        "skinSide": "#BD8650",
+        "hairColor": "#C9C9C9",
+        "hairStyle": "bald-sides",
+        "browColor": "#EDEDED",
+        "accessory": "round-glasses",
+        "glassesColor": "#D4AF37",
+        "shirtColor": "#8B5A2B",
+        "shirtLineColor": "#5C3A1A",
+        "pantsColor": "#C8B48A",
+        "shoeColor": "#4A2E1A",
+        "stoop": true,
+        "missingTooth": true,
+        "item": "cane",
+        "itemColor": "#8B5A2B"
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s0",
+      "setting": "quintal",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "leo",
+        "pai"
+      ],
+      "lines": [
+        {
+          "id": "a01",
+          "characterId": "leo",
+          "text": "E se o seu pai trocasse o peru por churrasco?",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "pai",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "peru",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "churrasco",
+              "type": "pan",
+              "value": "pai"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "peru",
+              "file": "pop"
+            }
+          ]
+        },
+        {
+          "id": "a02",
+          "characterId": "pai",
+          "text": "Peru é coisa da sua mãe. Natal agora é picanha!",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Peru",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "mãe",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "picanha",
+              "type": "shake"
+            }
+          ],
+          "item": "tongs"
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "cut"
+      }
+    },
+    {
+      "id": "s1",
+      "setting": "cozinha",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "mae",
+        "pai"
+      ],
+      "lines": [
+        {
+          "id": "b01",
+          "characterId": "mae",
+          "text": "Carlos, quarenta graus e você quer acender churrasqueira?",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Carlos",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "graus",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "acender",
+              "type": "shake"
+            },
+            {
+              "atWord": "churrasqueira",
+              "type": "pan",
+              "value": "pai"
+            }
+          ]
+        },
+        {
+          "id": "b02",
+          "characterId": "pai",
+          "text": "Papai Noel também passa calor, Neide!",
+          "expression": "laughing",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Papai",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "calor",
+              "type": "expression",
+              "value": "laughing"
+            },
+            {
+              "atWord": "Neide",
+              "type": "pan",
+              "value": "mae"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "calor",
+              "file": "ding"
+            }
+          ],
+          "item": "tongs"
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s2",
+      "setting": "quintal",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "ze",
+        "pai"
+      ],
+      "lines": [
+        {
+          "id": "c01",
+          "characterId": "ze",
+          "text": "Ô, menino! Por que o pisca-pisca tá enrolado no espeto?",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "menino",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "enrolado",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "espeto",
+              "type": "pan",
+              "value": "pai"
+            }
+          ],
+          "item": "cane"
+        },
+        {
+          "id": "c02",
+          "characterId": "pai",
+          "text": "É churrasco de Natal, seu Zé. Tem que brilhar!",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "churrasco",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Zé",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "brilhar",
+              "type": "cut",
+              "value": "medium"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "brilhar",
+              "file": "ding"
+            }
+          ],
+          "item": "tongs"
+        }
+      ],
+      "music": {
+        "track": "travessura",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s3",
+      "setting": "quarto-leo",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "pai"
+      ],
+      "lines": [
+        {
+          "id": "d01",
+          "characterId": "leo",
+          "text": "Pai, você trocou meu presente por um saco de carvão?",
+          "expression": "shocked",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "trocou",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "presente",
+              "type": "expression",
+              "value": "shocked"
+            },
+            {
+              "atWord": "saco",
+              "type": "pan",
+              "value": "pai"
+            },
+            {
+              "atWord": "carvão",
+              "type": "shake"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "carvão",
+              "file": "error"
+            }
+          ]
+        },
+        {
+          "id": "d02",
+          "characterId": "pai",
+          "text": "Carvão bom é presente, filho. Esse é de eucalipto!",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Carvão",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "presente",
+              "type": "expression",
+              "value": "happy"
+            },
+            {
+              "atWord": "eucalipto",
+              "type": "cut",
+              "value": "medium"
+            }
+          ],
+          "pose": "point"
+        }
+      ],
+      "music": {
+        "track": "travessura",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s4",
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "mae",
+        "pai"
+      ],
+      "lines": [
+        {
+          "id": "e01",
+          "characterId": "mae",
+          "text": "Carlos, a vizinha chamou os bombeiros por causa da fumaça!",
+          "expression": "angry",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Carlos",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "vizinha",
+              "type": "expression",
+              "value": "angry"
+            },
+            {
+              "atWord": "bombeiros",
+              "type": "shake"
+            },
+            {
+              "atWord": "fumaça",
+              "type": "pan",
+              "value": "pai"
+            }
+          ]
+        },
+        {
+          "id": "e02",
+          "characterId": "pai",
+          "text": "Ótimo, Neide! Convida eles pra picanha!",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Ótimo",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Neide",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "picanha",
+              "type": "cut",
+              "value": "medium"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "picanha",
+              "file": "coin"
+            }
+          ],
+          "item": "tongs"
+        }
+      ],
+      "music": {
+        "track": "brasil",
+        "transition": "crossfade"
+      }
+    },
+    {
+      "id": "s5",
+      "setting": "sala",
+      "props": [
+        "caixas"
+      ],
+      "cast": [
+        "leo",
+        "mae",
+        "pai"
+      ],
+      "lines": [
+        {
+          "id": "f01",
+          "characterId": "narrador",
+          "text": "Na ceia, o peru ficou sozinho na mesa.",
+          "expression": "suspicious",
+          "shot": "medium",
+          "visualBeats": [
+            {
+              "atWord": "ceia",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "peru",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "sozinho",
+              "type": "cut",
+              "value": "close"
+            }
+          ],
+          "voiceOver": true,
+          "focusCharacterId": "pai"
+        },
+        {
+          "id": "f02",
+          "characterId": "mae",
+          "text": "Gente, olha isso! Ano que vem, só churrasco!",
+          "expression": "happy",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Gente",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "olha",
+              "type": "expression",
+              "value": "happy"
+            },
+            {
+              "atWord": "vem",
+              "type": "pan",
+              "value": "pai"
+            },
+            {
+              "atWord": "churrasco",
+              "type": "shake"
+            }
+          ]
+        },
+        {
+          "id": "f03",
+          "characterId": "pai",
+          "text": "Tá vendo, Neide? Na volta a gente compra mais carvão!",
+          "expression": "evil-smile",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "vendo",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "Neide",
+              "type": "expression",
+              "value": "evil-smile"
+            },
+            {
+              "atWord": "carvão",
+              "type": "cut",
+              "value": "medium"
+            }
+          ],
+          "sfx": [
+            {
+              "atWord": "carvão",
+              "file": "coin"
+            }
+          ],
+          "item": "tongs"
+        },
+        {
+          "id": "f04",
+          "characterId": "leo",
+          "text": "E o meu presente virou carvão de novo!",
+          "expression": "crying",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "presente",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "virou",
+              "type": "expression",
+              "value": "crying"
+            },
+            {
+              "atWord": "carvão",
+              "type": "shake"
+            },
+            {
+              "atWord": "novo",
+              "type": "pan",
+              "value": "pai"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "none",
+        "transition": "stop"
+      }
+    },
+    {
+      "id": "s6",
+      "setting": "quintal",
+      "props": [
+        "plantas"
+      ],
+      "cast": [
+        "leo",
+        "pai"
+      ],
+      "lines": [
+        {
+          "id": "g01",
+          "characterId": "leo",
+          "text": "Quem tá certo na ceia? A mãe ou o pai?",
+          "expression": "suspicious",
+          "shot": "close",
+          "visualBeats": [
+            {
+              "atWord": "Quem",
+              "type": "punchIn"
+            },
+            {
+              "atWord": "certo",
+              "type": "expression",
+              "value": "suspicious"
+            },
+            {
+              "atWord": "ceia",
+              "type": "cut",
+              "value": "medium"
+            },
+            {
+              "atWord": "pai",
+              "type": "pan",
+              "value": "pai"
+            }
+          ]
+        }
+      ],
+      "music": {
+        "track": "tema",
+        "transition": "crossfade"
+      }
+    }
+  ]
+}
