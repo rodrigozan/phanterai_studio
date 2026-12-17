@@ -1,0 +1,10 @@
+{
+  "positive_global_styles": ["instrumental", "curious science explainer score", "plucky synth, marimba and soft electric piano", "steady heavy-but-light rhythm like a truck rolling", "clean mix for narration underscore", "modern animated short", "construction and engineering mood"],
+  "negative_global_styles": ["vocals", "singing", "lyrics", "spoken word", "heavy distortion", "horror", "long reverb tails", "thunder", "alarms"],
+  "sections": [
+    {"section_name": "Truck on the bridge", "positive_local_styles": ["curious opening", "100 bpm", "staccato plucks", "low steady pulse"], "negative_local_styles": ["heavy drums"], "duration_ms": 7000, "lines": []},
+    {"section_name": "Load goes down", "positive_local_styles": ["discovery", "102 bpm", "descending marimba runs", "sparse under narration"], "negative_local_styles": ["loud leads", "big drops"], "duration_ms": 14000, "lines": []},
+    {"section_name": "Deep foundation", "positive_local_styles": ["building solid", "102 bpm", "warm bass and soft claps", "sparse under narration"], "negative_local_styles": ["scary", "loud leads"], "duration_ms": 10000, "lines": []},
+    {"section_name": "Safety margin", "positive_local_styles": ["confident release", "104 bpm", "sparkling plucks", "short ending that can loop"], "negative_local_styles": ["big drops"], "duration_ms": 13000, "lines": []}
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "ep35",
+  "titulo": "Como uma ponte aguenta caminhão sem cair?",
+  "vozes": {
+    "narrador": "xHUwLsLfyqiYOIVTzLRW",
+    "davi": "7lu3ze7orhWaNeSPowWx"
+  },
+  "batidas": [
+    {
+      "id": "b01", "inicio": 0, "tela": "COMO A PONTE\nNÃO CAI?", "som": "whoosh",
+      "falas": [["davi", "Esse caminhão tá passando por cima de mim e a ponte nem treme. Como?", { "stability": 0.6, "style": 0.25, "speed": 1.0 }]]
+    },
+    {
+      "id": "b02", "inicio": 0, "tela": "1. O TABULEIRO", "som": "pop",
+      "falas": [["narrador", "O peso entra pelo tabuleiro, a laje onde o caminhão roda."]]
+    },
+    {
+      "id": "b03", "inicio": 0, "tela": "2. AS VIGAS", "som": "riser",
+      "falas": [["narrador", "O tabuleiro joga o peso nas vigas. Dentro delas, o aço segura o que estica embaixo."]]
+    },
+    {
+      "id": "b04", "inicio": 0, "tela": "3. OS PILARES", "som": "pop",
+      "falas": [
+        ["davi", "E as vigas ficam no ar?", { "stability": 0.6, "style": 0.25, "speed": 1.0 }],
+        ["narrador", "Não. Elas se apoiam em blocos de borracha, em cima dos pilares."]
+      ]
+    },
+    {
+      "id": "b05", "inicio": 0, "tela": "4. A FUNDAÇÃO", "som": "ding",
+      "falas": [["narrador", "Os pilares descem a carga pras estacas, que levam o peso pro solo firme."]]
+    },
+    {
+      "id": "b06", "inicio": 0, "tela": "A FOLGA", "som": "whoosh",
+      "falas": [
+        ["davi", "E se vier um caminhão mais pesado?", { "stability": 0.6, "style": 0.25, "speed": 1.0 }],
+        ["narrador", "A norma calcula pra um caminhão-padrão de uns 45 toneladas e, numa ponte curta, multiplica a carga por 1,35."]
+      ]
+    },
+    {
+      "id": "b07", "inicio": 0, "tela": "O PESO VAI\nATÉ O CHÃO", "som": "coin",
+      "falas": [["narrador", "Do tabuleiro ao chão, o peso tem caminho, e a conta deixa folga."]]
+    },
+    {
+      "id": "b08", "inicio": 0, "tela": "", "som": "pop",
+      "falas": [["davi", "Então, quando um caminhão passa por cima de mim...", { "stability": 0.6, "style": 0.25, "speed": 1.0 }]]
+    }
+  ]
+}
