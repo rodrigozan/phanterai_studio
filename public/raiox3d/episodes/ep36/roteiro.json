@@ -1,0 +1,138 @@
+{
+  "slug": "ep36",
+  "titulo": "Como fazer uma casa na árvore que não cai?",
+  "vozes": {
+    "narrador": "xHUwLsLfyqiYOIVTzLRW",
+    "davi": "7lu3ze7orhWaNeSPowWx"
+  },
+  "batidas": [
+    {
+      "id": "b01",
+      "inicio": 0,
+      "tela": "COMO A CASA NA\nÁRVORE NÃO CAI?",
+      "som": "whoosh",
+      "falas": [
+        [
+          "davi",
+          "Tá ventando! Por que a casa não cai?",
+          {
+            "stability": 0.6,
+            "style": 0.25,
+            "speed": 1.0
+          }
+        ]
+      ]
+    },
+    {
+      "id": "b02",
+      "inicio": 0,
+      "tela": "PESO + VENTO",
+      "som": "pop",
+      "falas": [
+        [
+          "narrador",
+          "Ela pesa, e o vento ainda balança a árvore."
+        ],
+        [
+          "davi",
+          "Então amarra bem forte!",
+          {
+            "stability": 0.6,
+            "style": 0.25,
+            "speed": 1.0
+          }
+        ]
+      ]
+    },
+    {
+      "id": "b03",
+      "inicio": 0,
+      "tela": "AMARRAR\nESTRANGULA",
+      "som": "riser",
+      "falas": [
+        [
+          "narrador",
+          "Não! O tronco engrossa, e a corda vai estrangulando a árvore."
+        ]
+      ]
+    },
+    {
+      "id": "b04",
+      "inicio": 0,
+      "tela": "UM GALHO\nDE AÇO",
+      "som": "ding",
+      "falas": [
+        [
+          "narrador",
+          "Profissionais usam um parafuso grosso de aço: um galho artificial que pode segurar toneladas."
+        ]
+      ]
+    },
+    {
+      "id": "b05",
+      "inicio": 0,
+      "tela": "APOIO QUE\nDESLIZA",
+      "som": "whoosh",
+      "falas": [
+        [
+          "davi",
+          "E quando balança?",
+          {
+            "stability": 0.6,
+            "style": 0.25,
+            "speed": 1.0
+          }
+        ],
+        [
+          "narrador",
+          "Com dois troncos, uma ponta fica presa e a outra desliza. Prendendo as duas, o vento pode quebrar a viga."
+        ]
+      ]
+    },
+    {
+      "id": "b06",
+      "inicio": 0,
+      "tela": "MÃO-FRANCESA",
+      "som": "pop",
+      "falas": [
+        [
+          "narrador",
+          "Mãos-francesas escoram as vigas e devolvem o peso pro tronco."
+        ]
+      ]
+    },
+    {
+      "id": "b07",
+      "inicio": 0,
+      "tela": "FOLGA NO PISO",
+      "som": "coin",
+      "falas": [
+        [
+          "narrador",
+          "E o piso deixa uma folga, pra árvore engordar."
+        ]
+      ]
+    },
+    {
+      "id": "b08",
+      "inicio": 0,
+      "tela": "SÓ COM\nPROFISSIONAL",
+      "som": "pop",
+      "falas": [
+        [
+          "narrador",
+          "É obra pra profissional."
+        ],
+        [
+          "davi",
+          "Então o segredo é não apertar! Ih, olha o vento de novo...",
+          {
+            "stability": 0.6,
+            "style": 0.25,
+            "speed": 1.0
+          }
+        ]
+      ]
+    }
+  ]
+}

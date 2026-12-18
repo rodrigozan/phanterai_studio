@@ -1,0 +1,97 @@
+{
+  "arquivo": "public/raiox3d/music/ep36.mp3",
+  "fonte": "ElevenLabs Music API (music_v1), conta paga",
+  "gerado_em": "Fri, 18 Dec 2026 11:05:55 GMT",
+  "request_id": null,
+  "cabecalhos": {
+    "date": "Fri, 18 Dec 2026 11:05:55 GMT",
+    "song-id": "PcKAgx2bjjUX2UQEtI17"
+  },
+  "pedido": {
+    "model_id": "music_v1",
+    "respect_sections_durations": true,
+    "composition_plan": {
+      "positive_global_styles": [
+        "instrumental",
+        "curious nature science explainer score",
+        "kalimba, marimba and soft ukulele plucks",
+        "airy flute touches",
+        "gentle swaying rhythm like wind in leaves",
+        "clean mix for narration underscore",
+        "modern animated short",
+        "outdoor adventure mood"
+      ],
+      "negative_global_styles": [
+        "vocals",
+        "singing",
+        "lyrics",
+        "spoken word",
+        "heavy distortion",
+        "horror",
+        "long reverb tails",
+        "thunder",
+        "alarms"
+      ],
+      "sections": [
+        {
+          "section_name": "Windy tree",
+          "positive_local_styles": [
+            "curious opening",
+            "96 bpm",
+            "swaying plucks",
+            "light percussion"
+          ],
+          "negative_local_styles": [
+            "heavy drums"
+          ],
+          "duration_ms": 10000,
+          "lines": []
+        },
+        {
+          "section_name": "Steel limb",
+          "positive_local_styles": [
+            "discovery",
+            "98 bpm",
+            "rising marimba runs",
+            "sparse under narration"
+          ],
+          "negative_local_styles": [
+            "loud leads",
+            "big drops"
+          ],
+          "duration_ms": 12000,
+          "lines": []
+        },
+        {
+          "section_name": "Sway and braces",
+          "positive_local_styles": [
+            "building solid",
+            "98 bpm",
+            "warm bass and soft claps",
+            "sparse under narration"
+          ],
+          "negative_local_styles": [
+            "scary",
+            "loud leads"
+          ],
+          "duration_ms": 13000,
+          "lines": []
+        },
+        {
+          "section_name": "Treehouse safe",
+          "positive_local_styles": [
+            "cheerful release",
+            "100 bpm",
+            "sparkling kalimba",
+            "short ending that can loop"
+          ],
+          "negative_local_styles": [
+            "big drops"
+          ],
+          "duration_ms": 10000,
+          "lines": []
+        }
+      ]
+    }
+  }
+}

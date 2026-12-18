@@ -17,6 +17,7 @@ import { RaioXEp32, RaioXEp32Capa, RAIOX_EP32_FPS, RAIOX_EP32_FRAMES } from "../
 import { RaioXEp33, RaioXEp33Capa, RAIOX_EP33_FPS, RAIOX_EP33_FRAMES } from "../../marcas/raiox3d/src/episodios/Ep33";
 import { RaioXEp34, RaioXEp34Capa, RAIOX_EP34_FPS, RAIOX_EP34_FRAMES } from "../../marcas/raiox3d/src/episodios/Ep34";
 import { RaioXEp35, RaioXEp35Capa, RAIOX_EP35_FPS, RAIOX_EP35_FRAMES } from "../../marcas/raiox3d/src/episodios/Ep35";
+import { RaioXEp36, RaioXEp36Capa, RAIOX_EP36_FPS, RAIOX_EP36_FRAMES } from "../../marcas/raiox3d/src/episodios/Ep36";
 
 const Root3D = () => (
   <>
@@ -117,6 +118,8 @@ const Root3D = () => (
     <Composition id="RaioXEp34Capa" component={RaioXEp34Capa} width={1080} height={1920} fps={30} durationInFrames={1} />
     <Composition id="RaioXEp35" component={RaioXEp35} width={1080} height={1920} fps={RAIOX_EP35_FPS} durationInFrames={RAIOX_EP35_FRAMES} />
     <Composition id="RaioXEp35Capa" component={RaioXEp35Capa} width={1080} height={1920} fps={30} durationInFrames={1} />
+    <Composition id="RaioXEp36" component={RaioXEp36} width={1080} height={1920} fps={RAIOX_EP36_FPS} durationInFrames={RAIOX_EP36_FRAMES} />
+    <Composition id="RaioXEp36Capa" component={RaioXEp36Capa} width={1080} height={1920} fps={30} durationInFrames={1} />
   </>
 );
 
